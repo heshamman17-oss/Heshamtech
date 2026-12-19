@@ -1,0 +1,14 @@
+{
+  "3.3.8": {
+    "ar": [
+      "صوت الأذان جوه التطبيق بقى بيتطبّق صح — قبل كده كان بيشتغل بأقصى صوت مهما ظبطت النسبة",
+      "زر خفض الصوت بيوقف الأذان فورًا",
+      "شاشة معاينة الأذان: زر إيقاف واضح، تبديل المؤذن من غير تعليق، والإيقاف لما تسيب الشاشة"
+    ],
+    "en": [
+      "The in-app adhan volume now applies correctly — it used to play at full volume whatever level you set",
+      "Pressing volume-down stops the adhan immediately",
+      "Adhan preview: a clear stop button, smooth switching between muadheen, and it stops when you leave the screen"
+    ]
+  }
+}
