@@ -1,14 +1,30 @@
 {
-  "3.3.8": {
+  "3.3.9": {
     "ar": [
-      "صوت الأذان جوه التطبيق بقى بيتطبّق صح — قبل كده كان بيشتغل بأقصى صوت مهما ظبطت النسبة",
-      "زر خفض الصوت بيوقف الأذان فورًا",
-      "شاشة معاينة الأذان: زر إيقاف واضح، تبديل المؤذن من غير تعليق، والإيقاف لما تسيب الشاشة"
+      "مصدر التحديث بقى من GitHub مباشرة بدل رابط درايف الثابت",
+      "فحص المساحة قبل التحميل مع رسالة واضحة لو المساحة مش كافية",
+      "التحقق من بصمة الملف (SHA-256) قبل التثبيت",
+      "شاشة تحديث جديدة بتصميم كحلي وذهبي وفيها الجديد في كل إصدار",
+      "ظبط مستوى صوت الأذان بدقة أعلى من غير تخفيت مضاعف"
     ],
     "en": [
-      "The in-app adhan volume now applies correctly — it used to play at full volume whatever level you set",
-      "Pressing volume-down stops the adhan immediately",
-      "Adhan preview: a clear stop button, smooth switching between muadheen, and it stops when you leave the screen"
+      "Update source moved to GitHub instead of a fixed Drive link",
+      "Free-space check before download with a clear message",
+      "SHA-256 checksum verification before install",
+      "New navy-and-gold update screen with per-version release notes",
+      "More accurate adhan volume without double attenuation"
+    ]
+  },
+  "3.3.8": {
+    "ar": [
+      "إصلاح مشكلة صوت الأذان اللي مكنش بيسمع في التطبيق",
+      "ضبط مستوى صوت الأذان من داخل الإعدادات بقى شغال فعليًا",
+      "أذان أوضح مع إصلاح انقطاع الصوت عند تغيير مستوى الصوت"
+    ],
+    "en": [
+      "Fixed the adhan volume issue inside the app",
+      "The in-app adhan volume slider now actually works",
+      "Clearer adhan playback with volume-change handling"
     ]
   }
 }
