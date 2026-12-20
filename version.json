@@ -1,49 +1,49 @@
 {
-  "versionCode": 69,
-  "versionName": "4.4.3",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.3/Fajr-Al-Furqan-4.4.3.apk",
-  "sha256": "eb756d688e22914bf5dc998007a365c205908d04b4e1af33515bc89f9730853d",
+  "versionCode": 70,
+  "versionName": "4.4.4",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.4/Fajr-Al-Furqan-4.4.4.apk",
+  "sha256": "44b5f278127e40fb51bbd15701aeabd69ce27d596a92ec18f5e31ac17a625845",
   "size": 20876923,
   "changelog": "changelog.json",
-  "notes": "• لو المصحف مفتحش، التطبيق بقى يعرض رسالة واضحة فيها سبب المشكلة بدل ما يفضل واقف\n• بيتكتب ملف بالتفاصيل في Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt\n• إصلاح لحالة كانت بتخلي الضغط على السورة يتجاهل لو فيه محاولة فتح سابقة معلقة\n• لو حصل خطأ مفاجئ، نوعه ورسالته وأول سطور الستاك بيظهروا على الشاشة",
-  "notesAr": "• لو المصحف مفتحش، التطبيق بقى يعرض رسالة واضحة فيها سبب المشكلة بدل ما يفضل واقف\n• بيتكتب ملف بالتفاصيل في Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt\n• إصلاح لحالة كانت بتخلي الضغط على السورة يتجاهل لو فيه محاولة فتح سابقة معلقة\n• لو حصل خطأ مفاجئ، نوعه ورسالته وأول سطور الستاك بيظهروا على الشاشة",
-  "notesEn": "• If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing\n• The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt\n• Fixed a case where tapping a surah was ignored when a previous open attempt was stuck\n• Unexpected errors now show their type, message and the first stack lines on screen",
+  "notes": "• إصلاح التجميد الكامل: لو ملف خط مصحف كان تالف، التطبيق كان بيدخل حلقة لا نهائية ويقف — دلوقتي بيتخطاه ويكمل\n• المحتوى بقى يمتد لحد آخر الشاشة ويمرّ ورا البار — آخر عنصر بيبان كامل من غير فراغ ميت\n• البار ملزوق في القاع بمسافة شريط النظام + 8dp، مش طاير فوق\n• المساحة السفلية بتتحسب من ارتفاع البار الحقيقي وشريط النظام، مش من رقم ثابت",
+  "notesAr": "• إصلاح التجميد الكامل: لو ملف خط مصحف كان تالف، التطبيق كان بيدخل حلقة لا نهائية ويقف — دلوقتي بيتخطاه ويكمل\n• المحتوى بقى يمتد لحد آخر الشاشة ويمرّ ورا البار — آخر عنصر بيبان كامل من غير فراغ ميت\n• البار ملزوق في القاع بمسافة شريط النظام + 8dp، مش طاير فوق\n• المساحة السفلية بتتحسب من ارتفاع البار الحقيقي وشريط النظام، مش من رقم ثابت",
+  "notesEn": "• Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped\n• Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space\n• The bar sits at the bottom with the system bar inset plus 8dp instead of floating\n• Bottom spacing is derived from the real bar height and the system inset, not a fixed number",
   "notesI18n": {
     "ar": [
-      "لو المصحف مفتحش، التطبيق بقى يعرض رسالة واضحة فيها سبب المشكلة بدل ما يفضل واقف",
-      "بيتكتب ملف بالتفاصيل في Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
-      "إصلاح لحالة كانت بتخلي الضغط على السورة يتجاهل لو فيه محاولة فتح سابقة معلقة",
-      "لو حصل خطأ مفاجئ، نوعه ورسالته وأول سطور الستاك بيظهروا على الشاشة"
+      "إصلاح التجميد الكامل: لو ملف خط مصحف كان تالف، التطبيق كان بيدخل حلقة لا نهائية ويقف — دلوقتي بيتخطاه ويكمل",
+      "المحتوى بقى يمتد لحد آخر الشاشة ويمرّ ورا البار — آخر عنصر بيبان كامل من غير فراغ ميت",
+      "البار ملزوق في القاع بمسافة شريط النظام + 8dp، مش طاير فوق",
+      "المساحة السفلية بتتحسب من ارتفاع البار الحقيقي وشريط النظام، مش من رقم ثابت"
     ],
     "en": [
-      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
-      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
-      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
-      "Unexpected errors now show their type, message and the first stack lines on screen"
+      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
+      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
+      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
+      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
     ],
     "fr": [
-      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
-      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
-      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
-      "Unexpected errors now show their type, message and the first stack lines on screen"
+      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
+      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
+      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
+      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
     ],
     "de": [
-      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
-      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
-      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
-      "Unexpected errors now show their type, message and the first stack lines on screen"
+      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
+      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
+      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
+      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
     ],
     "zh": [
-      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
-      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
-      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
-      "Unexpected errors now show their type, message and the first stack lines on screen"
+      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
+      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
+      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
+      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
     ],
     "ja": [
-      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
-      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
-      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
-      "Unexpected errors now show their type, message and the first stack lines on screen"
+      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
+      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
+      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
+      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
     ]
   }
 }
