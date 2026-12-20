@@ -1,4 +1,42 @@
 {
+  "4.2.4": {
+    "ar": [
+      "مؤشر متزحلق في الشريط السفلي بحركة مرنة بدل القفز",
+      "البار عائم وخلفية شريط تنقل النظام بنفس لون الشاشة — اختفى البلوك الكحلي",
+      "بحث الضبط: حقل واحد بس، والعدسة بتقفله",
+      "رقم الإصدار ظاهر جوه شاشة الضبط"
+    ],
+    "en": [
+      "A sliding indicator in the bottom bar with a springy motion instead of jumping",
+      "The bar floats and the system navigation bar matches the screen colour, so the navy block is gone",
+      "Settings search: one field only, and the lens closes it",
+      "The version number is shown inside Settings"
+    ],
+    "fr": [
+      "Un indicateur coulissant dans la barre inférieure, avec un mouvement élastique au lieu d'un saut",
+      "La barre flotte et la barre de navigation système reprend la couleur de l'écran : le bloc bleu marine a disparu",
+      "Recherche des réglages : un seul champ, et la loupe le ferme",
+      "Le numéro de version s'affiche dans les réglages"
+    ],
+    "de": [
+      "Ein gleitender Indikator in der unteren Leiste mit federnder Bewegung statt eines Sprungs",
+      "Die Leiste schwebt und die Systemnavigationsleiste entspricht der Bildschirmfarbe; der navyfarbene Block ist weg",
+      "Einstellungssuche: nur ein Feld, und die Lupe schließt es",
+      "Die Versionsnummer wird in den Einstellungen angezeigt"
+    ],
+    "zh": [
+      "底部栏新增滑动指示器，以弹性动画代替跳变",
+      "底部栏悬浮，系统导航栏与屏幕同色，深蓝色块已消失",
+      "设置搜索：只有一个输入框，放大镜可关闭它",
+      "版本号显示在设置页内"
+    ],
+    "ja": [
+      "下部バーにスライドするインジケーターを追加。跳ねるような動きで移動します",
+      "バーが浮き、システムナビゲーションバーが画面の色に一致。紺色のブロックが消えました",
+      "設定検索：入力欄は 1 つだけ、虫眼鏡で閉じます",
+      "バージョン番号が設定画面に表示されます"
+    ]
+  },
   "4.2.3": {
     "ar": [
       "اختفى البلوك الكحلي تحت البار: شريط تنقل النظام بقى بنفس لون خلفية الشاشة",
