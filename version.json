@@ -1,11 +1,11 @@
 {
-  "versionCode": 44,
-  "versionName": "4.1.3",
-  "url": "https://drive.usercontent.google.com/download?id=1A1aIOM7QjTSwrM-ZZWYd-jra28aYIEvq&export=download&confirm=t",
-  "sha256": "31548c18d83ae74aca01ffa50bfbdbc9b0bc4a726c001099b3537e507d2add44",
+  "versionCode": 45,
+  "versionName": "4.1.4",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.1.4/Fajr-Al-Furqan-4.1.4.apk",
+  "sha256": "bdaaaf02bdba40360497f778890ec7b486d86d6934f378d2b7da3986470c7444",
   "size": 17386361,
   "changelog": "changelog.json",
-  "notes": "• إصلاح الكراش عند فتح الإعدادات\n• «ما الجديد» بقى بلغة التطبيق: عربي للتطبيق العربي وإنجليزي للإنجليزي\n• إعادة بناء نظيفة على أساس ٣٫٣١١",
-  "notesAr": "• إصلاح الكراش عند فتح الإعدادات\n• «ما الجديد» بقى بلغة التطبيق: عربي للتطبيق العربي وإنجليزي للإنجليزي\n• إعادة بناء نظيفة على أساس ٣٫٣١١",
-  "notesEn": "• Fixed the crash when opening Settings\n• What's new now follows the app language: Arabic for Arabic, English for English\n• Clean rebuild on the 3.3.11 base"
+  "notes": "• إصلاح الكراش عند فتح الإعدادات\n• أيقونات شريط التنقل رجعت لأصلها في ٣٫٣٫١١\n• الأذكار والصلوات رجعوا لمسافاتهم وخطهم الأصلي\n• هايلايت الصلاة الحالية بقى إطار رفيع بدل البلوك الأصفر\n• «ما الجديد» بقى بلغة التطبيق مع رجوع للغة التانية",
+  "notesAr": "• إصلاح الكراش عند فتح الإعدادات\n• أيقونات شريط التنقل رجعت لأصلها في ٣٫٣٫١١\n• الأذكار والصلوات رجعوا لمسافاتهم وخطهم الأصلي\n• هايلايت الصلاة الحالية بقى إطار رفيع بدل البلوك الأصفر\n• «ما الجديد» بقى بلغة التطبيق مع رجوع للغة التانية",
+  "notesEn": "• Fixed the crash when opening Settings\n• Navigation icons restored to their 3.3.11 originals\n• Athkar and prayer screens back to their original spacing and font\n• The current-prayer highlight is now a thin border instead of a yellow block\n• What's new follows the app language with a fallback"
 }
