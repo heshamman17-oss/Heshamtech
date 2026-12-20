@@ -1,49 +1,49 @@
 {
-  "versionCode": 59,
-  "versionName": "4.2.8",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.2.8/Fajr-Al-Furqan-4.2.8.apk",
-  "sha256": "5e14881499301b4d471df90556a831bc50532cc60a0972525589c130374ba079",
+  "versionCode": 60,
+  "versionName": "4.2.9",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.2.9/Fajr-Al-Furqan-4.2.9.apk",
+  "sha256": "34f5ead3735adff28b38e61b671b7fc735e0baf71b952f443002a561d96ccf8e",
   "size": 17394553,
   "changelog": "changelog.json",
-  "notes": "• هيدر الضبط بقى ثابت فوق — علامة البحث متاحة في أي مكان في القائمة\n• القائمة بتتحرك تحت الهيدر، والهيدر ليه خلفية بلون الشاشة وظل خفيف\n• حقل البحث بيتضاف فوق أول صف، والتصفية على الصفوف بس\n• المحتوى بيمرّ ورا البار السفلي لحد آخر الشاشة",
-  "notesAr": "• هيدر الضبط بقى ثابت فوق — علامة البحث متاحة في أي مكان في القائمة\n• القائمة بتتحرك تحت الهيدر، والهيدر ليه خلفية بلون الشاشة وظل خفيف\n• حقل البحث بيتضاف فوق أول صف، والتصفية على الصفوف بس\n• المحتوى بيمرّ ورا البار السفلي لحد آخر الشاشة",
-  "notesEn": "• Settings header is now sticky — the search icon is reachable anywhere in the list\n• The list scrolls under the header, which has the screen colour and a light shadow\n• The search field sits above the first row; filtering applies to rows only\n• Content scrolls behind the bottom bar",
+  "notes": "• آخر عنصر في أي قائمة بقى بيبان كامل — مساحة تحت المحتوى = ارتفاع البار + هامشه + شريط النظام\n• المحتوى لسه بيمرّ ورا البار زي OneDrive\n• هيدر الضبط ثابت وعلامة البحث متاحة في أي مكان في القائمة\n• القائمة بتتحرك تحت الهيدر بخلفية بلون الشاشة وظل خفيف",
+  "notesAr": "• آخر عنصر في أي قائمة بقى بيبان كامل — مساحة تحت المحتوى = ارتفاع البار + هامشه + شريط النظام\n• المحتوى لسه بيمرّ ورا البار زي OneDrive\n• هيدر الضبط ثابت وعلامة البحث متاحة في أي مكان في القائمة\n• القائمة بتتحرك تحت الهيدر بخلفية بلون الشاشة وظل خفيف",
+  "notesEn": "• The last item in every list is fully visible — bottom space equals the bar plus its margin plus the system inset\n• Content still scrolls behind the bar\n• Settings header is sticky; search is reachable anywhere\n• The list scrolls under the header",
   "notesI18n": {
     "ar": [
-      "هيدر الضبط بقى ثابت فوق — علامة البحث متاحة في أي مكان في القائمة",
-      "القائمة بتتحرك تحت الهيدر، والهيدر ليه خلفية بلون الشاشة وظل خفيف",
-      "حقل البحث بيتضاف فوق أول صف، والتصفية على الصفوف بس",
-      "المحتوى بيمرّ ورا البار السفلي لحد آخر الشاشة"
+      "آخر عنصر في أي قائمة بقى بيبان كامل — مساحة تحت المحتوى = ارتفاع البار + هامشه + شريط النظام",
+      "المحتوى لسه بيمرّ ورا البار زي OneDrive",
+      "هيدر الضبط ثابت وعلامة البحث متاحة في أي مكان في القائمة",
+      "القائمة بتتحرك تحت الهيدر بخلفية بلون الشاشة وظل خفيف"
     ],
     "en": [
-      "Settings header is now sticky — the search icon is reachable anywhere in the list",
-      "The list scrolls under the header, which has the screen colour and a light shadow",
-      "The search field sits above the first row; filtering applies to rows only",
-      "Content scrolls behind the bottom bar"
+      "The last item in every list is fully visible — bottom space equals the bar plus its margin plus the system inset",
+      "Content still scrolls behind the bar",
+      "Settings header is sticky; search is reachable anywhere",
+      "The list scrolls under the header"
     ],
     "fr": [
-      "L'en-tete des reglages est fixe : l'icone de recherche reste accessible",
-      "La liste defile sous l'en-tete, fond aux couleurs de l'ecran et ombre legere",
-      "Le champ de recherche est au-dessus de la premiere ligne",
-      "Le contenu defile derriere la barre du bas"
+      "Le dernier element de chaque liste est entierement visible",
+      "Le contenu defile toujours derriere la barre",
+      "L'en-tete des reglages est fixe, la recherche reste accessible",
+      "La liste defile sous l'en-tete"
     ],
     "de": [
-      "Die Einstellungs-Kopfzeile ist jetzt fix — die Suche ist ueberall erreichbar",
-      "Die Liste laeuft unter der Kopfzeile durch, mit Bildschirmfarbe und leichtem Schatten",
-      "Das Suchfeld steht ueber der ersten Zeile",
-      "Inhalte laufen hinter der unteren Leiste"
+      "Das letzte Element jeder Liste ist vollstaendig sichtbar",
+      "Inhalte laufen weiter hinter der Leiste",
+      "Die Einstellungs-Kopfzeile ist fix, die Suche ueberall erreichbar",
+      "Die Liste laeuft unter der Kopfzeile"
     ],
     "zh": [
-      "设置页顶部栏固定，搜索图标随时可用",
-      "列表在顶部栏下方滚动，顶部栏使用屏幕色并带轻阴影",
-      "搜索框位于第一行上方，过滤仅作用于列表行",
-      "内容从底部栏后方滚过"
+      "每个列表的最后一项都能完整显示",
+      "内容仍从底部栏后方滚过",
+      "设置页顶部栏固定，搜索随时可用",
+      "列表在顶部栏下方滚动"
     ],
     "ja": [
-      "設定画面のヘッダーを固定し、検索アイコンをいつでも使えるように",
-      "リストはヘッダーの下をスクロールし、ヘッダーは画面色と薄い影",
-      "検索欄は先頭行の上に表示",
-      "コンテンツは下部バーの後ろを流れる"
+      "各リストの最後の項目まで fully 表示",
+      "コンテンツは引き続きバーの後ろを流れる",
+      "設定ヘッダーは固定で検索はいつでも使える",
+      "リストはヘッダーの下をスクロール"
     ]
   }
 }
