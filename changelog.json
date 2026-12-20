@@ -514,5 +514,43 @@
       "設定検索：入力欄は 1 つだけ",
       "セクション切り替えのアニメーションを改善"
     ]
+  },
+  "4.2.7": {
+    "ar": [
+      "إصلاح ٩ ميثودز كانت stub بترمي UnsupportedOperationException — منها القبلة اللي كانت بتكرش",
+      "حساس البوصلة والأذان والمشغّل والمنبّهات والتحميل والمصحف والتفسير كلهم رجعوا للكود الأصلي",
+      "البناء بيفشل تلقائيًا لو أي stub فضل موجود",
+      "المحتوى بقى يمرّ ورا البار السفلي لحد آخر الشاشة"
+    ],
+    "en": [
+      "Fixed 9 methods that were jadx stubs throwing UnsupportedOperationException, including the Qibla sensor that crashed",
+      "Compass, adhan, audio player, alarms, downloads, mushaf and tafsir restored to their original code",
+      "The build now fails automatically if any stub remains",
+      "Content now scrolls behind the bottom bar"
+    ],
+    "fr": [
+      "Correction de 9 methodes stub qui levaient UnsupportedOperationException, dont le capteur de la Qibla",
+      "Boussole, adhan, lecteur, alarmes, telechargements, mushaf et tafsir restaures",
+      "Le build echoue automatiquement s'il reste un stub",
+      "Le contenu defile derriere la barre du bas"
+    ],
+    "de": [
+      "9 Stub-Methoden behoben, die UnsupportedOperationException warfen, darunter der Qibla-Sensor",
+      "Kompass, Adhan, Player, Alarme, Downloads, Mushaf und Tafsir wiederhergestellt",
+      "Der Build schlaegt automatisch fehl, wenn ein Stub bleibt",
+      "Inhalte laufen jetzt hinter der unteren Leiste"
+    ],
+    "zh": [
+      "修复 9 个抛出 UnsupportedOperationException 的占位方法，包括导致崩溃的朝向传感器",
+      "指南针、宣礼、播放器、闹钟、下载、经卷和经注已恢复",
+      "若仍有占位方法，构建会自动失败",
+      "内容现在从底部栏后方滚过"
+    ],
+    "ja": [
+      "UnsupportedOperationException を投げていた 9 個のスタブを修正（クラッシュしたキブラのセンサーを含む）",
+      "コンパス、アザーン、プレーヤー、アラーム、ダウンロード、ムスハフ、タフスィールを復元",
+      "スタブが残っていればビルドは自動的に失敗",
+      "コンテンツが下部バーの後ろを流れるようになりました"
+    ]
   }
 }
