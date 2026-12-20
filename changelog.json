@@ -1,4 +1,42 @@
 {
+  "4.2.2": {
+    "ar": [
+      "إصلاح تكرار حقل البحث — بقى بيتضاف مرة واحدة بس والضغط على العدسة تاني بيقفله",
+      "بحث الضبط بيفلتر الصفوف نفسها فالصف المطابق بيظهر بشكله الحقيقي وقابل للضغط",
+      "البار السفلي بمسافة طبيعية 16dp فوق شريط تنقل النظام",
+      "رقم الإصدار ظاهر جوه شاشة الضبط"
+    ],
+    "en": [
+      "Fixed the duplicated search field; it is added once and tapping the lens again closes it",
+      "Settings search filters whole rows, so a match appears as the real row and is tappable",
+      "The bottom bar sits 16dp above the system navigation bar",
+      "The version number is shown inside Settings"
+    ],
+    "fr": [
+      "Correction du champ de recherche dupliqué ; il n'est ajouté qu'une fois et un second appui sur la loupe le ferme",
+      "La recherche filtre des lignes entières : le résultat apparaît sous sa vraie forme et reste cliquable",
+      "La barre inférieure se trouve à 16 dp au-dessus de la barre de navigation système",
+      "Le numéro de version s'affiche dans les réglages"
+    ],
+    "de": [
+      "Doppeltes Suchfeld behoben; es wird nur einmal hinzugefügt und ein zweites Tippen auf die Lupe schließt es",
+      "Die Einstellungssuche filtert ganze Zeilen, Treffer erscheinen als echte Zeile und sind antippbar",
+      "Die untere Leiste liegt 16 dp über der Systemnavigationsleiste",
+      "Die Versionsnummer wird in den Einstellungen angezeigt"
+    ],
+    "zh": [
+      "修复重复的搜索框；现在只添加一次，再次点按放大镜会关闭它",
+      "设置搜索按整行过滤，匹配项以真实行显示并可点按",
+      "底部栏位于系统导航栏上方 16dp",
+      "版本号显示在设置页内"
+    ],
+    "ja": [
+      "検索欄の重複を修正。1 回だけ追加され、虫眼鏡をもう一度タップすると閉じます",
+      "設定検索は行単位で絞り込み、一致した行は実際の形で表示されタップできます",
+      "下部バーはシステムナビゲーションバーの 16dp 上にあります",
+      "バージョン番号が設定画面に表示されます"
+    ]
+  },
   "4.2.1": {
     "ar": [
       "بحث الضبط بيفلتر الصفوف نفسها، فالصف المطابق بيظهر بشكله الحقيقي (أيقونته وسويتشه) وبقى قابل للضغط",

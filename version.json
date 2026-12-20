@@ -1,48 +1,48 @@
 {
-  "versionCode": 52,
-  "versionName": "4.2.1",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.2.1/Fajr-Al-Furqan-4.2.1.apk",
-  "sha256": "9d51baf8d429c9869324436c10efc369e2cc518bf4bdc169d82a19a813fee5b4",
+  "versionCode": 53,
+  "versionName": "4.2.2",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.2.2/Fajr-Al-Furqan-4.2.2.apk",
+  "sha256": "1d13e22e8294cceb1f8c056dc42c9f730ae691d16fde3ce0192bb5669c6fc3e3",
   "size": 17386361,
   "changelog": "changelog.json",
-  "notes": "• بحث الضبط بيفلتر الصفوف نفسها، فالصف المطابق بيظهر بشكله الحقيقي (أيقونته وسويتشه) وبقى قابل للضغط\n• الكتابة في البحث بتوديك على أول صف مطابق تلقائيًا\n• البار السفلي بمسافة طبيعية 16dp فوق شريط تنقل النظام، من غير أي بلوك لون مختلف تحته\n• رقم الإصدار ظاهر جوه شاشة الضبط",
-  "notesAr": "• بحث الضبط بيفلتر الصفوف نفسها، فالصف المطابق بيظهر بشكله الحقيقي (أيقونته وسويتشه) وبقى قابل للضغط\n• الكتابة في البحث بتوديك على أول صف مطابق تلقائيًا\n• البار السفلي بمسافة طبيعية 16dp فوق شريط تنقل النظام، من غير أي بلوك لون مختلف تحته\n• رقم الإصدار ظاهر جوه شاشة الضبط",
-  "notesEn": "• Settings search filters whole rows, so a matching row shows in its real form (icon, switch) and is tappable again\n• Typing jumps to the first matching row automatically\n• The bottom bar sits 16dp above the system navigation bar, with no differently coloured block underneath\n• The version number is shown inside the Settings screen",
+  "notes": "• إصلاح تكرار حقل البحث — بقى بيتضاف مرة واحدة بس والضغط على العدسة تاني بيقفله\n• بحث الضبط بيفلتر الصفوف نفسها فالصف المطابق بيظهر بشكله الحقيقي وقابل للضغط\n• البار السفلي بمسافة طبيعية 16dp فوق شريط تنقل النظام\n• رقم الإصدار ظاهر جوه شاشة الضبط",
+  "notesAr": "• إصلاح تكرار حقل البحث — بقى بيتضاف مرة واحدة بس والضغط على العدسة تاني بيقفله\n• بحث الضبط بيفلتر الصفوف نفسها فالصف المطابق بيظهر بشكله الحقيقي وقابل للضغط\n• البار السفلي بمسافة طبيعية 16dp فوق شريط تنقل النظام\n• رقم الإصدار ظاهر جوه شاشة الضبط",
+  "notesEn": "• Fixed the duplicated search field; it is added once and tapping the lens again closes it\n• Settings search filters whole rows, so a match appears as the real row and is tappable\n• The bottom bar sits 16dp above the system navigation bar\n• The version number is shown inside Settings",
   "notesI18n": {
     "ar": [
-      "بحث الضبط بيفلتر الصفوف نفسها، فالصف المطابق بيظهر بشكله الحقيقي (أيقونته وسويتشه) وبقى قابل للضغط",
-      "الكتابة في البحث بتوديك على أول صف مطابق تلقائيًا",
-      "البار السفلي بمسافة طبيعية 16dp فوق شريط تنقل النظام، من غير أي بلوك لون مختلف تحته",
+      "إصلاح تكرار حقل البحث — بقى بيتضاف مرة واحدة بس والضغط على العدسة تاني بيقفله",
+      "بحث الضبط بيفلتر الصفوف نفسها فالصف المطابق بيظهر بشكله الحقيقي وقابل للضغط",
+      "البار السفلي بمسافة طبيعية 16dp فوق شريط تنقل النظام",
       "رقم الإصدار ظاهر جوه شاشة الضبط"
     ],
     "en": [
-      "Settings search filters whole rows, so a matching row shows in its real form (icon, switch) and is tappable again",
-      "Typing jumps to the first matching row automatically",
-      "The bottom bar sits 16dp above the system navigation bar, with no differently coloured block underneath",
-      "The version number is shown inside the Settings screen"
+      "Fixed the duplicated search field; it is added once and tapping the lens again closes it",
+      "Settings search filters whole rows, so a match appears as the real row and is tappable",
+      "The bottom bar sits 16dp above the system navigation bar",
+      "The version number is shown inside Settings"
     ],
     "fr": [
-      "La recherche des réglages filtre des lignes entières : la ligne correspondante apparaît sous sa vraie forme (icône, interrupteur) et redevient cliquable",
-      "La saisie mène automatiquement à la première ligne correspondante",
-      "La barre inférieure se trouve à 16 dp au-dessus de la barre de navigation système, sans bloc de couleur différente en dessous",
+      "Correction du champ de recherche dupliqué ; il n'est ajouté qu'une fois et un second appui sur la loupe le ferme",
+      "La recherche filtre des lignes entières : le résultat apparaît sous sa vraie forme et reste cliquable",
+      "La barre inférieure se trouve à 16 dp au-dessus de la barre de navigation système",
       "Le numéro de version s'affiche dans les réglages"
     ],
     "de": [
-      "Die Einstellungssuche filtert ganze Zeilen: die passende Zeile erscheint in ihrer echten Form (Symbol, Schalter) und ist wieder antippbar",
-      "Tippen springt automatisch zur ersten passenden Zeile",
-      "Die untere Leiste liegt 16 dp über der Systemnavigationsleiste, ohne andersfarbigen Block darunter",
+      "Doppeltes Suchfeld behoben; es wird nur einmal hinzugefügt und ein zweites Tippen auf die Lupe schließt es",
+      "Die Einstellungssuche filtert ganze Zeilen, Treffer erscheinen als echte Zeile und sind antippbar",
+      "Die untere Leiste liegt 16 dp über der Systemnavigationsleiste",
       "Die Versionsnummer wird in den Einstellungen angezeigt"
     ],
     "zh": [
-      "设置搜索按整行过滤，匹配行以真实样式（图标、开关）显示并可再次点按",
-      "输入会自动跳到第一个匹配行",
-      "底部栏位于系统导航栏上方 16dp，下方没有不同颜色的色块",
+      "修复重复的搜索框；现在只添加一次，再次点按放大镜会关闭它",
+      "设置搜索按整行过滤，匹配项以真实行显示并可点按",
+      "底部栏位于系统导航栏上方 16dp",
       "版本号显示在设置页内"
     ],
     "ja": [
-      "設定検索が行単位で絞り込むようになり、一致した行は実際の見た目（アイコン、スイッチ）で表示され、再びタップできます",
-      "入力すると自動的に最初の一致行へ移動します",
-      "下部バーはシステムナビゲーションバーの 16dp 上にあり、下に色の異なるブロックはありません",
+      "検索欄の重複を修正。1 回だけ追加され、虫眼鏡をもう一度タップすると閉じます",
+      "設定検索は行単位で絞り込み、一致した行は実際の形で表示されタップできます",
+      "下部バーはシステムナビゲーションバーの 16dp 上にあります",
       "バージョン番号が設定画面に表示されます"
     ]
   }
