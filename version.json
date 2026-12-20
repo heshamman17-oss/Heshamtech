@@ -1,73 +1,43 @@
 {
-  "versionCode": 66,
-  "versionName": "4.4.0",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.0/Fajr-Al-Furqan-4.4.0.apk",
-  "sha256": "05c2c20c71bf71eaf48372471ed63e9a7edb518adc027fcc7d86c2a174356d97",
-  "size": 21056439,
+  "versionCode": 67,
+  "versionName": "4.4.1",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.1/Fajr-Al-Furqan-4.4.1.apk",
+  "sha256": "179eab4aa193e5863e1a81c5419bb3cddd29020cff8c5c1811a2737af45cb5f8",
+  "size": 20868731,
   "changelog": "changelog.json",
-  "notes": "• البار بقى كبسولة ستاتيكية زي سامسونج: العنصر المختار على سطح أفتح، ظل 2dp، حواف كاملة\n• شيلنا كل حسابات الـlayout وقت التشغيل من البار — صفر post وصفر listeners\n• المساحة السفلية ثابتة 104dp\n• فتح المصحف محصّن + watchdog: لو ما ظهرش في ثانيتين بيقفل ويعرض رسالة بدل التعليق\n• تنبيه لكل صلاة (٥ مفاتيح) + تنبيه قبل الصلاة\n• التحديث بيكمل من آخر بايت وبيعرض «هيكمّل من …%»\n• سطر الإصدار في الضبط من الباكدج\n• فيديو الحرم: زرار الرجوع بيوقف الأذان، ونسبة العرض 16:9",
-  "notesAr": "• البار بقى كبسولة ستاتيكية زي سامسونج: العنصر المختار على سطح أفتح، ظل 2dp، حواف كاملة\n• شيلنا كل حسابات الـlayout وقت التشغيل من البار — صفر post وصفر listeners\n• المساحة السفلية ثابتة 104dp\n• فتح المصحف محصّن + watchdog: لو ما ظهرش في ثانيتين بيقفل ويعرض رسالة بدل التعليق\n• تنبيه لكل صلاة (٥ مفاتيح) + تنبيه قبل الصلاة\n• التحديث بيكمل من آخر بايت وبيعرض «هيكمّل من …%»\n• سطر الإصدار في الضبط من الباكدج\n• فيديو الحرم: زرار الرجوع بيوقف الأذان، ونسبة العرض 16:9",
-  "notesEn": "• Static capsule nav bar like Samsung: selected item on a lighter surface, 2dp shadow, full rounded edges\n• All runtime layout math removed from the bar - no posts, no listeners\n• Fixed 104dp bottom padding\n• Mushaf opening is guarded with a 2s watchdog instead of freezing\n• Per-prayer notification toggles (5) plus the pre-prayer alert\n• Updates resume from the last byte and show the resume percentage\n• Settings version line reads from the package\n• Haram video: back stops the adhan, 16:9 aspect",
+  "notes": "• أيقونة جديدة حديثة: نجمة ثمانية ذهبية فيها مصحف، على كحلي\n• أيقونة تكيّفية (adaptive) لكل الكثافات + أيقونة دائرية\n• مفيش أي تغيير في السلوك — الأيقونة بس",
+  "notesAr": "• أيقونة جديدة حديثة: نجمة ثمانية ذهبية فيها مصحف، على كحلي\n• أيقونة تكيّفية (adaptive) لكل الكثافات + أيقونة دائرية\n• مفيش أي تغيير في السلوك — الأيقونة بس",
+  "notesEn": "• New modern icon: gold eight-point star with a mushaf, on navy\n• Adaptive icon for all densities plus a round icon\n• No behaviour changes - icon only",
   "notesI18n": {
     "ar": [
-      "البار بقى كبسولة ستاتيكية زي سامسونج: العنصر المختار على سطح أفتح، ظل 2dp، حواف كاملة",
-      "شيلنا كل حسابات الـlayout وقت التشغيل من البار — صفر post وصفر listeners",
-      "المساحة السفلية ثابتة 104dp",
-      "فتح المصحف محصّن + watchdog: لو ما ظهرش في ثانيتين بيقفل ويعرض رسالة بدل التعليق",
-      "تنبيه لكل صلاة (٥ مفاتيح) + تنبيه قبل الصلاة",
-      "التحديث بيكمل من آخر بايت وبيعرض «هيكمّل من …%»",
-      "سطر الإصدار في الضبط من الباكدج",
-      "فيديو الحرم: زرار الرجوع بيوقف الأذان، ونسبة العرض 16:9"
+      "أيقونة جديدة حديثة: نجمة ثمانية ذهبية فيها مصحف، على كحلي",
+      "أيقونة تكيّفية (adaptive) لكل الكثافات + أيقونة دائرية",
+      "مفيش أي تغيير في السلوك — الأيقونة بس"
     ],
     "en": [
-      "Static capsule nav bar like Samsung: selected item on a lighter surface, 2dp shadow, full rounded edges",
-      "All runtime layout math removed from the bar - no posts, no listeners",
-      "Fixed 104dp bottom padding",
-      "Mushaf opening is guarded with a 2s watchdog instead of freezing",
-      "Per-prayer notification toggles (5) plus the pre-prayer alert",
-      "Updates resume from the last byte and show the resume percentage",
-      "Settings version line reads from the package",
-      "Haram video: back stops the adhan, 16:9 aspect"
+      "New modern icon: gold eight-point star with a mushaf, on navy",
+      "Adaptive icon for all densities plus a round icon",
+      "No behaviour changes - icon only"
     ],
     "fr": [
-      "Barre capsule statique comme Samsung",
-      "Plus aucun calcul de layout a l'execution",
-      "Marge du bas fixe 104dp",
-      "Ouverture du mushaf protegee par un watchdog",
-      "Interrupteurs de notification par priere",
-      "Reprise du telechargement",
-      "Version lue depuis le paquet",
-      "Video: retour arrete l'adhan, 16:9"
+      "Nouvelle icone moderne : etoile a huit branches doree avec un mushaf sur fond marine",
+      "Icone adaptative pour toutes les densites + icone ronde",
+      "Aucun changement de comportement"
     ],
     "de": [
-      "Statische Kapsel-Navigationsleiste wie Samsung",
-      "Keine Layout-Berechnung zur Laufzeit",
-      "Fester Abstand unten 104dp",
-      "Mushaf mit Watchdog abgesichert",
-      "Benachrichtigung pro Gebet",
-      "Download wird fortgesetzt",
-      "Version aus dem Paket",
-      "Video: Zuruck stoppt den Adhan, 16:9"
+      "Neues modernes Icon: goldener achtzackiger Stern mit Mushaf auf Marineblau",
+      "Adaptives Icon fur alle Dichten plus rundes Icon",
+      "Keine Verhaltensanderungen"
     ],
     "zh": [
-      "静态胶囊导航栏（类似三星）",
-      "移除运行时布局计算",
-      "底部间距固定 104dp",
-      "打开古兰经带看门狗保护",
-      "每个礼拜的提醒开关",
-      "断点续传",
-      "版本号读取安装包",
-      "视频：返回键停止宣礼，16:9"
+      "全新图标：深蓝底金色八角星内含古兰经",
+      "自适应图标覆盖所有密度并含圆形图标",
+      "无行为变更"
     ],
     "ja": [
-      "静的なカプセルナビバー",
-      "実行時のレイアウト計算を削除",
-      "下部余白を104dpに固定",
-      "ムスハフ表示にウォッチドッグ",
-      "礼拝ごとの通知スイッチ",
-      "ダウンロード再開",
-      "バージョンはパッケージから",
-      "動画：戻るでアザーン停止、16:9"
+      "新しいアイコン：ネイビー地に金色の八角星とムスハフ",
+      "全密度のアダプティブアイコンと丸アイコン",
+      "動作変更なし"
     ]
   }
 }
