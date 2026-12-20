@@ -1,49 +1,49 @@
 {
-  "versionCode": 70,
-  "versionName": "4.4.4",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.4/Fajr-Al-Furqan-4.4.4.apk",
-  "sha256": "44b5f278127e40fb51bbd15701aeabd69ce27d596a92ec18f5e31ac17a625845",
-  "size": 20876923,
+  "versionCode": 72,
+  "versionName": "4.4.6",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.6/Fajr-Al-Furqan-4.4.6.apk",
+  "sha256": "9df86fd36b39faa62d6731ffba2abaef36ce30830b01616aaaa7484c7a559717",
+  "size": 20598914,
   "changelog": "changelog.json",
-  "notes": "• إصلاح التجميد الكامل: لو ملف خط مصحف كان تالف، التطبيق كان بيدخل حلقة لا نهائية ويقف — دلوقتي بيتخطاه ويكمل\n• المحتوى بقى يمتد لحد آخر الشاشة ويمرّ ورا البار — آخر عنصر بيبان كامل من غير فراغ ميت\n• البار ملزوق في القاع بمسافة شريط النظام + 8dp، مش طاير فوق\n• المساحة السفلية بتتحسب من ارتفاع البار الحقيقي وشريط النظام، مش من رقم ثابت",
-  "notesAr": "• إصلاح التجميد الكامل: لو ملف خط مصحف كان تالف، التطبيق كان بيدخل حلقة لا نهائية ويقف — دلوقتي بيتخطاه ويكمل\n• المحتوى بقى يمتد لحد آخر الشاشة ويمرّ ورا البار — آخر عنصر بيبان كامل من غير فراغ ميت\n• البار ملزوق في القاع بمسافة شريط النظام + 8dp، مش طاير فوق\n• المساحة السفلية بتتحسب من ارتفاع البار الحقيقي وشريط النظام، مش من رقم ثابت",
-  "notesEn": "• Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped\n• Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space\n• The bar sits at the bottom with the system bar inset plus 8dp instead of floating\n• Bottom spacing is derived from the real bar height and the system inset, not a fixed number",
+  "notes": "• إصلاح تعليق قارئ المصحف: بناء جدول الصفحة على ثريد خلفي بدل الـmain، مع فحص حقول البيانات وتخطّي التالف منها\n• الشريط السفلي: المساحة السفلية بتتحسب من ارتفاع البار + الهامش + شريط النظام + 20dp، وخلفية البار أغمق عشان النص اللي بيعدي وراها مايشوش\n• كبسولة ذهبية مليانة للعنصر النشط في شريط التنقل، والأيقونة والنص بالكحلي الغامق\n• قسم «فيديو الأذان» في الإعدادات: اختيار الفيديو، تحميله للاستخدام دون إنترنت، وتجربته",
+  "notesAr": "• إصلاح تعليق قارئ المصحف: بناء جدول الصفحة على ثريد خلفي بدل الـmain، مع فحص حقول البيانات وتخطّي التالف منها\n• الشريط السفلي: المساحة السفلية بتتحسب من ارتفاع البار + الهامش + شريط النظام + 20dp، وخلفية البار أغمق عشان النص اللي بيعدي وراها مايشوش\n• كبسولة ذهبية مليانة للعنصر النشط في شريط التنقل، والأيقونة والنص بالكحلي الغامق\n• قسم «فيديو الأذان» في الإعدادات: اختيار الفيديو، تحميله للاستخدام دون إنترنت، وتجربته",
+  "notesEn": "• Fixed the mushaf reader hang: the page table is now built on a background thread, with guarded parsing that skips malformed fields\n• Bottom bar: bottom spacing = bar height + margin + system inset + 20dp, with a darker bar background so scrolling text does not clash\n• Filled gold capsule for the active nav item, with dark navy icon and label\n• New Adhan video section in Settings: pick the clip, download it for offline use, and preview it",
   "notesI18n": {
     "ar": [
-      "إصلاح التجميد الكامل: لو ملف خط مصحف كان تالف، التطبيق كان بيدخل حلقة لا نهائية ويقف — دلوقتي بيتخطاه ويكمل",
-      "المحتوى بقى يمتد لحد آخر الشاشة ويمرّ ورا البار — آخر عنصر بيبان كامل من غير فراغ ميت",
-      "البار ملزوق في القاع بمسافة شريط النظام + 8dp، مش طاير فوق",
-      "المساحة السفلية بتتحسب من ارتفاع البار الحقيقي وشريط النظام، مش من رقم ثابت"
+      "إصلاح تعليق قارئ المصحف: بناء جدول الصفحة على ثريد خلفي بدل الـmain، مع فحص حقول البيانات وتخطّي التالف منها",
+      "الشريط السفلي: المساحة السفلية بتتحسب من ارتفاع البار + الهامش + شريط النظام + 20dp، وخلفية البار أغمق عشان النص اللي بيعدي وراها مايشوش",
+      "كبسولة ذهبية مليانة للعنصر النشط في شريط التنقل، والأيقونة والنص بالكحلي الغامق",
+      "قسم «فيديو الأذان» في الإعدادات: اختيار الفيديو، تحميله للاستخدام دون إنترنت، وتجربته"
     ],
     "en": [
-      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
-      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
-      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
-      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
+      "Fixed the mushaf reader hang: the page table is now built on a background thread, with guarded parsing that skips malformed fields",
+      "Bottom bar: bottom spacing = bar height + margin + system inset + 20dp, with a darker bar background so scrolling text does not clash",
+      "Filled gold capsule for the active nav item, with dark navy icon and label",
+      "New Adhan video section in Settings: pick the clip, download it for offline use, and preview it"
     ],
     "fr": [
-      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
-      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
-      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
-      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
+      "Fixed the mushaf reader hang: the page table is now built on a background thread, with guarded parsing that skips malformed fields",
+      "Bottom bar: bottom spacing = bar height + margin + system inset + 20dp, with a darker bar background so scrolling text does not clash",
+      "Filled gold capsule for the active nav item, with dark navy icon and label",
+      "New Adhan video section in Settings: pick the clip, download it for offline use, and preview it"
     ],
     "de": [
-      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
-      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
-      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
-      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
+      "Fixed the mushaf reader hang: the page table is now built on a background thread, with guarded parsing that skips malformed fields",
+      "Bottom bar: bottom spacing = bar height + margin + system inset + 20dp, with a darker bar background so scrolling text does not clash",
+      "Filled gold capsule for the active nav item, with dark navy icon and label",
+      "New Adhan video section in Settings: pick the clip, download it for offline use, and preview it"
     ],
     "zh": [
-      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
-      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
-      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
-      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
+      "Fixed the mushaf reader hang: the page table is now built on a background thread, with guarded parsing that skips malformed fields",
+      "Bottom bar: bottom spacing = bar height + margin + system inset + 20dp, with a darker bar background so scrolling text does not clash",
+      "Filled gold capsule for the active nav item, with dark navy icon and label",
+      "New Adhan video section in Settings: pick the clip, download it for offline use, and preview it"
     ],
     "ja": [
-      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
-      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
-      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
-      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
+      "Fixed the mushaf reader hang: the page table is now built on a background thread, with guarded parsing that skips malformed fields",
+      "Bottom bar: bottom spacing = bar height + margin + system inset + 20dp, with a darker bar background so scrolling text does not clash",
+      "Filled gold capsule for the active nav item, with dark navy icon and label",
+      "New Adhan video section in Settings: pick the clip, download it for offline use, and preview it"
     ]
   }
 }
