@@ -1,49 +1,49 @@
 {
-  "versionCode": 57,
-  "versionName": "4.2.6",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.2.6/Fajr-Al-Furqan-4.2.6.apk",
-  "sha256": "1d3e3e0bf4a8827d9f1e0531cbbbb194f2f3e6ce0d266c34ac4f2c36ac4eaf4b",
-  "size": 17390481,
+  "versionCode": 58,
+  "versionName": "4.2.7",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.2.7/Fajr-Al-Furqan-4.2.7.apk",
+  "sha256": "234342c0c0de111d25e8b6fdfce72b37edf9be73fc84dfb1f158b0156b343dc1",
+  "size": 17394553,
   "changelog": "changelog.json",
-  "notes": "• أول نسخة مبنية من السورس مش من ترقيع smali\n• البار السفلي: خلفية الشاشة بنفس لون البار، مؤشر متزحلق 260ms، الأيقونة المختارة بتكبر 1.15\n• بحث الضبط: حقل واحد بس مستحيل يتكرر، والنتيجة بتحدد الصف ١.٥ ثانية\n• انتقالات أنعم بين الأقسام: خروج 150ms ودخول fade + انزلاق ٢٤dp",
-  "notesAr": "• أول نسخة مبنية من السورس مش من ترقيع smali\n• البار السفلي: خلفية الشاشة بنفس لون البار، مؤشر متزحلق 260ms، الأيقونة المختارة بتكبر 1.15\n• بحث الضبط: حقل واحد بس مستحيل يتكرر، والنتيجة بتحدد الصف ١.٥ ثانية\n• انتقالات أنعم بين الأقسام: خروج 150ms ودخول fade + انزلاق ٢٤dp",
-  "notesEn": "• First build made from the source, not from smali patching\n• Bottom bar: screen-coloured background, 260ms sliding indicator, selected icon scales 1.15\n• Settings search: a single field that cannot duplicate; tapping a result highlights the row for 1.5s\n• Smoother section transitions: 150ms fade out, fade in + 24dp slide",
+  "notes": "• إصلاح ٩ ميثودز كانت stub بترمي UnsupportedOperationException — منها القبلة اللي كانت بتكرش\n• حساس البوصلة والأذان والمشغّل والمنبّهات والتحميل والمصحف والتفسير كلهم رجعوا للكود الأصلي\n• البناء بيفشل تلقائيًا لو أي stub فضل موجود\n• المحتوى بقى يمرّ ورا البار السفلي لحد آخر الشاشة",
+  "notesAr": "• إصلاح ٩ ميثودز كانت stub بترمي UnsupportedOperationException — منها القبلة اللي كانت بتكرش\n• حساس البوصلة والأذان والمشغّل والمنبّهات والتحميل والمصحف والتفسير كلهم رجعوا للكود الأصلي\n• البناء بيفشل تلقائيًا لو أي stub فضل موجود\n• المحتوى بقى يمرّ ورا البار السفلي لحد آخر الشاشة",
+  "notesEn": "• Fixed 9 methods that were jadx stubs throwing UnsupportedOperationException, including the Qibla sensor that crashed\n• Compass, adhan, audio player, alarms, downloads, mushaf and tafsir restored to their original code\n• The build now fails automatically if any stub remains\n• Content now scrolls behind the bottom bar",
   "notesI18n": {
     "ar": [
-      "أول نسخة مبنية من السورس مش من ترقيع smali",
-      "البار السفلي: خلفية الشاشة بنفس لون البار، مؤشر متزحلق 260ms، الأيقونة المختارة بتكبر 1.15",
-      "بحث الضبط: حقل واحد بس مستحيل يتكرر، والنتيجة بتحدد الصف ١.٥ ثانية",
-      "انتقالات أنعم بين الأقسام: خروج 150ms ودخول fade + انزلاق ٢٤dp"
+      "إصلاح ٩ ميثودز كانت stub بترمي UnsupportedOperationException — منها القبلة اللي كانت بتكرش",
+      "حساس البوصلة والأذان والمشغّل والمنبّهات والتحميل والمصحف والتفسير كلهم رجعوا للكود الأصلي",
+      "البناء بيفشل تلقائيًا لو أي stub فضل موجود",
+      "المحتوى بقى يمرّ ورا البار السفلي لحد آخر الشاشة"
     ],
     "en": [
-      "First build made from the source, not from smali patching",
-      "Bottom bar: screen-coloured background, 260ms sliding indicator, selected icon scales 1.15",
-      "Settings search: a single field that cannot duplicate; tapping a result highlights the row for 1.5s",
-      "Smoother section transitions: 150ms fade out, fade in + 24dp slide"
+      "Fixed 9 methods that were jadx stubs throwing UnsupportedOperationException, including the Qibla sensor that crashed",
+      "Compass, adhan, audio player, alarms, downloads, mushaf and tafsir restored to their original code",
+      "The build now fails automatically if any stub remains",
+      "Content now scrolls behind the bottom bar"
     ],
     "fr": [
-      "Première version compilee depuis le code source, pas depuis du smali",
-      "Barre du bas : fond aux couleurs de l'ecran, indicateur coulissant 260ms, icone selectionnee agrandie 1,15",
-      "Recherche des reglages : un seul champ, impossible a dupliquer",
-      "Transitions plus douces entre les sections"
+      "Correction de 9 methodes stub qui levaient UnsupportedOperationException, dont le capteur de la Qibla",
+      "Boussole, adhan, lecteur, alarmes, telechargements, mushaf et tafsir restaures",
+      "Le build echoue automatiquement s'il reste un stub",
+      "Le contenu defile derriere la barre du bas"
     ],
     "de": [
-      "Erste aus dem Quellcode gebaute Version statt Smali-Patches",
-      "Untere Leiste: Bildschirmfarbe, gleitender Indikator 260ms, ausgewaehltes Symbol 1,15x",
-      "Einstellungssuche: nur ein Feld, keine Duplikate",
-      "Weichere Uebergaenge zwischen den Bereichen"
+      "9 Stub-Methoden behoben, die UnsupportedOperationException warfen, darunter der Qibla-Sensor",
+      "Kompass, Adhan, Player, Alarme, Downloads, Mushaf und Tafsir wiederhergestellt",
+      "Der Build schlaegt automatisch fehl, wenn ein Stub bleibt",
+      "Inhalte laufen jetzt hinter der unteren Leiste"
     ],
     "zh": [
-      "首个从源代码构建的版本，而非 smali 补丁",
-      "底部栏：与屏幕同色，260ms 滑动指示器，选中图标放大 1.15",
-      "设置搜索：只有一个输入框，不会重复",
-      "更平滑的分区切换动画"
+      "修复 9 个抛出 UnsupportedOperationException 的占位方法，包括导致崩溃的朝向传感器",
+      "指南针、宣礼、播放器、闹钟、下载、经卷和经注已恢复",
+      "若仍有占位方法，构建会自动失败",
+      "内容现在从底部栏后方滚过"
     ],
     "ja": [
-      "smali パッチではなくソースからビルドした初版",
-      "下部バー：画面と同じ色、260ms のスライドインジケーター、選択アイコンは 1.15 倍",
-      "設定検索：入力欄は 1 つだけ",
-      "セクション切り替えのアニメーションを改善"
+      "UnsupportedOperationException を投げていた 9 個のスタブを修正（クラッシュしたキブラのセンサーを含む）",
+      "コンパス、アザーン、プレーヤー、アラーム、ダウンロード、ムスハフ、タフスィールを復元",
+      "スタブが残っていればビルドは自動的に失敗",
+      "コンテンツが下部バーの後ろを流れるようになりました"
     ]
   }
 }
