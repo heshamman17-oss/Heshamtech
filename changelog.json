@@ -710,5 +710,155 @@
       "コーランセクションの固定ヘッダー",
       "ロック画面でも音量キーで停止"
     ]
+  },
+  "4.3.1": {
+    "ar": [
+      "شيلنا مستمع الـinsets بالكامل وكل تعديل بيلف على شجرة الـviews",
+      "المساحة السفلية بقت ثابتة 88dp زي الأصل بالظبط",
+      "التحديث بقى بيكمل من آخر بايت بدل ما يبدأ من الأول",
+      "لو خرجت من شاشة التحديث ورجعت داس «افحص»، التحميل بيكمل من مكانه",
+      "التحقق من البصمة (sha256) والتوقيع قبل شاشة التثبيت"
+    ],
+    "en": [
+      "Removed the window-insets listener and every view-tree walk",
+      "Bottom padding is a fixed 88dp again, exactly like the original",
+      "Update downloads resume from the last byte instead of restarting",
+      "Leaving the update screen and tapping Check again continues the download",
+      "SHA-256 and signature are verified before the install screen"
+    ],
+    "fr": [
+      "Suppression de l'ecouteur d'insets et de tout parcours de l'arbre de vues",
+      "Marge du bas fixe a 88dp comme l'original",
+      "Le telechargement reprend au dernier octet",
+      "Quitter puis relancer continue le telechargement",
+      "Verification SHA-256 et signature avant l'installation"
+    ],
+    "de": [
+      "Insets-Listener und Baumsuche entfernt",
+      "Fester Abstand unten von 88dp wie im Original",
+      "Download wird ab dem letzten Byte fortgesetzt",
+      "Verlassen und erneut Prufen setzt den Download fort",
+      "SHA-256 und Signatur vor der Installation gepruft"
+    ],
+    "zh": [
+      "移除窗口内边距监听和所有视图树遍历",
+      "底部间距恢复为固定的 88dp",
+      "下载从上次中断处继续",
+      "离开更新页再检查会继续下载",
+      "安装前校验 SHA-256 与签名"
+    ],
+    "ja": [
+      "インセット監視とビュー走査を削除",
+      "下部余白は元と同じ固定 88dp",
+      "ダウンロードが途中から再開",
+      "更新画面を離れて再確認しても継続",
+      "インストール前に SHA-256 と署名を検証"
+    ]
+  },
+  "4.3.2": {
+    "ar": [
+      "المساحة السفلية بقت محسوبة من ارتفاع البار الحقيقي + الهامش + inset شريط النظام + ٢٤dp تنفّس (حوالي ١٠٤dp)",
+      "سطر الإصدار في الضبط بقى بيقرا من الباكدج نفسه — مش نص ثابت",
+      "شيلنا مستمع الـinsets بالكامل وكل تعديل بيلف على شجرة الـviews",
+      "التحديث بقى بيكمل من آخر بايت بدل ما يبدأ من الأول",
+      "التحقق من البصمة (sha256) والتوقيع قبل شاشة التثبيت"
+    ],
+    "en": [
+      "Bottom padding is now computed from the real bar height + margin + system inset + 24dp breathing room (about 104dp)",
+      "The Settings version line now reads from the package instead of a hardcoded string",
+      "Removed the window-insets listener and every view-tree walk",
+      "Update downloads resume from the last byte",
+      "SHA-256 and signature verified before the install screen"
+    ],
+    "fr": [
+      "Marge du bas calculee depuis la hauteur reelle de la barre + marge + inset + 24dp",
+      "La ligne de version dans les reglages lit le paquet",
+      "Suppression de l'ecouteur d'insets et des parcours d'arbre",
+      "Le telechargement reprend au dernier octet",
+      "Verification SHA-256 avant installation"
+    ],
+    "de": [
+      "Abstand unten aus echter Balkenhohe + Rand + Inset + 24dp berechnet",
+      "Versionszeile in den Einstellungen liest das Paket",
+      "Insets-Listener und Baumsuche entfernt",
+      "Download ab dem letzten Byte",
+      "SHA-256 vor der Installation gepruft"
+    ],
+    "zh": [
+      "底部间距根据真实栏高+边距+系统 inset+24dp 计算",
+      "设置中的版本号改为读取安装包",
+      "移除窗口内边距监听和视图树遍历",
+      "下载从上次中断处继续",
+      "安装前校验 SHA-256"
+    ],
+    "ja": [
+      "下部余白を実際のバー高さ+余白+インセット+24dpで計算",
+      "設定のバージョン行をパッケージから取得",
+      "インセット監視とビュー走査を削除",
+      "ダウンロードが途中から再開",
+      "インストール前に SHA-256 を検証"
+    ]
+  },
+  "4.4.0": {
+    "ar": [
+      "البار بقى كبسولة ستاتيكية زي سامسونج: العنصر المختار على سطح أفتح، ظل 2dp، حواف كاملة",
+      "شيلنا كل حسابات الـlayout وقت التشغيل من البار — صفر post وصفر listeners",
+      "المساحة السفلية ثابتة 104dp",
+      "فتح المصحف محصّن + watchdog: لو ما ظهرش في ثانيتين بيقفل ويعرض رسالة بدل التعليق",
+      "تنبيه لكل صلاة (٥ مفاتيح) + تنبيه قبل الصلاة",
+      "التحديث بيكمل من آخر بايت وبيعرض «هيكمّل من …%»",
+      "سطر الإصدار في الضبط من الباكدج",
+      "فيديو الحرم: زرار الرجوع بيوقف الأذان، ونسبة العرض 16:9"
+    ],
+    "en": [
+      "Static capsule nav bar like Samsung: selected item on a lighter surface, 2dp shadow, full rounded edges",
+      "All runtime layout math removed from the bar - no posts, no listeners",
+      "Fixed 104dp bottom padding",
+      "Mushaf opening is guarded with a 2s watchdog instead of freezing",
+      "Per-prayer notification toggles (5) plus the pre-prayer alert",
+      "Updates resume from the last byte and show the resume percentage",
+      "Settings version line reads from the package",
+      "Haram video: back stops the adhan, 16:9 aspect"
+    ],
+    "fr": [
+      "Barre capsule statique comme Samsung",
+      "Plus aucun calcul de layout a l'execution",
+      "Marge du bas fixe 104dp",
+      "Ouverture du mushaf protegee par un watchdog",
+      "Interrupteurs de notification par priere",
+      "Reprise du telechargement",
+      "Version lue depuis le paquet",
+      "Video: retour arrete l'adhan, 16:9"
+    ],
+    "de": [
+      "Statische Kapsel-Navigationsleiste wie Samsung",
+      "Keine Layout-Berechnung zur Laufzeit",
+      "Fester Abstand unten 104dp",
+      "Mushaf mit Watchdog abgesichert",
+      "Benachrichtigung pro Gebet",
+      "Download wird fortgesetzt",
+      "Version aus dem Paket",
+      "Video: Zuruck stoppt den Adhan, 16:9"
+    ],
+    "zh": [
+      "静态胶囊导航栏（类似三星）",
+      "移除运行时布局计算",
+      "底部间距固定 104dp",
+      "打开古兰经带看门狗保护",
+      "每个礼拜的提醒开关",
+      "断点续传",
+      "版本号读取安装包",
+      "视频：返回键停止宣礼，16:9"
+    ],
+    "ja": [
+      "静的なカプセルナビバー",
+      "実行時のレイアウト計算を削除",
+      "下部余白を104dpに固定",
+      "ムスハフ表示にウォッチドッグ",
+      "礼拝ごとの通知スイッチ",
+      "ダウンロード再開",
+      "バージョンはパッケージから",
+      "動画：戻るでアザーン停止、16:9"
+    ]
   }
 }
