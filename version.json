@@ -1,55 +1,73 @@
 {
-  "versionCode": 65,
-  "versionName": "4.3.2",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.3.2/Fajr-Al-Furqan-4.3.2.apk",
-  "sha256": "2821c9ed59a17784ae2c0f560551ab4fffea80c42ac51ca9e48cea25a86ee33a",
+  "versionCode": 66,
+  "versionName": "4.4.0",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.0/Fajr-Al-Furqan-4.4.0.apk",
+  "sha256": "05c2c20c71bf71eaf48372471ed63e9a7edb518adc027fcc7d86c2a174356d97",
   "size": 21056439,
   "changelog": "changelog.json",
-  "notes": "• المساحة السفلية بقت محسوبة من ارتفاع البار الحقيقي + الهامش + inset شريط النظام + ٢٤dp تنفّس (حوالي ١٠٤dp)\n• سطر الإصدار في الضبط بقى بيقرا من الباكدج نفسه — مش نص ثابت\n• شيلنا مستمع الـinsets بالكامل وكل تعديل بيلف على شجرة الـviews\n• التحديث بقى بيكمل من آخر بايت بدل ما يبدأ من الأول\n• التحقق من البصمة (sha256) والتوقيع قبل شاشة التثبيت",
-  "notesAr": "• المساحة السفلية بقت محسوبة من ارتفاع البار الحقيقي + الهامش + inset شريط النظام + ٢٤dp تنفّس (حوالي ١٠٤dp)\n• سطر الإصدار في الضبط بقى بيقرا من الباكدج نفسه — مش نص ثابت\n• شيلنا مستمع الـinsets بالكامل وكل تعديل بيلف على شجرة الـviews\n• التحديث بقى بيكمل من آخر بايت بدل ما يبدأ من الأول\n• التحقق من البصمة (sha256) والتوقيع قبل شاشة التثبيت",
-  "notesEn": "• Bottom padding is now computed from the real bar height + margin + system inset + 24dp breathing room (about 104dp)\n• The Settings version line now reads from the package instead of a hardcoded string\n• Removed the window-insets listener and every view-tree walk\n• Update downloads resume from the last byte\n• SHA-256 and signature verified before the install screen",
+  "notes": "• البار بقى كبسولة ستاتيكية زي سامسونج: العنصر المختار على سطح أفتح، ظل 2dp، حواف كاملة\n• شيلنا كل حسابات الـlayout وقت التشغيل من البار — صفر post وصفر listeners\n• المساحة السفلية ثابتة 104dp\n• فتح المصحف محصّن + watchdog: لو ما ظهرش في ثانيتين بيقفل ويعرض رسالة بدل التعليق\n• تنبيه لكل صلاة (٥ مفاتيح) + تنبيه قبل الصلاة\n• التحديث بيكمل من آخر بايت وبيعرض «هيكمّل من …%»\n• سطر الإصدار في الضبط من الباكدج\n• فيديو الحرم: زرار الرجوع بيوقف الأذان، ونسبة العرض 16:9",
+  "notesAr": "• البار بقى كبسولة ستاتيكية زي سامسونج: العنصر المختار على سطح أفتح، ظل 2dp، حواف كاملة\n• شيلنا كل حسابات الـlayout وقت التشغيل من البار — صفر post وصفر listeners\n• المساحة السفلية ثابتة 104dp\n• فتح المصحف محصّن + watchdog: لو ما ظهرش في ثانيتين بيقفل ويعرض رسالة بدل التعليق\n• تنبيه لكل صلاة (٥ مفاتيح) + تنبيه قبل الصلاة\n• التحديث بيكمل من آخر بايت وبيعرض «هيكمّل من …%»\n• سطر الإصدار في الضبط من الباكدج\n• فيديو الحرم: زرار الرجوع بيوقف الأذان، ونسبة العرض 16:9",
+  "notesEn": "• Static capsule nav bar like Samsung: selected item on a lighter surface, 2dp shadow, full rounded edges\n• All runtime layout math removed from the bar - no posts, no listeners\n• Fixed 104dp bottom padding\n• Mushaf opening is guarded with a 2s watchdog instead of freezing\n• Per-prayer notification toggles (5) plus the pre-prayer alert\n• Updates resume from the last byte and show the resume percentage\n• Settings version line reads from the package\n• Haram video: back stops the adhan, 16:9 aspect",
   "notesI18n": {
     "ar": [
-      "المساحة السفلية بقت محسوبة من ارتفاع البار الحقيقي + الهامش + inset شريط النظام + ٢٤dp تنفّس (حوالي ١٠٤dp)",
-      "سطر الإصدار في الضبط بقى بيقرا من الباكدج نفسه — مش نص ثابت",
-      "شيلنا مستمع الـinsets بالكامل وكل تعديل بيلف على شجرة الـviews",
-      "التحديث بقى بيكمل من آخر بايت بدل ما يبدأ من الأول",
-      "التحقق من البصمة (sha256) والتوقيع قبل شاشة التثبيت"
+      "البار بقى كبسولة ستاتيكية زي سامسونج: العنصر المختار على سطح أفتح، ظل 2dp، حواف كاملة",
+      "شيلنا كل حسابات الـlayout وقت التشغيل من البار — صفر post وصفر listeners",
+      "المساحة السفلية ثابتة 104dp",
+      "فتح المصحف محصّن + watchdog: لو ما ظهرش في ثانيتين بيقفل ويعرض رسالة بدل التعليق",
+      "تنبيه لكل صلاة (٥ مفاتيح) + تنبيه قبل الصلاة",
+      "التحديث بيكمل من آخر بايت وبيعرض «هيكمّل من …%»",
+      "سطر الإصدار في الضبط من الباكدج",
+      "فيديو الحرم: زرار الرجوع بيوقف الأذان، ونسبة العرض 16:9"
     ],
     "en": [
-      "Bottom padding is now computed from the real bar height + margin + system inset + 24dp breathing room (about 104dp)",
-      "The Settings version line now reads from the package instead of a hardcoded string",
-      "Removed the window-insets listener and every view-tree walk",
-      "Update downloads resume from the last byte",
-      "SHA-256 and signature verified before the install screen"
+      "Static capsule nav bar like Samsung: selected item on a lighter surface, 2dp shadow, full rounded edges",
+      "All runtime layout math removed from the bar - no posts, no listeners",
+      "Fixed 104dp bottom padding",
+      "Mushaf opening is guarded with a 2s watchdog instead of freezing",
+      "Per-prayer notification toggles (5) plus the pre-prayer alert",
+      "Updates resume from the last byte and show the resume percentage",
+      "Settings version line reads from the package",
+      "Haram video: back stops the adhan, 16:9 aspect"
     ],
     "fr": [
-      "Marge du bas calculee depuis la hauteur reelle de la barre + marge + inset + 24dp",
-      "La ligne de version dans les reglages lit le paquet",
-      "Suppression de l'ecouteur d'insets et des parcours d'arbre",
-      "Le telechargement reprend au dernier octet",
-      "Verification SHA-256 avant installation"
+      "Barre capsule statique comme Samsung",
+      "Plus aucun calcul de layout a l'execution",
+      "Marge du bas fixe 104dp",
+      "Ouverture du mushaf protegee par un watchdog",
+      "Interrupteurs de notification par priere",
+      "Reprise du telechargement",
+      "Version lue depuis le paquet",
+      "Video: retour arrete l'adhan, 16:9"
     ],
     "de": [
-      "Abstand unten aus echter Balkenhohe + Rand + Inset + 24dp berechnet",
-      "Versionszeile in den Einstellungen liest das Paket",
-      "Insets-Listener und Baumsuche entfernt",
-      "Download ab dem letzten Byte",
-      "SHA-256 vor der Installation gepruft"
+      "Statische Kapsel-Navigationsleiste wie Samsung",
+      "Keine Layout-Berechnung zur Laufzeit",
+      "Fester Abstand unten 104dp",
+      "Mushaf mit Watchdog abgesichert",
+      "Benachrichtigung pro Gebet",
+      "Download wird fortgesetzt",
+      "Version aus dem Paket",
+      "Video: Zuruck stoppt den Adhan, 16:9"
     ],
     "zh": [
-      "底部间距根据真实栏高+边距+系统 inset+24dp 计算",
-      "设置中的版本号改为读取安装包",
-      "移除窗口内边距监听和视图树遍历",
-      "下载从上次中断处继续",
-      "安装前校验 SHA-256"
+      "静态胶囊导航栏（类似三星）",
+      "移除运行时布局计算",
+      "底部间距固定 104dp",
+      "打开古兰经带看门狗保护",
+      "每个礼拜的提醒开关",
+      "断点续传",
+      "版本号读取安装包",
+      "视频：返回键停止宣礼，16:9"
     ],
     "ja": [
-      "下部余白を実際のバー高さ+余白+インセット+24dpで計算",
-      "設定のバージョン行をパッケージから取得",
-      "インセット監視とビュー走査を削除",
-      "ダウンロードが途中から再開",
-      "インストール前に SHA-256 を検証"
+      "静的なカプセルナビバー",
+      "実行時のレイアウト計算を削除",
+      "下部余白を104dpに固定",
+      "ムスハフ表示にウォッチドッグ",
+      "礼拝ごとの通知スイッチ",
+      "ダウンロード再開",
+      "バージョンはパッケージから",
+      "動画：戻るでアザーン停止、16:9"
     ]
   }
 }
