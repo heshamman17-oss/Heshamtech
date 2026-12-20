@@ -5,7 +5,39 @@
   "sha256": "8869c32fd36993bcec2b496e6e3452597154c68fe971b1281e88cf8606077347",
   "size": 17386361,
   "changelog": "changelog.json",
-  "notes": "• إصلاح صف «التحديث جاهز للتثبيت» — مش بيظهر غير لما يكون فيه ملف APK حقيقي بفيرجن أحدث\n• مسافات أوسع أعلى شاشات السبحة والقبلة والأذكار (٢٤dp) عشان الدايرة تبان كاملة\n• رجوع كود البحث والإعدادات لأصل ٣٫٣٫١١ لضمان الاستقرار",
-  "notesAr": "• إصلاح صف «التحديث جاهز للتثبيت» — مش بيظهر غير لما يكون فيه ملف APK حقيقي بفيرجن أحدث\n• مسافات أوسع أعلى شاشات السبحة والقبلة والأذكار (٢٤dp) عشان الدايرة تبان كاملة\n• رجوع كود البحث والإعدادات لأصل ٣٫٣٫١١ لضمان الاستقرار",
-  "notesEn": "• Fixed the 'update ready to install' row: only appears with a real newer APK\n• More breathing room at the top of Sebha, Qibla and Athkar (24dp) so the circle is not clipped\n• Search and Settings code restored to 3.3.11 for stability"
+  "notes": "• إصلاح صف «التحديث جاهز للتثبيت» — مش بيظهر غير لما يكون فيه ملف APK حقيقي بفيرجن أحدث\n• مسافات أوسع أعلى شاشات السبحة والقبلة والأذكار (٢٤dp)\n• رجوع كود البحث والإعدادات لأصل ٣٫٣٫١١ لضمان الاستقرار",
+  "notesAr": "• إصلاح صف «التحديث جاهز للتثبيت» — مش بيظهر غير لما يكون فيه ملف APK حقيقي بفيرجن أحدث\n• مسافات أوسع أعلى شاشات السبحة والقبلة والأذكار (٢٤dp)\n• رجوع كود البحث والإعدادات لأصل ٣٫٣٫١١ لضمان الاستقرار",
+  "notesEn": "• Fixed the 'update ready to install' row: only appears with a real newer APK file\n• More breathing room at the top of Sebha, Qibla and Athkar (24dp)\n• Search and Settings code restored to 3.3.11 for stability",
+  "notesI18n": {
+    "ar": [
+      "إصلاح صف «التحديث جاهز للتثبيت» — مش بيظهر غير لما يكون فيه ملف APK حقيقي بفيرجن أحدث",
+      "مسافات أوسع أعلى شاشات السبحة والقبلة والأذكار (٢٤dp)",
+      "رجوع كود البحث والإعدادات لأصل ٣٫٣٫١١ لضمان الاستقرار"
+    ],
+    "en": [
+      "Fixed the 'update ready to install' row: only appears with a real newer APK file",
+      "More breathing room at the top of Sebha, Qibla and Athkar (24dp)",
+      "Search and Settings code restored to 3.3.11 for stability"
+    ],
+    "fr": [
+      "Correction de la ligne « mise à jour prête à installer » : elle n'apparaît qu'avec un vrai fichier APK plus récent",
+      "Plus d'espace en haut des écrans Sebha, Qibla et Athkar (24 dp)",
+      "Code de recherche et de réglages restauré depuis la 3.3.11 pour plus de stabilité"
+    ],
+    "de": [
+      "Zeile „Update bereit zur Installation“ korrigiert: erscheint nur bei einer wirklich neueren APK-Datei",
+      "Mehr Abstand oben auf den Bildschirmen Sebha, Qibla und Athkar (24 dp)",
+      "Such- und Einstellungscode für mehr Stabilität auf 3.3.11 zurückgesetzt"
+    ],
+    "zh": [
+      "修复“更新已可安装”提示行：仅在确实存在更新版本的 APK 文件时显示",
+      "赞珠、朝向和念词页面顶部留白更大（24dp）",
+      "恢复 3.3.11 的搜索与设置代码以提升稳定性"
+    ],
+    "ja": [
+      "「アップデートの準備ができました」行を修正：実際に新しい APK がある場合のみ表示",
+      "セブハ・キブラ・アスカール画面の上部余白を広げました（24dp）",
+      "安定性のため検索と設定のコードを 3.3.11 に戻しました"
+    ]
+  }
 }
