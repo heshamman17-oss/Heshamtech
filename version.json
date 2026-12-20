@@ -1,9 +1,9 @@
 {
-  "versionCode": 41,
-  "versionName": "4.1.0",
-  "url": "https://drive.usercontent.google.com/download?id=1osHICpmGgZlvpw0AeU0NGRybyKfF2zfm&export=download&confirm=t",
-  "sha256": "9bd0f852ba7b9e1fc2e540812eb1d207aaa5fcf08516dc5d819a23dc665626fc",
+  "versionCode": 43,
+  "versionName": "4.1.2",
+  "url": "https://drive.usercontent.google.com/download?id=1X5Fiyd2O98mNBXo8b-J9Tj4tX9OitFIJ&export=download&confirm=t",
+  "sha256": "11c18f621a0fd3474ef69be075cd0ccbbbc62d863e326f5dea8138cd3c785243",
   "size": 17386361,
   "changelog": "changelog.json",
-  "notes": "• تصميم جديد بروح One UI: مساحات أوسع وعناوين أكبر وبطاقات أنعم\n• ألوان أهدأ: الكحلي أساسي والذهبي للتمييز بس\n• شريط تنقل جديد بأيقونات خطية موحدة\n• تذكير التثبيت بقى جوه الإعدادات، وبيختفي فورًا بعد التثبيت\n• الملف المنزّل بيتمسح تلقائيًا بعد التحديث\n• بحث الإعدادات بالحقل المدوّر والعدسة الذهبية\n• شاشة «ما الجديد» بتعرض المميزات قبل وأثناء التنزيل"
+  "notes": "• إصلاح الكراش اللي كان بيقفل التطبيق عند فتح شاشة الإعدادات (VerifyError)\n• إعادة بناء على أساس ٣٫٣١١ مع كل التحسينات السابقة\n• نفس التصميم والألوان والشريط العائم"
 }
