@@ -1,8 +1,9 @@
 {
-    "versionCode": 39,
-    "versionName": "3.3.11",
-    "url": "https://drive.usercontent.google.com/download?id=1YBylrbZRf7giszDmcmupebgs3XI_hqPW&export=download&confirm=t",
-    "sha256": "90bb65e54cab4eee5f8de120fdf0ec14b5ddc8dab5b3d6822a3cd9c142ca2fce",
-    "size": 17386361,
-    "changelog": "changelog.json"
+  "versionCode": 40,
+  "versionName": "4.0.0",
+  "url": "https://drive.usercontent.google.com/download?id=1t_kJ9V_X57tN_bedePSabTOFdY4ARlfe&export=download&confirm=t",
+  "sha256": "806060d4ec1b4e9776ed5ca00a1889b16a34f616a95eecb5956d56ad1b3bd0c9",
+  "size": 17386361,
+  "changelog": "changelog.json",
+  "notes": "• تصميم جديد أنيق لكل شاشات التطبيق\n• بحث في الإعدادات: حقل مدوّر بحدود ذهبية وأيقونة عدسة حقيقية\n• شاشة «ما الجديد» بتعرض المميزات قبل وأثناء تنزيل التحديث\n• تذكير بالتثبيت لو نزّلت ومثبتّش، ومسح الملف بعد التثبيت\n• إيقاف الأذان بزر خفض الصوت\n• زرار تجربة الأذان قبل الحفظ\n• مفاتيح وسويتشات وسلايدر صوت بشكل جديد"
 }
