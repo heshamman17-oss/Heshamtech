@@ -1,49 +1,49 @@
 {
-  "versionCode": 55,
-  "versionName": "4.2.4",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.2.4/Fajr-Al-Furqan-4.2.4.apk",
-  "sha256": "e79faf406eacfc575c335b3b61c719762e6c7170ed2b9ab6190bda0a21cdee12",
+  "versionCode": 56,
+  "versionName": "4.2.5",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.2.5/Fajr-Al-Furqan-4.2.5.apk",
+  "sha256": "c76d21b0caa3c61d8a80ed6e06768a4baff968c8c0acac5c319d3fa8be847f5c",
   "size": 17386361,
   "changelog": "changelog.json",
-  "notes": "• مؤشر متزحلق في الشريط السفلي بحركة مرنة بدل القفز\n• البار عائم وخلفية شريط تنقل النظام بنفس لون الشاشة — اختفى البلوك الكحلي\n• بحث الضبط: حقل واحد بس، والعدسة بتقفله\n• رقم الإصدار ظاهر جوه شاشة الضبط",
-  "notesAr": "• مؤشر متزحلق في الشريط السفلي بحركة مرنة بدل القفز\n• البار عائم وخلفية شريط تنقل النظام بنفس لون الشاشة — اختفى البلوك الكحلي\n• بحث الضبط: حقل واحد بس، والعدسة بتقفله\n• رقم الإصدار ظاهر جوه شاشة الضبط",
-  "notesEn": "• A sliding indicator in the bottom bar with a springy motion instead of jumping\n• The bar floats and the system navigation bar matches the screen colour, so the navy block is gone\n• Settings search: one field only, and the lens closes it\n• The version number is shown inside Settings",
+  "notes": "• رجوع لكود 4.2.2 بالحرف — 4.2.4 كان بيقفل عند الفتح\n• مفيش أي كود جديد بيتنفذ وقت الفتح\n• رقم الإصدار 56 فالتحديث يتركب فوق 4.2.4 عادي\n• تعديلات شريط التنقل وبحث الضبط هترجع في نسخة مبنية من السورس بعد اختبارها",
+  "notesAr": "• رجوع لكود 4.2.2 بالحرف — 4.2.4 كان بيقفل عند الفتح\n• مفيش أي كود جديد بيتنفذ وقت الفتح\n• رقم الإصدار 56 فالتحديث يتركب فوق 4.2.4 عادي\n• تعديلات شريط التنقل وبحث الضبط هترجع في نسخة مبنية من السورس بعد اختبارها",
+  "notesEn": "• A literal return to the 4.2.2 code; 4.2.4 crashed on launch\n• No new code runs at startup\n• versionCode 56, so the update installs over 4.2.4\n• The navigation-bar and search fixes will return in a build made from source, after testing",
   "notesI18n": {
     "ar": [
-      "مؤشر متزحلق في الشريط السفلي بحركة مرنة بدل القفز",
-      "البار عائم وخلفية شريط تنقل النظام بنفس لون الشاشة — اختفى البلوك الكحلي",
-      "بحث الضبط: حقل واحد بس، والعدسة بتقفله",
-      "رقم الإصدار ظاهر جوه شاشة الضبط"
+      "رجوع لكود 4.2.2 بالحرف — 4.2.4 كان بيقفل عند الفتح",
+      "مفيش أي كود جديد بيتنفذ وقت الفتح",
+      "رقم الإصدار 56 فالتحديث يتركب فوق 4.2.4 عادي",
+      "تعديلات شريط التنقل وبحث الضبط هترجع في نسخة مبنية من السورس بعد اختبارها"
     ],
     "en": [
-      "A sliding indicator in the bottom bar with a springy motion instead of jumping",
-      "The bar floats and the system navigation bar matches the screen colour, so the navy block is gone",
-      "Settings search: one field only, and the lens closes it",
-      "The version number is shown inside Settings"
+      "A literal return to the 4.2.2 code; 4.2.4 crashed on launch",
+      "No new code runs at startup",
+      "versionCode 56, so the update installs over 4.2.4",
+      "The navigation-bar and search fixes will return in a build made from source, after testing"
     ],
     "fr": [
-      "Un indicateur coulissant dans la barre inférieure, avec un mouvement élastique au lieu d'un saut",
-      "La barre flotte et la barre de navigation système reprend la couleur de l'écran : le bloc bleu marine a disparu",
-      "Recherche des réglages : un seul champ, et la loupe le ferme",
-      "Le numéro de version s'affiche dans les réglages"
+      "Retour au code de la 4.2.2 a l'identique ; la 4.2.4 plantait au demarrage",
+      "Aucun nouveau code ne s'execute au demarrage",
+      "versionCode 56 : la mise a jour s'installe par-dessus la 4.2.4",
+      "Les correctifs de la barre de navigation et de la recherche reviendront dans une version compilee depuis le code source, apres test"
     ],
     "de": [
-      "Ein gleitender Indikator in der unteren Leiste mit federnder Bewegung statt eines Sprungs",
-      "Die Leiste schwebt und die Systemnavigationsleiste entspricht der Bildschirmfarbe; der navyfarbene Block ist weg",
-      "Einstellungssuche: nur ein Feld, und die Lupe schließt es",
-      "Die Versionsnummer wird in den Einstellungen angezeigt"
+      "Woertliche Rueckkehr zum Code von 4.2.2; 4.2.4 stuerzte beim Start ab",
+      "Beim Start laeuft kein neuer Code",
+      "versionCode 56, damit das Update ueber 4.2.4 installiert wird",
+      "Die Korrekturen an Navigationsleiste und Suche kommen in einem aus dem Quellcode gebauten Release zurueck, nach dem Test"
     ],
     "zh": [
-      "底部栏新增滑动指示器，以弹性动画代替跳变",
-      "底部栏悬浮，系统导航栏与屏幕同色，深蓝色块已消失",
-      "设置搜索：只有一个输入框，放大镜可关闭它",
-      "版本号显示在设置页内"
+      "完全回到 4.2.2 的代码；4.2.4 一打开就崩溃",
+      "启动时不运行任何新代码",
+      "versionCode 为 56，可直接覆盖安装 4.2.4",
+      "导航栏和搜索的修复会在从源码构建并测试后回归"
     ],
     "ja": [
-      "下部バーにスライドするインジケーターを追加。跳ねるような動きで移動します",
-      "バーが浮き、システムナビゲーションバーが画面の色に一致。紺色のブロックが消えました",
-      "設定検索：入力欄は 1 つだけ、虫眼鏡で閉じます",
-      "バージョン番号が設定画面に表示されます"
+      "4.2.2 のコードにそのまま戻しました。4.2.4 は起動時に落ちていました",
+      "起動時に新しいコードは動きません",
+      "versionCode 56 なので 4.2.4 の上に更新できます",
+      "ナビゲーションバーと検索の修正は、ソースからビルドしてテストした版で戻します"
     ]
   }
 }
