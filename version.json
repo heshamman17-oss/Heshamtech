@@ -1,55 +1,55 @@
 {
-  "versionCode": 63,
-  "versionName": "4.3.0",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.3.0/Fajr-Al-Furqan-4.3.0.apk",
-  "sha256": "e5b7c2c6078ea7e08380744b09c4eed9c23e08487e655968a332253aac1ecec2",
+  "versionCode": 65,
+  "versionName": "4.3.2",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.3.2/Fajr-Al-Furqan-4.3.2.apk",
+  "sha256": "2821c9ed59a17784ae2c0f560551ab4fffea80c42ac51ca9e48cea25a86ee33a",
   "size": 21056439,
   "changelog": "changelog.json",
-  "notes": "• إصلاح سبب تهنيج التطبيق عند فتح المصحف — نظام المساحة السفلية كان بيعمل لوب layout\n• المساحة السفلية بقت بتتحسب مرة واحدة بس بعد أول رسم لكل تاب\n• فيديو أذان الحرم المكي (اختياري من الضبط، مقفول افتراضيًا)\n• الهيدر الثابت في قسم القرآن\n• زر خفض الصوت بيوقف الأذان حتى على شاشة القفل",
-  "notesAr": "• إصلاح سبب تهنيج التطبيق عند فتح المصحف — نظام المساحة السفلية كان بيعمل لوب layout\n• المساحة السفلية بقت بتتحسب مرة واحدة بس بعد أول رسم لكل تاب\n• فيديو أذان الحرم المكي (اختياري من الضبط، مقفول افتراضيًا)\n• الهيدر الثابت في قسم القرآن\n• زر خفض الصوت بيوقف الأذان حتى على شاشة القفل",
-  "notesEn": "• Fixed the freeze when opening the mushaf: the bottom-padding system was causing a layout loop\n• Bottom padding is now applied once after the first layout of each tab\n• Makkah adhan video (optional in Settings, off by default)\n• Sticky header in the Quran section\n• Volume-down stops the adhan even on the lock screen",
+  "notes": "• المساحة السفلية بقت محسوبة من ارتفاع البار الحقيقي + الهامش + inset شريط النظام + ٢٤dp تنفّس (حوالي ١٠٤dp)\n• سطر الإصدار في الضبط بقى بيقرا من الباكدج نفسه — مش نص ثابت\n• شيلنا مستمع الـinsets بالكامل وكل تعديل بيلف على شجرة الـviews\n• التحديث بقى بيكمل من آخر بايت بدل ما يبدأ من الأول\n• التحقق من البصمة (sha256) والتوقيع قبل شاشة التثبيت",
+  "notesAr": "• المساحة السفلية بقت محسوبة من ارتفاع البار الحقيقي + الهامش + inset شريط النظام + ٢٤dp تنفّس (حوالي ١٠٤dp)\n• سطر الإصدار في الضبط بقى بيقرا من الباكدج نفسه — مش نص ثابت\n• شيلنا مستمع الـinsets بالكامل وكل تعديل بيلف على شجرة الـviews\n• التحديث بقى بيكمل من آخر بايت بدل ما يبدأ من الأول\n• التحقق من البصمة (sha256) والتوقيع قبل شاشة التثبيت",
+  "notesEn": "• Bottom padding is now computed from the real bar height + margin + system inset + 24dp breathing room (about 104dp)\n• The Settings version line now reads from the package instead of a hardcoded string\n• Removed the window-insets listener and every view-tree walk\n• Update downloads resume from the last byte\n• SHA-256 and signature verified before the install screen",
   "notesI18n": {
     "ar": [
-      "إصلاح سبب تهنيج التطبيق عند فتح المصحف — نظام المساحة السفلية كان بيعمل لوب layout",
-      "المساحة السفلية بقت بتتحسب مرة واحدة بس بعد أول رسم لكل تاب",
-      "فيديو أذان الحرم المكي (اختياري من الضبط، مقفول افتراضيًا)",
-      "الهيدر الثابت في قسم القرآن",
-      "زر خفض الصوت بيوقف الأذان حتى على شاشة القفل"
+      "المساحة السفلية بقت محسوبة من ارتفاع البار الحقيقي + الهامش + inset شريط النظام + ٢٤dp تنفّس (حوالي ١٠٤dp)",
+      "سطر الإصدار في الضبط بقى بيقرا من الباكدج نفسه — مش نص ثابت",
+      "شيلنا مستمع الـinsets بالكامل وكل تعديل بيلف على شجرة الـviews",
+      "التحديث بقى بيكمل من آخر بايت بدل ما يبدأ من الأول",
+      "التحقق من البصمة (sha256) والتوقيع قبل شاشة التثبيت"
     ],
     "en": [
-      "Fixed the freeze when opening the mushaf: the bottom-padding system was causing a layout loop",
-      "Bottom padding is now applied once after the first layout of each tab",
-      "Makkah adhan video (optional in Settings, off by default)",
-      "Sticky header in the Quran section",
-      "Volume-down stops the adhan even on the lock screen"
+      "Bottom padding is now computed from the real bar height + margin + system inset + 24dp breathing room (about 104dp)",
+      "The Settings version line now reads from the package instead of a hardcoded string",
+      "Removed the window-insets listener and every view-tree walk",
+      "Update downloads resume from the last byte",
+      "SHA-256 and signature verified before the install screen"
     ],
     "fr": [
-      "Correction du blocage a l'ouverture du mushaf",
-      "La marge du bas est appliquee une seule fois",
-      "Video de l'adhan de La Mecque (optionnelle)",
-      "En-tete fixe dans la section Coran",
-      "Baisser le volume arrete l'adhan meme verrouille"
+      "Marge du bas calculee depuis la hauteur reelle de la barre + marge + inset + 24dp",
+      "La ligne de version dans les reglages lit le paquet",
+      "Suppression de l'ecouteur d'insets et des parcours d'arbre",
+      "Le telechargement reprend au dernier octet",
+      "Verification SHA-256 avant installation"
     ],
     "de": [
-      "Absturz beim Offnen des Mushaf behoben",
-      "Der Abstand unten wird nur einmal gesetzt",
-      "Mekka-Adhan-Video (optional)",
-      "Fester Kopfbereich im Koran-Bereich",
-      "Leiser-Taste stoppt den Adhan auch bei gesperrtem Telefon"
+      "Abstand unten aus echter Balkenhohe + Rand + Inset + 24dp berechnet",
+      "Versionszeile in den Einstellungen liest das Paket",
+      "Insets-Listener und Baumsuche entfernt",
+      "Download ab dem letzten Byte",
+      "SHA-256 vor der Installation gepruft"
     ],
     "zh": [
-      "修复打开古兰经页面时的卡死问题",
-      "底部间距只应用一次",
-      "麦加宣礼视频（可选）",
-      "古兰经部分固定页眉",
-      "锁屏时音量键也能停止宣礼"
+      "底部间距根据真实栏高+边距+系统 inset+24dp 计算",
+      "设置中的版本号改为读取安装包",
+      "移除窗口内边距监听和视图树遍历",
+      "下载从上次中断处继续",
+      "安装前校验 SHA-256"
     ],
     "ja": [
-      "ムスハフを開くときのフリーズを修正",
-      "下部の余白は一度だけ適用",
-      "マッカのアザーン動画（任意）",
-      "コーランセクションの固定ヘッダー",
-      "ロック画面でも音量キーで停止"
+      "下部余白を実際のバー高さ+余白+インセット+24dpで計算",
+      "設定のバージョン行をパッケージから取得",
+      "インセット監視とビュー走査を削除",
+      "ダウンロードが途中から再開",
+      "インストール前に SHA-256 を検証"
     ]
   }
 }
