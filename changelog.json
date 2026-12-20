@@ -860,5 +860,37 @@
       "バージョンはパッケージから",
       "動画：戻るでアザーン停止、16:9"
     ]
+  },
+  "4.4.1": {
+    "ar": [
+      "أيقونة جديدة حديثة: نجمة ثمانية ذهبية فيها مصحف، على كحلي",
+      "أيقونة تكيّفية (adaptive) لكل الكثافات + أيقونة دائرية",
+      "مفيش أي تغيير في السلوك — الأيقونة بس"
+    ],
+    "en": [
+      "New modern icon: gold eight-point star with a mushaf, on navy",
+      "Adaptive icon for all densities plus a round icon",
+      "No behaviour changes - icon only"
+    ],
+    "fr": [
+      "Nouvelle icone moderne : etoile a huit branches doree avec un mushaf sur fond marine",
+      "Icone adaptative pour toutes les densites + icone ronde",
+      "Aucun changement de comportement"
+    ],
+    "de": [
+      "Neues modernes Icon: goldener achtzackiger Stern mit Mushaf auf Marineblau",
+      "Adaptives Icon fur alle Dichten plus rundes Icon",
+      "Keine Verhaltensanderungen"
+    ],
+    "zh": [
+      "全新图标：深蓝底金色八角星内含古兰经",
+      "自适应图标覆盖所有密度并含圆形图标",
+      "无行为变更"
+    ],
+    "ja": [
+      "新しいアイコン：ネイビー地に金色の八角星とムスハフ",
+      "全密度のアダプティブアイコンと丸アイコン",
+      "動作変更なし"
+    ]
   }
 }
