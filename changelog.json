@@ -628,5 +628,43 @@
       "設定ヘッダーは固定で検索はいつでも使える",
       "リストはヘッダーの下をスクロール"
     ]
+  },
+  "4.2.10": {
+    "ar": [
+      "إيقاف الأذان بزرار خفض الصوت بقى شغال حتى والتلفون مقفول على شاشة القفل",
+      "التطبيق بقى بيملك MediaSession وقت الأذان فالأزرار بتتوجه للصوت مش للرينجر",
+      "حارس الصوت بيراقب الموسيقى والمنبّه والرينجر — أي انخفاض فيهم بيوقف الأذان",
+      "تنظيف تلقائي للـMediaSession وحارس الصوت بعد نهاية الأذان"
+    ],
+    "en": [
+      "Volume-down now stops the adhan even with the phone locked",
+      "The app holds a MediaSession during the adhan so the keys control media, not the ringer",
+      "The volume guard watches music, alarm and ringer streams",
+      "The MediaSession and guard are cleaned up when the adhan ends"
+    ],
+    "fr": [
+      "Baisser le volume arrete l'adhan meme telephone verrouille",
+      "L'application tient une MediaSession pendant l'adhan",
+      "Le garde surveille les flux musique, alarme et sonnerie",
+      "Nettoyage automatique a la fin de l'adhan"
+    ],
+    "de": [
+      "Leiser-Taste stoppt den Adhan auch bei gesperrtem Telefon",
+      "Die App haelt waehrend des Adhans eine MediaSession",
+      "Die Lautstaerke-Ueberwachung prueft Musik, Alarm und Klingelton",
+      "Aufraeumen am Ende des Adhans"
+    ],
+    "zh": [
+      "手机锁屏时按下音量键也能停止宣礼",
+      "宣礼期间应用持有 MediaSession，音量键控制媒体音量",
+      "音量守护监控音乐、闹钟和铃声三个通道",
+      "宣礼结束后自动清理"
+    ],
+    "ja": [
+      "画面ロック中でも音量ボタンでアザーンを停止できます",
+      "アザーン中は MediaSession を保持し、音量キーがメディアを操作",
+      "音楽・アラーム・着信音の3ストリームを監視",
+      "終了時に自動で解放"
+    ]
   }
 }
