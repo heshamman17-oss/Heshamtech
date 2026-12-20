@@ -1,49 +1,49 @@
 {
-  "versionCode": 50,
-  "versionName": "4.1.9",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.1.9/Fajr-Al-Furqan-4.1.9.apk",
-  "sha256": "6cbc23ec1c34d52967b73d4136698dd3d4d6163a16c8ea0e7ebaf5e1049e97e8",
+  "versionCode": 51,
+  "versionName": "4.2.0",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.2.0/Fajr-Al-Furqan-4.2.0.apk",
+  "sha256": "86c1d086dcc0793778e39bc76cc6cefbe419923a219125287286e452a1d88c66",
   "size": 17386361,
   "changelog": "changelog.json",
-  "notes": "• انتقال ناعم بين أقسام الشريط السفلي (fade + انزلاق 28dp في اتجاه القسم، 220ms) والشريط ثابت\n• بحث الإعدادات زي بحث القرآن: عدسة في الهيدر تفتح البحث، والضغط على النتيجة يوديك على الإعداد نفسه مع scroll وتحديد ١.٥ ثانية\n• البار السفلي بقى عائم فعلاً بهامش 16dp فوق شريط تنقل النظام (WindowInsets)\n• إصلاح عرض نص «ما الجديد» بالعربي مع نص احتياطي مدمج",
-  "notesAr": "• انتقال ناعم بين أقسام الشريط السفلي (fade + انزلاق 28dp في اتجاه القسم، 220ms) والشريط ثابت\n• بحث الإعدادات زي بحث القرآن: عدسة في الهيدر تفتح البحث، والضغط على النتيجة يوديك على الإعداد نفسه مع scroll وتحديد ١.٥ ثانية\n• البار السفلي بقى عائم فعلاً بهامش 16dp فوق شريط تنقل النظام (WindowInsets)\n• إصلاح عرض نص «ما الجديد» بالعربي مع نص احتياطي مدمج",
-  "notesEn": "• Smooth transitions between bottom-bar sections (fade + a 28dp slide in the section's direction, 220ms) while the bar stays fixed\n• Settings search matches the Quran search: a header lens opens it, and tapping a result scrolls to that setting and highlights it for 1.5s\n• The bottom bar now truly floats with a 16dp margin above the system navigation bar (WindowInsets)\n• Fixed the Arabic What's new text, with built-in fallback notes",
+  "notes": "• رقم الإصدار ظاهر جوه شاشة الضبط تحت الهيدر مباشرة\n• بحث الإعدادات أبسط وأأمن: عدسة تفتح الحقل، والكتابة بتفلتر وتوديك على أول نتيجة، بدون معالجات لمس مخصصة\n• البار السفلي عائم بمسافة حقيقية من تحت: 16dp + مسافة شريط تنقل النظام (ولو النظام مابلّغش بنستخدم 24dp)\n• الانتقال بين الأقسام أوضح: 260ms وانزلاق 36dp في اتجاه القسم",
+  "notesAr": "• رقم الإصدار ظاهر جوه شاشة الضبط تحت الهيدر مباشرة\n• بحث الإعدادات أبسط وأأمن: عدسة تفتح الحقل، والكتابة بتفلتر وتوديك على أول نتيجة، بدون معالجات لمس مخصصة\n• البار السفلي عائم بمسافة حقيقية من تحت: 16dp + مسافة شريط تنقل النظام (ولو النظام مابلّغش بنستخدم 24dp)\n• الانتقال بين الأقسام أوضح: 260ms وانزلاق 36dp في اتجاه القسم",
+  "notesEn": "• The version number is now shown inside Settings right under the header\n• Simpler, safer settings search: a lens opens the field, typing filters and takes you to the first match, with no custom touch handling\n• The bottom bar floats with a real gap: 16dp plus the system navigation inset (24dp when the system reports none)\n• Clearer section transitions: 260ms with a 36dp slide in the section's direction",
   "notesI18n": {
     "ar": [
-      "انتقال ناعم بين أقسام الشريط السفلي (fade + انزلاق 28dp في اتجاه القسم، 220ms) والشريط ثابت",
-      "بحث الإعدادات زي بحث القرآن: عدسة في الهيدر تفتح البحث، والضغط على النتيجة يوديك على الإعداد نفسه مع scroll وتحديد ١.٥ ثانية",
-      "البار السفلي بقى عائم فعلاً بهامش 16dp فوق شريط تنقل النظام (WindowInsets)",
-      "إصلاح عرض نص «ما الجديد» بالعربي مع نص احتياطي مدمج"
+      "رقم الإصدار ظاهر جوه شاشة الضبط تحت الهيدر مباشرة",
+      "بحث الإعدادات أبسط وأأمن: عدسة تفتح الحقل، والكتابة بتفلتر وتوديك على أول نتيجة، بدون معالجات لمس مخصصة",
+      "البار السفلي عائم بمسافة حقيقية من تحت: 16dp + مسافة شريط تنقل النظام (ولو النظام مابلّغش بنستخدم 24dp)",
+      "الانتقال بين الأقسام أوضح: 260ms وانزلاق 36dp في اتجاه القسم"
     ],
     "en": [
-      "Smooth transitions between bottom-bar sections (fade + a 28dp slide in the section's direction, 220ms) while the bar stays fixed",
-      "Settings search matches the Quran search: a header lens opens it, and tapping a result scrolls to that setting and highlights it for 1.5s",
-      "The bottom bar now truly floats with a 16dp margin above the system navigation bar (WindowInsets)",
-      "Fixed the Arabic What's new text, with built-in fallback notes"
+      "The version number is now shown inside Settings right under the header",
+      "Simpler, safer settings search: a lens opens the field, typing filters and takes you to the first match, with no custom touch handling",
+      "The bottom bar floats with a real gap: 16dp plus the system navigation inset (24dp when the system reports none)",
+      "Clearer section transitions: 260ms with a 36dp slide in the section's direction"
     ],
     "fr": [
-      "Transitions fluides entre les sections de la barre inférieure (fondu + glissement de 28 dp, 220 ms), la barre restant fixe",
-      "La recherche des réglages reprend celle du Coran : une loupe dans l'en-tête l'ouvre, et toucher un résultat fait défiler jusqu'au réglage et le surligne 1,5 s",
-      "La barre inférieure flotte vraiment, avec une marge de 16 dp au-dessus de la barre de navigation système (WindowInsets)",
-      "Correction du texte arabe de « Nouveautés », avec un texte de secours intégré"
+      "Le numéro de version s'affiche désormais dans les réglages, sous l'en-tête",
+      "Recherche des réglages plus simple et plus sûre : une loupe ouvre le champ, la saisie filtre et mène au premier résultat, sans gestion tactile personnalisée",
+      "La barre inférieure flotte avec un vrai espace : 16 dp plus l'encart de navigation système (24 dp si le système n'en signale aucun)",
+      "Transitions plus nettes : 260 ms avec un glissement de 36 dp"
     ],
     "de": [
-      "Sanfte Übergänge zwischen den Bereichen der unteren Leiste (Fade + 28-dp-Schieben, 220 ms), die Leiste bleibt fest",
-      "Die Einstellungssuche entspricht der Koran-Suche: eine Lupe in der Kopfzeile öffnet sie, ein Tipp auf ein Ergebnis scrollt zur Einstellung und hebt sie 1,5 s hervor",
-      "Die untere Leiste schwebt jetzt wirklich, mit 16 dp Abstand über der Systemnavigationsleiste (WindowInsets)",
-      "Arabischer Text unter „Was ist neu“ korrigiert, mit eingebautem Ersatztext"
+      "Die Versionsnummer steht jetzt in den Einstellungen direkt unter der Kopfzeile",
+      "Einfachere, sicherere Einstellungssuche: eine Lupe öffnet das Feld, Tippen filtert und springt zum ersten Treffer, ohne eigene Touch-Behandlung",
+      "Die untere Leiste schwebt mit echtem Abstand: 16 dp plus Systemnavigations-Insets (24 dp, wenn das System keine meldet)",
+      "Klarere Übergänge: 260 ms mit 36-dp-Schieben"
     ],
     "zh": [
-      "底部栏各分区之间平滑过渡（淡入 + 28dp 滑动，220ms），栏本身保持固定",
-      "设置搜索与古兰经搜索一致：标题栏的放大镜打开搜索，点按结果会滚动到该设置并高亮 1.5 秒",
-      "底部栏现在真正悬浮，位于系统导航栏上方 16dp（WindowInsets）",
-      "修复「新功能」的阿拉伯语文本，并内置备用说明"
+      "版本号现在显示在设置页标题下方",
+      "设置搜索更简单更安全：放大镜打开输入框，输入即筛选并跳到第一个匹配项，无自定义触摸处理",
+      "底部栏以真实间距悬浮：16dp 加系统导航内边距（系统未报告时使用 24dp）",
+      "分区切换更清晰：260ms，沿分区方向滑动 36dp"
     ],
     "ja": [
-      "下部バーの各セクション間を滑らかに遷移（フェード + 28dp スライド、220ms）、バー自体は固定",
-      "設定の検索はコーラン検索と同じ：ヘッダーの虫眼鏡で開き、結果をタップするとその設定までスクロールして 1.5 秒ハイライト",
-      "下部バーが本当に浮くようになり、システムナビゲーションバーの上に 16dp の余白（WindowInsets）",
-      "「新機能」のアラビア語テキストを修正し、内蔵の代替テキストを追加"
+      "バージョン番号が設定画面のヘッダー直下に表示されるようになりました",
+      "設定検索がよりシンプルで安全に：虫眼鏡で入力欄が開き、入力で絞り込んで最初の一致へ移動。独自のタッチ処理はありません",
+      "下部バーが実際の余白で浮きます：16dp にシステムナビゲーションのインセットを加算（報告がない場合は 24dp）",
+      "セクション切り替えがより明確に：260ms、36dp スライド"
     ]
   }
 }
