@@ -1,4 +1,42 @@
 {
+  "4.1.9": {
+    "ar": [
+      "انتقال ناعم بين أقسام الشريط السفلي (fade + انزلاق 28dp في اتجاه القسم، 220ms) والشريط ثابت",
+      "بحث الإعدادات زي بحث القرآن: عدسة في الهيدر تفتح البحث، والضغط على النتيجة يوديك على الإعداد نفسه مع scroll وتحديد ١.٥ ثانية",
+      "البار السفلي بقى عائم فعلاً بهامش 16dp فوق شريط تنقل النظام (WindowInsets)",
+      "إصلاح عرض نص «ما الجديد» بالعربي مع نص احتياطي مدمج"
+    ],
+    "en": [
+      "Smooth transitions between bottom-bar sections (fade + a 28dp slide in the section's direction, 220ms) while the bar stays fixed",
+      "Settings search matches the Quran search: a header lens opens it, and tapping a result scrolls to that setting and highlights it for 1.5s",
+      "The bottom bar now truly floats with a 16dp margin above the system navigation bar (WindowInsets)",
+      "Fixed the Arabic What's new text, with built-in fallback notes"
+    ],
+    "fr": [
+      "Transitions fluides entre les sections de la barre inférieure (fondu + glissement de 28 dp, 220 ms), la barre restant fixe",
+      "La recherche des réglages reprend celle du Coran : une loupe dans l'en-tête l'ouvre, et toucher un résultat fait défiler jusqu'au réglage et le surligne 1,5 s",
+      "La barre inférieure flotte vraiment, avec une marge de 16 dp au-dessus de la barre de navigation système (WindowInsets)",
+      "Correction du texte arabe de « Nouveautés », avec un texte de secours intégré"
+    ],
+    "de": [
+      "Sanfte Übergänge zwischen den Bereichen der unteren Leiste (Fade + 28-dp-Schieben, 220 ms), die Leiste bleibt fest",
+      "Die Einstellungssuche entspricht der Koran-Suche: eine Lupe in der Kopfzeile öffnet sie, ein Tipp auf ein Ergebnis scrollt zur Einstellung und hebt sie 1,5 s hervor",
+      "Die untere Leiste schwebt jetzt wirklich, mit 16 dp Abstand über der Systemnavigationsleiste (WindowInsets)",
+      "Arabischer Text unter „Was ist neu“ korrigiert, mit eingebautem Ersatztext"
+    ],
+    "zh": [
+      "底部栏各分区之间平滑过渡（淡入 + 28dp 滑动，220ms），栏本身保持固定",
+      "设置搜索与古兰经搜索一致：标题栏的放大镜打开搜索，点按结果会滚动到该设置并高亮 1.5 秒",
+      "底部栏现在真正悬浮，位于系统导航栏上方 16dp（WindowInsets）",
+      "修复「新功能」的阿拉伯语文本，并内置备用说明"
+    ],
+    "ja": [
+      "下部バーの各セクション間を滑らかに遷移（フェード + 28dp スライド、220ms）、バー自体は固定",
+      "設定の検索はコーラン検索と同じ：ヘッダーの虫眼鏡で開き、結果をタップするとその設定までスクロールして 1.5 秒ハイライト",
+      "下部バーが本当に浮くようになり、システムナビゲーションバーの上に 16dp の余白（WindowInsets）",
+      "「新機能」のアラビア語テキストを修正し、内蔵の代替テキストを追加"
+    ]
+  },
   "4.1.8": {
     "ar": [
       "الشريط السفلي العائم بقى منفصل فعلاً عن المحتوى بهوامش 16dp، والمحتوى بيمرّر وراه",

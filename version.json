@@ -1,43 +1,49 @@
 {
-  "versionCode": 49,
-  "versionName": "4.1.8",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.1.8/Fajr-Al-Furqan-4.1.8.apk",
-  "sha256": "2d6d64cdae82797287297e522ed5e62cb8f69ebded2c701286e32f8ce2f522cb",
+  "versionCode": 50,
+  "versionName": "4.1.9",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.1.9/Fajr-Al-Furqan-4.1.9.apk",
+  "sha256": "6cbc23ec1c34d52967b73d4136698dd3d4d6163a16c8ea0e7ebaf5e1049e97e8",
   "size": 17386361,
   "changelog": "changelog.json",
-  "notes": "• الشريط السفلي العائم بقى منفصل فعلاً عن المحتوى بهوامش 16dp، والمحتوى بيمرّر وراه\n• بحث الإعدادات بقى بنفس شكل حقل بحث القرآن بالحرف وثابت في أول شاشة الضبط بدون أي أيقونة\n• إصلاح «ما الجديد» اللي كان بيطلع فاضي تمامًا، وبقى بيعرض النص بكل اللغات الست مع نص احتياطي مدمج",
-  "notesAr": "• الشريط السفلي العائم بقى منفصل فعلاً عن المحتوى بهوامش 16dp، والمحتوى بيمرّر وراه\n• بحث الإعدادات بقى بنفس شكل حقل بحث القرآن بالحرف وثابت في أول شاشة الضبط بدون أي أيقونة\n• إصلاح «ما الجديد» اللي كان بيطلع فاضي تمامًا، وبقى بيعرض النص بكل اللغات الست مع نص احتياطي مدمج",
-  "notesEn": "• The bottom bar now floats clear of the content with real 16dp margins, and the content scrolls behind it\n• Settings search now matches the Quran search field exactly and stays at the top of the Settings screen, with no icon\n• Fixed What's new rendering blank; notes now show in all six languages with built-in fallback text",
+  "notes": "• انتقال ناعم بين أقسام الشريط السفلي (fade + انزلاق 28dp في اتجاه القسم، 220ms) والشريط ثابت\n• بحث الإعدادات زي بحث القرآن: عدسة في الهيدر تفتح البحث، والضغط على النتيجة يوديك على الإعداد نفسه مع scroll وتحديد ١.٥ ثانية\n• البار السفلي بقى عائم فعلاً بهامش 16dp فوق شريط تنقل النظام (WindowInsets)\n• إصلاح عرض نص «ما الجديد» بالعربي مع نص احتياطي مدمج",
+  "notesAr": "• انتقال ناعم بين أقسام الشريط السفلي (fade + انزلاق 28dp في اتجاه القسم، 220ms) والشريط ثابت\n• بحث الإعدادات زي بحث القرآن: عدسة في الهيدر تفتح البحث، والضغط على النتيجة يوديك على الإعداد نفسه مع scroll وتحديد ١.٥ ثانية\n• البار السفلي بقى عائم فعلاً بهامش 16dp فوق شريط تنقل النظام (WindowInsets)\n• إصلاح عرض نص «ما الجديد» بالعربي مع نص احتياطي مدمج",
+  "notesEn": "• Smooth transitions between bottom-bar sections (fade + a 28dp slide in the section's direction, 220ms) while the bar stays fixed\n• Settings search matches the Quran search: a header lens opens it, and tapping a result scrolls to that setting and highlights it for 1.5s\n• The bottom bar now truly floats with a 16dp margin above the system navigation bar (WindowInsets)\n• Fixed the Arabic What's new text, with built-in fallback notes",
   "notesI18n": {
     "ar": [
-      "الشريط السفلي العائم بقى منفصل فعلاً عن المحتوى بهوامش 16dp، والمحتوى بيمرّر وراه",
-      "بحث الإعدادات بقى بنفس شكل حقل بحث القرآن بالحرف وثابت في أول شاشة الضبط بدون أي أيقونة",
-      "إصلاح «ما الجديد» اللي كان بيطلع فاضي تمامًا، وبقى بيعرض النص بكل اللغات الست مع نص احتياطي مدمج"
+      "انتقال ناعم بين أقسام الشريط السفلي (fade + انزلاق 28dp في اتجاه القسم، 220ms) والشريط ثابت",
+      "بحث الإعدادات زي بحث القرآن: عدسة في الهيدر تفتح البحث، والضغط على النتيجة يوديك على الإعداد نفسه مع scroll وتحديد ١.٥ ثانية",
+      "البار السفلي بقى عائم فعلاً بهامش 16dp فوق شريط تنقل النظام (WindowInsets)",
+      "إصلاح عرض نص «ما الجديد» بالعربي مع نص احتياطي مدمج"
     ],
     "en": [
-      "The bottom bar now floats clear of the content with real 16dp margins, and the content scrolls behind it",
-      "Settings search now matches the Quran search field exactly and stays at the top of the Settings screen, with no icon",
-      "Fixed What's new rendering blank; notes now show in all six languages with built-in fallback text"
+      "Smooth transitions between bottom-bar sections (fade + a 28dp slide in the section's direction, 220ms) while the bar stays fixed",
+      "Settings search matches the Quran search: a header lens opens it, and tapping a result scrolls to that setting and highlights it for 1.5s",
+      "The bottom bar now truly floats with a 16dp margin above the system navigation bar (WindowInsets)",
+      "Fixed the Arabic What's new text, with built-in fallback notes"
     ],
     "fr": [
-      "La barre inférieure flotte désormais au-dessus du contenu avec de vraies marges de 16 dp, et le contenu défile derrière elle",
-      "La recherche des réglages reprend exactement le champ de recherche du Coran et reste en haut de l'écran des réglages, sans icône",
-      "Correction de « Nouveautés » qui s'affichait vide ; les notes s'affichent maintenant dans les six langues avec un texte de secours intégré"
+      "Transitions fluides entre les sections de la barre inférieure (fondu + glissement de 28 dp, 220 ms), la barre restant fixe",
+      "La recherche des réglages reprend celle du Coran : une loupe dans l'en-tête l'ouvre, et toucher un résultat fait défiler jusqu'au réglage et le surligne 1,5 s",
+      "La barre inférieure flotte vraiment, avec une marge de 16 dp au-dessus de la barre de navigation système (WindowInsets)",
+      "Correction du texte arabe de « Nouveautés », avec un texte de secours intégré"
     ],
     "de": [
-      "Die untere Leiste schwebt jetzt mit echten 16-dp-Abständen über dem Inhalt, und der Inhalt scrollt dahinter",
-      "Die Einstellungssuche entspricht jetzt genau dem Koran-Suchfeld und bleibt ohne Symbol oben im Einstellungsbildschirm",
-      "„Was ist neu“ wird nicht mehr leer angezeigt; die Hinweise erscheinen nun in allen sechs Sprachen, mit eingebautem Ersatztext"
+      "Sanfte Übergänge zwischen den Bereichen der unteren Leiste (Fade + 28-dp-Schieben, 220 ms), die Leiste bleibt fest",
+      "Die Einstellungssuche entspricht der Koran-Suche: eine Lupe in der Kopfzeile öffnet sie, ein Tipp auf ein Ergebnis scrollt zur Einstellung und hebt sie 1,5 s hervor",
+      "Die untere Leiste schwebt jetzt wirklich, mit 16 dp Abstand über der Systemnavigationsleiste (WindowInsets)",
+      "Arabischer Text unter „Was ist neu“ korrigiert, mit eingebautem Ersatztext"
     ],
     "zh": [
-      "底部栏现在以真正的 16dp 边距浮在内容之上，内容在其后方滚动",
-      "设置搜索现在与古兰经搜索框完全一致，并固定在设置页顶部，不带图标",
-      "修复了「新功能」显示空白的问题；说明现在以全部六种语言显示，并内置备用文本"
+      "底部栏各分区之间平滑过渡（淡入 + 28dp 滑动，220ms），栏本身保持固定",
+      "设置搜索与古兰经搜索一致：标题栏的放大镜打开搜索，点按结果会滚动到该设置并高亮 1.5 秒",
+      "底部栏现在真正悬浮，位于系统导航栏上方 16dp（WindowInsets）",
+      "修复「新功能」的阿拉伯语文本，并内置备用说明"
     ],
     "ja": [
-      "下部バーが実際に 16dp の余白でコンテンツの上に浮き、コンテンツはその背後をスクロールします",
-      "設定の検索はコーラン検索欄とまったく同じ見た目になり、アイコンなしで設定画面の先頭に固定されます",
-      "「新機能」が真っ白になる問題を修正しました。6 言語すべてで表示され、読み込みに失敗した場合は内蔵の代替テキストを表示します"
+      "下部バーの各セクション間を滑らかに遷移（フェード + 28dp スライド、220ms）、バー自体は固定",
+      "設定の検索はコーラン検索と同じ：ヘッダーの虫眼鏡で開き、結果をタップするとその設定までスクロールして 1.5 秒ハイライト",
+      "下部バーが本当に浮くようになり、システムナビゲーションバーの上に 16dp の余白（WindowInsets）",
+      "「新機能」のアラビア語テキストを修正し、内蔵の代替テキストを追加"
     ]
   }
 }
