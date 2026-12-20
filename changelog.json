@@ -892,5 +892,99 @@
       "全密度のアダプティブアイコンと丸アイコン",
       "動作変更なし"
     ]
+  },
+  "4.4.2": {
+    "ar": [
+      "البار السفلي: كبسولة خفيفة بدل الدايرة الصفراء، وحركة انزلاق ناعمة 180ms",
+      "الأرقام جوه النص العربي بقت بتظهر صح (القبلة، الإصدار، المسافات)",
+      "إعدادات الأذان: صف واضح لكل صلاة بسويتش وصوت الصلاة تحته",
+      "شرائح الأذكار بقت بتلف على سطرين — مفيش قطع من الطرفين",
+      "عدّاد المسبحة بشكل مسطح حديث بدل الكورة اللامعة",
+      "المحتوى بقى يمتد لحد البار — مفيش فراغ ميت ولا صف مقطوع",
+      "حدود الكروت بقت أنعم"
+    ],
+    "en": [
+      "Bottom bar: a light capsule instead of the yellow blob, with a smooth 180ms slide",
+      "Numbers inside Arabic text now display correctly (qibla, version, distances)",
+      "Adhan settings: one clear row per prayer with a switch and its sound underneath",
+      "Athkar category chips now wrap to a second row - nothing clipped",
+      "Tasbih counter is flat and modern instead of the glossy ball",
+      "Content extends to the bar - no dead space and no cut row",
+      "Softer card borders"
+    ],
+    "fr": [
+      "Barre du bas : capsule claire au lieu du rond jaune, glissement fluide de 180 ms",
+      "Les chiffres dans le texte arabe s'affichent correctement (qibla, version, distances)",
+      "Reglages de l'adhan : une ligne claire par priere avec un interrupteur",
+      "Les categories d'athkar passent sur deux lignes - rien n'est coupe",
+      "Le compteur de tasbih est plat et moderne",
+      "Le contenu va jusqu'a la barre - plus d'espace mort",
+      "Bordures de cartes plus douces"
+    ],
+    "de": [
+      "Untere Leiste: leichte Kapsel statt des gelben Kreises, weiches 180-ms-Gleiten",
+      "Zahlen im arabischen Text werden korrekt angezeigt (Qibla, Version, Entfernungen)",
+      "Adhan-Einstellungen: eine klare Zeile pro Gebet mit Schalter",
+      "Athkar-Kategorien umbrechen auf zwei Zeilen - nichts abgeschnitten",
+      "Tasbih-Zaehler flach und modern",
+      "Inhalt reicht bis zur Leiste - kein toter Raum",
+      "Weichere Kartenraender"
+    ],
+    "zh": [
+      "底栏：浅色胶囊取代黄色圆块，180 毫秒平滑滑动",
+      "阿拉伯文中的数字显示正确（朝向、版本、距离）",
+      "宣礼设置：每个礼拜一行，带开关",
+      "赞念分类自动换行，不再被截断",
+      "念珠计数器改为扁平现代样式",
+      "内容延伸到栏底，无空白无截断",
+      "更柔和的卡片边框"
+    ],
+    "ja": [
+      "下部バー：黄色い円を淡いカプセルに、180msの滑らかな移動",
+      "アラビア語文中の数字が正しく表示（キブラ、バージョン、距離）",
+      "アザーン設定：礼拝ごとに1行とスイッチ",
+      "ズィクルのカテゴリが2行に折り返し、切れない",
+      "タスビーフのカウンターをフラットでモダンに",
+      "コンテンツがバーまで届き、空白も切れもなし",
+      "カードの境界線を柔らかく"
+    ]
+  },
+  "4.4.3": {
+    "ar": [
+      "لو المصحف مفتحش، التطبيق بقى يعرض رسالة واضحة فيها سبب المشكلة بدل ما يفضل واقف",
+      "بيتكتب ملف بالتفاصيل في Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
+      "إصلاح لحالة كانت بتخلي الضغط على السورة يتجاهل لو فيه محاولة فتح سابقة معلقة",
+      "لو حصل خطأ مفاجئ، نوعه ورسالته وأول سطور الستاك بيظهروا على الشاشة"
+    ],
+    "en": [
+      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
+      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
+      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
+      "Unexpected errors now show their type, message and the first stack lines on screen"
+    ],
+    "fr": [
+      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
+      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
+      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
+      "Unexpected errors now show their type, message and the first stack lines on screen"
+    ],
+    "de": [
+      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
+      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
+      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
+      "Unexpected errors now show their type, message and the first stack lines on screen"
+    ],
+    "zh": [
+      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
+      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
+      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
+      "Unexpected errors now show their type, message and the first stack lines on screen"
+    ],
+    "ja": [
+      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
+      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
+      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
+      "Unexpected errors now show their type, message and the first stack lines on screen"
+    ]
   }
 }
