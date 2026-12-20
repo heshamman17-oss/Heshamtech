@@ -1,49 +1,49 @@
 {
-  "versionCode": 60,
-  "versionName": "4.2.9",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.2.9/Fajr-Al-Furqan-4.2.9.apk",
-  "sha256": "34f5ead3735adff28b38e61b671b7fc735e0baf71b952f443002a561d96ccf8e",
+  "versionCode": 61,
+  "versionName": "4.2.10",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.2.10/Fajr-Al-Furqan-4.2.10.apk",
+  "sha256": "511482b2ad539bee58b3533dfd191f52bc1a3ec459b7fbb0a2d4c3803f26bbe6",
   "size": 17394553,
   "changelog": "changelog.json",
-  "notes": "• آخر عنصر في أي قائمة بقى بيبان كامل — مساحة تحت المحتوى = ارتفاع البار + هامشه + شريط النظام\n• المحتوى لسه بيمرّ ورا البار زي OneDrive\n• هيدر الضبط ثابت وعلامة البحث متاحة في أي مكان في القائمة\n• القائمة بتتحرك تحت الهيدر بخلفية بلون الشاشة وظل خفيف",
-  "notesAr": "• آخر عنصر في أي قائمة بقى بيبان كامل — مساحة تحت المحتوى = ارتفاع البار + هامشه + شريط النظام\n• المحتوى لسه بيمرّ ورا البار زي OneDrive\n• هيدر الضبط ثابت وعلامة البحث متاحة في أي مكان في القائمة\n• القائمة بتتحرك تحت الهيدر بخلفية بلون الشاشة وظل خفيف",
-  "notesEn": "• The last item in every list is fully visible — bottom space equals the bar plus its margin plus the system inset\n• Content still scrolls behind the bar\n• Settings header is sticky; search is reachable anywhere\n• The list scrolls under the header",
+  "notes": "• إيقاف الأذان بزرار خفض الصوت بقى شغال حتى والتلفون مقفول على شاشة القفل\n• التطبيق بقى بيملك MediaSession وقت الأذان فالأزرار بتتوجه للصوت مش للرينجر\n• حارس الصوت بيراقب الموسيقى والمنبّه والرينجر — أي انخفاض فيهم بيوقف الأذان\n• تنظيف تلقائي للـMediaSession وحارس الصوت بعد نهاية الأذان",
+  "notesAr": "• إيقاف الأذان بزرار خفض الصوت بقى شغال حتى والتلفون مقفول على شاشة القفل\n• التطبيق بقى بيملك MediaSession وقت الأذان فالأزرار بتتوجه للصوت مش للرينجر\n• حارس الصوت بيراقب الموسيقى والمنبّه والرينجر — أي انخفاض فيهم بيوقف الأذان\n• تنظيف تلقائي للـMediaSession وحارس الصوت بعد نهاية الأذان",
+  "notesEn": "• Volume-down now stops the adhan even with the phone locked\n• The app holds a MediaSession during the adhan so the keys control media, not the ringer\n• The volume guard watches music, alarm and ringer streams\n• The MediaSession and guard are cleaned up when the adhan ends",
   "notesI18n": {
     "ar": [
-      "آخر عنصر في أي قائمة بقى بيبان كامل — مساحة تحت المحتوى = ارتفاع البار + هامشه + شريط النظام",
-      "المحتوى لسه بيمرّ ورا البار زي OneDrive",
-      "هيدر الضبط ثابت وعلامة البحث متاحة في أي مكان في القائمة",
-      "القائمة بتتحرك تحت الهيدر بخلفية بلون الشاشة وظل خفيف"
+      "إيقاف الأذان بزرار خفض الصوت بقى شغال حتى والتلفون مقفول على شاشة القفل",
+      "التطبيق بقى بيملك MediaSession وقت الأذان فالأزرار بتتوجه للصوت مش للرينجر",
+      "حارس الصوت بيراقب الموسيقى والمنبّه والرينجر — أي انخفاض فيهم بيوقف الأذان",
+      "تنظيف تلقائي للـMediaSession وحارس الصوت بعد نهاية الأذان"
     ],
     "en": [
-      "The last item in every list is fully visible — bottom space equals the bar plus its margin plus the system inset",
-      "Content still scrolls behind the bar",
-      "Settings header is sticky; search is reachable anywhere",
-      "The list scrolls under the header"
+      "Volume-down now stops the adhan even with the phone locked",
+      "The app holds a MediaSession during the adhan so the keys control media, not the ringer",
+      "The volume guard watches music, alarm and ringer streams",
+      "The MediaSession and guard are cleaned up when the adhan ends"
     ],
     "fr": [
-      "Le dernier element de chaque liste est entierement visible",
-      "Le contenu defile toujours derriere la barre",
-      "L'en-tete des reglages est fixe, la recherche reste accessible",
-      "La liste defile sous l'en-tete"
+      "Baisser le volume arrete l'adhan meme telephone verrouille",
+      "L'application tient une MediaSession pendant l'adhan",
+      "Le garde surveille les flux musique, alarme et sonnerie",
+      "Nettoyage automatique a la fin de l'adhan"
     ],
     "de": [
-      "Das letzte Element jeder Liste ist vollstaendig sichtbar",
-      "Inhalte laufen weiter hinter der Leiste",
-      "Die Einstellungs-Kopfzeile ist fix, die Suche ueberall erreichbar",
-      "Die Liste laeuft unter der Kopfzeile"
+      "Leiser-Taste stoppt den Adhan auch bei gesperrtem Telefon",
+      "Die App haelt waehrend des Adhans eine MediaSession",
+      "Die Lautstaerke-Ueberwachung prueft Musik, Alarm und Klingelton",
+      "Aufraeumen am Ende des Adhans"
     ],
     "zh": [
-      "每个列表的最后一项都能完整显示",
-      "内容仍从底部栏后方滚过",
-      "设置页顶部栏固定，搜索随时可用",
-      "列表在顶部栏下方滚动"
+      "手机锁屏时按下音量键也能停止宣礼",
+      "宣礼期间应用持有 MediaSession，音量键控制媒体音量",
+      "音量守护监控音乐、闹钟和铃声三个通道",
+      "宣礼结束后自动清理"
     ],
     "ja": [
-      "各リストの最後の項目まで fully 表示",
-      "コンテンツは引き続きバーの後ろを流れる",
-      "設定ヘッダーは固定で検索はいつでも使える",
-      "リストはヘッダーの下をスクロール"
+      "画面ロック中でも音量ボタンでアザーンを停止できます",
+      "アザーン中は MediaSession を保持し、音量キーがメディアを操作",
+      "音楽・アラーム・着信音の3ストリームを監視",
+      "終了時に自動で解放"
     ]
   }
 }
