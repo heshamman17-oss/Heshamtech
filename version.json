@@ -1,49 +1,49 @@
 {
-  "versionCode": 56,
-  "versionName": "4.2.5",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.2.5/Fajr-Al-Furqan-4.2.5.apk",
-  "sha256": "c76d21b0caa3c61d8a80ed6e06768a4baff968c8c0acac5c319d3fa8be847f5c",
-  "size": 17386361,
+  "versionCode": 57,
+  "versionName": "4.2.6",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.2.6/Fajr-Al-Furqan-4.2.6.apk",
+  "sha256": "1d3e3e0bf4a8827d9f1e0531cbbbb194f2f3e6ce0d266c34ac4f2c36ac4eaf4b",
+  "size": 17390481,
   "changelog": "changelog.json",
-  "notes": "• رجوع لكود 4.2.2 بالحرف — 4.2.4 كان بيقفل عند الفتح\n• مفيش أي كود جديد بيتنفذ وقت الفتح\n• رقم الإصدار 56 فالتحديث يتركب فوق 4.2.4 عادي\n• تعديلات شريط التنقل وبحث الضبط هترجع في نسخة مبنية من السورس بعد اختبارها",
-  "notesAr": "• رجوع لكود 4.2.2 بالحرف — 4.2.4 كان بيقفل عند الفتح\n• مفيش أي كود جديد بيتنفذ وقت الفتح\n• رقم الإصدار 56 فالتحديث يتركب فوق 4.2.4 عادي\n• تعديلات شريط التنقل وبحث الضبط هترجع في نسخة مبنية من السورس بعد اختبارها",
-  "notesEn": "• A literal return to the 4.2.2 code; 4.2.4 crashed on launch\n• No new code runs at startup\n• versionCode 56, so the update installs over 4.2.4\n• The navigation-bar and search fixes will return in a build made from source, after testing",
+  "notes": "• أول نسخة مبنية من السورس مش من ترقيع smali\n• البار السفلي: خلفية الشاشة بنفس لون البار، مؤشر متزحلق 260ms، الأيقونة المختارة بتكبر 1.15\n• بحث الضبط: حقل واحد بس مستحيل يتكرر، والنتيجة بتحدد الصف ١.٥ ثانية\n• انتقالات أنعم بين الأقسام: خروج 150ms ودخول fade + انزلاق ٢٤dp",
+  "notesAr": "• أول نسخة مبنية من السورس مش من ترقيع smali\n• البار السفلي: خلفية الشاشة بنفس لون البار، مؤشر متزحلق 260ms، الأيقونة المختارة بتكبر 1.15\n• بحث الضبط: حقل واحد بس مستحيل يتكرر، والنتيجة بتحدد الصف ١.٥ ثانية\n• انتقالات أنعم بين الأقسام: خروج 150ms ودخول fade + انزلاق ٢٤dp",
+  "notesEn": "• First build made from the source, not from smali patching\n• Bottom bar: screen-coloured background, 260ms sliding indicator, selected icon scales 1.15\n• Settings search: a single field that cannot duplicate; tapping a result highlights the row for 1.5s\n• Smoother section transitions: 150ms fade out, fade in + 24dp slide",
   "notesI18n": {
     "ar": [
-      "رجوع لكود 4.2.2 بالحرف — 4.2.4 كان بيقفل عند الفتح",
-      "مفيش أي كود جديد بيتنفذ وقت الفتح",
-      "رقم الإصدار 56 فالتحديث يتركب فوق 4.2.4 عادي",
-      "تعديلات شريط التنقل وبحث الضبط هترجع في نسخة مبنية من السورس بعد اختبارها"
+      "أول نسخة مبنية من السورس مش من ترقيع smali",
+      "البار السفلي: خلفية الشاشة بنفس لون البار، مؤشر متزحلق 260ms، الأيقونة المختارة بتكبر 1.15",
+      "بحث الضبط: حقل واحد بس مستحيل يتكرر، والنتيجة بتحدد الصف ١.٥ ثانية",
+      "انتقالات أنعم بين الأقسام: خروج 150ms ودخول fade + انزلاق ٢٤dp"
     ],
     "en": [
-      "A literal return to the 4.2.2 code; 4.2.4 crashed on launch",
-      "No new code runs at startup",
-      "versionCode 56, so the update installs over 4.2.4",
-      "The navigation-bar and search fixes will return in a build made from source, after testing"
+      "First build made from the source, not from smali patching",
+      "Bottom bar: screen-coloured background, 260ms sliding indicator, selected icon scales 1.15",
+      "Settings search: a single field that cannot duplicate; tapping a result highlights the row for 1.5s",
+      "Smoother section transitions: 150ms fade out, fade in + 24dp slide"
     ],
     "fr": [
-      "Retour au code de la 4.2.2 a l'identique ; la 4.2.4 plantait au demarrage",
-      "Aucun nouveau code ne s'execute au demarrage",
-      "versionCode 56 : la mise a jour s'installe par-dessus la 4.2.4",
-      "Les correctifs de la barre de navigation et de la recherche reviendront dans une version compilee depuis le code source, apres test"
+      "Première version compilee depuis le code source, pas depuis du smali",
+      "Barre du bas : fond aux couleurs de l'ecran, indicateur coulissant 260ms, icone selectionnee agrandie 1,15",
+      "Recherche des reglages : un seul champ, impossible a dupliquer",
+      "Transitions plus douces entre les sections"
     ],
     "de": [
-      "Woertliche Rueckkehr zum Code von 4.2.2; 4.2.4 stuerzte beim Start ab",
-      "Beim Start laeuft kein neuer Code",
-      "versionCode 56, damit das Update ueber 4.2.4 installiert wird",
-      "Die Korrekturen an Navigationsleiste und Suche kommen in einem aus dem Quellcode gebauten Release zurueck, nach dem Test"
+      "Erste aus dem Quellcode gebaute Version statt Smali-Patches",
+      "Untere Leiste: Bildschirmfarbe, gleitender Indikator 260ms, ausgewaehltes Symbol 1,15x",
+      "Einstellungssuche: nur ein Feld, keine Duplikate",
+      "Weichere Uebergaenge zwischen den Bereichen"
     ],
     "zh": [
-      "完全回到 4.2.2 的代码；4.2.4 一打开就崩溃",
-      "启动时不运行任何新代码",
-      "versionCode 为 56，可直接覆盖安装 4.2.4",
-      "导航栏和搜索的修复会在从源码构建并测试后回归"
+      "首个从源代码构建的版本，而非 smali 补丁",
+      "底部栏：与屏幕同色，260ms 滑动指示器，选中图标放大 1.15",
+      "设置搜索：只有一个输入框，不会重复",
+      "更平滑的分区切换动画"
     ],
     "ja": [
-      "4.2.2 のコードにそのまま戻しました。4.2.4 は起動時に落ちていました",
-      "起動時に新しいコードは動きません",
-      "versionCode 56 なので 4.2.4 の上に更新できます",
-      "ナビゲーションバーと検索の修正は、ソースからビルドしてテストした版で戻します"
+      "smali パッチではなくソースからビルドした初版",
+      "下部バー：画面と同じ色、260ms のスライドインジケーター、選択アイコンは 1.15 倍",
+      "設定検索：入力欄は 1 つだけ",
+      "セクション切り替えのアニメーションを改善"
     ]
   }
 }
