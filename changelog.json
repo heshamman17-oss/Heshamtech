@@ -1,4 +1,42 @@
 {
+  "4.2.1": {
+    "ar": [
+      "بحث الضبط بيفلتر الصفوف نفسها، فالصف المطابق بيظهر بشكله الحقيقي (أيقونته وسويتشه) وبقى قابل للضغط",
+      "الكتابة في البحث بتوديك على أول صف مطابق تلقائيًا",
+      "البار السفلي بمسافة طبيعية 16dp فوق شريط تنقل النظام، من غير أي بلوك لون مختلف تحته",
+      "رقم الإصدار ظاهر جوه شاشة الضبط"
+    ],
+    "en": [
+      "Settings search filters whole rows, so a matching row shows in its real form (icon, switch) and is tappable again",
+      "Typing jumps to the first matching row automatically",
+      "The bottom bar sits 16dp above the system navigation bar, with no differently coloured block underneath",
+      "The version number is shown inside the Settings screen"
+    ],
+    "fr": [
+      "La recherche des réglages filtre des lignes entières : la ligne correspondante apparaît sous sa vraie forme (icône, interrupteur) et redevient cliquable",
+      "La saisie mène automatiquement à la première ligne correspondante",
+      "La barre inférieure se trouve à 16 dp au-dessus de la barre de navigation système, sans bloc de couleur différente en dessous",
+      "Le numéro de version s'affiche dans les réglages"
+    ],
+    "de": [
+      "Die Einstellungssuche filtert ganze Zeilen: die passende Zeile erscheint in ihrer echten Form (Symbol, Schalter) und ist wieder antippbar",
+      "Tippen springt automatisch zur ersten passenden Zeile",
+      "Die untere Leiste liegt 16 dp über der Systemnavigationsleiste, ohne andersfarbigen Block darunter",
+      "Die Versionsnummer wird in den Einstellungen angezeigt"
+    ],
+    "zh": [
+      "设置搜索按整行过滤，匹配行以真实样式（图标、开关）显示并可再次点按",
+      "输入会自动跳到第一个匹配行",
+      "底部栏位于系统导航栏上方 16dp，下方没有不同颜色的色块",
+      "版本号显示在设置页内"
+    ],
+    "ja": [
+      "設定検索が行単位で絞り込むようになり、一致した行は実際の見た目（アイコン、スイッチ）で表示され、再びタップできます",
+      "入力すると自動的に最初の一致行へ移動します",
+      "下部バーはシステムナビゲーションバーの 16dp 上にあり、下に色の異なるブロックはありません",
+      "バージョン番号が設定画面に表示されます"
+    ]
+  },
   "4.2.0": {
     "ar": [
       "رقم الإصدار ظاهر جوه شاشة الضبط تحت الهيدر مباشرة",

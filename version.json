@@ -1,49 +1,49 @@
 {
-  "versionCode": 51,
-  "versionName": "4.2.0",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.2.0/Fajr-Al-Furqan-4.2.0.apk",
-  "sha256": "86c1d086dcc0793778e39bc76cc6cefbe419923a219125287286e452a1d88c66",
+  "versionCode": 52,
+  "versionName": "4.2.1",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.2.1/Fajr-Al-Furqan-4.2.1.apk",
+  "sha256": "9d51baf8d429c9869324436c10efc369e2cc518bf4bdc169d82a19a813fee5b4",
   "size": 17386361,
   "changelog": "changelog.json",
-  "notes": "• رقم الإصدار ظاهر جوه شاشة الضبط تحت الهيدر مباشرة\n• بحث الإعدادات أبسط وأأمن: عدسة تفتح الحقل، والكتابة بتفلتر وتوديك على أول نتيجة، بدون معالجات لمس مخصصة\n• البار السفلي عائم بمسافة حقيقية من تحت: 16dp + مسافة شريط تنقل النظام (ولو النظام مابلّغش بنستخدم 24dp)\n• الانتقال بين الأقسام أوضح: 260ms وانزلاق 36dp في اتجاه القسم",
-  "notesAr": "• رقم الإصدار ظاهر جوه شاشة الضبط تحت الهيدر مباشرة\n• بحث الإعدادات أبسط وأأمن: عدسة تفتح الحقل، والكتابة بتفلتر وتوديك على أول نتيجة، بدون معالجات لمس مخصصة\n• البار السفلي عائم بمسافة حقيقية من تحت: 16dp + مسافة شريط تنقل النظام (ولو النظام مابلّغش بنستخدم 24dp)\n• الانتقال بين الأقسام أوضح: 260ms وانزلاق 36dp في اتجاه القسم",
-  "notesEn": "• The version number is now shown inside Settings right under the header\n• Simpler, safer settings search: a lens opens the field, typing filters and takes you to the first match, with no custom touch handling\n• The bottom bar floats with a real gap: 16dp plus the system navigation inset (24dp when the system reports none)\n• Clearer section transitions: 260ms with a 36dp slide in the section's direction",
+  "notes": "• بحث الضبط بيفلتر الصفوف نفسها، فالصف المطابق بيظهر بشكله الحقيقي (أيقونته وسويتشه) وبقى قابل للضغط\n• الكتابة في البحث بتوديك على أول صف مطابق تلقائيًا\n• البار السفلي بمسافة طبيعية 16dp فوق شريط تنقل النظام، من غير أي بلوك لون مختلف تحته\n• رقم الإصدار ظاهر جوه شاشة الضبط",
+  "notesAr": "• بحث الضبط بيفلتر الصفوف نفسها، فالصف المطابق بيظهر بشكله الحقيقي (أيقونته وسويتشه) وبقى قابل للضغط\n• الكتابة في البحث بتوديك على أول صف مطابق تلقائيًا\n• البار السفلي بمسافة طبيعية 16dp فوق شريط تنقل النظام، من غير أي بلوك لون مختلف تحته\n• رقم الإصدار ظاهر جوه شاشة الضبط",
+  "notesEn": "• Settings search filters whole rows, so a matching row shows in its real form (icon, switch) and is tappable again\n• Typing jumps to the first matching row automatically\n• The bottom bar sits 16dp above the system navigation bar, with no differently coloured block underneath\n• The version number is shown inside the Settings screen",
   "notesI18n": {
     "ar": [
-      "رقم الإصدار ظاهر جوه شاشة الضبط تحت الهيدر مباشرة",
-      "بحث الإعدادات أبسط وأأمن: عدسة تفتح الحقل، والكتابة بتفلتر وتوديك على أول نتيجة، بدون معالجات لمس مخصصة",
-      "البار السفلي عائم بمسافة حقيقية من تحت: 16dp + مسافة شريط تنقل النظام (ولو النظام مابلّغش بنستخدم 24dp)",
-      "الانتقال بين الأقسام أوضح: 260ms وانزلاق 36dp في اتجاه القسم"
+      "بحث الضبط بيفلتر الصفوف نفسها، فالصف المطابق بيظهر بشكله الحقيقي (أيقونته وسويتشه) وبقى قابل للضغط",
+      "الكتابة في البحث بتوديك على أول صف مطابق تلقائيًا",
+      "البار السفلي بمسافة طبيعية 16dp فوق شريط تنقل النظام، من غير أي بلوك لون مختلف تحته",
+      "رقم الإصدار ظاهر جوه شاشة الضبط"
     ],
     "en": [
-      "The version number is now shown inside Settings right under the header",
-      "Simpler, safer settings search: a lens opens the field, typing filters and takes you to the first match, with no custom touch handling",
-      "The bottom bar floats with a real gap: 16dp plus the system navigation inset (24dp when the system reports none)",
-      "Clearer section transitions: 260ms with a 36dp slide in the section's direction"
+      "Settings search filters whole rows, so a matching row shows in its real form (icon, switch) and is tappable again",
+      "Typing jumps to the first matching row automatically",
+      "The bottom bar sits 16dp above the system navigation bar, with no differently coloured block underneath",
+      "The version number is shown inside the Settings screen"
     ],
     "fr": [
-      "Le numéro de version s'affiche désormais dans les réglages, sous l'en-tête",
-      "Recherche des réglages plus simple et plus sûre : une loupe ouvre le champ, la saisie filtre et mène au premier résultat, sans gestion tactile personnalisée",
-      "La barre inférieure flotte avec un vrai espace : 16 dp plus l'encart de navigation système (24 dp si le système n'en signale aucun)",
-      "Transitions plus nettes : 260 ms avec un glissement de 36 dp"
+      "La recherche des réglages filtre des lignes entières : la ligne correspondante apparaît sous sa vraie forme (icône, interrupteur) et redevient cliquable",
+      "La saisie mène automatiquement à la première ligne correspondante",
+      "La barre inférieure se trouve à 16 dp au-dessus de la barre de navigation système, sans bloc de couleur différente en dessous",
+      "Le numéro de version s'affiche dans les réglages"
     ],
     "de": [
-      "Die Versionsnummer steht jetzt in den Einstellungen direkt unter der Kopfzeile",
-      "Einfachere, sicherere Einstellungssuche: eine Lupe öffnet das Feld, Tippen filtert und springt zum ersten Treffer, ohne eigene Touch-Behandlung",
-      "Die untere Leiste schwebt mit echtem Abstand: 16 dp plus Systemnavigations-Insets (24 dp, wenn das System keine meldet)",
-      "Klarere Übergänge: 260 ms mit 36-dp-Schieben"
+      "Die Einstellungssuche filtert ganze Zeilen: die passende Zeile erscheint in ihrer echten Form (Symbol, Schalter) und ist wieder antippbar",
+      "Tippen springt automatisch zur ersten passenden Zeile",
+      "Die untere Leiste liegt 16 dp über der Systemnavigationsleiste, ohne andersfarbigen Block darunter",
+      "Die Versionsnummer wird in den Einstellungen angezeigt"
     ],
     "zh": [
-      "版本号现在显示在设置页标题下方",
-      "设置搜索更简单更安全：放大镜打开输入框，输入即筛选并跳到第一个匹配项，无自定义触摸处理",
-      "底部栏以真实间距悬浮：16dp 加系统导航内边距（系统未报告时使用 24dp）",
-      "分区切换更清晰：260ms，沿分区方向滑动 36dp"
+      "设置搜索按整行过滤，匹配行以真实样式（图标、开关）显示并可再次点按",
+      "输入会自动跳到第一个匹配行",
+      "底部栏位于系统导航栏上方 16dp，下方没有不同颜色的色块",
+      "版本号显示在设置页内"
     ],
     "ja": [
-      "バージョン番号が設定画面のヘッダー直下に表示されるようになりました",
-      "設定検索がよりシンプルで安全に：虫眼鏡で入力欄が開き、入力で絞り込んで最初の一致へ移動。独自のタッチ処理はありません",
-      "下部バーが実際の余白で浮きます：16dp にシステムナビゲーションのインセットを加算（報告がない場合は 24dp）",
-      "セクション切り替えがより明確に：260ms、36dp スライド"
+      "設定検索が行単位で絞り込むようになり、一致した行は実際の見た目（アイコン、スイッチ）で表示され、再びタップできます",
+      "入力すると自動的に最初の一致行へ移動します",
+      "下部バーはシステムナビゲーションバーの 16dp 上にあり、下に色の異なるブロックはありません",
+      "バージョン番号が設定画面に表示されます"
     ]
   }
 }
