@@ -476,5 +476,43 @@
       "The in-app adhan volume slider now actually works",
       "Clearer adhan playback with volume-change handling"
     ]
+  },
+  "4.2.6": {
+    "ar": [
+      "أول نسخة مبنية من السورس مش من ترقيع smali",
+      "البار السفلي: خلفية الشاشة بنفس لون البار، مؤشر متزحلق 260ms، الأيقونة المختارة بتكبر 1.15",
+      "بحث الضبط: حقل واحد بس مستحيل يتكرر، والنتيجة بتحدد الصف ١.٥ ثانية",
+      "انتقالات أنعم بين الأقسام: خروج 150ms ودخول fade + انزلاق ٢٤dp"
+    ],
+    "en": [
+      "First build made from the source, not from smali patching",
+      "Bottom bar: screen-coloured background, 260ms sliding indicator, selected icon scales 1.15",
+      "Settings search: a single field that cannot duplicate; tapping a result highlights the row for 1.5s",
+      "Smoother section transitions: 150ms fade out, fade in + 24dp slide"
+    ],
+    "fr": [
+      "Première version compilee depuis le code source, pas depuis du smali",
+      "Barre du bas : fond aux couleurs de l'ecran, indicateur coulissant 260ms, icone selectionnee agrandie 1,15",
+      "Recherche des reglages : un seul champ, impossible a dupliquer",
+      "Transitions plus douces entre les sections"
+    ],
+    "de": [
+      "Erste aus dem Quellcode gebaute Version statt Smali-Patches",
+      "Untere Leiste: Bildschirmfarbe, gleitender Indikator 260ms, ausgewaehltes Symbol 1,15x",
+      "Einstellungssuche: nur ein Feld, keine Duplikate",
+      "Weichere Uebergaenge zwischen den Bereichen"
+    ],
+    "zh": [
+      "首个从源代码构建的版本，而非 smali 补丁",
+      "底部栏：与屏幕同色，260ms 滑动指示器，选中图标放大 1.15",
+      "设置搜索：只有一个输入框，不会重复",
+      "更平滑的分区切换动画"
+    ],
+    "ja": [
+      "smali パッチではなくソースからビルドした初版",
+      "下部バー：画面と同じ色、260ms のスライドインジケーター、選択アイコンは 1.15 倍",
+      "設定検索：入力欄は 1 つだけ",
+      "セクション切り替えのアニメーションを改善"
+    ]
   }
 }
