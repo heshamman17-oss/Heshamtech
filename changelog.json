@@ -1,4 +1,42 @@
 {
+  "4.2.3": {
+    "ar": [
+      "اختفى البلوك الكحلي تحت البار: شريط تنقل النظام بقى بنفس لون خلفية الشاشة",
+      "بحث الضبط بيفلتر الصفوف نفسها والحقل بيتضاف مرة واحدة",
+      "البار السفلي بمسافة طبيعية 16dp فوق شريط النظام",
+      "رقم الإصدار ظاهر جوه شاشة الضبط"
+    ],
+    "en": [
+      "The navy block under the bar is gone: the system navigation bar now matches the screen background",
+      "Settings search filters whole rows and the field is added only once",
+      "The bottom bar sits a natural 16dp above the system navigation bar",
+      "The version number is shown inside Settings"
+    ],
+    "fr": [
+      "Le bloc bleu marine sous la barre a disparu : la barre de navigation système reprend la couleur de l'écran",
+      "La recherche des réglages filtre des lignes entières et le champ n'est ajouté qu'une fois",
+      "La barre inférieure se trouve à 16 dp au-dessus de la barre de navigation système",
+      "Le numéro de version s'affiche dans les réglages"
+    ],
+    "de": [
+      "Der navyfarbene Block unter der Leiste ist weg: die Systemnavigationsleiste entspricht nun dem Bildschirmhintergrund",
+      "Die Einstellungssuche filtert ganze Zeilen und das Feld wird nur einmal hinzugefügt",
+      "Die untere Leiste liegt 16 dp über der Systemnavigationsleiste",
+      "Die Versionsnummer wird in den Einstellungen angezeigt"
+    ],
+    "zh": [
+      "底部栏下方的深蓝色块已消失：系统导航栏现在与屏幕背景一致",
+      "设置搜索按整行过滤，搜索框只添加一次",
+      "底部栏位于系统导航栏上方 16dp",
+      "版本号显示在设置页内"
+    ],
+    "ja": [
+      "下部バー下の紺色のブロックが消えました：システムナビゲーションバーが画面の背景色に一致します",
+      "設定検索は行単位で絞り込み、検索欄は 1 回だけ追加されます",
+      "下部バーはシステムナビゲーションバーの 16dp 上にあります",
+      "バージョン番号が設定画面に表示されます"
+    ]
+  },
   "4.2.2": {
     "ar": [
       "إصلاح تكرار حقل البحث — بقى بيتضاف مرة واحدة بس والضغط على العدسة تاني بيقفله",
