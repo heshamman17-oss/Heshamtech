@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "base": "https://heshamman17-oss.github.io/Heshamtech/adhan/",
+  "videos": [
+    {
+      "file": "adhan-sky-mosque.mp4",
+      "title": "سماء ومآذن",
+      "size": 1981543,
+      "duration": 45.0,
+      "audio": "Yasser_Dosari_Adhan.mp3",
+      "offline": false
+    },
+    {
+      "file": "adhan-mushaf.mp4",
+      "title": "مصحف وزخارف",
+      "size": 2245638,
+      "duration": 45.0,
+      "audio": "Minshawy_Adhan.mp3",
+      "offline": false
+    },
+    {
+      "file": "adhan-mihrab.mp4",
+      "title": "محراب وقنديل",
+      "size": 1404400,
+      "duration": 22.0,
+      "audio": "Takbir_Only_Qassas.mp3",
+      "offline": false
+    }
+  ]
+}
