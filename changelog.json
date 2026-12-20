@@ -1,4 +1,20 @@
 {
+  "3.3.10": {
+    "ar": [
+      "خيار جديد: إيقاف الأذان بزر خفض الصوت (مفعّل افتراضيًا)",
+      "زرار «جرّب صوت الأذان» تحت سلايدر الصوت مباشرة",
+      "سلايدر صوت الأذان بقى مربوط بمسار التشغيل الفعلي",
+      "زرار «إيقاف الصوت» ظاهر في شاشة اختيار المؤذن",
+      "بحث في الإعدادات بالعربي والإنجليزي"
+    ],
+    "en": [
+      "New option: stop the adhan with the volume-down button (on by default)",
+      "A \"Try the adhan volume\" button right under the volume slider",
+      "The adhan volume slider is now bound to the real playback path",
+      "A visible \"Stop the sound\" button in the muezzin picker",
+      "Search across the settings in Arabic and English"
+    ]
+  },
   "3.3.9": {
     "ar": [
       "مصدر التحديث بقى من GitHub مباشرة بدل رابط درايف الثابت",
