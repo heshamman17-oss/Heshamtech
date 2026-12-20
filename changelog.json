@@ -666,5 +666,49 @@
       "音楽・アラーム・着信音の3ストリームを監視",
       "終了時に自動で解放"
     ]
+  },
+  "4.3.0": {
+    "ar": [
+      "إصلاح سبب تهنيج التطبيق عند فتح المصحف — نظام المساحة السفلية كان بيعمل لوب layout",
+      "المساحة السفلية بقت بتتحسب مرة واحدة بس بعد أول رسم لكل تاب",
+      "فيديو أذان الحرم المكي (اختياري من الضبط، مقفول افتراضيًا)",
+      "الهيدر الثابت في قسم القرآن",
+      "زر خفض الصوت بيوقف الأذان حتى على شاشة القفل"
+    ],
+    "en": [
+      "Fixed the freeze when opening the mushaf: the bottom-padding system was causing a layout loop",
+      "Bottom padding is now applied once after the first layout of each tab",
+      "Makkah adhan video (optional in Settings, off by default)",
+      "Sticky header in the Quran section",
+      "Volume-down stops the adhan even on the lock screen"
+    ],
+    "fr": [
+      "Correction du blocage a l'ouverture du mushaf",
+      "La marge du bas est appliquee une seule fois",
+      "Video de l'adhan de La Mecque (optionnelle)",
+      "En-tete fixe dans la section Coran",
+      "Baisser le volume arrete l'adhan meme verrouille"
+    ],
+    "de": [
+      "Absturz beim Offnen des Mushaf behoben",
+      "Der Abstand unten wird nur einmal gesetzt",
+      "Mekka-Adhan-Video (optional)",
+      "Fester Kopfbereich im Koran-Bereich",
+      "Leiser-Taste stoppt den Adhan auch bei gesperrtem Telefon"
+    ],
+    "zh": [
+      "修复打开古兰经页面时的卡死问题",
+      "底部间距只应用一次",
+      "麦加宣礼视频（可选）",
+      "古兰经部分固定页眉",
+      "锁屏时音量键也能停止宣礼"
+    ],
+    "ja": [
+      "ムスハフを開くときのフリーズを修正",
+      "下部の余白は一度だけ適用",
+      "マッカのアザーン動画（任意）",
+      "コーランセクションの固定ヘッダー",
+      "ロック画面でも音量キーで停止"
+    ]
   }
 }
