@@ -1,4 +1,42 @@
 {
+  "4.2.5": {
+    "ar": [
+      "رجوع لكود 4.2.2 بالحرف — 4.2.4 كان بيقفل عند الفتح",
+      "مفيش أي كود جديد بيتنفذ وقت الفتح",
+      "رقم الإصدار 56 فالتحديث يتركب فوق 4.2.4 عادي",
+      "تعديلات شريط التنقل وبحث الضبط هترجع في نسخة مبنية من السورس بعد اختبارها"
+    ],
+    "en": [
+      "A literal return to the 4.2.2 code; 4.2.4 crashed on launch",
+      "No new code runs at startup",
+      "versionCode 56, so the update installs over 4.2.4",
+      "The navigation-bar and search fixes will return in a build made from source, after testing"
+    ],
+    "fr": [
+      "Retour au code de la 4.2.2 a l'identique ; la 4.2.4 plantait au demarrage",
+      "Aucun nouveau code ne s'execute au demarrage",
+      "versionCode 56 : la mise a jour s'installe par-dessus la 4.2.4",
+      "Les correctifs de la barre de navigation et de la recherche reviendront dans une version compilee depuis le code source, apres test"
+    ],
+    "de": [
+      "Woertliche Rueckkehr zum Code von 4.2.2; 4.2.4 stuerzte beim Start ab",
+      "Beim Start laeuft kein neuer Code",
+      "versionCode 56, damit das Update ueber 4.2.4 installiert wird",
+      "Die Korrekturen an Navigationsleiste und Suche kommen in einem aus dem Quellcode gebauten Release zurueck, nach dem Test"
+    ],
+    "zh": [
+      "完全回到 4.2.2 的代码；4.2.4 一打开就崩溃",
+      "启动时不运行任何新代码",
+      "versionCode 为 56，可直接覆盖安装 4.2.4",
+      "导航栏和搜索的修复会在从源码构建并测试后回归"
+    ],
+    "ja": [
+      "4.2.2 のコードにそのまま戻しました。4.2.4 は起動時に落ちていました",
+      "起動時に新しいコードは動きません",
+      "versionCode 56 なので 4.2.4 の上に更新できます",
+      "ナビゲーションバーと検索の修正は、ソースからビルドしてテストした版で戻します"
+    ]
+  },
   "4.2.4": {
     "ar": [
       "مؤشر متزحلق في الشريط السفلي بحركة مرنة بدل القفز",
