@@ -1,0 +1,43 @@
+{
+  "versionCode": 47,
+  "versionName": "4.1.6",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.1.6/Fajr-Al-Furqan-4.1.6.apk",
+  "sha256": "e41d25d3cf048e79f74862d5a84a6aeb3844b0aec6acd9cc046b508450b93c2a",
+  "size": 17386361,
+  "changelog": "changelog.json",
+  "notes": "• مسافات ٢٤dp بين أقسام شاشة السبحة (العداد، الأذكار، الهدف، التصفير، اللون، الشكل، البطاقة العائمة)\n• «ما الجديد» بقت بكل لغات التطبيق الست وتتبع لغة الواجهة لحظة العرض\n• تحسينات استقرار عامة",
+  "notesAr": "• مسافات ٢٤dp بين أقسام شاشة السبحة (العداد، الأذكار، الهدف، التصفير، اللون، الشكل، البطاقة العائمة)\n• «ما الجديد» بقت بكل لغات التطبيق الست وتتبع لغة الواجهة لحظة العرض\n• تحسينات استقرار عامة",
+  "notesEn": "• 24dp spacing between the Sebha screen sections (counter, athkar chips, target, reset, colour, shape, floating card)\n• What's new now covers all six app languages and follows the UI language at the moment it is shown\n• General stability improvements",
+  "notesI18n": {
+    "ar": [
+      "مسافات ٢٤dp بين أقسام شاشة السبحة (العداد، الأذكار، الهدف، التصفير، اللون، الشكل، البطاقة العائمة)",
+      "«ما الجديد» بقت بكل لغات التطبيق الست وتتبع لغة الواجهة لحظة العرض",
+      "تحسينات استقرار عامة"
+    ],
+    "en": [
+      "24dp spacing between the Sebha screen sections (counter, athkar chips, target, reset, colour, shape, floating card)",
+      "What's new now covers all six app languages and follows the UI language at the moment it is shown",
+      "General stability improvements"
+    ],
+    "fr": [
+      "Espacement de 24 dp entre les sections de l'écran Sebha (compteur, puces d'adhkar, objectif, remise à zéro, couleur, forme, carte flottante)",
+      "« Nouveautés » couvre désormais les six langues de l'application et suit la langue de l'interface au moment de l'affichage",
+      "Améliorations générales de stabilité"
+    ],
+    "de": [
+      "24 dp Abstand zwischen den Bereichen des Sebha-Bildschirms (Zähler, Adhkar-Chips, Ziel, Zurücksetzen, Farbe, Form, schwebende Karte)",
+      "„Neuigkeiten“ deckt jetzt alle sechs App-Sprachen ab und folgt der Oberflächensprache im Moment der Anzeige",
+      "Allgemeine Stabilitätsverbesserungen"
+    ],
+    "zh": [
+      "赞珠页面各区块之间增加 24dp 间距（计数器、念词标签、目标、归零、颜色、形状、浮动卡片）",
+      "“新功能”现已覆盖应用的六种语言，并在显示时跟随界面语言",
+      "整体稳定性改进"
+    ],
+    "ja": [
+      "セブハ画面の各セクション間の余白を 24dp に（カウンター、アスカールチップ、目標、リセット、色、形、フローティングカード）",
+      "「新機能」がアプリの 6 言語すべてに対応し、表示時点の画面言語に従います",
+      "全体的な安定性の改善"
+    ]
+  }
+}
