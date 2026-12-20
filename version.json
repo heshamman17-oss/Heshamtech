@@ -1,43 +1,49 @@
 {
-  "versionCode": 67,
-  "versionName": "4.4.1",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.1/Fajr-Al-Furqan-4.4.1.apk",
-  "sha256": "179eab4aa193e5863e1a81c5419bb3cddd29020cff8c5c1811a2737af45cb5f8",
-  "size": 20868731,
+  "versionCode": 69,
+  "versionName": "4.4.3",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.3/Fajr-Al-Furqan-4.4.3.apk",
+  "sha256": "eb756d688e22914bf5dc998007a365c205908d04b4e1af33515bc89f9730853d",
+  "size": 20876923,
   "changelog": "changelog.json",
-  "notes": "• أيقونة جديدة حديثة: نجمة ثمانية ذهبية فيها مصحف، على كحلي\n• أيقونة تكيّفية (adaptive) لكل الكثافات + أيقونة دائرية\n• مفيش أي تغيير في السلوك — الأيقونة بس",
-  "notesAr": "• أيقونة جديدة حديثة: نجمة ثمانية ذهبية فيها مصحف، على كحلي\n• أيقونة تكيّفية (adaptive) لكل الكثافات + أيقونة دائرية\n• مفيش أي تغيير في السلوك — الأيقونة بس",
-  "notesEn": "• New modern icon: gold eight-point star with a mushaf, on navy\n• Adaptive icon for all densities plus a round icon\n• No behaviour changes - icon only",
+  "notes": "• لو المصحف مفتحش، التطبيق بقى يعرض رسالة واضحة فيها سبب المشكلة بدل ما يفضل واقف\n• بيتكتب ملف بالتفاصيل في Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt\n• إصلاح لحالة كانت بتخلي الضغط على السورة يتجاهل لو فيه محاولة فتح سابقة معلقة\n• لو حصل خطأ مفاجئ، نوعه ورسالته وأول سطور الستاك بيظهروا على الشاشة",
+  "notesAr": "• لو المصحف مفتحش، التطبيق بقى يعرض رسالة واضحة فيها سبب المشكلة بدل ما يفضل واقف\n• بيتكتب ملف بالتفاصيل في Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt\n• إصلاح لحالة كانت بتخلي الضغط على السورة يتجاهل لو فيه محاولة فتح سابقة معلقة\n• لو حصل خطأ مفاجئ، نوعه ورسالته وأول سطور الستاك بيظهروا على الشاشة",
+  "notesEn": "• If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing\n• The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt\n• Fixed a case where tapping a surah was ignored when a previous open attempt was stuck\n• Unexpected errors now show their type, message and the first stack lines on screen",
   "notesI18n": {
     "ar": [
-      "أيقونة جديدة حديثة: نجمة ثمانية ذهبية فيها مصحف، على كحلي",
-      "أيقونة تكيّفية (adaptive) لكل الكثافات + أيقونة دائرية",
-      "مفيش أي تغيير في السلوك — الأيقونة بس"
+      "لو المصحف مفتحش، التطبيق بقى يعرض رسالة واضحة فيها سبب المشكلة بدل ما يفضل واقف",
+      "بيتكتب ملف بالتفاصيل في Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
+      "إصلاح لحالة كانت بتخلي الضغط على السورة يتجاهل لو فيه محاولة فتح سابقة معلقة",
+      "لو حصل خطأ مفاجئ، نوعه ورسالته وأول سطور الستاك بيظهروا على الشاشة"
     ],
     "en": [
-      "New modern icon: gold eight-point star with a mushaf, on navy",
-      "Adaptive icon for all densities plus a round icon",
-      "No behaviour changes - icon only"
+      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
+      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
+      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
+      "Unexpected errors now show their type, message and the first stack lines on screen"
     ],
     "fr": [
-      "Nouvelle icone moderne : etoile a huit branches doree avec un mushaf sur fond marine",
-      "Icone adaptative pour toutes les densites + icone ronde",
-      "Aucun changement de comportement"
+      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
+      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
+      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
+      "Unexpected errors now show their type, message and the first stack lines on screen"
     ],
     "de": [
-      "Neues modernes Icon: goldener achtzackiger Stern mit Mushaf auf Marineblau",
-      "Adaptives Icon fur alle Dichten plus rundes Icon",
-      "Keine Verhaltensanderungen"
+      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
+      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
+      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
+      "Unexpected errors now show their type, message and the first stack lines on screen"
     ],
     "zh": [
-      "全新图标：深蓝底金色八角星内含古兰经",
-      "自适应图标覆盖所有密度并含圆形图标",
-      "无行为变更"
+      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
+      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
+      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
+      "Unexpected errors now show their type, message and the first stack lines on screen"
     ],
     "ja": [
-      "新しいアイコン：ネイビー地に金色の八角星とムスハフ",
-      "全密度のアダプティブアイコンと丸アイコン",
-      "動作変更なし"
+      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
+      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
+      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
+      "Unexpected errors now show their type, message and the first stack lines on screen"
     ]
   }
 }
