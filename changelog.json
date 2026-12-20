@@ -986,5 +986,43 @@
       "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
       "Unexpected errors now show their type, message and the first stack lines on screen"
     ]
+  },
+  "4.4.4": {
+    "ar": [
+      "إصلاح التجميد الكامل: لو ملف خط مصحف كان تالف، التطبيق كان بيدخل حلقة لا نهائية ويقف — دلوقتي بيتخطاه ويكمل",
+      "المحتوى بقى يمتد لحد آخر الشاشة ويمرّ ورا البار — آخر عنصر بيبان كامل من غير فراغ ميت",
+      "البار ملزوق في القاع بمسافة شريط النظام + 8dp، مش طاير فوق",
+      "المساحة السفلية بتتحسب من ارتفاع البار الحقيقي وشريط النظام، مش من رقم ثابت"
+    ],
+    "en": [
+      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
+      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
+      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
+      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
+    ],
+    "fr": [
+      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
+      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
+      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
+      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
+    ],
+    "de": [
+      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
+      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
+      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
+      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
+    ],
+    "zh": [
+      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
+      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
+      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
+      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
+    ],
+    "ja": [
+      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
+      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
+      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
+      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
+    ]
   }
 }
