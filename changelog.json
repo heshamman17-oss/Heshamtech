@@ -1,4 +1,16 @@
 {
+  "3.3.11": {
+    "ar": [
+      "بحث الإعدادات بقى أيقونة عدسة في شريط العنوان بدل الزرار الكبير",
+      "شريط بحث أنيق تحت العنوان والقائمة بتتفلتر في مكانها",
+      "زر إلغاء يرجّع الصفحة لشكلها الطبيعي"
+    ],
+    "en": [
+      "Settings search is now a magnifier icon in the title bar instead of the big button",
+      "A clean search bar under the title that filters the list in place",
+      "A close button restores the normal page"
+    ]
+  },
   "3.3.10": {
     "ar": [
       "خيار جديد: إيقاف الأذان بزر خفض الصوت (مفعّل افتراضيًا)",
