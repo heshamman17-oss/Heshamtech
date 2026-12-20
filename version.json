@@ -1,49 +1,55 @@
 {
-  "versionCode": 72,
-  "versionName": "4.4.6",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.6/Fajr-Al-Furqan-4.4.6.apk",
-  "sha256": "9df86fd36b39faa62d6731ffba2abaef36ce30830b01616aaaa7484c7a559717",
-  "size": 20598914,
+  "versionCode": 73,
+  "versionName": "4.4.7",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.7/Fajr-Al-Furqan-4.4.7.apk",
+  "sha256": "72d99552c8dd53c5ce13974773560e12eeb8df9e15f5fee9919def4b574a2e5e",
+  "size": 20619644,
   "changelog": "changelog.json",
-  "notes": "• إصلاح تعليق قارئ المصحف: بناء جدول الصفحة على ثريد خلفي بدل الـmain، مع فحص حقول البيانات وتخطّي التالف منها\n• الشريط السفلي: المساحة السفلية بتتحسب من ارتفاع البار + الهامش + شريط النظام + 20dp، وخلفية البار أغمق عشان النص اللي بيعدي وراها مايشوش\n• كبسولة ذهبية مليانة للعنصر النشط في شريط التنقل، والأيقونة والنص بالكحلي الغامق\n• قسم «فيديو الأذان» في الإعدادات: اختيار الفيديو، تحميله للاستخدام دون إنترنت، وتجربته",
-  "notesAr": "• إصلاح تعليق قارئ المصحف: بناء جدول الصفحة على ثريد خلفي بدل الـmain، مع فحص حقول البيانات وتخطّي التالف منها\n• الشريط السفلي: المساحة السفلية بتتحسب من ارتفاع البار + الهامش + شريط النظام + 20dp، وخلفية البار أغمق عشان النص اللي بيعدي وراها مايشوش\n• كبسولة ذهبية مليانة للعنصر النشط في شريط التنقل، والأيقونة والنص بالكحلي الغامق\n• قسم «فيديو الأذان» في الإعدادات: اختيار الفيديو، تحميله للاستخدام دون إنترنت، وتجربته",
-  "notesEn": "• Fixed the mushaf reader hang: the page table is now built on a background thread, with guarded parsing that skips malformed fields\n• Bottom bar: bottom spacing = bar height + margin + system inset + 20dp, with a darker bar background so scrolling text does not clash\n• Filled gold capsule for the active nav item, with dark navy icon and label\n• New Adhan video section in Settings: pick the clip, download it for offline use, and preview it",
+  "notes": "• المصحف: البار السفلي بيختفي أول ما تفتح الصفحة، والمحتوى بيمتد لآخر الشاشة. البار بيرجع بدوسة على الصفحة، وبيختفي لوحده بعد ٤ ثواني أو مع أي تقليب صفحة، من غير أي تغيير في الحشو وقت التبديل\n• مشغل الصوت الميني بيرص فوق البار العائم بمسافة صغيرة، ولما البار يختفي جوه المصحف بينزل ياخد مكانه. الحشو السفلي في التابات العادية بيحسب البار + المشغل\n• باقي التابات: البار شغال زي 4.4.6 بالظبط\n• فيديوهات الأذان: الصفحة اتعادت من الأول — اتشال الفراغ والصندوق الفاضي، وكل كارت فيه صورة مصغّرة واسم وحجم وحالة، وزرار معاينة بيفتح مشغل داخلي (للمحمّل أوفلاين، وللمش محمّل نسخة أونلاين مؤقتة)، وزرار تحميل أو حذف\n• أيقونة تاب الضبط بقت ترس حقيقي بدل الشكل القديم، بنفس وزن وحجم باقي الأيقونات",
+  "notesAr": "• المصحف: البار السفلي بيختفي أول ما تفتح الصفحة، والمحتوى بيمتد لآخر الشاشة. البار بيرجع بدوسة على الصفحة، وبيختفي لوحده بعد ٤ ثواني أو مع أي تقليب صفحة، من غير أي تغيير في الحشو وقت التبديل\n• مشغل الصوت الميني بيرص فوق البار العائم بمسافة صغيرة، ولما البار يختفي جوه المصحف بينزل ياخد مكانه. الحشو السفلي في التابات العادية بيحسب البار + المشغل\n• باقي التابات: البار شغال زي 4.4.6 بالظبط\n• فيديوهات الأذان: الصفحة اتعادت من الأول — اتشال الفراغ والصندوق الفاضي، وكل كارت فيه صورة مصغّرة واسم وحجم وحالة، وزرار معاينة بيفتح مشغل داخلي (للمحمّل أوفلاين، وللمش محمّل نسخة أونلاين مؤقتة)، وزرار تحميل أو حذف\n• أيقونة تاب الضبط بقت ترس حقيقي بدل الشكل القديم، بنفس وزن وحجم باقي الأيقونات",
+  "notesEn": "• Reader: the bottom bar hides as soon as the mushaf opens and the content runs to the bottom of the screen. Tapping the page brings the bar back; it hides itself after 4 seconds or on any page turn, with no padding change on toggle\n• The mini player now sits just above the floating bar, and takes its place when the bar is hidden inside the reader. Bottom padding on the normal tabs accounts for the bar plus the player\n• Other tabs: the bar behaves exactly as in 4.4.6\n• Adhan videos: the page was rebuilt - dead space and the empty card are gone, each card shows a thumbnail, name, size and state, a preview button opens an in-app player (offline for downloaded or bundled clips, a temporary online stream otherwise), plus a download or delete button\n• The Settings tab icon is now a real gear instead of the old blob, at the same weight and size as the other icons",
   "notesI18n": {
     "ar": [
-      "إصلاح تعليق قارئ المصحف: بناء جدول الصفحة على ثريد خلفي بدل الـmain، مع فحص حقول البيانات وتخطّي التالف منها",
-      "الشريط السفلي: المساحة السفلية بتتحسب من ارتفاع البار + الهامش + شريط النظام + 20dp، وخلفية البار أغمق عشان النص اللي بيعدي وراها مايشوش",
-      "كبسولة ذهبية مليانة للعنصر النشط في شريط التنقل، والأيقونة والنص بالكحلي الغامق",
-      "قسم «فيديو الأذان» في الإعدادات: اختيار الفيديو، تحميله للاستخدام دون إنترنت، وتجربته"
+      "المصحف: البار السفلي بيختفي أول ما تفتح الصفحة، والمحتوى بيمتد لآخر الشاشة. البار بيرجع بدوسة على الصفحة، وبيختفي لوحده بعد ٤ ثواني أو مع أي تقليب صفحة، من غير أي تغيير في الحشو وقت التبديل",
+      "مشغل الصوت الميني بيرص فوق البار العائم بمسافة صغيرة، ولما البار يختفي جوه المصحف بينزل ياخد مكانه. الحشو السفلي في التابات العادية بيحسب البار + المشغل",
+      "باقي التابات: البار شغال زي 4.4.6 بالظبط",
+      "فيديوهات الأذان: الصفحة اتعادت من الأول — اتشال الفراغ والصندوق الفاضي، وكل كارت فيه صورة مصغّرة واسم وحجم وحالة، وزرار معاينة بيفتح مشغل داخلي (للمحمّل أوفلاين، وللمش محمّل نسخة أونلاين مؤقتة)، وزرار تحميل أو حذف",
+      "أيقونة تاب الضبط بقت ترس حقيقي بدل الشكل القديم، بنفس وزن وحجم باقي الأيقونات"
     ],
     "en": [
-      "Fixed the mushaf reader hang: the page table is now built on a background thread, with guarded parsing that skips malformed fields",
-      "Bottom bar: bottom spacing = bar height + margin + system inset + 20dp, with a darker bar background so scrolling text does not clash",
-      "Filled gold capsule for the active nav item, with dark navy icon and label",
-      "New Adhan video section in Settings: pick the clip, download it for offline use, and preview it"
+      "Reader: the bottom bar hides as soon as the mushaf opens and the content runs to the bottom of the screen. Tapping the page brings the bar back; it hides itself after 4 seconds or on any page turn, with no padding change on toggle",
+      "The mini player now sits just above the floating bar, and takes its place when the bar is hidden inside the reader. Bottom padding on the normal tabs accounts for the bar plus the player",
+      "Other tabs: the bar behaves exactly as in 4.4.6",
+      "Adhan videos: the page was rebuilt - dead space and the empty card are gone, each card shows a thumbnail, name, size and state, a preview button opens an in-app player (offline for downloaded or bundled clips, a temporary online stream otherwise), plus a download or delete button",
+      "The Settings tab icon is now a real gear instead of the old blob, at the same weight and size as the other icons"
     ],
     "fr": [
-      "Fixed the mushaf reader hang: the page table is now built on a background thread, with guarded parsing that skips malformed fields",
-      "Bottom bar: bottom spacing = bar height + margin + system inset + 20dp, with a darker bar background so scrolling text does not clash",
-      "Filled gold capsule for the active nav item, with dark navy icon and label",
-      "New Adhan video section in Settings: pick the clip, download it for offline use, and preview it"
+      "Reader: the bottom bar hides as soon as the mushaf opens and the content runs to the bottom of the screen. Tapping the page brings the bar back; it hides itself after 4 seconds or on any page turn, with no padding change on toggle",
+      "The mini player now sits just above the floating bar, and takes its place when the bar is hidden inside the reader. Bottom padding on the normal tabs accounts for the bar plus the player",
+      "Other tabs: the bar behaves exactly as in 4.4.6",
+      "Adhan videos: the page was rebuilt - dead space and the empty card are gone, each card shows a thumbnail, name, size and state, a preview button opens an in-app player (offline for downloaded or bundled clips, a temporary online stream otherwise), plus a download or delete button",
+      "The Settings tab icon is now a real gear instead of the old blob, at the same weight and size as the other icons"
     ],
     "de": [
-      "Fixed the mushaf reader hang: the page table is now built on a background thread, with guarded parsing that skips malformed fields",
-      "Bottom bar: bottom spacing = bar height + margin + system inset + 20dp, with a darker bar background so scrolling text does not clash",
-      "Filled gold capsule for the active nav item, with dark navy icon and label",
-      "New Adhan video section in Settings: pick the clip, download it for offline use, and preview it"
+      "Reader: the bottom bar hides as soon as the mushaf opens and the content runs to the bottom of the screen. Tapping the page brings the bar back; it hides itself after 4 seconds or on any page turn, with no padding change on toggle",
+      "The mini player now sits just above the floating bar, and takes its place when the bar is hidden inside the reader. Bottom padding on the normal tabs accounts for the bar plus the player",
+      "Other tabs: the bar behaves exactly as in 4.4.6",
+      "Adhan videos: the page was rebuilt - dead space and the empty card are gone, each card shows a thumbnail, name, size and state, a preview button opens an in-app player (offline for downloaded or bundled clips, a temporary online stream otherwise), plus a download or delete button",
+      "The Settings tab icon is now a real gear instead of the old blob, at the same weight and size as the other icons"
     ],
     "zh": [
-      "Fixed the mushaf reader hang: the page table is now built on a background thread, with guarded parsing that skips malformed fields",
-      "Bottom bar: bottom spacing = bar height + margin + system inset + 20dp, with a darker bar background so scrolling text does not clash",
-      "Filled gold capsule for the active nav item, with dark navy icon and label",
-      "New Adhan video section in Settings: pick the clip, download it for offline use, and preview it"
+      "Reader: the bottom bar hides as soon as the mushaf opens and the content runs to the bottom of the screen. Tapping the page brings the bar back; it hides itself after 4 seconds or on any page turn, with no padding change on toggle",
+      "The mini player now sits just above the floating bar, and takes its place when the bar is hidden inside the reader. Bottom padding on the normal tabs accounts for the bar plus the player",
+      "Other tabs: the bar behaves exactly as in 4.4.6",
+      "Adhan videos: the page was rebuilt - dead space and the empty card are gone, each card shows a thumbnail, name, size and state, a preview button opens an in-app player (offline for downloaded or bundled clips, a temporary online stream otherwise), plus a download or delete button",
+      "The Settings tab icon is now a real gear instead of the old blob, at the same weight and size as the other icons"
     ],
     "ja": [
-      "Fixed the mushaf reader hang: the page table is now built on a background thread, with guarded parsing that skips malformed fields",
-      "Bottom bar: bottom spacing = bar height + margin + system inset + 20dp, with a darker bar background so scrolling text does not clash",
-      "Filled gold capsule for the active nav item, with dark navy icon and label",
-      "New Adhan video section in Settings: pick the clip, download it for offline use, and preview it"
+      "Reader: the bottom bar hides as soon as the mushaf opens and the content runs to the bottom of the screen. Tapping the page brings the bar back; it hides itself after 4 seconds or on any page turn, with no padding change on toggle",
+      "The mini player now sits just above the floating bar, and takes its place when the bar is hidden inside the reader. Bottom padding on the normal tabs accounts for the bar plus the player",
+      "Other tabs: the bar behaves exactly as in 4.4.6",
+      "Adhan videos: the page was rebuilt - dead space and the empty card are gone, each card shows a thumbnail, name, size and state, a preview button opens an in-app player (offline for downloaded or bundled clips, a temporary online stream otherwise), plus a download or delete button",
+      "The Settings tab icon is now a real gear instead of the old blob, at the same weight and size as the other icons"
     ]
   }
 }
