@@ -1,11 +1,11 @@
 {
-  "versionCode": 45,
-  "versionName": "4.1.4",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.1.4/Fajr-Al-Furqan-4.1.4.apk",
-  "sha256": "bdaaaf02bdba40360497f778890ec7b486d86d6934f378d2b7da3986470c7444",
+  "versionCode": 46,
+  "versionName": "4.1.5",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.1.5/Fajr-Al-Furqan-4.1.5.2.apk",
+  "sha256": "8869c32fd36993bcec2b496e6e3452597154c68fe971b1281e88cf8606077347",
   "size": 17386361,
   "changelog": "changelog.json",
-  "notes": "• إصلاح الكراش عند فتح الإعدادات\n• أيقونات شريط التنقل رجعت لأصلها في ٣٫٣٫١١\n• الأذكار والصلوات رجعوا لمسافاتهم وخطهم الأصلي\n• هايلايت الصلاة الحالية بقى إطار رفيع بدل البلوك الأصفر\n• «ما الجديد» بقى بلغة التطبيق مع رجوع للغة التانية",
-  "notesAr": "• إصلاح الكراش عند فتح الإعدادات\n• أيقونات شريط التنقل رجعت لأصلها في ٣٫٣٫١١\n• الأذكار والصلوات رجعوا لمسافاتهم وخطهم الأصلي\n• هايلايت الصلاة الحالية بقى إطار رفيع بدل البلوك الأصفر\n• «ما الجديد» بقى بلغة التطبيق مع رجوع للغة التانية",
-  "notesEn": "• Fixed the crash when opening Settings\n• Navigation icons restored to their 3.3.11 originals\n• Athkar and prayer screens back to their original spacing and font\n• The current-prayer highlight is now a thin border instead of a yellow block\n• What's new follows the app language with a fallback"
+  "notes": "• إصلاح صف «التحديث جاهز للتثبيت» — مش بيظهر غير لما يكون فيه ملف APK حقيقي بفيرجن أحدث\n• مسافات أوسع أعلى شاشات السبحة والقبلة والأذكار (٢٤dp) عشان الدايرة تبان كاملة\n• رجوع كود البحث والإعدادات لأصل ٣٫٣٫١١ لضمان الاستقرار",
+  "notesAr": "• إصلاح صف «التحديث جاهز للتثبيت» — مش بيظهر غير لما يكون فيه ملف APK حقيقي بفيرجن أحدث\n• مسافات أوسع أعلى شاشات السبحة والقبلة والأذكار (٢٤dp) عشان الدايرة تبان كاملة\n• رجوع كود البحث والإعدادات لأصل ٣٫٣٫١١ لضمان الاستقرار",
+  "notesEn": "• Fixed the 'update ready to install' row: only appears with a real newer APK\n• More breathing room at the top of Sebha, Qibla and Athkar (24dp) so the circle is not clipped\n• Search and Settings code restored to 3.3.11 for stability"
 }
