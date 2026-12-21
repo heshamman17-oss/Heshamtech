@@ -1,55 +1,29 @@
 {
-  "versionCode": 106,
-  "versionName": "4.4.40",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.40/Fajr-Al-Furqan-4.4.40.apk",
-  "sha256": "177350d286ac5d640fbe001d035faf1abc0c9476c0c8930f69c350d599b65b87",
-  "size": 21460330,
-  "changelog": "changelog.json",
-  "notes": "• إطار اسم السورة بقى بارتفاع واحد ثابت لكل السور (٥٢dp) ومش بيتصغّر أو يتضغط حسب زحمة الصفحة، وشاراته مقروءة زي صفحة البقرة\n• البسملة بقت كتلة مستقلة بارتفاعها الحقيقي من مقاييس الخط، وحجمها نسبة ثابتة ٠٫٩٢ من حجم الآيات — مش بتتغير من صفحة لصفحة\n• مسافات صريحة بين الإطار والبسملة وبين البسملة وأول آية، فمفيش تداخل ولا تشكيل مقصوص\n• لو الصفحة مزحومة بيتصغّر حجم خط الآيات بس، والإطار والبسملة ثابتين\n• رقم الجزء في الشريط العلوي بقى صح (صفحة ٧٧ = جزء ٤)",
-  "notesAr": "• إطار اسم السورة بقى بارتفاع واحد ثابت لكل السور (٥٢dp) ومش بيتصغّر أو يتضغط حسب زحمة الصفحة، وشاراته مقروءة زي صفحة البقرة\n• البسملة بقت كتلة مستقلة بارتفاعها الحقيقي من مقاييس الخط، وحجمها نسبة ثابتة ٠٫٩٢ من حجم الآيات — مش بتتغير من صفحة لصفحة\n• مسافات صريحة بين الإطار والبسملة وبين البسملة وأول آية، فمفيش تداخل ولا تشكيل مقصوص\n• لو الصفحة مزحومة بيتصغّر حجم خط الآيات بس، والإطار والبسملة ثابتين\n• رقم الجزء في الشريط العلوي بقى صح (صفحة ٧٧ = جزء ٤)",
-  "notesEn": "• The surah banner is one fixed height for every surah (52dp) and is never squeezed by a crowded page; its badges stay readable as on page 2\n• The basmala is its own block with its real font-metrics height and a fixed 0.92 ratio of the ayah size, the same on every page\n• Explicit gaps between the banner and the basmala, and between the basmala and the first ayah, so nothing overlaps or gets clipped\n• A crowded page only shrinks the ayah text size; the banner and basmala stay fixed\n• The juz number in the top bar is correct again (page 77 is juz 4)",
-  "notesI18n": {
-    "ar": [
-      "إطار اسم السورة بقى بارتفاع واحد ثابت لكل السور (٥٢dp) ومش بيتصغّر أو يتضغط حسب زحمة الصفحة، وشاراته مقروءة زي صفحة البقرة",
-      "البسملة بقت كتلة مستقلة بارتفاعها الحقيقي من مقاييس الخط، وحجمها نسبة ثابتة ٠٫٩٢ من حجم الآيات — مش بتتغير من صفحة لصفحة",
-      "مسافات صريحة بين الإطار والبسملة وبين البسملة وأول آية، فمفيش تداخل ولا تشكيل مقصوص",
-      "لو الصفحة مزحومة بيتصغّر حجم خط الآيات بس، والإطار والبسملة ثابتين",
-      "رقم الجزء في الشريط العلوي بقى صح (صفحة ٧٧ = جزء ٤)"
-    ],
-    "en": [
-      "The surah banner is one fixed height for every surah (52dp) and is never squeezed by a crowded page; its badges stay readable as on page 2",
-      "The basmala is its own block with its real font-metrics height and a fixed 0.92 ratio of the ayah size, the same on every page",
-      "Explicit gaps between the banner and the basmala, and between the basmala and the first ayah, so nothing overlaps or gets clipped",
-      "A crowded page only shrinks the ayah text size; the banner and basmala stay fixed",
-      "The juz number in the top bar is correct again (page 77 is juz 4)"
-    ],
-    "fr": [
-      "The surah banner is one fixed height for every surah (52dp) and is never squeezed by a crowded page; its badges stay readable as on page 2",
-      "The basmala is its own block with its real font-metrics height and a fixed 0.92 ratio of the ayah size, the same on every page",
-      "Explicit gaps between the banner and the basmala, and between the basmala and the first ayah, so nothing overlaps or gets clipped",
-      "A crowded page only shrinks the ayah text size; the banner and basmala stay fixed",
-      "The juz number in the top bar is correct again (page 77 is juz 4)"
-    ],
-    "de": [
-      "The surah banner is one fixed height for every surah (52dp) and is never squeezed by a crowded page; its badges stay readable as on page 2",
-      "The basmala is its own block with its real font-metrics height and a fixed 0.92 ratio of the ayah size, the same on every page",
-      "Explicit gaps between the banner and the basmala, and between the basmala and the first ayah, so nothing overlaps or gets clipped",
-      "A crowded page only shrinks the ayah text size; the banner and basmala stay fixed",
-      "The juz number in the top bar is correct again (page 77 is juz 4)"
-    ],
-    "zh": [
-      "The surah banner is one fixed height for every surah (52dp) and is never squeezed by a crowded page; its badges stay readable as on page 2",
-      "The basmala is its own block with its real font-metrics height and a fixed 0.92 ratio of the ayah size, the same on every page",
-      "Explicit gaps between the banner and the basmala, and between the basmala and the first ayah, so nothing overlaps or gets clipped",
-      "A crowded page only shrinks the ayah text size; the banner and basmala stay fixed",
-      "The juz number in the top bar is correct again (page 77 is juz 4)"
-    ],
-    "ja": [
-      "The surah banner is one fixed height for every surah (52dp) and is never squeezed by a crowded page; its badges stay readable as on page 2",
-      "The basmala is its own block with its real font-metrics height and a fixed 0.92 ratio of the ayah size, the same on every page",
-      "Explicit gaps between the banner and the basmala, and between the basmala and the first ayah, so nothing overlaps or gets clipped",
-      "A crowded page only shrinks the ayah text size; the banner and basmala stay fixed",
-      "The juz number in the top bar is correct again (page 77 is juz 4)"
-    ]
-  }
+ "versionCode": 107,
+ "versionName": "4.4.41",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.41/Fajr-Al-Furqan-4.4.41.apk",
+ "sha256": "b39e7149b44494d41f2786993fbd68b48deade485783067e6dcbe339f2332e90",
+ "size": 21476783,
+ "changelog": "changelog.json",
+ "notes": "• البسملة بقت بنفس حروف الفاتحة بالظبط: بتترسم من نفس الجليفات اللي في بيانات صفحة ١ (آية ١) بخط المصحف نفسه وبنفس حجم الآيات، فالتشكيل كله في مكانه ومفيش أي علامة زيادة\n• صفحة ٢ وصفحة ٧٧ بقت تبدأ من نفس الارتفاع: المسافة فوق إطار اسم السورة ثابتة ١٠dp في كل الصفحات\n• الصفحة القصيرة زي الفاتحة بتفتح أسطرها على باقي الصفحة بدل ما تسيب فراغ كبير تحت\n• اسم السورة جوه اللوحة بقى أكبر شوية وبيملا اللوحة زي صفحة ٧٧\n• أيقونات الشريط السفلي اترسمت من الأول كخطوط رفيعة (٢٢dp بسُمك ١٫٧٥) بدل الأيقونات الممتلئة\n• التوبة لسه من غير بسملة، والفاتحة بسملتها آية ١ جوه الآيات",
+ "notesAr": "• البسملة بقت بنفس حروف الفاتحة بالظبط: بتترسم من نفس الجليفات اللي في بيانات صفحة ١ (آية ١) بخط المصحف نفسه وبنفس حجم الآيات، فالتشكيل كله في مكانه ومفيش أي علامة زيادة\n• صفحة ٢ وصفحة ٧٧ بقت تبدأ من نفس الارتفاع: المسافة فوق إطار اسم السورة ثابتة ١٠dp في كل الصفحات\n• الصفحة القصيرة زي الفاتحة بتفتح أسطرها على باقي الصفحة بدل ما تسيب فراغ كبير تحت\n• اسم السورة جوه اللوحة بقى أكبر شوية وبيملا اللوحة زي صفحة ٧٧\n• أيقونات الشريط السفلي اترسمت من الأول كخطوط رفيعة (٢٢dp بسُمك ١٫٧٥) بدل الأيقونات الممتلئة\n• التوبة لسه من غير بسملة، والفاتحة بسملتها آية ١ جوه الآيات",
+ "notesEn": "• The basmala is now literally Al-Fatiha's own glyphs: it is drawn from the page-1 data (ayah 1) in the mushaf font at the ayah size, so every mark sits where it belongs with no extra marks\n• Pages 2 and 77 now start at the same height: the gap above the surah banner is a fixed 10dp on every page\n• A short page such as Al-Fatiha opens its lines down the page instead of leaving a big gap at the bottom\n• The surah name inside the plaque is slightly larger and fills it the way page 77 does\n• The bottom-bar icons are redrawn as thin outlines (22dp, 1.75 stroke) instead of filled icons\n• At-Tawbah still has no basmala, and Al-Fatiha's basmala stays ayah 1 in the ayah text",
+ "notesI18n": {
+  "ar": [
+   "البسملة بقت بنفس حروف الفاتحة بالظبط: بتترسم من نفس الجليفات اللي في بيانات صفحة ١ (آية ١) بخط المصحف نفسه وبنفس حجم الآيات، فالتشكيل كله في مكانه ومفيش أي علامة زيادة",
+   "صفحة ٢ وصفحة ٧٧ بقت تبدأ من نفس الارتفاع: المسافة فوق إطار اسم السورة ثابتة ١٠dp في كل الصفحات",
+   "الصفحة القصيرة زي الفاتحة بتفتح أسطرها على باقي الصفحة بدل ما تسيب فراغ كبير تحت",
+   "اسم السورة جوه اللوحة بقى أكبر شوية وبيملا اللوحة زي صفحة ٧٧",
+   "أيقونات الشريط السفلي اترسمت من الأول كخطوط رفيعة (٢٢dp بسُمك ١٫٧٥) بدل الأيقونات الممتلئة",
+   "التوبة لسه من غير بسملة، والفاتحة بسملتها آية ١ جوه الآيات"
+  ],
+  "en": [
+   "The basmala is now literally Al-Fatiha's own glyphs: it is drawn from the page-1 data (ayah 1) in the mushaf font at the ayah size, so every mark sits where it belongs with no extra marks",
+   "Pages 2 and 77 now start at the same height: the gap above the surah banner is a fixed 10dp on every page",
+   "A short page such as Al-Fatiha opens its lines down the page instead of leaving a big gap at the bottom",
+   "The surah name inside the plaque is slightly larger and fills it the way page 77 does",
+   "The bottom-bar icons are redrawn as thin outlines (22dp, 1.75 stroke) instead of filled icons",
+   "At-Tawbah still has no basmala, and Al-Fatiha's basmala stays ayah 1 in the ayah text"
+  ]
+ }
 }
