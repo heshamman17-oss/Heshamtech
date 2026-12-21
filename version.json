@@ -1,55 +1,55 @@
 {
-  "versionCode": 73,
-  "versionName": "4.4.7",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.7/Fajr-Al-Furqan-4.4.7.apk",
-  "sha256": "72d99552c8dd53c5ce13974773560e12eeb8df9e15f5fee9919def4b574a2e5e",
+  "versionCode": 74,
+  "versionName": "4.4.8",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.8/Fajr-Al-Furqan-4.4.8.apk",
+  "sha256": "1820b1f85d251f4b3ed7eeb963593d9fe955a4d49b8994d49a46e774bdb0c367",
   "size": 20619644,
   "changelog": "changelog.json",
-  "notes": "• المصحف: البار السفلي بيختفي أول ما تفتح الصفحة، والمحتوى بيمتد لآخر الشاشة. البار بيرجع بدوسة على الصفحة، وبيختفي لوحده بعد ٤ ثواني أو مع أي تقليب صفحة، من غير أي تغيير في الحشو وقت التبديل\n• مشغل الصوت الميني بيرص فوق البار العائم بمسافة صغيرة، ولما البار يختفي جوه المصحف بينزل ياخد مكانه. الحشو السفلي في التابات العادية بيحسب البار + المشغل\n• باقي التابات: البار شغال زي 4.4.6 بالظبط\n• فيديوهات الأذان: الصفحة اتعادت من الأول — اتشال الفراغ والصندوق الفاضي، وكل كارت فيه صورة مصغّرة واسم وحجم وحالة، وزرار معاينة بيفتح مشغل داخلي (للمحمّل أوفلاين، وللمش محمّل نسخة أونلاين مؤقتة)، وزرار تحميل أو حذف\n• أيقونة تاب الضبط بقت ترس حقيقي بدل الشكل القديم، بنفس وزن وحجم باقي الأيقونات",
-  "notesAr": "• المصحف: البار السفلي بيختفي أول ما تفتح الصفحة، والمحتوى بيمتد لآخر الشاشة. البار بيرجع بدوسة على الصفحة، وبيختفي لوحده بعد ٤ ثواني أو مع أي تقليب صفحة، من غير أي تغيير في الحشو وقت التبديل\n• مشغل الصوت الميني بيرص فوق البار العائم بمسافة صغيرة، ولما البار يختفي جوه المصحف بينزل ياخد مكانه. الحشو السفلي في التابات العادية بيحسب البار + المشغل\n• باقي التابات: البار شغال زي 4.4.6 بالظبط\n• فيديوهات الأذان: الصفحة اتعادت من الأول — اتشال الفراغ والصندوق الفاضي، وكل كارت فيه صورة مصغّرة واسم وحجم وحالة، وزرار معاينة بيفتح مشغل داخلي (للمحمّل أوفلاين، وللمش محمّل نسخة أونلاين مؤقتة)، وزرار تحميل أو حذف\n• أيقونة تاب الضبط بقت ترس حقيقي بدل الشكل القديم، بنفس وزن وحجم باقي الأيقونات",
-  "notesEn": "• Reader: the bottom bar hides as soon as the mushaf opens and the content runs to the bottom of the screen. Tapping the page brings the bar back; it hides itself after 4 seconds or on any page turn, with no padding change on toggle\n• The mini player now sits just above the floating bar, and takes its place when the bar is hidden inside the reader. Bottom padding on the normal tabs accounts for the bar plus the player\n• Other tabs: the bar behaves exactly as in 4.4.6\n• Adhan videos: the page was rebuilt - dead space and the empty card are gone, each card shows a thumbnail, name, size and state, a preview button opens an in-app player (offline for downloaded or bundled clips, a temporary online stream otherwise), plus a download or delete button\n• The Settings tab icon is now a real gear instead of the old blob, at the same weight and size as the other icons",
+  "notes": "• إصلاح مشغل معاينة فيديو الأذان: الشاشة كانت بتقفل فورًا لأنها شاشة فيديو الأذان نفسها وفيها مؤقت بيقفلها لو مفيش أذان شغال — في وضع المعاينة المؤقت ده اتشال\n• المعاينة شغالة على المسارات التلاتة: الفيديو المدمج أوفلاين، الملف المحمّل من التخزين، ونسخة أونلاين مؤقتة لو مش محمّل\n• أي فشل في التشغيل بيظهر كرسالة جوه المشغل، والشاشة مابتتقفلش لوحدها، والشاشة fullscreen وبتقفل بمفتاح الرجوع\n• زرار الرجوع في المعاينة مابقاش يوقف الأذان لو كان شغال\n• باقي بنود 4.4.7 زي ما هي: المصحف بشاشة كاملة والبار العائم، المشغل الميني فوق البار، قايمة فيديوهات الأذان الجديدة، وأيقونة الترس",
+  "notesAr": "• إصلاح مشغل معاينة فيديو الأذان: الشاشة كانت بتقفل فورًا لأنها شاشة فيديو الأذان نفسها وفيها مؤقت بيقفلها لو مفيش أذان شغال — في وضع المعاينة المؤقت ده اتشال\n• المعاينة شغالة على المسارات التلاتة: الفيديو المدمج أوفلاين، الملف المحمّل من التخزين، ونسخة أونلاين مؤقتة لو مش محمّل\n• أي فشل في التشغيل بيظهر كرسالة جوه المشغل، والشاشة مابتتقفلش لوحدها، والشاشة fullscreen وبتقفل بمفتاح الرجوع\n• زرار الرجوع في المعاينة مابقاش يوقف الأذان لو كان شغال\n• باقي بنود 4.4.7 زي ما هي: المصحف بشاشة كاملة والبار العائم، المشغل الميني فوق البار، قايمة فيديوهات الأذان الجديدة، وأيقونة الترس",
+  "notesEn": "• Fixed the adhan video preview player: the screen closed instantly because it is the adhan overlay activity, which closes itself when no adhan is running - that watchdog is off in preview mode\n• Preview works on all three paths: the bundled clip offline, a downloaded file from storage, and a temporary online stream when the clip is not downloaded\n• Any playback failure now shows a message inside the player instead of closing the screen; the screen is fullscreen and closes with the back key\n• Back in preview no longer stops a running adhan\n• Everything from 4.4.7 stays: full-screen mushaf reader with the floating bar, the mini player above the bar, the new Adhan video gallery, and the gear icon",
   "notesI18n": {
     "ar": [
-      "المصحف: البار السفلي بيختفي أول ما تفتح الصفحة، والمحتوى بيمتد لآخر الشاشة. البار بيرجع بدوسة على الصفحة، وبيختفي لوحده بعد ٤ ثواني أو مع أي تقليب صفحة، من غير أي تغيير في الحشو وقت التبديل",
-      "مشغل الصوت الميني بيرص فوق البار العائم بمسافة صغيرة، ولما البار يختفي جوه المصحف بينزل ياخد مكانه. الحشو السفلي في التابات العادية بيحسب البار + المشغل",
-      "باقي التابات: البار شغال زي 4.4.6 بالظبط",
-      "فيديوهات الأذان: الصفحة اتعادت من الأول — اتشال الفراغ والصندوق الفاضي، وكل كارت فيه صورة مصغّرة واسم وحجم وحالة، وزرار معاينة بيفتح مشغل داخلي (للمحمّل أوفلاين، وللمش محمّل نسخة أونلاين مؤقتة)، وزرار تحميل أو حذف",
-      "أيقونة تاب الضبط بقت ترس حقيقي بدل الشكل القديم، بنفس وزن وحجم باقي الأيقونات"
+      "إصلاح مشغل معاينة فيديو الأذان: الشاشة كانت بتقفل فورًا لأنها شاشة فيديو الأذان نفسها وفيها مؤقت بيقفلها لو مفيش أذان شغال — في وضع المعاينة المؤقت ده اتشال",
+      "المعاينة شغالة على المسارات التلاتة: الفيديو المدمج أوفلاين، الملف المحمّل من التخزين، ونسخة أونلاين مؤقتة لو مش محمّل",
+      "أي فشل في التشغيل بيظهر كرسالة جوه المشغل، والشاشة مابتتقفلش لوحدها، والشاشة fullscreen وبتقفل بمفتاح الرجوع",
+      "زرار الرجوع في المعاينة مابقاش يوقف الأذان لو كان شغال",
+      "باقي بنود 4.4.7 زي ما هي: المصحف بشاشة كاملة والبار العائم، المشغل الميني فوق البار، قايمة فيديوهات الأذان الجديدة، وأيقونة الترس"
     ],
     "en": [
-      "Reader: the bottom bar hides as soon as the mushaf opens and the content runs to the bottom of the screen. Tapping the page brings the bar back; it hides itself after 4 seconds or on any page turn, with no padding change on toggle",
-      "The mini player now sits just above the floating bar, and takes its place when the bar is hidden inside the reader. Bottom padding on the normal tabs accounts for the bar plus the player",
-      "Other tabs: the bar behaves exactly as in 4.4.6",
-      "Adhan videos: the page was rebuilt - dead space and the empty card are gone, each card shows a thumbnail, name, size and state, a preview button opens an in-app player (offline for downloaded or bundled clips, a temporary online stream otherwise), plus a download or delete button",
-      "The Settings tab icon is now a real gear instead of the old blob, at the same weight and size as the other icons"
+      "Fixed the adhan video preview player: the screen closed instantly because it is the adhan overlay activity, which closes itself when no adhan is running - that watchdog is off in preview mode",
+      "Preview works on all three paths: the bundled clip offline, a downloaded file from storage, and a temporary online stream when the clip is not downloaded",
+      "Any playback failure now shows a message inside the player instead of closing the screen; the screen is fullscreen and closes with the back key",
+      "Back in preview no longer stops a running adhan",
+      "Everything from 4.4.7 stays: full-screen mushaf reader with the floating bar, the mini player above the bar, the new Adhan video gallery, and the gear icon"
     ],
     "fr": [
-      "Reader: the bottom bar hides as soon as the mushaf opens and the content runs to the bottom of the screen. Tapping the page brings the bar back; it hides itself after 4 seconds or on any page turn, with no padding change on toggle",
-      "The mini player now sits just above the floating bar, and takes its place when the bar is hidden inside the reader. Bottom padding on the normal tabs accounts for the bar plus the player",
-      "Other tabs: the bar behaves exactly as in 4.4.6",
-      "Adhan videos: the page was rebuilt - dead space and the empty card are gone, each card shows a thumbnail, name, size and state, a preview button opens an in-app player (offline for downloaded or bundled clips, a temporary online stream otherwise), plus a download or delete button",
-      "The Settings tab icon is now a real gear instead of the old blob, at the same weight and size as the other icons"
+      "Fixed the adhan video preview player: the screen closed instantly because it is the adhan overlay activity, which closes itself when no adhan is running - that watchdog is off in preview mode",
+      "Preview works on all three paths: the bundled clip offline, a downloaded file from storage, and a temporary online stream when the clip is not downloaded",
+      "Any playback failure now shows a message inside the player instead of closing the screen; the screen is fullscreen and closes with the back key",
+      "Back in preview no longer stops a running adhan",
+      "Everything from 4.4.7 stays: full-screen mushaf reader with the floating bar, the mini player above the bar, the new Adhan video gallery, and the gear icon"
     ],
     "de": [
-      "Reader: the bottom bar hides as soon as the mushaf opens and the content runs to the bottom of the screen. Tapping the page brings the bar back; it hides itself after 4 seconds or on any page turn, with no padding change on toggle",
-      "The mini player now sits just above the floating bar, and takes its place when the bar is hidden inside the reader. Bottom padding on the normal tabs accounts for the bar plus the player",
-      "Other tabs: the bar behaves exactly as in 4.4.6",
-      "Adhan videos: the page was rebuilt - dead space and the empty card are gone, each card shows a thumbnail, name, size and state, a preview button opens an in-app player (offline for downloaded or bundled clips, a temporary online stream otherwise), plus a download or delete button",
-      "The Settings tab icon is now a real gear instead of the old blob, at the same weight and size as the other icons"
+      "Fixed the adhan video preview player: the screen closed instantly because it is the adhan overlay activity, which closes itself when no adhan is running - that watchdog is off in preview mode",
+      "Preview works on all three paths: the bundled clip offline, a downloaded file from storage, and a temporary online stream when the clip is not downloaded",
+      "Any playback failure now shows a message inside the player instead of closing the screen; the screen is fullscreen and closes with the back key",
+      "Back in preview no longer stops a running adhan",
+      "Everything from 4.4.7 stays: full-screen mushaf reader with the floating bar, the mini player above the bar, the new Adhan video gallery, and the gear icon"
     ],
     "zh": [
-      "Reader: the bottom bar hides as soon as the mushaf opens and the content runs to the bottom of the screen. Tapping the page brings the bar back; it hides itself after 4 seconds or on any page turn, with no padding change on toggle",
-      "The mini player now sits just above the floating bar, and takes its place when the bar is hidden inside the reader. Bottom padding on the normal tabs accounts for the bar plus the player",
-      "Other tabs: the bar behaves exactly as in 4.4.6",
-      "Adhan videos: the page was rebuilt - dead space and the empty card are gone, each card shows a thumbnail, name, size and state, a preview button opens an in-app player (offline for downloaded or bundled clips, a temporary online stream otherwise), plus a download or delete button",
-      "The Settings tab icon is now a real gear instead of the old blob, at the same weight and size as the other icons"
+      "Fixed the adhan video preview player: the screen closed instantly because it is the adhan overlay activity, which closes itself when no adhan is running - that watchdog is off in preview mode",
+      "Preview works on all three paths: the bundled clip offline, a downloaded file from storage, and a temporary online stream when the clip is not downloaded",
+      "Any playback failure now shows a message inside the player instead of closing the screen; the screen is fullscreen and closes with the back key",
+      "Back in preview no longer stops a running adhan",
+      "Everything from 4.4.7 stays: full-screen mushaf reader with the floating bar, the mini player above the bar, the new Adhan video gallery, and the gear icon"
     ],
     "ja": [
-      "Reader: the bottom bar hides as soon as the mushaf opens and the content runs to the bottom of the screen. Tapping the page brings the bar back; it hides itself after 4 seconds or on any page turn, with no padding change on toggle",
-      "The mini player now sits just above the floating bar, and takes its place when the bar is hidden inside the reader. Bottom padding on the normal tabs accounts for the bar plus the player",
-      "Other tabs: the bar behaves exactly as in 4.4.6",
-      "Adhan videos: the page was rebuilt - dead space and the empty card are gone, each card shows a thumbnail, name, size and state, a preview button opens an in-app player (offline for downloaded or bundled clips, a temporary online stream otherwise), plus a download or delete button",
-      "The Settings tab icon is now a real gear instead of the old blob, at the same weight and size as the other icons"
+      "Fixed the adhan video preview player: the screen closed instantly because it is the adhan overlay activity, which closes itself when no adhan is running - that watchdog is off in preview mode",
+      "Preview works on all three paths: the bundled clip offline, a downloaded file from storage, and a temporary online stream when the clip is not downloaded",
+      "Any playback failure now shows a message inside the player instead of closing the screen; the screen is fullscreen and closes with the back key",
+      "Back in preview no longer stops a running adhan",
+      "Everything from 4.4.7 stays: full-screen mushaf reader with the floating bar, the mini player above the bar, the new Adhan video gallery, and the gear icon"
     ]
   }
 }
