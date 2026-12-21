@@ -1194,5 +1194,15 @@
       "The settings gear in the bottom bar is one connected gear with six teeth and an open centre, not six separate petals",
       "The bottom bar background is more opaque (#FA142931) so surah names behind it no longer ghost through"
     ]
+  },
+  "4.4.44": {
+    "ar": [
+      "صف «سياسة الخصوصية» بقى جوه بلوك اللينكات في شاشة الضبط، تحت صف «تحميل التطبيق / التحديثات» بالظبط وبنفس شكله، وبيفتح الصفحة في المتصفح",
+      "حجم البسملة في الصفحات المتزحمة اترفع شوية (١٠٪ كحد أقصى) وبقى ثابت العلاقة مع كلام الآيات في كل الصفحات"
+    ],
+    "en": [
+      "The privacy policy row is now inside the settings links block, directly under the download/updates row and styled like it, opening the page in the browser",
+      "The basmala on dense pages is slightly larger (capped at 10%) and keeps a steady relationship with the ayah text on every page"
+    ]
   }
 }
