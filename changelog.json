@@ -1520,5 +1520,25 @@
       "Widget en verre : plus de chevauchement entre l'heure, le compte a rebours et la ligne 'restant'",
       "Aucun pack de Coran n'est efface"
     ]
+  },
+  "5.5.0": {
+    "ar": [
+      "المصحف الملوّن: النص كامل من مصدر QCF الرسمي — 604 صفحة، 8820 سطر، 6236 آية مرة واحدة بالترتيب، وعلامة نهاية الآية موجودة على كل آية",
+      "١٤٢١: أعيد بناء الملف بنفس ترقيم أسطر ١٤٠٥ والملوّن — بانر السورة والبسملة بقوا بيظهروا في نص الصفحة زي المصحف",
+      "ودجت الجلاس بقى زجاج حقيقي: خلفية مموّهة، شفافية منخفضة، حد لامع بتدرّج، وتدرّج داخلي خفيف — مش كارت غامق",
+      "مفيش أي مسح للمصاحف المحمّلة"
+    ],
+    "en": [
+      "The colour mushaf text is complete from the official QCF source: 604 pages, 8820 lines, all 6236 ayahs once in order, every ayah carrying its end marker",
+      "1421: the file is rebuilt on the same line numbering as 1405 and the colour print, so the surah banner and basmala appear mid-page as in the printed mushaf",
+      "The glass widget is real glass now: a blurred backdrop, low alpha, a gradient rim and a soft inner gradient instead of a flat dark card",
+      "No mushaf pack is wiped"
+    ],
+    "fr": [
+      "Le texte du Coran en couleurs est complet depuis la source officielle QCF : 604 pages, 8820 lignes, les 6236 versets une fois dans l'ordre",
+      "1421 : le fichier est reconstruit sur la meme numerotation de lignes que 1405 et le Coran en couleurs",
+      "Le widget en verre devient du vrai verre : fond floute, faible opacite, bord en degrade",
+      "Aucun pack de Coran n'est efface"
+    ]
   }
 }
