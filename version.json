@@ -1,73 +1,61 @@
 {
-  "versionCode": 103,
-  "versionName": "4.4.37",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.37/Fajr-Al-Furqan-4.4.37.apk",
-  "sha256": "73f1a37f58d065d1188b440809cabc08e5aa61361b678e912d6449528e982112",
+  "versionCode": 104,
+  "versionName": "4.4.38",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.38/Fajr-Al-Furqan-4.4.38.apk",
+  "sha256": "985ce7e1244578c0f147b87ecb5be75ed1c0cf8627f7e74ccd33d03a26bc331b",
   "size": 21460330,
   "changelog": "changelog.json",
-  "notes": "• افتتاحية السورة بقت وحدة واحدة: إطار السورة الكامل بشاراته + البسملة + أول آية في نفس الصفحة، ومفيش إطار مبتور آخر الصفحة اللي قبلها\n• شريحة «الآن» و«القادمة» بخط بوزن أثقل زي المواصفة\n• شريط تقدم العداد: مسار #26FFFFFF وامتلاء ذهبي صريح\n• أيقونات متجهة بدل الإيموجي: الموقع، الراديو، التحديث، إيقاف الأذان، وعلامة الصح\n• عمود الوقت في الواجهة الإنجليزية بقى أوسع فمفيش لفّ في سطرين\n• الراديو بيقف ويسيب تركيز الصوت للأذان أو القارئ ومش بيرجع لوحده\n• المسافة تحت قائمة الصلوات بقت الشريط + 24dp من غير احتساب الهوامش مرتين\n• صف «سياسة الخصوصية» في الإعدادات، بيفتح الصفحة في المتصفح زي باقي الروابط",
-  "notesAr": "• افتتاحية السورة بقت وحدة واحدة: إطار السورة الكامل بشاراته + البسملة + أول آية في نفس الصفحة، ومفيش إطار مبتور آخر الصفحة اللي قبلها\n• شريحة «الآن» و«القادمة» بخط بوزن أثقل زي المواصفة\n• شريط تقدم العداد: مسار #26FFFFFF وامتلاء ذهبي صريح\n• أيقونات متجهة بدل الإيموجي: الموقع، الراديو، التحديث، إيقاف الأذان، وعلامة الصح\n• عمود الوقت في الواجهة الإنجليزية بقى أوسع فمفيش لفّ في سطرين\n• الراديو بيقف ويسيب تركيز الصوت للأذان أو القارئ ومش بيرجع لوحده\n• المسافة تحت قائمة الصلوات بقت الشريط + 24dp من غير احتساب الهوامش مرتين\n• صف «سياسة الخصوصية» في الإعدادات، بيفتح الصفحة في المتصفح زي باقي الروابط",
-  "notesEn": "• A surah opening is now one unit: the full decorated banner with both badges, the basmala and the first ayah on the same page, with no truncated banner left at the bottom of the page before it\n• The Now/Next chip is drawn at medium weight as the spec asks\n• Countdown progress bar: #26FFFFFF track and a flat gold fill\n• Vector icons instead of emoji for location, radio, refresh, stop-adhan and the check mark\n• A wider time column in the English UI, so no row wraps to two lines\n• The radio stops and hands audio focus to the adhan or the Quran player, and cannot come back on its own\n• The space under the prayer list is now the bar plus 24dp, with no margin counted twice\n• A Privacy policy row in Settings that opens the page in the browser, like the other links",
+  "notes": "• إصلاح انهيار المصحف عند الفتح: رسم البسمله اتنقل لكود Java بدل تعديل الـsmali، فمفيش أي خطأ تحقق في الأصناف\n• مقاس البسمله بقى ٠٫٨٦ × مقاس النص ثابت، بدل قياس على حروف QCF مالهاش جليف في خط البسمله\n• شكل المصحف: ١٤٠٥ فقط — شكلي ١٤٢١ والتجويد اتشالوا من الإعدادات لأن في صفحات فيهم ترتيب الآيات مقلوب\n• شريحة «الآن»/«القادمة» بخطها الحقيقي بدون bold مصطنع\n• علامة الصح في آخر النص بقت أيقونة متجهة زي اللي في أوله\n• المسافة تحت القوائم بقت ارتفاع الشريط + هامشه مرة واحدة بدون تكرار",
+  "notesAr": "• إصلاح انهيار المصحف عند الفتح: رسم البسمله اتنقل لكود Java بدل تعديل الـsmali، فمفيش أي خطأ تحقق في الأصناف\n• مقاس البسمله بقى ٠٫٨٦ × مقاس النص ثابت، بدل قياس على حروف QCF مالهاش جليف في خط البسمله\n• شكل المصحف: ١٤٠٥ فقط — شكلي ١٤٢١ والتجويد اتشالوا من الإعدادات لأن في صفحات فيهم ترتيب الآيات مقلوب\n• شريحة «الآن»/«القادمة» بخطها الحقيقي بدون bold مصطنع\n• علامة الصح في آخر النص بقت أيقونة متجهة زي اللي في أوله\n• المسافة تحت القوائم بقت ارتفاع الشريط + هامشه مرة واحدة بدون تكرار",
+  "notesEn": "• Fixed the mushaf crash on open: the basmala drawing moved into Java instead of a hand-edited smali method, so no class fails verification\n• The basmala is a flat 0.86 x text size instead of measuring QCF glyphs that the basmala font does not have\n• Mushaf style: 1405 only; the 1421 and colour layouts are removed from settings because some of their pages run the ayahs out of order\n• The Now/Next chip uses its real face, without synthetic bold\n• A check mark at the end of a label now becomes a vector icon too\n• List bottom spacing is the bar plus its margin, once, with no double count",
   "notesI18n": {
     "ar": [
-      "افتتاحية السورة بقت وحدة واحدة: إطار السورة الكامل بشاراته + البسملة + أول آية في نفس الصفحة، ومفيش إطار مبتور آخر الصفحة اللي قبلها",
-      "شريحة «الآن» و«القادمة» بخط بوزن أثقل زي المواصفة",
-      "شريط تقدم العداد: مسار #26FFFFFF وامتلاء ذهبي صريح",
-      "أيقونات متجهة بدل الإيموجي: الموقع، الراديو، التحديث، إيقاف الأذان، وعلامة الصح",
-      "عمود الوقت في الواجهة الإنجليزية بقى أوسع فمفيش لفّ في سطرين",
-      "الراديو بيقف ويسيب تركيز الصوت للأذان أو القارئ ومش بيرجع لوحده",
-      "المسافة تحت قائمة الصلوات بقت الشريط + 24dp من غير احتساب الهوامش مرتين",
-      "صف «سياسة الخصوصية» في الإعدادات، بيفتح الصفحة في المتصفح زي باقي الروابط"
+      "إصلاح انهيار المصحف عند الفتح: رسم البسمله اتنقل لكود Java بدل تعديل الـsmali، فمفيش أي خطأ تحقق في الأصناف",
+      "مقاس البسمله بقى ٠٫٨٦ × مقاس النص ثابت، بدل قياس على حروف QCF مالهاش جليف في خط البسمله",
+      "شكل المصحف: ١٤٠٥ فقط — شكلي ١٤٢١ والتجويد اتشالوا من الإعدادات لأن في صفحات فيهم ترتيب الآيات مقلوب",
+      "شريحة «الآن»/«القادمة» بخطها الحقيقي بدون bold مصطنع",
+      "علامة الصح في آخر النص بقت أيقونة متجهة زي اللي في أوله",
+      "المسافة تحت القوائم بقت ارتفاع الشريط + هامشه مرة واحدة بدون تكرار"
     ],
     "en": [
-      "A surah opening is now one unit: the full decorated banner with both badges, the basmala and the first ayah on the same page, with no truncated banner left at the bottom of the page before it",
-      "The Now/Next chip is drawn at medium weight as the spec asks",
-      "Countdown progress bar: #26FFFFFF track and a flat gold fill",
-      "Vector icons instead of emoji for location, radio, refresh, stop-adhan and the check mark",
-      "A wider time column in the English UI, so no row wraps to two lines",
-      "The radio stops and hands audio focus to the adhan or the Quran player, and cannot come back on its own",
-      "The space under the prayer list is now the bar plus 24dp, with no margin counted twice",
-      "A Privacy policy row in Settings that opens the page in the browser, like the other links"
+      "Fixed the mushaf crash on open: the basmala drawing moved into Java instead of a hand-edited smali method, so no class fails verification",
+      "The basmala is a flat 0.86 x text size instead of measuring QCF glyphs that the basmala font does not have",
+      "Mushaf style: 1405 only; the 1421 and colour layouts are removed from settings because some of their pages run the ayahs out of order",
+      "The Now/Next chip uses its real face, without synthetic bold",
+      "A check mark at the end of a label now becomes a vector icon too",
+      "List bottom spacing is the bar plus its margin, once, with no double count"
     ],
     "fr": [
-      "A surah opening is now one unit: the full decorated banner with both badges, the basmala and the first ayah on the same page, with no truncated banner left at the bottom of the page before it",
-      "The Now/Next chip is drawn at medium weight as the spec asks",
-      "Countdown progress bar: #26FFFFFF track and a flat gold fill",
-      "Vector icons instead of emoji for location, radio, refresh, stop-adhan and the check mark",
-      "A wider time column in the English UI, so no row wraps to two lines",
-      "The radio stops and hands audio focus to the adhan or the Quran player, and cannot come back on its own",
-      "The space under the prayer list is now the bar plus 24dp, with no margin counted twice",
-      "A Privacy policy row in Settings that opens the page in the browser, like the other links"
+      "Fixed the mushaf crash on open: the basmala drawing moved into Java instead of a hand-edited smali method, so no class fails verification",
+      "The basmala is a flat 0.86 x text size instead of measuring QCF glyphs that the basmala font does not have",
+      "Mushaf style: 1405 only; the 1421 and colour layouts are removed from settings because some of their pages run the ayahs out of order",
+      "The Now/Next chip uses its real face, without synthetic bold",
+      "A check mark at the end of a label now becomes a vector icon too",
+      "List bottom spacing is the bar plus its margin, once, with no double count"
     ],
     "de": [
-      "A surah opening is now one unit: the full decorated banner with both badges, the basmala and the first ayah on the same page, with no truncated banner left at the bottom of the page before it",
-      "The Now/Next chip is drawn at medium weight as the spec asks",
-      "Countdown progress bar: #26FFFFFF track and a flat gold fill",
-      "Vector icons instead of emoji for location, radio, refresh, stop-adhan and the check mark",
-      "A wider time column in the English UI, so no row wraps to two lines",
-      "The radio stops and hands audio focus to the adhan or the Quran player, and cannot come back on its own",
-      "The space under the prayer list is now the bar plus 24dp, with no margin counted twice",
-      "A Privacy policy row in Settings that opens the page in the browser, like the other links"
+      "Fixed the mushaf crash on open: the basmala drawing moved into Java instead of a hand-edited smali method, so no class fails verification",
+      "The basmala is a flat 0.86 x text size instead of measuring QCF glyphs that the basmala font does not have",
+      "Mushaf style: 1405 only; the 1421 and colour layouts are removed from settings because some of their pages run the ayahs out of order",
+      "The Now/Next chip uses its real face, without synthetic bold",
+      "A check mark at the end of a label now becomes a vector icon too",
+      "List bottom spacing is the bar plus its margin, once, with no double count"
     ],
     "zh": [
-      "A surah opening is now one unit: the full decorated banner with both badges, the basmala and the first ayah on the same page, with no truncated banner left at the bottom of the page before it",
-      "The Now/Next chip is drawn at medium weight as the spec asks",
-      "Countdown progress bar: #26FFFFFF track and a flat gold fill",
-      "Vector icons instead of emoji for location, radio, refresh, stop-adhan and the check mark",
-      "A wider time column in the English UI, so no row wraps to two lines",
-      "The radio stops and hands audio focus to the adhan or the Quran player, and cannot come back on its own",
-      "The space under the prayer list is now the bar plus 24dp, with no margin counted twice",
-      "A Privacy policy row in Settings that opens the page in the browser, like the other links"
+      "Fixed the mushaf crash on open: the basmala drawing moved into Java instead of a hand-edited smali method, so no class fails verification",
+      "The basmala is a flat 0.86 x text size instead of measuring QCF glyphs that the basmala font does not have",
+      "Mushaf style: 1405 only; the 1421 and colour layouts are removed from settings because some of their pages run the ayahs out of order",
+      "The Now/Next chip uses its real face, without synthetic bold",
+      "A check mark at the end of a label now becomes a vector icon too",
+      "List bottom spacing is the bar plus its margin, once, with no double count"
     ],
     "ja": [
-      "A surah opening is now one unit: the full decorated banner with both badges, the basmala and the first ayah on the same page, with no truncated banner left at the bottom of the page before it",
-      "The Now/Next chip is drawn at medium weight as the spec asks",
-      "Countdown progress bar: #26FFFFFF track and a flat gold fill",
-      "Vector icons instead of emoji for location, radio, refresh, stop-adhan and the check mark",
-      "A wider time column in the English UI, so no row wraps to two lines",
-      "The radio stops and hands audio focus to the adhan or the Quran player, and cannot come back on its own",
-      "The space under the prayer list is now the bar plus 24dp, with no margin counted twice",
-      "A Privacy policy row in Settings that opens the page in the browser, like the other links"
+      "Fixed the mushaf crash on open: the basmala drawing moved into Java instead of a hand-edited smali method, so no class fails verification",
+      "The basmala is a flat 0.86 x text size instead of measuring QCF glyphs that the basmala font does not have",
+      "Mushaf style: 1405 only; the 1421 and colour layouts are removed from settings because some of their pages run the ayahs out of order",
+      "The Now/Next chip uses its real face, without synthetic bold",
+      "A check mark at the end of a label now becomes a vector icon too",
+      "List bottom spacing is the bar plus its margin, once, with no double count"
     ]
   }
 }
