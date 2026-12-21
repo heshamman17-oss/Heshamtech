@@ -1,67 +1,59 @@
 {
- "versionCode": 132,
- "versionName": "5.5.7",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v5.5.7/Fajr-Al-Furqan-5.5.7.apk",
- "sha256": "a735c133c42516b4a96b823fb1221aae2ea3a061ca02e6d8f7bbb2691e572346",
+ "versionCode": 131,
+ "versionName": "5.5.6",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v5.5.6/Fajr-Al-Furqan-5.5.6.apk",
+ "sha256": "b938b303e4d7a1de50d9dcee8e14760aa2d36c1d139e63bec753b0cd66ba5fbd",
  "size": 21505595,
  "changelog": "changelog.json",
- "notes": "• ودجت المواقيت بقى بتصميم زجاجي (Liquid Glass): طبقة داكنة شفافة، لمعة قطرية، إطار متدرّج 1px، هايلايت داخلي وظل ناعم — بدل الكارت المصمت\n• الهيرو: «بقي على …» والعدّاد بقوا بلوك واحد على الشمال، واسم الصلاة على اليمين مع شيب «الآن» منفصل وهادي\n• شريط المواقيت: خمس أعمدة من اليمين للشمال، والعمود الحالي في بيل زجاجي واسمه ذهبي ووقته أبيض صريح\n• أرقام العدّاد والمواقيت بخط Cairo بأوزان SemiBold وMedium وأرقام ثابتة العرض (tabular) — مفيش اهتزاز وانت بتعد\n• الودجت مضبوط على ارتفاع 164 و120 وعلى تكبير 125٪، ونهاية الأرقام جوه البيل بالمللي\n• شاشة القناة: العنوان مرة واحدة بس في الهيدر (19sp)، وشيلنا كلمة «تحديث» من المحتوى وسبنا زرار ⟳\n• كروت الفيديوهات: البادينج بقى 16dp زي التاب، والأفاتار رجع 52dp، وشيلنا شارة المدة نهائيًا",
- "notesAr": "• ودجت المواقيت بقى بتصميم زجاجي (Liquid Glass): طبقة داكنة شفافة، لمعة قطرية، إطار متدرّج 1px، هايلايت داخلي وظل ناعم — بدل الكارت المصمت\n• الهيرو: «بقي على …» والعدّاد بقوا بلوك واحد على الشمال، واسم الصلاة على اليمين مع شيب «الآن» منفصل وهادي\n• شريط المواقيت: خمس أعمدة من اليمين للشمال، والعمود الحالي في بيل زجاجي واسمه ذهبي ووقته أبيض صريح\n• أرقام العدّاد والمواقيت بخط Cairo بأوزان SemiBold وMedium وأرقام ثابتة العرض (tabular) — مفيش اهتزاز وانت بتعد\n• الودجت مضبوط على ارتفاع 164 و120 وعلى تكبير 125٪، ونهاية الأرقام جوه البيل بالمللي\n• شاشة القناة: العنوان مرة واحدة بس في الهيدر (19sp)، وشيلنا كلمة «تحديث» من المحتوى وسبنا زرار ⟳\n• كروت الفيديوهات: البادينج بقى 16dp زي التاب، والأفاتار رجع 52dp، وشيلنا شارة المدة نهائيًا",
- "notesEn": "• The prayer widget now has a glass (Liquid Glass) design: a dark translucent layer, a diagonal sheen, a 1px gradient rim, an inset top highlight and a soft shadow instead of a solid card\n• Hero: \"left for ...\" and the countdown form one block on the left, the prayer name sits on the right with a separate quiet \"now\" chip\n• The prayer strip is five equal columns right to left, and the current prayer sits in a glass pill with a gold name and a pure white time\n• Countdown and prayer times use Cairo SemiBold and Medium with fixed-width (tabular) digits, so nothing jitters while it counts\n• The widget is tuned for 164 and 120 height and for 125% magnification, with the digits ending inside the pill\n• Channel screen: the title appears once in the header (19sp), the in-content \"Refresh\" word is gone and the refresh circle stays\n• Video cards: 16dp padding to match the tab, the avatar back to 52dp, and the duration badge removed",
+ "notes": "• أيقونة قناة فجر الفرقان في تاب القرآن بقت صورة القناة نفسها (جوه الـAPK) — مفيش دايرة سودا في أي حال\n• قسم القناة بيجيب آخر فيديوهات القناة لايف من يوتيوب، بكاش ١٠ دقايق، وسحب لأسفل للتحديث، وتحديث تلقائي أول ما تفتح الشاشة لو الكاش قديم\n• لو النت قطع: آخر فيديوهات محفوظة تفضل معروضة مع سطر «آخر تحديث …» — الشاشة مش بتفضى\n• الفيديو الجديد بيظهر أول واحد في القائمة\n• صف «تواصل معنا» في الإعدادات بيفتح صفحة التواصل في المتصفح الخارجي\n• صف الإغلاق والتحديث في هيدر شاشة القناة والإذاعة بقى فيه 12dp بين الدايره والتانية، ونفس القطر 48dp ونفس سماكة الحدود، ومتوسّطين مع العنوان\n• ودجت المواقيت: صفوف صريحة (العدّاد والساعة فوق، والكابشن واسم الصلاة تحته) — مفيش تراكب، والعدّاد 0.14×ارتفاع الكارت، والساعة 18sp Bold، والكابشن 9.5sp رمادي 60%",
+ "notesAr": "• أيقونة قناة فجر الفرقان في تاب القرآن بقت صورة القناة نفسها (جوه الـAPK) — مفيش دايرة سودا في أي حال\n• قسم القناة بيجيب آخر فيديوهات القناة لايف من يوتيوب، بكاش ١٠ دقايق، وسحب لأسفل للتحديث، وتحديث تلقائي أول ما تفتح الشاشة لو الكاش قديم\n• لو النت قطع: آخر فيديوهات محفوظة تفضل معروضة مع سطر «آخر تحديث …» — الشاشة مش بتفضى\n• الفيديو الجديد بيظهر أول واحد في القائمة\n• صف «تواصل معنا» في الإعدادات بيفتح صفحة التواصل في المتصفح الخارجي\n• صف الإغلاق والتحديث في هيدر شاشة القناة والإذاعة بقى فيه 12dp بين الدايره والتانية، ونفس القطر 48dp ونفس سماكة الحدود، ومتوسّطين مع العنوان\n• ودجت المواقيت: صفوف صريحة (العدّاد والساعة فوق، والكابشن واسم الصلاة تحته) — مفيش تراكب، والعدّاد 0.14×ارتفاع الكارت، والساعة 18sp Bold، والكابشن 9.5sp رمادي 60%",
+ "notesEn": "• The channel icon in the Quran tab is now the channel's own picture shipped in the apk - no black circle in any state\n• The channel section reads the channel's latest videos live from YouTube, caches them for ten minutes, refreshes on pull-down, and refreshes on open when the cache is old\n• Offline, the last videos stay on screen with a small \"Updated ...\" line - the screen never goes empty\n• A new video appears first in the list\n• A Contact us row in Settings opens the contact page in the external browser\n• The close and refresh circles in the channel and radio headers now have 12dp between them, the same 48dp size and border, centred with the title\n• The prayer widget lays out in explicit rows (countdown and clock on top, caption and prayer name under them) with no overlap, a 0.14x-height countdown, an 18sp bold clock and a 9.5sp 60% caption",
  "notesI18n": {
   "ar": [
-   "ودجت المواقيت بقى بتصميم زجاجي (Liquid Glass): طبقة داكنة شفافة، لمعة قطرية، إطار متدرّج 1px، هايلايت داخلي وظل ناعم — بدل الكارت المصمت",
-   "الهيرو: «بقي على …» والعدّاد بقوا بلوك واحد على الشمال، واسم الصلاة على اليمين مع شيب «الآن» منفصل وهادي",
-   "شريط المواقيت: خمس أعمدة من اليمين للشمال، والعمود الحالي في بيل زجاجي واسمه ذهبي ووقته أبيض صريح",
-   "أرقام العدّاد والمواقيت بخط Cairo بأوزان SemiBold وMedium وأرقام ثابتة العرض (tabular) — مفيش اهتزاز وانت بتعد",
-   "الودجت مضبوط على ارتفاع 164 و120 وعلى تكبير 125٪، ونهاية الأرقام جوه البيل بالمللي",
-   "شاشة القناة: العنوان مرة واحدة بس في الهيدر (19sp)، وشيلنا كلمة «تحديث» من المحتوى وسبنا زرار ⟳",
-   "كروت الفيديوهات: البادينج بقى 16dp زي التاب، والأفاتار رجع 52dp، وشيلنا شارة المدة نهائيًا"
+   "أيقونة قناة فجر الفرقان في تاب القرآن بقت صورة القناة نفسها (جوه الـAPK) — مفيش دايرة سودا في أي حال",
+   "قسم القناة بيجيب آخر فيديوهات القناة لايف من يوتيوب، بكاش ١٠ دقايق، وسحب لأسفل للتحديث، وتحديث تلقائي أول ما تفتح الشاشة لو الكاش قديم",
+   "لو النت قطع: آخر فيديوهات محفوظة تفضل معروضة مع سطر «آخر تحديث …» — الشاشة مش بتفضى",
+   "الفيديو الجديد بيظهر أول واحد في القائمة",
+   "صف «تواصل معنا» في الإعدادات بيفتح صفحة التواصل في المتصفح الخارجي",
+   "صف الإغلاق والتحديث في هيدر شاشة القناة والإذاعة بقى فيه 12dp بين الدايره والتانية، ونفس القطر 48dp ونفس سماكة الحدود، ومتوسّطين مع العنوان",
+   "ودجت المواقيت: صفوف صريحة (العدّاد والساعة فوق، والكابشن واسم الصلاة تحته) — مفيش تراكب، والعدّاد 0.14×ارتفاع الكارت، والساعة 18sp Bold، والكابشن 9.5sp رمادي 60%"
   ],
   "en": [
-   "The prayer widget now has a glass (Liquid Glass) design: a dark translucent layer, a diagonal sheen, a 1px gradient rim, an inset top highlight and a soft shadow instead of a solid card",
-   "Hero: \"left for ...\" and the countdown form one block on the left, the prayer name sits on the right with a separate quiet \"now\" chip",
-   "The prayer strip is five equal columns right to left, and the current prayer sits in a glass pill with a gold name and a pure white time",
-   "Countdown and prayer times use Cairo SemiBold and Medium with fixed-width (tabular) digits, so nothing jitters while it counts",
-   "The widget is tuned for 164 and 120 height and for 125% magnification, with the digits ending inside the pill",
-   "Channel screen: the title appears once in the header (19sp), the in-content \"Refresh\" word is gone and the refresh circle stays",
-   "Video cards: 16dp padding to match the tab, the avatar back to 52dp, and the duration badge removed"
+   "The channel icon in the Quran tab is now the channel's own picture shipped in the apk - no black circle in any state",
+   "The channel section reads the channel's latest videos live from YouTube, caches them for ten minutes, refreshes on pull-down, and refreshes on open when the cache is old",
+   "Offline, the last videos stay on screen with a small \"Updated ...\" line - the screen never goes empty",
+   "A new video appears first in the list",
+   "A Contact us row in Settings opens the contact page in the external browser",
+   "The close and refresh circles in the channel and radio headers now have 12dp between them, the same 48dp size and border, centred with the title",
+   "The prayer widget lays out in explicit rows (countdown and clock on top, caption and prayer name under them) with no overlap, a 0.14x-height countdown, an 18sp bold clock and a 9.5sp 60% caption"
   ],
   "fr": [
-   "Le widget des prieres passe au design verre (Liquid Glass) : couche sombre translucide, reflet diagonal, bord degrade 1px, surbrillance interne et ombre douce",
-   "Le bloc de gauche reunit \"restant\" et le compte a rebours ; le nom de la priere est a droite avec une pastille \"maintenant\" separee",
-   "La bande des prieres a cinq colonnes de droite a gauche, la priere en cours dans une pastille de verre, nom dore et heure blanche",
-   "Compte a rebours et horaires en Cairo SemiBold et Medium avec chiffres a chasse fixe",
-   "Le widget est regle pour 164 et 120 de hauteur et pour un agrandissement de 125%",
-   "Ecran de la chaine : titre une seule fois dans l'en-tete, mot \"actualiser\" retire du contenu",
-   "Cartes video : marge 16dp, avatar 52dp, badge de duree supprime"
+   "L'icone de la chaine dans l'onglet Coran est l'image de la chaine incluse dans l'apk - plus de cercle noir",
+   "La section lit les dernieres videos en direct, cache de dix minutes, rafraichissement par glissement et a l'ouverture si le cache est vieux",
+   "Hors ligne, les dernieres videos restent avec une ligne \"Mis a jour ...\" - l'ecran ne se vide jamais",
+   "Une nouvelle video apparait en premier",
+   "Une ligne Contact dans les reglages ouvre la page dans le navigateur"
   ],
   "de": [
-   "Das Gebetswidget hat jetzt ein Glasdesign (Liquid Glass): dunkle transparente Schicht, diagonaler Glanz, 1px Farbverlaufsrand, innere Hervorhebung und weicher Schatten",
-   "Links stehen \"uebrig\" und der Countdown als ein Block, rechts der Gebetsname mit einer eigenen \"jetzt\"-Pille",
-   "Der Gebetsstreifen hat fuenf gleiche Spalten von rechts nach links, das aktuelle Gebet in einer Glaspille mit goldenem Namen und weisser Zeit",
-   "Countdown und Zeiten in Cairo SemiBold und Medium mit festen Ziffernbreiten",
-   "Das Widget ist auf 164 und 120 Hoehe und auf 125% Vergroesserung abgestimmt",
-   "Kanalbildschirm: Titel nur einmal in der Kopfzeile, das Wort \"Aktualisieren\" im Inhalt entfaellt",
-   "Videokarten: 16dp Innenabstand, Avatar 52dp, Dauer-Abzeichen entfernt"
+   "Das Kanal-Symbol im Koran-Tab ist jetzt das Bild des Kanals aus der apk - kein schwarzer Kreis",
+   "Der Bereich liest die neuesten Videos live, zehn Minuten Cache, Aktualisierung beim Ziehen und beim Oeffnen bei altem Cache",
+   "Offline bleiben die letzten Videos mit einer Zeile \"Aktualisiert ...\" - der Bildschirm wird nie leer",
+   "Ein neues Video erscheint zuerst",
+   "Eine Kontakt-Zeile in den Einstellungen oeffnet die Seite im Browser"
   ],
   "zh": [
-   "礼拜小组件改用玻璃质感（Liquid Glass）：半透明深色层、对角高光、1px 渐变边框、内侧高光与柔和阴影",
-   "左侧为“距…还有”和倒计时合为一块，右侧为礼拜名称并带独立的“现在”小标签",
-   "礼拜条为自右向左五等分列，当前礼拜位于玻璃胶囊中，名称为金色、时间为纯白",
-   "倒计时与礼拜时间使用 Cairo SemiBold/Medium 与等宽数字，计数时不跳动",
-   "小组件适配 164 与 120 高度以及 125% 放大",
-   "频道页：标题只在顶栏出现一次，正文中的“刷新”文字已移除",
-   "视频卡片：内边距 16dp，头像恢复 52dp，时长角标已删除"
+   "古兰经标签页的频道图标改用应用内置的频道图片，任何情况下都不会是黑圆",
+   "频道区实时读取最新视频，缓存十分钟，下拉刷新，打开时缓存过期会自动刷新",
+   "离线时保留最后的视频并显示“最后更新”一行，页面不会变空",
+   "新视频排在最前",
+   "设置中新增“联系我们”一行，在外部浏览器打开"
   ],
   "ja": [
-   "礼拝ウィジェットをガラス調（Liquid Glass）に変更：半透明の暗い層、斜めの光沢、1px のグラデーション縁、内側ハイライトと柔らかい影",
-   "左側に「あと…」とカウントダウンをまとめ、右側に礼拝名と独立した「現在」チップ",
-   "礼拝バーは右から左へ5等分、現在の礼拝はガラスのピルで名前は金色、時刻は純白",
-   "カウントダウンと時刻は Cairo の SemiBold/Medium と等幅数字で、ちらつきません",
-   "ウィジェットは高さ 164 と 120、125% 拡大に合わせて調整",
-   "チャンネル画面：タイトルはヘッダーに1回だけ、本文の「更新」文字を削除",
-   "動画カード：余白 16dp、アバター 52dp、再生時間バッジを削除"
+   "コーランタブのチャンネルアイコンはアプリ内蔵のチャンネル画像になりました（黒い円になりません）",
+   "チャンネル欄は最新動画をライブで取得し、10分キャッシュ、引き下げ更新、開いたときにキャッシュが古ければ自動更新",
+   "オフラインでも最後の動画と「最終更新」の行が残ります",
+   "新しい動画が先頭に表示されます",
+   "設定に「お問い合わせ」行を追加し、外部ブラウザで開きます"
   ]
  }
 }
