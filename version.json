@@ -1,21 +1,27 @@
 {
- "versionCode": 110,
- "versionName": "4.4.44",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.44/Fajr-Al-Furqan-4.4.44.apk",
- "sha256": "a728d4e6f68832dff7bf9bb817cb34f243a1e67ba40d65101994b8ff15295ef4",
+ "versionCode": 111,
+ "versionName": "4.4.45",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.45/Fajr-Al-Furqan-4.4.45.apk",
+ "sha256": "bec49f8619f71f9c5385ad53de50ddeb2d8b74bf3c34ef54a49a7b9c066f3f31",
  "size": 21480879,
  "changelog": "changelog.json",
- "notes": "• صف «سياسة الخصوصية» بقى جوه بلوك اللينكات في شاشة الضبط، تحت صف «تحميل التطبيق / التحديثات» بالظبط وبنفس شكله، وبيفتح الصفحة في المتصفح\n• حجم البسملة في الصفحات المتزحمة اترفع شوية (١٠٪ كحد أقصى) وبقى ثابت العلاقة مع كلام الآيات في كل الصفحات",
- "notesAr": "• صف «سياسة الخصوصية» بقى جوه بلوك اللينكات في شاشة الضبط، تحت صف «تحميل التطبيق / التحديثات» بالظبط وبنفس شكله، وبيفتح الصفحة في المتصفح\n• حجم البسملة في الصفحات المتزحمة اترفع شوية (١٠٪ كحد أقصى) وبقى ثابت العلاقة مع كلام الآيات في كل الصفحات",
- "notesEn": "• The privacy policy row is now inside the settings links block, directly under the download/updates row and styled like it, opening the page in the browser\n• The basmala on dense pages is slightly larger (capped at 10%) and keeps a steady relationship with the ayah text on every page",
+ "notes": "• الشريط السفلي العائم مبقاش يظهر فوق شاشة الإذاعة: بيتخفي وهي مفتوحة ويرجع أول ما تقفلها\n• المشغّل الصغير بقى ظاهر تحت القائمة على طول، وآخر محطة بتتسجّل وترجع تظهر لما تفتح الشاشة تاني\n• زرار تحديث (⟳) في شريط الإذاعة بيعيد الاتصال بالمحطة الشغالة ويحدّث القائمة\n• آخر كارت في قائمة المحطات بقى بيظهر كامل فوق المشغّل الصغير بدل ما يتقص وراه\n• نفس الإصلاح في شاشة «عن التطبيق» ومعرض فيديو الأذان — الشريط مش بيغطيهم",
+ "notesAr": "• الشريط السفلي العائم مبقاش يظهر فوق شاشة الإذاعة: بيتخفي وهي مفتوحة ويرجع أول ما تقفلها\n• المشغّل الصغير بقى ظاهر تحت القائمة على طول، وآخر محطة بتتسجّل وترجع تظهر لما تفتح الشاشة تاني\n• زرار تحديث (⟳) في شريط الإذاعة بيعيد الاتصال بالمحطة الشغالة ويحدّث القائمة\n• آخر كارت في قائمة المحطات بقى بيظهر كامل فوق المشغّل الصغير بدل ما يتقص وراه\n• نفس الإصلاح في شاشة «عن التطبيق» ومعرض فيديو الأذان — الشريط مش بيغطيهم",
+ "notesEn": "• The floating bottom bar no longer sits over the radio screen: it hides while the screen is open and comes back when it closes\n• The mini player is always visible under the list, and the last station is remembered and shown again when the screen opens\n• A refresh button in the radio header reconnects the station that is on air and reloads the list\n• The last station card now scrolls fully into view above the mini player instead of being clipped behind it\n• The same fix on the About screen and the adhan video gallery: the bar no longer covers them",
  "notesI18n": {
   "ar": [
-   "صف «سياسة الخصوصية» بقى جوه بلوك اللينكات في شاشة الضبط، تحت صف «تحميل التطبيق / التحديثات» بالظبط وبنفس شكله، وبيفتح الصفحة في المتصفح",
-   "حجم البسملة في الصفحات المتزحمة اترفع شوية (١٠٪ كحد أقصى) وبقى ثابت العلاقة مع كلام الآيات في كل الصفحات"
+   "الشريط السفلي العائم مبقاش يظهر فوق شاشة الإذاعة: بيتخفي وهي مفتوحة ويرجع أول ما تقفلها",
+   "المشغّل الصغير بقى ظاهر تحت القائمة على طول، وآخر محطة بتتسجّل وترجع تظهر لما تفتح الشاشة تاني",
+   "زرار تحديث (⟳) في شريط الإذاعة بيعيد الاتصال بالمحطة الشغالة ويحدّث القائمة",
+   "آخر كارت في قائمة المحطات بقى بيظهر كامل فوق المشغّل الصغير بدل ما يتقص وراه",
+   "نفس الإصلاح في شاشة «عن التطبيق» ومعرض فيديو الأذان — الشريط مش بيغطيهم"
   ],
   "en": [
-   "The privacy policy row is now inside the settings links block, directly under the download/updates row and styled like it, opening the page in the browser",
-   "The basmala on dense pages is slightly larger (capped at 10%) and keeps a steady relationship with the ayah text on every page"
+   "The floating bottom bar no longer sits over the radio screen: it hides while the screen is open and comes back when it closes",
+   "The mini player is always visible under the list, and the last station is remembered and shown again when the screen opens",
+   "A refresh button in the radio header reconnects the station that is on air and reloads the list",
+   "The last station card now scrolls fully into view above the mini player instead of being clipped behind it",
+   "The same fix on the About screen and the adhan video gallery: the bar no longer covers them"
   ]
  }
 }
