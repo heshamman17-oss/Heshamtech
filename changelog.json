@@ -1100,5 +1100,23 @@
       "The space under the prayer list is now the bar plus 24dp, with no margin counted twice",
       "A Privacy policy row in Settings that opens the page in the browser, like the other links"
     ]
+  },
+  "4.4.38": {
+    "ar": [
+      "إصلاح انهيار المصحف عند الفتح: رسم البسمله اتنقل لكود Java بدل تعديل الـsmali، فمفيش أي خطأ تحقق في الأصناف",
+      "مقاس البسمله بقى ٠٫٨٦ × مقاس النص ثابت، بدل قياس على حروف QCF مالهاش جليف في خط البسمله",
+      "شكل المصحف: ١٤٠٥ فقط — شكلي ١٤٢١ والتجويد اتشالوا من الإعدادات لأن في صفحات فيهم ترتيب الآيات مقلوب",
+      "شريحة «الآن»/«القادمة» بخطها الحقيقي بدون bold مصطنع",
+      "علامة الصح في آخر النص بقت أيقونة متجهة زي اللي في أوله",
+      "المسافة تحت القوائم بقت ارتفاع الشريط + هامشه مرة واحدة بدون تكرار"
+    ],
+    "en": [
+      "Fixed the mushaf crash on open: the basmala drawing moved into Java instead of a hand-edited smali method, so no class fails verification",
+      "The basmala is a flat 0.86 x text size instead of measuring QCF glyphs that the basmala font does not have",
+      "Mushaf style: 1405 only; the 1421 and colour layouts are removed from settings because some of their pages run the ayahs out of order",
+      "The Now/Next chip uses its real face, without synthetic bold",
+      "A check mark at the end of a label now becomes a vector icon too",
+      "List bottom spacing is the bar plus its margin, once, with no double count"
+    ]
   }
 }
