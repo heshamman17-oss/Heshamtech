@@ -1460,5 +1460,25 @@
       "Verse-Widget angepasst",
       "Schriftgroesse 0.85-1.3 ; einfarbige und farbige Widgets unveraendert"
     ]
+  },
+  "4.4.56": {
+    "ar": [
+      "ترتيب شريط الصلوات اتصلّح: الفجر بقى على أقصى اليمين والعشاء على أقصى الشمال زي ودجتك الحالي",
+      "الوقت الحالي رجع يظهر في الودجت الزجاجي — سطر ١٢sp بشفافية ٥٥٪ فوق العد التنازلي",
+      "الـpill بتاع العمود النشط بقى بعرض العمود بالكامل بكورنر ١٠dp وارتفاع ثابت ومتوسّط على الاسم والوقت، ومش بيدخل في العمود اللي جنبه",
+      "الهيدر بقى ٦٨dp عشان يستوعب سطر الساعة من غير ما يزنق العد التنازلي"
+    ],
+    "en": [
+      "The prayer strip order is fixed: Fajr now sits on the far right and Isha on the far left, matching your current widget",
+      "The current time is back in the glass widget: a 12sp line at 55% opacity above the countdown",
+      "The active pill now spans the full column width with 10dp corners and a fixed height, centred on the name and time, so it no longer runs into the next column",
+      "The header is 68dp so the clock line fits without crowding the countdown"
+    ],
+    "fr": [
+      "L'ordre de la bande des prieres est corrige : Fajr est desormais tout a droite et Isha tout a gauche, comme ton widget actuel",
+      "L'heure actuelle est de retour dans le widget en verre : une ligne de 12sp a 55% d'opacite au-dessus du compte a rebours",
+      "La pastille de la colonne active occupe toute la largeur de la colonne, coins de 10dp, hauteur fixe, centree sur le nom et l'heure, sans deborder",
+      "L'en-tete passe a 68dp pour loger la ligne de l'heure sans serrer le compte a rebours"
+    ]
   }
 }
