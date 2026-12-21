@@ -1644,5 +1644,53 @@
    "今日のアヤのカードは 1405 のページフォントと装飾で描画し、高さは内容に合わせて縮みます",
    "サーバーのお知らせはウィンドウと通知で表示され、更新通知は更新画面を開きます。Facebook リンクは削除しました"
   ]
+ },
+ "5.5.6": {
+  "ar": [
+   "أيقونة قناة فجر الفرقان في تاب القرآن بقت صورة القناة نفسها (جوه الـAPK) — مفيش دايرة سودا في أي حال",
+   "قسم القناة بيجيب آخر فيديوهات القناة لايف من يوتيوب، بكاش ١٠ دقايق، وسحب لأسفل للتحديث، وتحديث تلقائي أول ما تفتح الشاشة لو الكاش قديم",
+   "لو النت قطع: آخر فيديوهات محفوظة تفضل معروضة مع سطر «آخر تحديث …» — الشاشة مش بتفضى",
+   "الفيديو الجديد بيظهر أول واحد في القائمة",
+   "صف «تواصل معنا» في الإعدادات بيفتح صفحة التواصل في المتصفح الخارجي",
+   "صف الإغلاق والتحديث في هيدر شاشة القناة والإذاعة بقى فيه 12dp بين الدايره والتانية، ونفس القطر 48dp ونفس سماكة الحدود، ومتوسّطين مع العنوان",
+   "ودجت المواقيت: صفوف صريحة (العدّاد والساعة فوق، والكابشن واسم الصلاة تحته) — مفيش تراكب، والعدّاد 0.14×ارتفاع الكارت، والساعة 18sp Bold، والكابشن 9.5sp رمادي 60%"
+  ],
+  "en": [
+   "The channel icon in the Quran tab is now the channel's own picture shipped in the apk - no black circle in any state",
+   "The channel section reads the channel's latest videos live from YouTube, caches them for ten minutes, refreshes on pull-down, and refreshes on open when the cache is old",
+   "Offline, the last videos stay on screen with a small \"Updated ...\" line - the screen never goes empty",
+   "A new video appears first in the list",
+   "A Contact us row in Settings opens the contact page in the external browser",
+   "The close and refresh circles in the channel and radio headers now have 12dp between them, the same 48dp size and border, centred with the title",
+   "The prayer widget lays out in explicit rows (countdown and clock on top, caption and prayer name under them) with no overlap, a 0.14x-height countdown, an 18sp bold clock and a 9.5sp 60% caption"
+  ],
+  "fr": [
+   "L'icone de la chaine dans l'onglet Coran est l'image de la chaine incluse dans l'apk - plus de cercle noir",
+   "La section lit les dernieres videos en direct, cache de dix minutes, rafraichissement par glissement et a l'ouverture si le cache est vieux",
+   "Hors ligne, les dernieres videos restent avec une ligne \"Mis a jour ...\" - l'ecran ne se vide jamais",
+   "Une nouvelle video apparait en premier",
+   "Une ligne Contact dans les reglages ouvre la page dans le navigateur"
+  ],
+  "de": [
+   "Das Kanal-Symbol im Koran-Tab ist jetzt das Bild des Kanals aus der apk - kein schwarzer Kreis",
+   "Der Bereich liest die neuesten Videos live, zehn Minuten Cache, Aktualisierung beim Ziehen und beim Oeffnen bei altem Cache",
+   "Offline bleiben die letzten Videos mit einer Zeile \"Aktualisiert ...\" - der Bildschirm wird nie leer",
+   "Ein neues Video erscheint zuerst",
+   "Eine Kontakt-Zeile in den Einstellungen oeffnet die Seite im Browser"
+  ],
+  "zh": [
+   "古兰经标签页的频道图标改用应用内置的频道图片，任何情况下都不会是黑圆",
+   "频道区实时读取最新视频，缓存十分钟，下拉刷新，打开时缓存过期会自动刷新",
+   "离线时保留最后的视频并显示“最后更新”一行，页面不会变空",
+   "新视频排在最前",
+   "设置中新增“联系我们”一行，在外部浏览器打开"
+  ],
+  "ja": [
+   "コーランタブのチャンネルアイコンはアプリ内蔵のチャンネル画像になりました（黒い円になりません）",
+   "チャンネル欄は最新動画をライブで取得し、10分キャッシュ、引き下げ更新、開いたときにキャッシュが古ければ自動更新",
+   "オフラインでも最後の動画と「最終更新」の行が残ります",
+   "新しい動画が先頭に表示されます",
+   "設定に「お問い合わせ」行を追加し、外部ブラウザで開きます"
+  ]
  }
 }
