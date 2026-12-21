@@ -1540,5 +1540,19 @@
       "Le widget en verre devient du vrai verre : fond floute, faible opacite, bord en degrade",
       "Aucun pack de Coran n'est efface"
     ]
+  },
+  "5.5.1": {
+    "ar": [
+      "ودجت الجلاس بقى زجاج حقيقي: خلفية مموّهة، tint كحلي 30%، تدرّج غامق جوّه الكارت (45% فوق → 15% تحت) عشان النص الأبيض يبان على أي خلفية، وحد لامع بتدرّج — والظل الخارجي اتشال",
+      "إذاعة القرآن الكريم: زرار الإغلاق وإعادة التحميل بقوا 48dp دايري وبينهم 16dp مسافة، مش لازقين في بعض"
+    ],
+    "en": [
+      "The glass widget is real glass: a blurred backdrop, a 30% navy tint and a dark gradient inside the card (45% top to 15% bottom) so white text holds on any wallpaper, with a gradient rim and no outer shadow",
+      "Holy Quran radio: the close and reload buttons are 48dp circles with a 16dp gap between them"
+    ],
+    "fr": [
+      "Le widget en verre devient du vrai verre : fond floute, teinte marine 30% et degrade sombre interieur pour un texte lisible sur tout fond",
+      "Radio du Coran : boutons fermer et recharger de 48dp avec 16dp d'ecart"
+    ]
   }
 }
