@@ -1,25 +1,25 @@
 {
- "versionCode": 114,
- "versionName": "4.4.48",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.48/Fajr-Al-Furqan-4.4.48.apk",
- "sha256": "d971547c74d62e4d6379bc315e83868ddf42468f7989cf61b481c31712cb43b5",
- "size": 21464569,
+ "versionCode": 115,
+ "versionName": "4.4.49",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.49/Fajr-Al-Furqan-4.4.49.apk",
+ "sha256": "58a5e1d2c08b6f49c8239fc2c7ee7e24d5ac0122046fe941203aab941909a11f",
+ "size": 21480879,
  "changelog": "changelog.json",
- "notes": "• مصحف المدينة الملوّن ١٤٤١ رجع في «شكل المصحف» — بياناته مبنية من تخطيط أسطره الأصلي (٦٠٤ صفحة × ١٥ سطر)، وكل صفحة بتستخدم الخط اللي بياناتها بتسميه (٤٧ خط، كل خط بيتحمّل مرة واحدة وقت ما تفتح أول صفحة منه)\n• في المصحف الملوّن البسملة وإطار السورة جايين في بيانات الصفحة نفسها — مش بنرسمهم من عندنا خالص\n• التحقق: ٦٢٣٦ آية بترتيب صاعد على طول المصحف، مفيش فجوات ولا تكرار، وكل سورة على صفحتها الصح، و١١٢ بسملة (كل السور ما عدا الفاتحة والتوبة)\n• ١٤٠٥ و١٤٢١ زي ما هما بالحرف — بياناتهم متطابقة بايت ببايت مع النسخة اللي قبلها، وكود بناء صفحاتهم متطابق كذلك",
- "notesAr": "• مصحف المدينة الملوّن ١٤٤١ رجع في «شكل المصحف» — بياناته مبنية من تخطيط أسطره الأصلي (٦٠٤ صفحة × ١٥ سطر)، وكل صفحة بتستخدم الخط اللي بياناتها بتسميه (٤٧ خط، كل خط بيتحمّل مرة واحدة وقت ما تفتح أول صفحة منه)\n• في المصحف الملوّن البسملة وإطار السورة جايين في بيانات الصفحة نفسها — مش بنرسمهم من عندنا خالص\n• التحقق: ٦٢٣٦ آية بترتيب صاعد على طول المصحف، مفيش فجوات ولا تكرار، وكل سورة على صفحتها الصح، و١١٢ بسملة (كل السور ما عدا الفاتحة والتوبة)\n• ١٤٠٥ و١٤٢١ زي ما هما بالحرف — بياناتهم متطابقة بايت ببايت مع النسخة اللي قبلها، وكود بناء صفحاتهم متطابق كذلك",
- "notesEn": "• The coloured 1441 Madinah mushaf is back in the mushaf style setting: its pages are built from the authentic per-line layout (604 pages x 15 lines), and each page uses the font its own data names (47 fonts, each downloaded once when you first open one of its pages)\n• In the coloured mushaf the basmala and the surah banner come from the page data itself, so we draw nothing of our own there\n• Verified: 6236 ayahs in ascending order across the whole mushaf, no gaps and no repeats, every surah on its correct page, and 112 basmalas (every surah except Al-Fatiha and At-Tawbah)\n• The 1405 and 1421 layouts are unchanged: their page data is byte-identical to the previous build and their page-building code is identical too",
+ "notes": "• المصحف الملوّن (١٤٤١) رجع لكوده الأصلي من المرجع المستقر — بيانات لاي أوت الصفحات الأصلية، والخطوط بتسمية p{page}.ttf، وتحميل خطوط الصفحات الملونة من مسار hafs/v4/colrv1، والشرط الأصلي إن الجهاز يدعم COLRv1 (أندرويد ١٤ فأعلى) عشان الشكل ده يتفعّل\n• شيلنا خريطة أسماء خطوط ١٤٤١ ومسار التحميل البديل، فمفيش أي أثر لشغلنا في المصحف الملوّن\n• ١٤٢١: البسملة بقت بتترسم بخط ١٤٠٥ بتاع نفس الصفحة (الخط اللي فيه جليفات البسملة) وبنفس مقاس سطر الآيات، بدل الحروف الغلط اللي كانت بتطلع\n• ١٤٠٥ زي ما هو بالحرف، وبيانات ١٤٠٥ و١٤٢١ متطابقة بايت ببايت مع 4.4.48",
+ "notesAr": "• المصحف الملوّن (١٤٤١) رجع لكوده الأصلي من المرجع المستقر — بيانات لاي أوت الصفحات الأصلية، والخطوط بتسمية p{page}.ttf، وتحميل خطوط الصفحات الملونة من مسار hafs/v4/colrv1، والشرط الأصلي إن الجهاز يدعم COLRv1 (أندرويد ١٤ فأعلى) عشان الشكل ده يتفعّل\n• شيلنا خريطة أسماء خطوط ١٤٤١ ومسار التحميل البديل، فمفيش أي أثر لشغلنا في المصحف الملوّن\n• ١٤٢١: البسملة بقت بتترسم بخط ١٤٠٥ بتاع نفس الصفحة (الخط اللي فيه جليفات البسملة) وبنفس مقاس سطر الآيات، بدل الحروف الغلط اللي كانت بتطلع\n• ١٤٠٥ زي ما هو بالحرف، وبيانات ١٤٠٥ و١٤٢١ متطابقة بايت ببايت مع 4.4.48",
+ "notesEn": "• The coloured mushaf (1441) is back on its original code from the stable reference: its original page-layout data, page fonts back to the p{page}.ttf naming, coloured page fonts downloaded from hafs/v4/colrv1, and the original COLRv1 requirement (Android 14+) for that style to select itself\n• The 1441 font-name map and the alternative download path are gone, so nothing of our work remains in the coloured mushaf\n• 1421: the bismillah is now drawn with the 1405 page font that carries those glyphs, at the page's ayah size, instead of the wrong letters it showed\n• 1405 is untouched, and the 1405 and 1421 data are byte-identical to 4.4.48",
  "notesI18n": {
   "ar": [
-   "مصحف المدينة الملوّن ١٤٤١ رجع في «شكل المصحف» — بياناته مبنية من تخطيط أسطره الأصلي (٦٠٤ صفحة × ١٥ سطر)، وكل صفحة بتستخدم الخط اللي بياناتها بتسميه (٤٧ خط، كل خط بيتحمّل مرة واحدة وقت ما تفتح أول صفحة منه)",
-   "في المصحف الملوّن البسملة وإطار السورة جايين في بيانات الصفحة نفسها — مش بنرسمهم من عندنا خالص",
-   "التحقق: ٦٢٣٦ آية بترتيب صاعد على طول المصحف، مفيش فجوات ولا تكرار، وكل سورة على صفحتها الصح، و١١٢ بسملة (كل السور ما عدا الفاتحة والتوبة)",
-   "١٤٠٥ و١٤٢١ زي ما هما بالحرف — بياناتهم متطابقة بايت ببايت مع النسخة اللي قبلها، وكود بناء صفحاتهم متطابق كذلك"
+   "المصحف الملوّن (١٤٤١) رجع لكوده الأصلي من المرجع المستقر — بيانات لاي أوت الصفحات الأصلية، والخطوط بتسمية p{page}.ttf، وتحميل خطوط الصفحات الملونة من مسار hafs/v4/colrv1، والشرط الأصلي إن الجهاز يدعم COLRv1 (أندرويد ١٤ فأعلى) عشان الشكل ده يتفعّل",
+   "شيلنا خريطة أسماء خطوط ١٤٤١ ومسار التحميل البديل، فمفيش أي أثر لشغلنا في المصحف الملوّن",
+   "١٤٢١: البسملة بقت بتترسم بخط ١٤٠٥ بتاع نفس الصفحة (الخط اللي فيه جليفات البسملة) وبنفس مقاس سطر الآيات، بدل الحروف الغلط اللي كانت بتطلع",
+   "١٤٠٥ زي ما هو بالحرف، وبيانات ١٤٠٥ و١٤٢١ متطابقة بايت ببايت مع 4.4.48"
   ],
   "en": [
-   "The coloured 1441 Madinah mushaf is back in the mushaf style setting: its pages are built from the authentic per-line layout (604 pages x 15 lines), and each page uses the font its own data names (47 fonts, each downloaded once when you first open one of its pages)",
-   "In the coloured mushaf the basmala and the surah banner come from the page data itself, so we draw nothing of our own there",
-   "Verified: 6236 ayahs in ascending order across the whole mushaf, no gaps and no repeats, every surah on its correct page, and 112 basmalas (every surah except Al-Fatiha and At-Tawbah)",
-   "The 1405 and 1421 layouts are unchanged: their page data is byte-identical to the previous build and their page-building code is identical too"
+   "The coloured mushaf (1441) is back on its original code from the stable reference: its original page-layout data, page fonts back to the p{page}.ttf naming, coloured page fonts downloaded from hafs/v4/colrv1, and the original COLRv1 requirement (Android 14+) for that style to select itself",
+   "The 1441 font-name map and the alternative download path are gone, so nothing of our work remains in the coloured mushaf",
+   "1421: the bismillah is now drawn with the 1405 page font that carries those glyphs, at the page's ayah size, instead of the wrong letters it showed",
+   "1405 is untouched, and the 1405 and 1421 data are byte-identical to 4.4.48"
   ]
  }
 }
