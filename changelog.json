@@ -1156,5 +1156,23 @@
       "A crowded page only shrinks the ayah text size; the banner and basmala stay fixed",
       "The juz number in the top bar is correct again (page 77 is juz 4)"
     ]
+  },
+  "4.4.41": {
+    "ar": [
+      "البسملة بقت بنفس حروف الفاتحة بالظبط: بتترسم من نفس الجليفات اللي في بيانات صفحة ١ (آية ١) بخط المصحف نفسه وبنفس حجم الآيات، فالتشكيل كله في مكانه ومفيش أي علامة زيادة",
+      "صفحة ٢ وصفحة ٧٧ بقت تبدأ من نفس الارتفاع: المسافة فوق إطار اسم السورة ثابتة ١٠dp في كل الصفحات",
+      "الصفحة القصيرة زي الفاتحة بتفتح أسطرها على باقي الصفحة بدل ما تسيب فراغ كبير تحت",
+      "اسم السورة جوه اللوحة بقى أكبر شوية وبيملا اللوحة زي صفحة ٧٧",
+      "أيقونات الشريط السفلي اترسمت من الأول كخطوط رفيعة (٢٢dp بسُمك ١٫٧٥) بدل الأيقونات الممتلئة",
+      "التوبة لسه من غير بسملة، والفاتحة بسملتها آية ١ جوه الآيات"
+    ],
+    "en": [
+      "The basmala is now literally Al-Fatiha's own glyphs: it is drawn from the page-1 data (ayah 1) in the mushaf font at the ayah size, so every mark sits where it belongs with no extra marks",
+      "Pages 2 and 77 now start at the same height: the gap above the surah banner is a fixed 10dp on every page",
+      "A short page such as Al-Fatiha opens its lines down the page instead of leaving a big gap at the bottom",
+      "The surah name inside the plaque is slightly larger and fills it the way page 77 does",
+      "The bottom-bar icons are redrawn as thin outlines (22dp, 1.75 stroke) instead of filled icons",
+      "At-Tawbah still has no basmala, and Al-Fatiha's basmala stays ayah 1 in the ayah text"
+    ]
   }
 }
