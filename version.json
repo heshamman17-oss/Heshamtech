@@ -1,43 +1,37 @@
 {
-  "versionCode": 93,
-  "versionName": "4.4.27",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.27/Fajr-Al-Furqan-4.4.27.apk",
-  "sha256": "bed4948af0e9247bbe5f65cd3b7e3d5ae0d5689c3f0c2ebfea4fa87f21d53413",
+  "versionCode": 94,
+  "versionName": "4.4.28",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.28/Fajr-Al-Furqan-4.4.28.apk",
+  "sha256": "93d666c10d678f3ee05faf81cc016c2b3994ee314b552b492c63efa58c1d81ce",
   "size": 21898113,
   "changelog": "changelog.json",
-  "notes": "• إصلاح التحديث من داخل التطبيق: التثبيت بقى عن طريق جلسة تثبيت النظام (PackageInstaller) اللي بتفتح شاشة التثبيت الرسمية مباشرة بدل مسار مجلد التنزيلات\n• أي خطوة تفشل بقى ليها رسالة على الشاشة بسببها بدل ما التطبيق يقفل بصمت، وملف التحديث الناقص بيطلب إعادة تحميل\n• التحميل بيتأكد من الحجم الكامل ومن البصمة قبل التثبيت",
-  "notesAr": "• إصلاح التحديث من داخل التطبيق: التثبيت بقى عن طريق جلسة تثبيت النظام (PackageInstaller) اللي بتفتح شاشة التثبيت الرسمية مباشرة بدل مسار مجلد التنزيلات\n• أي خطوة تفشل بقى ليها رسالة على الشاشة بسببها بدل ما التطبيق يقفل بصمت، وملف التحديث الناقص بيطلب إعادة تحميل\n• التحميل بيتأكد من الحجم الكامل ومن البصمة قبل التثبيت",
-  "notesEn": "• In-app update fixed: installation now uses a PackageInstaller session that opens the system install screen directly instead of the Downloads folder route\n• Any failing step now shows its reason on screen instead of closing silently, and an incomplete update file asks for a re-download\n• The download verifies the full size and the checksum before installing",
+  "notes": "• البسمله في المصحف: بعد تصغير الحجم، الـbaseline بيتحسب من جديد بنفس معادلة السطر (نص ارتفاع السطر − نصف ascent+descent الجديد) فالسطر بيفضل بين البانر وأول آية من غير تداخل\n• إصلاح التثبيت من داخل التطبيق منشور في 4.4.27 (جلسة PackageInstaller بدل مجلد التنزيلات)",
+  "notesAr": "• البسمله في المصحف: بعد تصغير الحجم، الـbaseline بيتحسب من جديد بنفس معادلة السطر (نص ارتفاع السطر − نصف ascent+descent الجديد) فالسطر بيفضل بين البانر وأول آية من غير تداخل\n• إصلاح التثبيت من داخل التطبيق منشور في 4.4.27 (جلسة PackageInstaller بدل مجلد التنزيلات)",
+  "notesEn": "• The mushaf basmala: after the size clamp the baseline is recomputed with the same line formula, so the line sits between the banner and the first ayah with no overlap\n• The in-app installer fix shipped in 4.4.27 (PackageInstaller session instead of the Downloads folder)",
   "notesI18n": {
     "ar": [
-      "إصلاح التحديث من داخل التطبيق: التثبيت بقى عن طريق جلسة تثبيت النظام (PackageInstaller) اللي بتفتح شاشة التثبيت الرسمية مباشرة بدل مسار مجلد التنزيلات",
-      "أي خطوة تفشل بقى ليها رسالة على الشاشة بسببها بدل ما التطبيق يقفل بصمت، وملف التحديث الناقص بيطلب إعادة تحميل",
-      "التحميل بيتأكد من الحجم الكامل ومن البصمة قبل التثبيت"
+      "البسمله في المصحف: بعد تصغير الحجم، الـbaseline بيتحسب من جديد بنفس معادلة السطر (نص ارتفاع السطر − نصف ascent+descent الجديد) فالسطر بيفضل بين البانر وأول آية من غير تداخل",
+      "إصلاح التثبيت من داخل التطبيق منشور في 4.4.27 (جلسة PackageInstaller بدل مجلد التنزيلات)"
     ],
     "en": [
-      "In-app update fixed: installation now uses a PackageInstaller session that opens the system install screen directly instead of the Downloads folder route",
-      "Any failing step now shows its reason on screen instead of closing silently, and an incomplete update file asks for a re-download",
-      "The download verifies the full size and the checksum before installing"
+      "The mushaf basmala: after the size clamp the baseline is recomputed with the same line formula, so the line sits between the banner and the first ayah with no overlap",
+      "The in-app installer fix shipped in 4.4.27 (PackageInstaller session instead of the Downloads folder)"
     ],
     "fr": [
-      "In-app update fixed: installation now uses a PackageInstaller session that opens the system install screen directly instead of the Downloads folder route",
-      "Any failing step now shows its reason on screen instead of closing silently, and an incomplete update file asks for a re-download",
-      "The download verifies the full size and the checksum before installing"
+      "The mushaf basmala: after the size clamp the baseline is recomputed with the same line formula, so the line sits between the banner and the first ayah with no overlap",
+      "The in-app installer fix shipped in 4.4.27 (PackageInstaller session instead of the Downloads folder)"
     ],
     "de": [
-      "In-app update fixed: installation now uses a PackageInstaller session that opens the system install screen directly instead of the Downloads folder route",
-      "Any failing step now shows its reason on screen instead of closing silently, and an incomplete update file asks for a re-download",
-      "The download verifies the full size and the checksum before installing"
+      "The mushaf basmala: after the size clamp the baseline is recomputed with the same line formula, so the line sits between the banner and the first ayah with no overlap",
+      "The in-app installer fix shipped in 4.4.27 (PackageInstaller session instead of the Downloads folder)"
     ],
     "zh": [
-      "In-app update fixed: installation now uses a PackageInstaller session that opens the system install screen directly instead of the Downloads folder route",
-      "Any failing step now shows its reason on screen instead of closing silently, and an incomplete update file asks for a re-download",
-      "The download verifies the full size and the checksum before installing"
+      "The mushaf basmala: after the size clamp the baseline is recomputed with the same line formula, so the line sits between the banner and the first ayah with no overlap",
+      "The in-app installer fix shipped in 4.4.27 (PackageInstaller session instead of the Downloads folder)"
     ],
     "ja": [
-      "In-app update fixed: installation now uses a PackageInstaller session that opens the system install screen directly instead of the Downloads folder route",
-      "Any failing step now shows its reason on screen instead of closing silently, and an incomplete update file asks for a re-download",
-      "The download verifies the full size and the checksum before installing"
+      "The mushaf basmala: after the size clamp the baseline is recomputed with the same line formula, so the line sits between the banner and the first ayah with no overlap",
+      "The in-app installer fix shipped in 4.4.27 (PackageInstaller session instead of the Downloads folder)"
     ]
   }
 }
