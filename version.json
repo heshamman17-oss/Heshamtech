@@ -1,55 +1,61 @@
 {
-  "versionCode": 74,
-  "versionName": "4.4.8",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.8/Fajr-Al-Furqan-4.4.8.apk",
-  "sha256": "1820b1f85d251f4b3ed7eeb963593d9fe955a4d49b8994d49a46e774bdb0c367",
-  "size": 20619644,
+  "versionCode": 75,
+  "versionName": "4.4.9",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.9/Fajr-Al-Furqan-4.4.9.apk",
+  "sha256": "9e11878ed68f4cb83521882d0ef7c66f049405aef98982b02df1bd93b19545c4",
+  "size": 20623740,
   "changelog": "changelog.json",
-  "notes": "• إصلاح مشغل معاينة فيديو الأذان: الشاشة كانت بتقفل فورًا لأنها شاشة فيديو الأذان نفسها وفيها مؤقت بيقفلها لو مفيش أذان شغال — في وضع المعاينة المؤقت ده اتشال\n• المعاينة شغالة على المسارات التلاتة: الفيديو المدمج أوفلاين، الملف المحمّل من التخزين، ونسخة أونلاين مؤقتة لو مش محمّل\n• أي فشل في التشغيل بيظهر كرسالة جوه المشغل، والشاشة مابتتقفلش لوحدها، والشاشة fullscreen وبتقفل بمفتاح الرجوع\n• زرار الرجوع في المعاينة مابقاش يوقف الأذان لو كان شغال\n• باقي بنود 4.4.7 زي ما هي: المصحف بشاشة كاملة والبار العائم، المشغل الميني فوق البار، قايمة فيديوهات الأذان الجديدة، وأيقونة الترس",
-  "notesAr": "• إصلاح مشغل معاينة فيديو الأذان: الشاشة كانت بتقفل فورًا لأنها شاشة فيديو الأذان نفسها وفيها مؤقت بيقفلها لو مفيش أذان شغال — في وضع المعاينة المؤقت ده اتشال\n• المعاينة شغالة على المسارات التلاتة: الفيديو المدمج أوفلاين، الملف المحمّل من التخزين، ونسخة أونلاين مؤقتة لو مش محمّل\n• أي فشل في التشغيل بيظهر كرسالة جوه المشغل، والشاشة مابتتقفلش لوحدها، والشاشة fullscreen وبتقفل بمفتاح الرجوع\n• زرار الرجوع في المعاينة مابقاش يوقف الأذان لو كان شغال\n• باقي بنود 4.4.7 زي ما هي: المصحف بشاشة كاملة والبار العائم، المشغل الميني فوق البار، قايمة فيديوهات الأذان الجديدة، وأيقونة الترس",
-  "notesEn": "• Fixed the adhan video preview player: the screen closed instantly because it is the adhan overlay activity, which closes itself when no adhan is running - that watchdog is off in preview mode\n• Preview works on all three paths: the bundled clip offline, a downloaded file from storage, and a temporary online stream when the clip is not downloaded\n• Any playback failure now shows a message inside the player instead of closing the screen; the screen is fullscreen and closes with the back key\n• Back in preview no longer stops a running adhan\n• Everything from 4.4.7 stays: full-screen mushaf reader with the floating bar, the mini player above the bar, the new Adhan video gallery, and the gear icon",
+  "notes": "• السبحة الإلكترونية اتعاد تصميمها: هيدر RTL فيه العنوان وأيقونتين دائريتين (تصفير بتأكيد + تخصيص)، شريط أذكار أفقي بتدرّج اختفاء والذكر النشط ذهبي، الذكر بخط كبير فوق زر العداد، حلقة تقدّم بتتحرك بنعومة، نص فرعي «27 / 33» أو «بلا هدف»، شريط أهداف سريع، وصف اختصارات سفلي\n• كل إعدادات التخصيص اتنقلت لشيت سفلي: اللون والشكل والسبحة العائمة بحجم بنسبة مئوية لحظية، مع مراعاة insets\n• الأرقام كلها إنجليزية 0-9 في الشاشة والشيت\n• إصلاح تغطية آخر عنصر في كل التابات: الحشو السفلي بيتحسب تاني بعد ما البار ياخد ارتفاعه الحقيقي، فسطر الحقوق واسم المطور بقى يبان كامل فوق البار. البار نفسه ماتغيرش\n• سطر «المطور — هشام مصطفي» في الروابط وبيفتح شاشة «عن التطبيق»\n• إصلاح مشغل معاينة فيديو الأذان: المعاينة شغالة على المسارات التلاتة وأي فشل بيظهر كرسالة جوه المشغل",
+  "notesAr": "• السبحة الإلكترونية اتعاد تصميمها: هيدر RTL فيه العنوان وأيقونتين دائريتين (تصفير بتأكيد + تخصيص)، شريط أذكار أفقي بتدرّج اختفاء والذكر النشط ذهبي، الذكر بخط كبير فوق زر العداد، حلقة تقدّم بتتحرك بنعومة، نص فرعي «27 / 33» أو «بلا هدف»، شريط أهداف سريع، وصف اختصارات سفلي\n• كل إعدادات التخصيص اتنقلت لشيت سفلي: اللون والشكل والسبحة العائمة بحجم بنسبة مئوية لحظية، مع مراعاة insets\n• الأرقام كلها إنجليزية 0-9 في الشاشة والشيت\n• إصلاح تغطية آخر عنصر في كل التابات: الحشو السفلي بيتحسب تاني بعد ما البار ياخد ارتفاعه الحقيقي، فسطر الحقوق واسم المطور بقى يبان كامل فوق البار. البار نفسه ماتغيرش\n• سطر «المطور — هشام مصطفي» في الروابط وبيفتح شاشة «عن التطبيق»\n• إصلاح مشغل معاينة فيديو الأذان: المعاينة شغالة على المسارات التلاتة وأي فشل بيظهر كرسالة جوه المشغل",
+  "notesEn": "• The tasbih screen was redesigned: RTL header with a title and two round buttons (reset with confirmation, customize), a dhikr strip with soft edge fades and a gold active chip, the dhikr in large type above the counter, a smoothly animated progress ring, a sub label such as 27 / 33 or No target, a quick target row, and a bottom shortcut row\n• All customization moved into a bottom sheet: color, shape, and the floating tasbih with a live percentage size, honoring navigation insets\n• All numbers use Western digits 0-9 on the screen and in the sheet\n• Fixed the last item being covered by the bar on every tab: bottom padding is recomputed once the bar has its real height, so the credits and developer name show fully above the bar. The bar itself is unchanged\n• A Developer - Hesham Mostafa row in the links section that opens the About the app screen\n• Fixed the adhan video preview player: preview works on all three sources and a failure shows a message inside the player",
   "notesI18n": {
     "ar": [
-      "إصلاح مشغل معاينة فيديو الأذان: الشاشة كانت بتقفل فورًا لأنها شاشة فيديو الأذان نفسها وفيها مؤقت بيقفلها لو مفيش أذان شغال — في وضع المعاينة المؤقت ده اتشال",
-      "المعاينة شغالة على المسارات التلاتة: الفيديو المدمج أوفلاين، الملف المحمّل من التخزين، ونسخة أونلاين مؤقتة لو مش محمّل",
-      "أي فشل في التشغيل بيظهر كرسالة جوه المشغل، والشاشة مابتتقفلش لوحدها، والشاشة fullscreen وبتقفل بمفتاح الرجوع",
-      "زرار الرجوع في المعاينة مابقاش يوقف الأذان لو كان شغال",
-      "باقي بنود 4.4.7 زي ما هي: المصحف بشاشة كاملة والبار العائم، المشغل الميني فوق البار، قايمة فيديوهات الأذان الجديدة، وأيقونة الترس"
+      "السبحة الإلكترونية اتعاد تصميمها: هيدر RTL فيه العنوان وأيقونتين دائريتين (تصفير بتأكيد + تخصيص)، شريط أذكار أفقي بتدرّج اختفاء والذكر النشط ذهبي، الذكر بخط كبير فوق زر العداد، حلقة تقدّم بتتحرك بنعومة، نص فرعي «27 / 33» أو «بلا هدف»، شريط أهداف سريع، وصف اختصارات سفلي",
+      "كل إعدادات التخصيص اتنقلت لشيت سفلي: اللون والشكل والسبحة العائمة بحجم بنسبة مئوية لحظية، مع مراعاة insets",
+      "الأرقام كلها إنجليزية 0-9 في الشاشة والشيت",
+      "إصلاح تغطية آخر عنصر في كل التابات: الحشو السفلي بيتحسب تاني بعد ما البار ياخد ارتفاعه الحقيقي، فسطر الحقوق واسم المطور بقى يبان كامل فوق البار. البار نفسه ماتغيرش",
+      "سطر «المطور — هشام مصطفي» في الروابط وبيفتح شاشة «عن التطبيق»",
+      "إصلاح مشغل معاينة فيديو الأذان: المعاينة شغالة على المسارات التلاتة وأي فشل بيظهر كرسالة جوه المشغل"
     ],
     "en": [
-      "Fixed the adhan video preview player: the screen closed instantly because it is the adhan overlay activity, which closes itself when no adhan is running - that watchdog is off in preview mode",
-      "Preview works on all three paths: the bundled clip offline, a downloaded file from storage, and a temporary online stream when the clip is not downloaded",
-      "Any playback failure now shows a message inside the player instead of closing the screen; the screen is fullscreen and closes with the back key",
-      "Back in preview no longer stops a running adhan",
-      "Everything from 4.4.7 stays: full-screen mushaf reader with the floating bar, the mini player above the bar, the new Adhan video gallery, and the gear icon"
+      "The tasbih screen was redesigned: RTL header with a title and two round buttons (reset with confirmation, customize), a dhikr strip with soft edge fades and a gold active chip, the dhikr in large type above the counter, a smoothly animated progress ring, a sub label such as 27 / 33 or No target, a quick target row, and a bottom shortcut row",
+      "All customization moved into a bottom sheet: color, shape, and the floating tasbih with a live percentage size, honoring navigation insets",
+      "All numbers use Western digits 0-9 on the screen and in the sheet",
+      "Fixed the last item being covered by the bar on every tab: bottom padding is recomputed once the bar has its real height, so the credits and developer name show fully above the bar. The bar itself is unchanged",
+      "A Developer - Hesham Mostafa row in the links section that opens the About the app screen",
+      "Fixed the adhan video preview player: preview works on all three sources and a failure shows a message inside the player"
     ],
     "fr": [
-      "Fixed the adhan video preview player: the screen closed instantly because it is the adhan overlay activity, which closes itself when no adhan is running - that watchdog is off in preview mode",
-      "Preview works on all three paths: the bundled clip offline, a downloaded file from storage, and a temporary online stream when the clip is not downloaded",
-      "Any playback failure now shows a message inside the player instead of closing the screen; the screen is fullscreen and closes with the back key",
-      "Back in preview no longer stops a running adhan",
-      "Everything from 4.4.7 stays: full-screen mushaf reader with the floating bar, the mini player above the bar, the new Adhan video gallery, and the gear icon"
+      "The tasbih screen was redesigned: RTL header with a title and two round buttons (reset with confirmation, customize), a dhikr strip with soft edge fades and a gold active chip, the dhikr in large type above the counter, a smoothly animated progress ring, a sub label such as 27 / 33 or No target, a quick target row, and a bottom shortcut row",
+      "All customization moved into a bottom sheet: color, shape, and the floating tasbih with a live percentage size, honoring navigation insets",
+      "All numbers use Western digits 0-9 on the screen and in the sheet",
+      "Fixed the last item being covered by the bar on every tab: bottom padding is recomputed once the bar has its real height, so the credits and developer name show fully above the bar. The bar itself is unchanged",
+      "A Developer - Hesham Mostafa row in the links section that opens the About the app screen",
+      "Fixed the adhan video preview player: preview works on all three sources and a failure shows a message inside the player"
     ],
     "de": [
-      "Fixed the adhan video preview player: the screen closed instantly because it is the adhan overlay activity, which closes itself when no adhan is running - that watchdog is off in preview mode",
-      "Preview works on all three paths: the bundled clip offline, a downloaded file from storage, and a temporary online stream when the clip is not downloaded",
-      "Any playback failure now shows a message inside the player instead of closing the screen; the screen is fullscreen and closes with the back key",
-      "Back in preview no longer stops a running adhan",
-      "Everything from 4.4.7 stays: full-screen mushaf reader with the floating bar, the mini player above the bar, the new Adhan video gallery, and the gear icon"
+      "The tasbih screen was redesigned: RTL header with a title and two round buttons (reset with confirmation, customize), a dhikr strip with soft edge fades and a gold active chip, the dhikr in large type above the counter, a smoothly animated progress ring, a sub label such as 27 / 33 or No target, a quick target row, and a bottom shortcut row",
+      "All customization moved into a bottom sheet: color, shape, and the floating tasbih with a live percentage size, honoring navigation insets",
+      "All numbers use Western digits 0-9 on the screen and in the sheet",
+      "Fixed the last item being covered by the bar on every tab: bottom padding is recomputed once the bar has its real height, so the credits and developer name show fully above the bar. The bar itself is unchanged",
+      "A Developer - Hesham Mostafa row in the links section that opens the About the app screen",
+      "Fixed the adhan video preview player: preview works on all three sources and a failure shows a message inside the player"
     ],
     "zh": [
-      "Fixed the adhan video preview player: the screen closed instantly because it is the adhan overlay activity, which closes itself when no adhan is running - that watchdog is off in preview mode",
-      "Preview works on all three paths: the bundled clip offline, a downloaded file from storage, and a temporary online stream when the clip is not downloaded",
-      "Any playback failure now shows a message inside the player instead of closing the screen; the screen is fullscreen and closes with the back key",
-      "Back in preview no longer stops a running adhan",
-      "Everything from 4.4.7 stays: full-screen mushaf reader with the floating bar, the mini player above the bar, the new Adhan video gallery, and the gear icon"
+      "The tasbih screen was redesigned: RTL header with a title and two round buttons (reset with confirmation, customize), a dhikr strip with soft edge fades and a gold active chip, the dhikr in large type above the counter, a smoothly animated progress ring, a sub label such as 27 / 33 or No target, a quick target row, and a bottom shortcut row",
+      "All customization moved into a bottom sheet: color, shape, and the floating tasbih with a live percentage size, honoring navigation insets",
+      "All numbers use Western digits 0-9 on the screen and in the sheet",
+      "Fixed the last item being covered by the bar on every tab: bottom padding is recomputed once the bar has its real height, so the credits and developer name show fully above the bar. The bar itself is unchanged",
+      "A Developer - Hesham Mostafa row in the links section that opens the About the app screen",
+      "Fixed the adhan video preview player: preview works on all three sources and a failure shows a message inside the player"
     ],
     "ja": [
-      "Fixed the adhan video preview player: the screen closed instantly because it is the adhan overlay activity, which closes itself when no adhan is running - that watchdog is off in preview mode",
-      "Preview works on all three paths: the bundled clip offline, a downloaded file from storage, and a temporary online stream when the clip is not downloaded",
-      "Any playback failure now shows a message inside the player instead of closing the screen; the screen is fullscreen and closes with the back key",
-      "Back in preview no longer stops a running adhan",
-      "Everything from 4.4.7 stays: full-screen mushaf reader with the floating bar, the mini player above the bar, the new Adhan video gallery, and the gear icon"
+      "The tasbih screen was redesigned: RTL header with a title and two round buttons (reset with confirmation, customize), a dhikr strip with soft edge fades and a gold active chip, the dhikr in large type above the counter, a smoothly animated progress ring, a sub label such as 27 / 33 or No target, a quick target row, and a bottom shortcut row",
+      "All customization moved into a bottom sheet: color, shape, and the floating tasbih with a live percentage size, honoring navigation insets",
+      "All numbers use Western digits 0-9 on the screen and in the sheet",
+      "Fixed the last item being covered by the bar on every tab: bottom padding is recomputed once the bar has its real height, so the credits and developer name show fully above the bar. The bar itself is unchanged",
+      "A Developer - Hesham Mostafa row in the links section that opens the About the app screen",
+      "Fixed the adhan video preview player: preview works on all three sources and a failure shows a message inside the player"
     ]
   }
 }
