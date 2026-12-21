@@ -1,49 +1,43 @@
 {
-  "versionCode": 79,
-  "versionName": "4.4.13",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.13/Fajr-Al-Furqan-4.4.13.apk",
-  "sha256": "be3da7c5c8c5ab592da868555a09d3090bc44abf1ea6f929ee66e0df4f9cedae",
+  "versionCode": 80,
+  "versionName": "4.4.14",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.14/Fajr-Al-Furqan-4.4.14.apk",
+  "sha256": "5d3131ab6e7d3aaa32444f5d1efca2aaf9c202393708bc8bead968ec09d02589",
   "size": 21795177,
   "changelog": "changelog.json",
-  "notes": "• أنيميشن دخول وخروج لشاشة فيديو الأذان: ظهور تدريجي + تكبير خفيف (1.04 → 1.0) في 650ms، وزر الإغلاق بعده بـ120ms، وتلاشي مع تصغير بسيط في 400ms عند الإغلاق\n• الفيديو بيبدأ يظهر بعد ما أول إطار يبقى جاهز، فمفيش لحظة سودة\n• الفيديو بيلف طول ما الأذان شغال وبيقف ويكمل معه وبيقفل لما يخلص\n• باقي بنود 4.4.12: فيديو واحد مدمج وأربعة تتحمّل مرة واحدة، إصلاح المعاينة، حشو الفوتر، وخلفية البار المعتمة",
-  "notesAr": "• أنيميشن دخول وخروج لشاشة فيديو الأذان: ظهور تدريجي + تكبير خفيف (1.04 → 1.0) في 650ms، وزر الإغلاق بعده بـ120ms، وتلاشي مع تصغير بسيط في 400ms عند الإغلاق\n• الفيديو بيبدأ يظهر بعد ما أول إطار يبقى جاهز، فمفيش لحظة سودة\n• الفيديو بيلف طول ما الأذان شغال وبيقف ويكمل معه وبيقفل لما يخلص\n• باقي بنود 4.4.12: فيديو واحد مدمج وأربعة تتحمّل مرة واحدة، إصلاح المعاينة، حشو الفوتر، وخلفية البار المعتمة",
-  "notesEn": "• Enter and exit animations for the adhan video screen: fade in with a slight scale (1.04 to 1.0) over 650ms, the close button 120ms later, and a 400ms fade with a small scale on close\n• The video only reveals once its first frame is ready, so there is no black moment\n• The video loops while the adhan plays, pauses and resumes with it, and closes when it ends\n• Everything from 4.4.12 stays: one bundled clip plus four that download once, the preview fix, the footer padding, and the opaque bar",
+  "notes": "• إصلاح معاينة الفيديو: كل كارت بيفتح الفيديو بتاعه (asset المدمج أو الملف المحمّل أو بث من رابطه) بدل ما كان بيرجع للفيديو الأول\n• شاشة فيديو الأذان immersive: الشريط وأزرار التنقل مخفيين، والفيديو كامل جوه المساحة الآمنة، والفراغ بلون الفيديو الكحلي، وزر الإغلاق في مكان آمن\n• شاشة السبحة بقت في ارتفاع واحد من غير سكرول: هيدر ثابت، دايرة العداد بتاخد المساحة المتاحة وبتتوسط، وكل العناصر فوق البار بمسافة 16dp",
+  "notesAr": "• إصلاح معاينة الفيديو: كل كارت بيفتح الفيديو بتاعه (asset المدمج أو الملف المحمّل أو بث من رابطه) بدل ما كان بيرجع للفيديو الأول\n• شاشة فيديو الأذان immersive: الشريط وأزرار التنقل مخفيين، والفيديو كامل جوه المساحة الآمنة، والفراغ بلون الفيديو الكحلي، وزر الإغلاق في مكان آمن\n• شاشة السبحة بقت في ارتفاع واحد من غير سكرول: هيدر ثابت، دايرة العداد بتاخد المساحة المتاحة وبتتوسط، وكل العناصر فوق البار بمسافة 16dp",
+  "notesEn": "• Preview fix: every card opens its own clip (the bundled asset, the downloaded file, or a stream of its own URL) instead of always falling back to the first video\n• The adhan video screen is properly immersive: system bars hidden, the whole frame inside the safe area, gaps in the clip's navy colour, and the close button in a safe spot\n• The tasbih screen now fits one screen with no scrolling: fixed header, the counter takes the available height and is centred, and everything clears the bar by 16dp",
   "notesI18n": {
     "ar": [
-      "أنيميشن دخول وخروج لشاشة فيديو الأذان: ظهور تدريجي + تكبير خفيف (1.04 → 1.0) في 650ms، وزر الإغلاق بعده بـ120ms، وتلاشي مع تصغير بسيط في 400ms عند الإغلاق",
-      "الفيديو بيبدأ يظهر بعد ما أول إطار يبقى جاهز، فمفيش لحظة سودة",
-      "الفيديو بيلف طول ما الأذان شغال وبيقف ويكمل معه وبيقفل لما يخلص",
-      "باقي بنود 4.4.12: فيديو واحد مدمج وأربعة تتحمّل مرة واحدة، إصلاح المعاينة، حشو الفوتر، وخلفية البار المعتمة"
+      "إصلاح معاينة الفيديو: كل كارت بيفتح الفيديو بتاعه (asset المدمج أو الملف المحمّل أو بث من رابطه) بدل ما كان بيرجع للفيديو الأول",
+      "شاشة فيديو الأذان immersive: الشريط وأزرار التنقل مخفيين، والفيديو كامل جوه المساحة الآمنة، والفراغ بلون الفيديو الكحلي، وزر الإغلاق في مكان آمن",
+      "شاشة السبحة بقت في ارتفاع واحد من غير سكرول: هيدر ثابت، دايرة العداد بتاخد المساحة المتاحة وبتتوسط، وكل العناصر فوق البار بمسافة 16dp"
     ],
     "en": [
-      "Enter and exit animations for the adhan video screen: fade in with a slight scale (1.04 to 1.0) over 650ms, the close button 120ms later, and a 400ms fade with a small scale on close",
-      "The video only reveals once its first frame is ready, so there is no black moment",
-      "The video loops while the adhan plays, pauses and resumes with it, and closes when it ends",
-      "Everything from 4.4.12 stays: one bundled clip plus four that download once, the preview fix, the footer padding, and the opaque bar"
+      "Preview fix: every card opens its own clip (the bundled asset, the downloaded file, or a stream of its own URL) instead of always falling back to the first video",
+      "The adhan video screen is properly immersive: system bars hidden, the whole frame inside the safe area, gaps in the clip's navy colour, and the close button in a safe spot",
+      "The tasbih screen now fits one screen with no scrolling: fixed header, the counter takes the available height and is centred, and everything clears the bar by 16dp"
     ],
     "fr": [
-      "Enter and exit animations for the adhan video screen: fade in with a slight scale (1.04 to 1.0) over 650ms, the close button 120ms later, and a 400ms fade with a small scale on close",
-      "The video only reveals once its first frame is ready, so there is no black moment",
-      "The video loops while the adhan plays, pauses and resumes with it, and closes when it ends",
-      "Everything from 4.4.12 stays: one bundled clip plus four that download once, the preview fix, the footer padding, and the opaque bar"
+      "Preview fix: every card opens its own clip (the bundled asset, the downloaded file, or a stream of its own URL) instead of always falling back to the first video",
+      "The adhan video screen is properly immersive: system bars hidden, the whole frame inside the safe area, gaps in the clip's navy colour, and the close button in a safe spot",
+      "The tasbih screen now fits one screen with no scrolling: fixed header, the counter takes the available height and is centred, and everything clears the bar by 16dp"
     ],
     "de": [
-      "Enter and exit animations for the adhan video screen: fade in with a slight scale (1.04 to 1.0) over 650ms, the close button 120ms later, and a 400ms fade with a small scale on close",
-      "The video only reveals once its first frame is ready, so there is no black moment",
-      "The video loops while the adhan plays, pauses and resumes with it, and closes when it ends",
-      "Everything from 4.4.12 stays: one bundled clip plus four that download once, the preview fix, the footer padding, and the opaque bar"
+      "Preview fix: every card opens its own clip (the bundled asset, the downloaded file, or a stream of its own URL) instead of always falling back to the first video",
+      "The adhan video screen is properly immersive: system bars hidden, the whole frame inside the safe area, gaps in the clip's navy colour, and the close button in a safe spot",
+      "The tasbih screen now fits one screen with no scrolling: fixed header, the counter takes the available height and is centred, and everything clears the bar by 16dp"
     ],
     "zh": [
-      "Enter and exit animations for the adhan video screen: fade in with a slight scale (1.04 to 1.0) over 650ms, the close button 120ms later, and a 400ms fade with a small scale on close",
-      "The video only reveals once its first frame is ready, so there is no black moment",
-      "The video loops while the adhan plays, pauses and resumes with it, and closes when it ends",
-      "Everything from 4.4.12 stays: one bundled clip plus four that download once, the preview fix, the footer padding, and the opaque bar"
+      "Preview fix: every card opens its own clip (the bundled asset, the downloaded file, or a stream of its own URL) instead of always falling back to the first video",
+      "The adhan video screen is properly immersive: system bars hidden, the whole frame inside the safe area, gaps in the clip's navy colour, and the close button in a safe spot",
+      "The tasbih screen now fits one screen with no scrolling: fixed header, the counter takes the available height and is centred, and everything clears the bar by 16dp"
     ],
     "ja": [
-      "Enter and exit animations for the adhan video screen: fade in with a slight scale (1.04 to 1.0) over 650ms, the close button 120ms later, and a 400ms fade with a small scale on close",
-      "The video only reveals once its first frame is ready, so there is no black moment",
-      "The video loops while the adhan plays, pauses and resumes with it, and closes when it ends",
-      "Everything from 4.4.12 stays: one bundled clip plus four that download once, the preview fix, the footer padding, and the opaque bar"
+      "Preview fix: every card opens its own clip (the bundled asset, the downloaded file, or a stream of its own URL) instead of always falling back to the first video",
+      "The adhan video screen is properly immersive: system bars hidden, the whole frame inside the safe area, gaps in the clip's navy colour, and the close button in a safe spot",
+      "The tasbih screen now fits one screen with no scrolling: fixed header, the counter takes the available height and is centred, and everything clears the bar by 16dp"
     ]
   }
 }
