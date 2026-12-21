@@ -1,43 +1,49 @@
 {
-  "versionCode": 85,
-  "versionName": "4.4.19",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.19/Fajr-Al-Furqan-4.4.19.apk",
-  "sha256": "587658ae3462e59972a342bef6a012b47f42d8e4a94c347f166dad72270f143a",
+  "versionCode": 86,
+  "versionName": "4.4.20",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.20/Fajr-Al-Furqan-4.4.20.apk",
+  "sha256": "31f289a7b12e651c817fefff71118ff7a6a4d71137279b524743cd600b9549d4",
   "size": 21893714,
   "changelog": "changelog.json",
-  "notes": "• المساحة السفلية في الإعدادات بقت Spacer حقيقي في آخر السكرول بارتفاع 110dp + navigationBars inset، مش padding\n• الفوتر الأصلي بس (الحقوق + التوقيع الذهبي) ومفيش قسم مكرر\n• خلفية البار معتمة تمامًا 0xFF12252C",
-  "notesAr": "• المساحة السفلية في الإعدادات بقت Spacer حقيقي في آخر السكرول بارتفاع 110dp + navigationBars inset، مش padding\n• الفوتر الأصلي بس (الحقوق + التوقيع الذهبي) ومفيش قسم مكرر\n• خلفية البار معتمة تمامًا 0xFF12252C",
-  "notesEn": "• Settings now ends with a real spacer of 110dp plus the navigation bar inset instead of padding\n• Only the original footer remains (credits plus the gold signature); no duplicate section\n• The bar background is fully opaque at 0xFF12252C",
+  "notes": "• النصوص الناقصة في الأذكار: آية الكرسي (2:255) وخواتيم سورة البقرة (2:285-286) اتحطّوا كاملين حرفيًا من نص القرآن الموجود جوه التطبيق نفسه بدل الاختصار بـ«...»\n• آخر الصفحة بقى فيها فراغ حقيقي (110dp + مساحة شريط النظام) عشان الشريط العائم مايغطيش آخر عنصر\n• بند «فيديو مع الأذان» اتنقل جوه قسم «فيديو الأذان» بعنوان «فيديو مع الأذان» وشرح: «يعرض الفيديو اللي مختاره مع صوت الأذان، ولو مش عايز الفيديو يظهر قم بإغلاق هذا الخيار»\n• قائمة الفيديوهات: الفيديو المختار عليه دايرة ذهبية بعلامة ✓ جوه الصورة وحد ذهبي 2dp وخلفية مائلة للذهبي والعنوان بالذهبي مع سطر «✓ الفيديو المختار»، والباقي عادي واختيار واحد بس في المرة",
+  "notesAr": "• النصوص الناقصة في الأذكار: آية الكرسي (2:255) وخواتيم سورة البقرة (2:285-286) اتحطّوا كاملين حرفيًا من نص القرآن الموجود جوه التطبيق نفسه بدل الاختصار بـ«...»\n• آخر الصفحة بقى فيها فراغ حقيقي (110dp + مساحة شريط النظام) عشان الشريط العائم مايغطيش آخر عنصر\n• بند «فيديو مع الأذان» اتنقل جوه قسم «فيديو الأذان» بعنوان «فيديو مع الأذان» وشرح: «يعرض الفيديو اللي مختاره مع صوت الأذان، ولو مش عايز الفيديو يظهر قم بإغلاق هذا الخيار»\n• قائمة الفيديوهات: الفيديو المختار عليه دايرة ذهبية بعلامة ✓ جوه الصورة وحد ذهبي 2dp وخلفية مائلة للذهبي والعنوان بالذهبي مع سطر «✓ الفيديو المختار»، والباقي عادي واختيار واحد بس في المرة",
+  "notesEn": "• Missing adhkar texts: Ayat al-Kursi (2:255) and the closing verses of Al-Baqara (2:285-286) are now complete, taken verbatim from the Quran text shipped inside the app instead of being cut with an ellipsis\n• The end of the page now carries a real spacer (110dp plus the navigation bar inset) so the floating bar never covers the last item\n• The video-with-adhan row moved into the Adhan video section as \"Video with the adhan\": plays the clip you picked together with the adhan, and you close this option if you do not want the video to show\n• Video list: the chosen clip gets a gold check badge inside its thumbnail, a 2dp gold border, a gold-tinted card and a gold title with a \"Selected\" line; the other cards stay plain and only one clip is selected at a time",
   "notesI18n": {
     "ar": [
-      "المساحة السفلية في الإعدادات بقت Spacer حقيقي في آخر السكرول بارتفاع 110dp + navigationBars inset، مش padding",
-      "الفوتر الأصلي بس (الحقوق + التوقيع الذهبي) ومفيش قسم مكرر",
-      "خلفية البار معتمة تمامًا 0xFF12252C"
+      "النصوص الناقصة في الأذكار: آية الكرسي (2:255) وخواتيم سورة البقرة (2:285-286) اتحطّوا كاملين حرفيًا من نص القرآن الموجود جوه التطبيق نفسه بدل الاختصار بـ«...»",
+      "آخر الصفحة بقى فيها فراغ حقيقي (110dp + مساحة شريط النظام) عشان الشريط العائم مايغطيش آخر عنصر",
+      "بند «فيديو مع الأذان» اتنقل جوه قسم «فيديو الأذان» بعنوان «فيديو مع الأذان» وشرح: «يعرض الفيديو اللي مختاره مع صوت الأذان، ولو مش عايز الفيديو يظهر قم بإغلاق هذا الخيار»",
+      "قائمة الفيديوهات: الفيديو المختار عليه دايرة ذهبية بعلامة ✓ جوه الصورة وحد ذهبي 2dp وخلفية مائلة للذهبي والعنوان بالذهبي مع سطر «✓ الفيديو المختار»، والباقي عادي واختيار واحد بس في المرة"
     ],
     "en": [
-      "Settings now ends with a real spacer of 110dp plus the navigation bar inset instead of padding",
-      "Only the original footer remains (credits plus the gold signature); no duplicate section",
-      "The bar background is fully opaque at 0xFF12252C"
+      "Missing adhkar texts: Ayat al-Kursi (2:255) and the closing verses of Al-Baqara (2:285-286) are now complete, taken verbatim from the Quran text shipped inside the app instead of being cut with an ellipsis",
+      "The end of the page now carries a real spacer (110dp plus the navigation bar inset) so the floating bar never covers the last item",
+      "The video-with-adhan row moved into the Adhan video section as \"Video with the adhan\": plays the clip you picked together with the adhan, and you close this option if you do not want the video to show",
+      "Video list: the chosen clip gets a gold check badge inside its thumbnail, a 2dp gold border, a gold-tinted card and a gold title with a \"Selected\" line; the other cards stay plain and only one clip is selected at a time"
     ],
     "fr": [
-      "Settings now ends with a real spacer of 110dp plus the navigation bar inset instead of padding",
-      "Only the original footer remains (credits plus the gold signature); no duplicate section",
-      "The bar background is fully opaque at 0xFF12252C"
+      "Missing adhkar texts: Ayat al-Kursi (2:255) and the closing verses of Al-Baqara (2:285-286) are now complete, taken verbatim from the Quran text shipped inside the app instead of being cut with an ellipsis",
+      "The end of the page now carries a real spacer (110dp plus the navigation bar inset) so the floating bar never covers the last item",
+      "The video-with-adhan row moved into the Adhan video section as \"Video with the adhan\": plays the clip you picked together with the adhan, and you close this option if you do not want the video to show",
+      "Video list: the chosen clip gets a gold check badge inside its thumbnail, a 2dp gold border, a gold-tinted card and a gold title with a \"Selected\" line; the other cards stay plain and only one clip is selected at a time"
     ],
     "de": [
-      "Settings now ends with a real spacer of 110dp plus the navigation bar inset instead of padding",
-      "Only the original footer remains (credits plus the gold signature); no duplicate section",
-      "The bar background is fully opaque at 0xFF12252C"
+      "Missing adhkar texts: Ayat al-Kursi (2:255) and the closing verses of Al-Baqara (2:285-286) are now complete, taken verbatim from the Quran text shipped inside the app instead of being cut with an ellipsis",
+      "The end of the page now carries a real spacer (110dp plus the navigation bar inset) so the floating bar never covers the last item",
+      "The video-with-adhan row moved into the Adhan video section as \"Video with the adhan\": plays the clip you picked together with the adhan, and you close this option if you do not want the video to show",
+      "Video list: the chosen clip gets a gold check badge inside its thumbnail, a 2dp gold border, a gold-tinted card and a gold title with a \"Selected\" line; the other cards stay plain and only one clip is selected at a time"
     ],
     "zh": [
-      "Settings now ends with a real spacer of 110dp plus the navigation bar inset instead of padding",
-      "Only the original footer remains (credits plus the gold signature); no duplicate section",
-      "The bar background is fully opaque at 0xFF12252C"
+      "Missing adhkar texts: Ayat al-Kursi (2:255) and the closing verses of Al-Baqara (2:285-286) are now complete, taken verbatim from the Quran text shipped inside the app instead of being cut with an ellipsis",
+      "The end of the page now carries a real spacer (110dp plus the navigation bar inset) so the floating bar never covers the last item",
+      "The video-with-adhan row moved into the Adhan video section as \"Video with the adhan\": plays the clip you picked together with the adhan, and you close this option if you do not want the video to show",
+      "Video list: the chosen clip gets a gold check badge inside its thumbnail, a 2dp gold border, a gold-tinted card and a gold title with a \"Selected\" line; the other cards stay plain and only one clip is selected at a time"
     ],
     "ja": [
-      "Settings now ends with a real spacer of 110dp plus the navigation bar inset instead of padding",
-      "Only the original footer remains (credits plus the gold signature); no duplicate section",
-      "The bar background is fully opaque at 0xFF12252C"
+      "Missing adhkar texts: Ayat al-Kursi (2:255) and the closing verses of Al-Baqara (2:285-286) are now complete, taken verbatim from the Quran text shipped inside the app instead of being cut with an ellipsis",
+      "The end of the page now carries a real spacer (110dp plus the navigation bar inset) so the floating bar never covers the last item",
+      "The video-with-adhan row moved into the Adhan video section as \"Video with the adhan\": plays the clip you picked together with the adhan, and you close this option if you do not want the video to show",
+      "Video list: the chosen clip gets a gold check badge inside its thumbnail, a 2dp gold border, a gold-tinted card and a gold title with a \"Selected\" line; the other cards stay plain and only one clip is selected at a time"
     ]
   }
 }
