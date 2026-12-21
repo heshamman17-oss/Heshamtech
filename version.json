@@ -1,61 +1,49 @@
 {
-  "versionCode": 78,
-  "versionName": "4.4.12",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.12/Fajr-Al-Furqan-4.4.12.apk",
-  "sha256": "bd6afb668d4dd8f29671b6a472b890ba9bf4bfa6502aa303c7fd5248025ec364",
+  "versionCode": 79,
+  "versionName": "4.4.13",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.13/Fajr-Al-Furqan-4.4.13.apk",
+  "sha256": "be3da7c5c8c5ab592da868555a09d3090bc44abf1ea6f929ee66e0df4f9cedae",
   "size": 21795177,
   "changelog": "changelog.json",
-  "notes": "• فيديو واحد مدمج بالجودة الأصلية (مسجد وقت الفجر) وأربعة تتحمّل مرة واحدة وتتخزن على الجهاز: مصحف مفتوح، فانوس ومحراب، جوّه المسجد، مأذنة بالليل\n• إصلاح المعاينة نهائيًا: المشغل بينسخ الـasset لملف في الكاش ويشغّله من المسار، فالمعاينة شغالة للمدمج والمحمّل والأونلاين، وأي خطأ بيظهر بكوده\n• الفيديو وقت الأذان بيلف طول ما الصوت شغال وبيقف ويكمل مع الأذان وبيقفل لما يخلص\n• القايمة بتقرأ العدد من الموجود فعلاً مش ثابت على ٣\n• الفوتر: اتشال السطر المكرر، واسم المطور الأصلي بيفتح «عن التطبيق»، والحشو السفلي بيتحسب من ارتفاع البار الحقيقي + inset + 28dp\n• خلفية البار معتمة تمامًا",
-  "notesAr": "• فيديو واحد مدمج بالجودة الأصلية (مسجد وقت الفجر) وأربعة تتحمّل مرة واحدة وتتخزن على الجهاز: مصحف مفتوح، فانوس ومحراب، جوّه المسجد، مأذنة بالليل\n• إصلاح المعاينة نهائيًا: المشغل بينسخ الـasset لملف في الكاش ويشغّله من المسار، فالمعاينة شغالة للمدمج والمحمّل والأونلاين، وأي خطأ بيظهر بكوده\n• الفيديو وقت الأذان بيلف طول ما الصوت شغال وبيقف ويكمل مع الأذان وبيقفل لما يخلص\n• القايمة بتقرأ العدد من الموجود فعلاً مش ثابت على ٣\n• الفوتر: اتشال السطر المكرر، واسم المطور الأصلي بيفتح «عن التطبيق»، والحشو السفلي بيتحسب من ارتفاع البار الحقيقي + inset + 28dp\n• خلفية البار معتمة تمامًا",
-  "notesEn": "• One clip is bundled at full quality (Mosque at dawn) and four download once and stay on the device: Open mushaf, Lantern and mihrab, Inside the mosque, Minaret at night\n• Preview fixed for good: the player copies the asset to a cache file and plays that path, so preview works for the bundled, downloaded and online cases, and any failure shows its error code\n• The adhan-time video loops while the adhan plays, pauses and resumes with it, and closes when it ends\n• The list reads however many clips exist instead of a fixed three\n• Footer: the duplicate row is gone, the original developer name opens About, and the bottom padding is computed from the real bar height plus the inset and 28dp\n• The bar background is fully opaque",
+  "notes": "• أنيميشن دخول وخروج لشاشة فيديو الأذان: ظهور تدريجي + تكبير خفيف (1.04 → 1.0) في 650ms، وزر الإغلاق بعده بـ120ms، وتلاشي مع تصغير بسيط في 400ms عند الإغلاق\n• الفيديو بيبدأ يظهر بعد ما أول إطار يبقى جاهز، فمفيش لحظة سودة\n• الفيديو بيلف طول ما الأذان شغال وبيقف ويكمل معه وبيقفل لما يخلص\n• باقي بنود 4.4.12: فيديو واحد مدمج وأربعة تتحمّل مرة واحدة، إصلاح المعاينة، حشو الفوتر، وخلفية البار المعتمة",
+  "notesAr": "• أنيميشن دخول وخروج لشاشة فيديو الأذان: ظهور تدريجي + تكبير خفيف (1.04 → 1.0) في 650ms، وزر الإغلاق بعده بـ120ms، وتلاشي مع تصغير بسيط في 400ms عند الإغلاق\n• الفيديو بيبدأ يظهر بعد ما أول إطار يبقى جاهز، فمفيش لحظة سودة\n• الفيديو بيلف طول ما الأذان شغال وبيقف ويكمل معه وبيقفل لما يخلص\n• باقي بنود 4.4.12: فيديو واحد مدمج وأربعة تتحمّل مرة واحدة، إصلاح المعاينة، حشو الفوتر، وخلفية البار المعتمة",
+  "notesEn": "• Enter and exit animations for the adhan video screen: fade in with a slight scale (1.04 to 1.0) over 650ms, the close button 120ms later, and a 400ms fade with a small scale on close\n• The video only reveals once its first frame is ready, so there is no black moment\n• The video loops while the adhan plays, pauses and resumes with it, and closes when it ends\n• Everything from 4.4.12 stays: one bundled clip plus four that download once, the preview fix, the footer padding, and the opaque bar",
   "notesI18n": {
     "ar": [
-      "فيديو واحد مدمج بالجودة الأصلية (مسجد وقت الفجر) وأربعة تتحمّل مرة واحدة وتتخزن على الجهاز: مصحف مفتوح، فانوس ومحراب، جوّه المسجد، مأذنة بالليل",
-      "إصلاح المعاينة نهائيًا: المشغل بينسخ الـasset لملف في الكاش ويشغّله من المسار، فالمعاينة شغالة للمدمج والمحمّل والأونلاين، وأي خطأ بيظهر بكوده",
-      "الفيديو وقت الأذان بيلف طول ما الصوت شغال وبيقف ويكمل مع الأذان وبيقفل لما يخلص",
-      "القايمة بتقرأ العدد من الموجود فعلاً مش ثابت على ٣",
-      "الفوتر: اتشال السطر المكرر، واسم المطور الأصلي بيفتح «عن التطبيق»، والحشو السفلي بيتحسب من ارتفاع البار الحقيقي + inset + 28dp",
-      "خلفية البار معتمة تمامًا"
+      "أنيميشن دخول وخروج لشاشة فيديو الأذان: ظهور تدريجي + تكبير خفيف (1.04 → 1.0) في 650ms، وزر الإغلاق بعده بـ120ms، وتلاشي مع تصغير بسيط في 400ms عند الإغلاق",
+      "الفيديو بيبدأ يظهر بعد ما أول إطار يبقى جاهز، فمفيش لحظة سودة",
+      "الفيديو بيلف طول ما الأذان شغال وبيقف ويكمل معه وبيقفل لما يخلص",
+      "باقي بنود 4.4.12: فيديو واحد مدمج وأربعة تتحمّل مرة واحدة، إصلاح المعاينة، حشو الفوتر، وخلفية البار المعتمة"
     ],
     "en": [
-      "One clip is bundled at full quality (Mosque at dawn) and four download once and stay on the device: Open mushaf, Lantern and mihrab, Inside the mosque, Minaret at night",
-      "Preview fixed for good: the player copies the asset to a cache file and plays that path, so preview works for the bundled, downloaded and online cases, and any failure shows its error code",
-      "The adhan-time video loops while the adhan plays, pauses and resumes with it, and closes when it ends",
-      "The list reads however many clips exist instead of a fixed three",
-      "Footer: the duplicate row is gone, the original developer name opens About, and the bottom padding is computed from the real bar height plus the inset and 28dp",
-      "The bar background is fully opaque"
+      "Enter and exit animations for the adhan video screen: fade in with a slight scale (1.04 to 1.0) over 650ms, the close button 120ms later, and a 400ms fade with a small scale on close",
+      "The video only reveals once its first frame is ready, so there is no black moment",
+      "The video loops while the adhan plays, pauses and resumes with it, and closes when it ends",
+      "Everything from 4.4.12 stays: one bundled clip plus four that download once, the preview fix, the footer padding, and the opaque bar"
     ],
     "fr": [
-      "One clip is bundled at full quality (Mosque at dawn) and four download once and stay on the device: Open mushaf, Lantern and mihrab, Inside the mosque, Minaret at night",
-      "Preview fixed for good: the player copies the asset to a cache file and plays that path, so preview works for the bundled, downloaded and online cases, and any failure shows its error code",
-      "The adhan-time video loops while the adhan plays, pauses and resumes with it, and closes when it ends",
-      "The list reads however many clips exist instead of a fixed three",
-      "Footer: the duplicate row is gone, the original developer name opens About, and the bottom padding is computed from the real bar height plus the inset and 28dp",
-      "The bar background is fully opaque"
+      "Enter and exit animations for the adhan video screen: fade in with a slight scale (1.04 to 1.0) over 650ms, the close button 120ms later, and a 400ms fade with a small scale on close",
+      "The video only reveals once its first frame is ready, so there is no black moment",
+      "The video loops while the adhan plays, pauses and resumes with it, and closes when it ends",
+      "Everything from 4.4.12 stays: one bundled clip plus four that download once, the preview fix, the footer padding, and the opaque bar"
     ],
     "de": [
-      "One clip is bundled at full quality (Mosque at dawn) and four download once and stay on the device: Open mushaf, Lantern and mihrab, Inside the mosque, Minaret at night",
-      "Preview fixed for good: the player copies the asset to a cache file and plays that path, so preview works for the bundled, downloaded and online cases, and any failure shows its error code",
-      "The adhan-time video loops while the adhan plays, pauses and resumes with it, and closes when it ends",
-      "The list reads however many clips exist instead of a fixed three",
-      "Footer: the duplicate row is gone, the original developer name opens About, and the bottom padding is computed from the real bar height plus the inset and 28dp",
-      "The bar background is fully opaque"
+      "Enter and exit animations for the adhan video screen: fade in with a slight scale (1.04 to 1.0) over 650ms, the close button 120ms later, and a 400ms fade with a small scale on close",
+      "The video only reveals once its first frame is ready, so there is no black moment",
+      "The video loops while the adhan plays, pauses and resumes with it, and closes when it ends",
+      "Everything from 4.4.12 stays: one bundled clip plus four that download once, the preview fix, the footer padding, and the opaque bar"
     ],
     "zh": [
-      "One clip is bundled at full quality (Mosque at dawn) and four download once and stay on the device: Open mushaf, Lantern and mihrab, Inside the mosque, Minaret at night",
-      "Preview fixed for good: the player copies the asset to a cache file and plays that path, so preview works for the bundled, downloaded and online cases, and any failure shows its error code",
-      "The adhan-time video loops while the adhan plays, pauses and resumes with it, and closes when it ends",
-      "The list reads however many clips exist instead of a fixed three",
-      "Footer: the duplicate row is gone, the original developer name opens About, and the bottom padding is computed from the real bar height plus the inset and 28dp",
-      "The bar background is fully opaque"
+      "Enter and exit animations for the adhan video screen: fade in with a slight scale (1.04 to 1.0) over 650ms, the close button 120ms later, and a 400ms fade with a small scale on close",
+      "The video only reveals once its first frame is ready, so there is no black moment",
+      "The video loops while the adhan plays, pauses and resumes with it, and closes when it ends",
+      "Everything from 4.4.12 stays: one bundled clip plus four that download once, the preview fix, the footer padding, and the opaque bar"
     ],
     "ja": [
-      "One clip is bundled at full quality (Mosque at dawn) and four download once and stay on the device: Open mushaf, Lantern and mihrab, Inside the mosque, Minaret at night",
-      "Preview fixed for good: the player copies the asset to a cache file and plays that path, so preview works for the bundled, downloaded and online cases, and any failure shows its error code",
-      "The adhan-time video loops while the adhan plays, pauses and resumes with it, and closes when it ends",
-      "The list reads however many clips exist instead of a fixed three",
-      "Footer: the duplicate row is gone, the original developer name opens About, and the bottom padding is computed from the real bar height plus the inset and 28dp",
-      "The bar background is fully opaque"
+      "Enter and exit animations for the adhan video screen: fade in with a slight scale (1.04 to 1.0) over 650ms, the close button 120ms later, and a 400ms fade with a small scale on close",
+      "The video only reveals once its first frame is ready, so there is no black moment",
+      "The video loops while the adhan plays, pauses and resumes with it, and closes when it ends",
+      "Everything from 4.4.12 stays: one bundled clip plus four that download once, the preview fix, the footer padding, and the opaque bar"
     ]
   }
 }
