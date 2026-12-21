@@ -1140,5 +1140,21 @@
       "Smaller one-line tab labels",
       "The 1421 and colour layouts are coerced to 1405 until their data is rebuilt"
     ]
+  },
+  "4.4.40": {
+    "ar": [
+      "إطار اسم السورة بقى بارتفاع واحد ثابت لكل السور (٥٢dp) ومش بيتصغّر أو يتضغط حسب زحمة الصفحة، وشاراته مقروءة زي صفحة البقرة",
+      "البسملة بقت كتلة مستقلة بارتفاعها الحقيقي من مقاييس الخط، وحجمها نسبة ثابتة ٠٫٩٢ من حجم الآيات — مش بتتغير من صفحة لصفحة",
+      "مسافات صريحة بين الإطار والبسملة وبين البسملة وأول آية، فمفيش تداخل ولا تشكيل مقصوص",
+      "لو الصفحة مزحومة بيتصغّر حجم خط الآيات بس، والإطار والبسملة ثابتين",
+      "رقم الجزء في الشريط العلوي بقى صح (صفحة ٧٧ = جزء ٤)"
+    ],
+    "en": [
+      "The surah banner is one fixed height for every surah (52dp) and is never squeezed by a crowded page; its badges stay readable as on page 2",
+      "The basmala is its own block with its real font-metrics height and a fixed 0.92 ratio of the ayah size, the same on every page",
+      "Explicit gaps between the banner and the basmala, and between the basmala and the first ayah, so nothing overlaps or gets clipped",
+      "A crowded page only shrinks the ayah text size; the banner and basmala stay fixed",
+      "The juz number in the top bar is correct again (page 77 is juz 4)"
+    ]
   }
 }
