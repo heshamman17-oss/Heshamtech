@@ -1500,5 +1500,25 @@
       "1421 : les donnees de 3.3.7, sans correction de notre part",
       "Aucun pack de Coran n'est efface dans cette mise a jour"
     ]
+  },
+  "4.4.58": {
+    "ar": [
+      "نص المصحف الملوّن اتبنى من مصدر QCF الرسمي: 604 صفحة، 8820 سطر، 6236 آية كلها موجودة مرة واحدة وبالترتيب، و0 كود ناقص على 604 خط",
+      "١٤٢١ رجع الملف الكامل السليم بعد ما كان ناقص 25 سطر فيه آيات",
+      "ودجت الجلاس: مفيش تراكب — الساعة في سطر، العدّاد في سطر، «بقي على» في سطر، واسم الصلاة على اليمين، ونصوص اللياوت مخفية على الجلاس",
+      "مفيش أي مسح للمصاحف المحمّلة"
+    ],
+    "en": [
+      "The colour mushaf text is built from the official QCF source: 604 pages, 8820 lines, all 6236 ayahs present once in order, and 0 missing glyph codes across 604 fonts",
+      "1421 gets its complete file back after 25 lines carrying real ayahs were missing",
+      "Glass widget: no more overlap - the clock, the countdown and the 'left for' line each sit on their own line, the prayer name stays on the right, and the layout's own text is hidden on glass",
+      "No mushaf pack is wiped"
+    ],
+    "fr": [
+      "Le texte du Coran en couleurs vient de la source officielle QCF : 604 pages, 8820 lignes, les 6236 versets une seule fois dans l'ordre, 0 code manquant",
+      "1421 retrouve son fichier complet apres 25 lignes manquantes",
+      "Widget en verre : plus de chevauchement entre l'heure, le compte a rebours et la ligne 'restant'",
+      "Aucun pack de Coran n'est efface"
+    ]
   }
 }
