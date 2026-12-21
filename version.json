@@ -1,29 +1,31 @@
 {
- "versionCode": 107,
- "versionName": "4.4.41",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.41/Fajr-Al-Furqan-4.4.41.apk",
- "sha256": "b39e7149b44494d41f2786993fbd68b48deade485783067e6dcbe339f2332e90",
- "size": 21476783,
+ "versionCode": 109,
+ "versionName": "4.4.43",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.43/Fajr-Al-Furqan-4.4.43.apk",
+ "sha256": "8edf65ef7dbe464bd7893f1486ab9376f61cf652ba625c76fad2e893a5707e2f",
+ "size": 21480879,
  "changelog": "changelog.json",
- "notes": "• البسملة بقت بنفس حروف الفاتحة بالظبط: بتترسم من نفس الجليفات اللي في بيانات صفحة ١ (آية ١) بخط المصحف نفسه وبنفس حجم الآيات، فالتشكيل كله في مكانه ومفيش أي علامة زيادة\n• صفحة ٢ وصفحة ٧٧ بقت تبدأ من نفس الارتفاع: المسافة فوق إطار اسم السورة ثابتة ١٠dp في كل الصفحات\n• الصفحة القصيرة زي الفاتحة بتفتح أسطرها على باقي الصفحة بدل ما تسيب فراغ كبير تحت\n• اسم السورة جوه اللوحة بقى أكبر شوية وبيملا اللوحة زي صفحة ٧٧\n• أيقونات الشريط السفلي اترسمت من الأول كخطوط رفيعة (٢٢dp بسُمك ١٫٧٥) بدل الأيقونات الممتلئة\n• التوبة لسه من غير بسملة، والفاتحة بسملتها آية ١ جوه الآيات",
- "notesAr": "• البسملة بقت بنفس حروف الفاتحة بالظبط: بتترسم من نفس الجليفات اللي في بيانات صفحة ١ (آية ١) بخط المصحف نفسه وبنفس حجم الآيات، فالتشكيل كله في مكانه ومفيش أي علامة زيادة\n• صفحة ٢ وصفحة ٧٧ بقت تبدأ من نفس الارتفاع: المسافة فوق إطار اسم السورة ثابتة ١٠dp في كل الصفحات\n• الصفحة القصيرة زي الفاتحة بتفتح أسطرها على باقي الصفحة بدل ما تسيب فراغ كبير تحت\n• اسم السورة جوه اللوحة بقى أكبر شوية وبيملا اللوحة زي صفحة ٧٧\n• أيقونات الشريط السفلي اترسمت من الأول كخطوط رفيعة (٢٢dp بسُمك ١٫٧٥) بدل الأيقونات الممتلئة\n• التوبة لسه من غير بسملة، والفاتحة بسملتها آية ١ جوه الآيات",
- "notesEn": "• The basmala is now literally Al-Fatiha's own glyphs: it is drawn from the page-1 data (ayah 1) in the mushaf font at the ayah size, so every mark sits where it belongs with no extra marks\n• Pages 2 and 77 now start at the same height: the gap above the surah banner is a fixed 10dp on every page\n• A short page such as Al-Fatiha opens its lines down the page instead of leaving a big gap at the bottom\n• The surah name inside the plaque is slightly larger and fills it the way page 77 does\n• The bottom-bar icons are redrawn as thin outlines (22dp, 1.75 stroke) instead of filled icons\n• At-Tawbah still has no basmala, and Al-Fatiha's basmala stays ayah 1 in the ayah text",
+ "notes": "• شاشة الإذاعة اتظبطت من الأول: شرايط تصنيفات فوق (الكل، إذاعات، تفسير وفتاوى، تلاوات، أذكار وأدعية، علوم) والقائمة بتتفلتر على التصنيف اللي تختاره\n• ١٦ محطة، كل واحدة اتجرّبت فعلاً واتسمع منها صوت قبل ما تنزل: القاهرة والسعودية من radiojar، و١٤ محطة من qurango.net شغّالة على https من الأول للآخر\n• مشغّل صغير تحت الشاشة بيفضل ظاهر طول ما فيه حاجة شغّالة، فيه اسم المحطة وحالتها وزرار إيقاف\n• كل محطة ليها حالتها على الكارت نفسه: جارٍ الاتصال / شغّالة الآن / لا يمكن الاتصال\n• البسملة بقت مظبوطة الحجم في كل السور: بتتقاس بخط كل صفحة وبتتظبط على قد كلام الآيات بالظبط، مش حجم واحد ثابت\n• أيقونة الترس في الشريط السفلي بقت ترس واحد متصل بست أسنان ومركز مفتوح، مش ست بتلات منفصلة\n• خلفية الشريط السفلي بقت أغمق (#FA142931) فأسماء السور اللي بتمرّ وراه مش بتبان من خلاله",
+ "notesAr": "• شاشة الإذاعة اتظبطت من الأول: شرايط تصنيفات فوق (الكل، إذاعات، تفسير وفتاوى، تلاوات، أذكار وأدعية، علوم) والقائمة بتتفلتر على التصنيف اللي تختاره\n• ١٦ محطة، كل واحدة اتجرّبت فعلاً واتسمع منها صوت قبل ما تنزل: القاهرة والسعودية من radiojar، و١٤ محطة من qurango.net شغّالة على https من الأول للآخر\n• مشغّل صغير تحت الشاشة بيفضل ظاهر طول ما فيه حاجة شغّالة، فيه اسم المحطة وحالتها وزرار إيقاف\n• كل محطة ليها حالتها على الكارت نفسه: جارٍ الاتصال / شغّالة الآن / لا يمكن الاتصال\n• البسملة بقت مظبوطة الحجم في كل السور: بتتقاس بخط كل صفحة وبتتظبط على قد كلام الآيات بالظبط، مش حجم واحد ثابت\n• أيقونة الترس في الشريط السفلي بقت ترس واحد متصل بست أسنان ومركز مفتوح، مش ست بتلات منفصلة\n• خلفية الشريط السفلي بقت أغمق (#FA142931) فأسماء السور اللي بتمرّ وراه مش بتبان من خلاله",
+ "notesEn": "• The radio screen is rebuilt: category chips at the top (All, Live radio, Tafsir & fatwa, Recitations, Adhkar & dua, Knowledge) and the list filters by the chosen category\n• 16 stations, each probed for real and heard before shipping: Cairo and Saudi Arabia on radiojar, and 14 qurango.net stations that stay on https end to end\n• A mini player stays at the bottom whenever something is on air, with the station name, its state and a stop button\n• Each station carries its own state on its card: connecting / playing now / cannot reach the station\n• The basmala is now sized per page: it is measured in each page's own font and matched to the ayah text, instead of one fixed size\n• The settings gear in the bottom bar is one connected gear with six teeth and an open centre, not six separate petals\n• The bottom bar background is more opaque (#FA142931) so surah names behind it no longer ghost through",
  "notesI18n": {
   "ar": [
-   "البسملة بقت بنفس حروف الفاتحة بالظبط: بتترسم من نفس الجليفات اللي في بيانات صفحة ١ (آية ١) بخط المصحف نفسه وبنفس حجم الآيات، فالتشكيل كله في مكانه ومفيش أي علامة زيادة",
-   "صفحة ٢ وصفحة ٧٧ بقت تبدأ من نفس الارتفاع: المسافة فوق إطار اسم السورة ثابتة ١٠dp في كل الصفحات",
-   "الصفحة القصيرة زي الفاتحة بتفتح أسطرها على باقي الصفحة بدل ما تسيب فراغ كبير تحت",
-   "اسم السورة جوه اللوحة بقى أكبر شوية وبيملا اللوحة زي صفحة ٧٧",
-   "أيقونات الشريط السفلي اترسمت من الأول كخطوط رفيعة (٢٢dp بسُمك ١٫٧٥) بدل الأيقونات الممتلئة",
-   "التوبة لسه من غير بسملة، والفاتحة بسملتها آية ١ جوه الآيات"
+   "شاشة الإذاعة اتظبطت من الأول: شرايط تصنيفات فوق (الكل، إذاعات، تفسير وفتاوى، تلاوات، أذكار وأدعية، علوم) والقائمة بتتفلتر على التصنيف اللي تختاره",
+   "١٦ محطة، كل واحدة اتجرّبت فعلاً واتسمع منها صوت قبل ما تنزل: القاهرة والسعودية من radiojar، و١٤ محطة من qurango.net شغّالة على https من الأول للآخر",
+   "مشغّل صغير تحت الشاشة بيفضل ظاهر طول ما فيه حاجة شغّالة، فيه اسم المحطة وحالتها وزرار إيقاف",
+   "كل محطة ليها حالتها على الكارت نفسه: جارٍ الاتصال / شغّالة الآن / لا يمكن الاتصال",
+   "البسملة بقت مظبوطة الحجم في كل السور: بتتقاس بخط كل صفحة وبتتظبط على قد كلام الآيات بالظبط، مش حجم واحد ثابت",
+   "أيقونة الترس في الشريط السفلي بقت ترس واحد متصل بست أسنان ومركز مفتوح، مش ست بتلات منفصلة",
+   "خلفية الشريط السفلي بقت أغمق (#FA142931) فأسماء السور اللي بتمرّ وراه مش بتبان من خلاله"
   ],
   "en": [
-   "The basmala is now literally Al-Fatiha's own glyphs: it is drawn from the page-1 data (ayah 1) in the mushaf font at the ayah size, so every mark sits where it belongs with no extra marks",
-   "Pages 2 and 77 now start at the same height: the gap above the surah banner is a fixed 10dp on every page",
-   "A short page such as Al-Fatiha opens its lines down the page instead of leaving a big gap at the bottom",
-   "The surah name inside the plaque is slightly larger and fills it the way page 77 does",
-   "The bottom-bar icons are redrawn as thin outlines (22dp, 1.75 stroke) instead of filled icons",
-   "At-Tawbah still has no basmala, and Al-Fatiha's basmala stays ayah 1 in the ayah text"
+   "The radio screen is rebuilt: category chips at the top (All, Live radio, Tafsir & fatwa, Recitations, Adhkar & dua, Knowledge) and the list filters by the chosen category",
+   "16 stations, each probed for real and heard before shipping: Cairo and Saudi Arabia on radiojar, and 14 qurango.net stations that stay on https end to end",
+   "A mini player stays at the bottom whenever something is on air, with the station name, its state and a stop button",
+   "Each station carries its own state on its card: connecting / playing now / cannot reach the station",
+   "The basmala is now sized per page: it is measured in each page's own font and matched to the ayah text, instead of one fixed size",
+   "The settings gear in the bottom bar is one connected gear with six teeth and an open centre, not six separate petals",
+   "The bottom bar background is more opaque (#FA142931) so surah names behind it no longer ghost through"
   ]
  }
 }
