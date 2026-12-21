@@ -1,4 +1,60 @@
 {
+ "5.5.7":  {
+  "ar": [
+   "ودجت المواقيت بقى بتصميم زجاجي (Liquid Glass): طبقة داكنة شفافة، لمعة قطرية، إطار متدرّج 1px، هايلايت داخلي وظل ناعم — بدل الكارت المصمت",
+   "الهيرو: «بقي على …» والعدّاد بقوا بلوك واحد على الشمال، واسم الصلاة على اليمين مع شيب «الآن» منفصل وهادي",
+   "شريط المواقيت: خمس أعمدة من اليمين للشمال، والعمود الحالي في بيل زجاجي واسمه ذهبي ووقته أبيض صريح",
+   "أرقام العدّاد والمواقيت بخط Cairo بأوزان SemiBold وMedium وأرقام ثابتة العرض (tabular) — مفيش اهتزاز وانت بتعد",
+   "الودجت مضبوط على ارتفاع 164 و120 وعلى تكبير 125٪، ونهاية الأرقام جوه البيل بالمللي",
+   "شاشة القناة: العنوان مرة واحدة بس في الهيدر (19sp)، وشيلنا كلمة «تحديث» من المحتوى وسبنا زرار ⟳",
+   "كروت الفيديوهات: البادينج بقى 16dp زي التاب، والأفاتار رجع 52dp، وشيلنا شارة المدة نهائيًا"
+  ],
+  "en": [
+   "The prayer widget now has a glass (Liquid Glass) design: a dark translucent layer, a diagonal sheen, a 1px gradient rim, an inset top highlight and a soft shadow instead of a solid card",
+   "Hero: \"left for ...\" and the countdown form one block on the left, the prayer name sits on the right with a separate quiet \"now\" chip",
+   "The prayer strip is five equal columns right to left, and the current prayer sits in a glass pill with a gold name and a pure white time",
+   "Countdown and prayer times use Cairo SemiBold and Medium with fixed-width (tabular) digits, so nothing jitters while it counts",
+   "The widget is tuned for 164 and 120 height and for 125% magnification, with the digits ending inside the pill",
+   "Channel screen: the title appears once in the header (19sp), the in-content \"Refresh\" word is gone and the refresh circle stays",
+   "Video cards: 16dp padding to match the tab, the avatar back to 52dp, and the duration badge removed"
+  ],
+  "fr": [
+   "Le widget des prieres passe au design verre (Liquid Glass) : couche sombre translucide, reflet diagonal, bord degrade 1px, surbrillance interne et ombre douce",
+   "Le bloc de gauche reunit \"restant\" et le compte a rebours ; le nom de la priere est a droite avec une pastille \"maintenant\" separee",
+   "La bande des prieres a cinq colonnes de droite a gauche, la priere en cours dans une pastille de verre, nom dore et heure blanche",
+   "Compte a rebours et horaires en Cairo SemiBold et Medium avec chiffres a chasse fixe",
+   "Le widget est regle pour 164 et 120 de hauteur et pour un agrandissement de 125%",
+   "Ecran de la chaine : titre une seule fois dans l'en-tete, mot \"actualiser\" retire du contenu",
+   "Cartes video : marge 16dp, avatar 52dp, badge de duree supprime"
+  ],
+  "de": [
+   "Das Gebetswidget hat jetzt ein Glasdesign (Liquid Glass): dunkle transparente Schicht, diagonaler Glanz, 1px Farbverlaufsrand, innere Hervorhebung und weicher Schatten",
+   "Links stehen \"uebrig\" und der Countdown als ein Block, rechts der Gebetsname mit einer eigenen \"jetzt\"-Pille",
+   "Der Gebetsstreifen hat fuenf gleiche Spalten von rechts nach links, das aktuelle Gebet in einer Glaspille mit goldenem Namen und weisser Zeit",
+   "Countdown und Zeiten in Cairo SemiBold und Medium mit festen Ziffernbreiten",
+   "Das Widget ist auf 164 und 120 Hoehe und auf 125% Vergroesserung abgestimmt",
+   "Kanalbildschirm: Titel nur einmal in der Kopfzeile, das Wort \"Aktualisieren\" im Inhalt entfaellt",
+   "Videokarten: 16dp Innenabstand, Avatar 52dp, Dauer-Abzeichen entfernt"
+  ],
+  "zh": [
+   "礼拜小组件改用玻璃质感（Liquid Glass）：半透明深色层、对角高光、1px 渐变边框、内侧高光与柔和阴影",
+   "左侧为“距…还有”和倒计时合为一块，右侧为礼拜名称并带独立的“现在”小标签",
+   "礼拜条为自右向左五等分列，当前礼拜位于玻璃胶囊中，名称为金色、时间为纯白",
+   "倒计时与礼拜时间使用 Cairo SemiBold/Medium 与等宽数字，计数时不跳动",
+   "小组件适配 164 与 120 高度以及 125% 放大",
+   "频道页：标题只在顶栏出现一次，正文中的“刷新”文字已移除",
+   "视频卡片：内边距 16dp，头像恢复 52dp，时长角标已删除"
+  ],
+  "ja": [
+   "礼拝ウィジェットをガラス調（Liquid Glass）に変更：半透明の暗い層、斜めの光沢、1px のグラデーション縁、内側ハイライトと柔らかい影",
+   "左側に「あと…」とカウントダウンをまとめ、右側に礼拝名と独立した「現在」チップ",
+   "礼拝バーは右から左へ5等分、現在の礼拝はガラスのピルで名前は金色、時刻は純白",
+   "カウントダウンと時刻は Cairo の SemiBold/Medium と等幅数字で、ちらつきません",
+   "ウィジェットは高さ 164 と 120、125% 拡大に合わせて調整",
+   "チャンネル画面：タイトルはヘッダーに1回だけ、本文の「更新」文字を削除",
+   "動画カード：余白 16dp、アバター 52dp、再生時間バッジを削除"
+  ]
+ },
  "4.2.5": {
   "ar": [
    "رجوع لكود 4.2.2 بالحرف — 4.2.4 كان بيقفل عند الفتح",
