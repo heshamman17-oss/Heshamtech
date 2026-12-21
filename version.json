@@ -1,73 +1,55 @@
 {
-  "versionCode": 105,
-  "versionName": "4.4.39",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.39/Fajr-Al-Furqan-4.4.39.apk",
-  "sha256": "395c5642be436e5640d5762e7468c6e4eaeb3a2edf73c1de8c2f1caafdb84999",
+  "versionCode": 106,
+  "versionName": "4.4.40",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.40/Fajr-Al-Furqan-4.4.40.apk",
+  "sha256": "177350d286ac5d640fbe001d035faf1abc0c9476c0c8930f69c350d599b65b87",
   "size": 21460330,
   "changelog": "changelog.json",
-  "notes": "• البسمله بقت بمقاس محسوب من سطر آية في نفس الصفحة بخطها هي (مش بخط البسمله)، فحبرها يساوي حبر الآية على ١٤٠٥ وعلى الخط العادي\n• شاشة الراديو: حالة المحطة بلون تيل من ألوان التطبيق بدل البنفسجي، وكارت واحد لكل محطة\n• زرار تشغيل/إيقاف صغير على كارت المحطة نفسها، ومفيش كارت مكرر ولا مساحة فاضية كبيرة\n• الشريط السفلي بشكل جديد: 64dp وزاوية 26 وهوامش 12، وكبسولة 44×28 حول الأيقونة بس مش العنصر كله\n• أيقونات الستة كلها بخط واحد متجانس، وألوان النشط والغير نشط زي المواصفة، والوضع النهاري بسطوح فاتحة\n• سكريم أغمق تحت الشريط فمحتوى الصفحة مش بيشوّش على الأيقونات\n• تسميات التبويبات أصغر وبسطر واحد\n• شكلي المصحف ١٤٢١ والتجويد بيتحولوا تلقائياً لـ١٤٠٥ لحد ما بياناتهم تتبني من جديد",
-  "notesAr": "• البسمله بقت بمقاس محسوب من سطر آية في نفس الصفحة بخطها هي (مش بخط البسمله)، فحبرها يساوي حبر الآية على ١٤٠٥ وعلى الخط العادي\n• شاشة الراديو: حالة المحطة بلون تيل من ألوان التطبيق بدل البنفسجي، وكارت واحد لكل محطة\n• زرار تشغيل/إيقاف صغير على كارت المحطة نفسها، ومفيش كارت مكرر ولا مساحة فاضية كبيرة\n• الشريط السفلي بشكل جديد: 64dp وزاوية 26 وهوامش 12، وكبسولة 44×28 حول الأيقونة بس مش العنصر كله\n• أيقونات الستة كلها بخط واحد متجانس، وألوان النشط والغير نشط زي المواصفة، والوضع النهاري بسطوح فاتحة\n• سكريم أغمق تحت الشريط فمحتوى الصفحة مش بيشوّش على الأيقونات\n• تسميات التبويبات أصغر وبسطر واحد\n• شكلي المصحف ١٤٢١ والتجويد بيتحولوا تلقائياً لـ١٤٠٥ لحد ما بياناتهم تتبني من جديد",
-  "notesEn": "• The basmala is now sized from an ayah line measured in the page's own font, so its ink equals the ayah ink on both the 1405 layout and the plain font\n• Radio screen: each station's state in the app's teal instead of indigo, one card per station\n• A small play/stop control on the station's own card, with no duplicate card and no large empty block\n• New floating bar: 64dp tall, 26dp radius, 12dp margins, and a 44x28 capsule behind the icon only\n• All six icons in one line style, active and inactive colours per the spec, and light surfaces in the day theme\n• A deeper scrim under the bar so page content no longer shows through the icons\n• Smaller one-line tab labels\n• The 1421 and colour layouts are coerced to 1405 until their data is rebuilt",
+  "notes": "• إطار اسم السورة بقى بارتفاع واحد ثابت لكل السور (٥٢dp) ومش بيتصغّر أو يتضغط حسب زحمة الصفحة، وشاراته مقروءة زي صفحة البقرة\n• البسملة بقت كتلة مستقلة بارتفاعها الحقيقي من مقاييس الخط، وحجمها نسبة ثابتة ٠٫٩٢ من حجم الآيات — مش بتتغير من صفحة لصفحة\n• مسافات صريحة بين الإطار والبسملة وبين البسملة وأول آية، فمفيش تداخل ولا تشكيل مقصوص\n• لو الصفحة مزحومة بيتصغّر حجم خط الآيات بس، والإطار والبسملة ثابتين\n• رقم الجزء في الشريط العلوي بقى صح (صفحة ٧٧ = جزء ٤)",
+  "notesAr": "• إطار اسم السورة بقى بارتفاع واحد ثابت لكل السور (٥٢dp) ومش بيتصغّر أو يتضغط حسب زحمة الصفحة، وشاراته مقروءة زي صفحة البقرة\n• البسملة بقت كتلة مستقلة بارتفاعها الحقيقي من مقاييس الخط، وحجمها نسبة ثابتة ٠٫٩٢ من حجم الآيات — مش بتتغير من صفحة لصفحة\n• مسافات صريحة بين الإطار والبسملة وبين البسملة وأول آية، فمفيش تداخل ولا تشكيل مقصوص\n• لو الصفحة مزحومة بيتصغّر حجم خط الآيات بس، والإطار والبسملة ثابتين\n• رقم الجزء في الشريط العلوي بقى صح (صفحة ٧٧ = جزء ٤)",
+  "notesEn": "• The surah banner is one fixed height for every surah (52dp) and is never squeezed by a crowded page; its badges stay readable as on page 2\n• The basmala is its own block with its real font-metrics height and a fixed 0.92 ratio of the ayah size, the same on every page\n• Explicit gaps between the banner and the basmala, and between the basmala and the first ayah, so nothing overlaps or gets clipped\n• A crowded page only shrinks the ayah text size; the banner and basmala stay fixed\n• The juz number in the top bar is correct again (page 77 is juz 4)",
   "notesI18n": {
     "ar": [
-      "البسمله بقت بمقاس محسوب من سطر آية في نفس الصفحة بخطها هي (مش بخط البسمله)، فحبرها يساوي حبر الآية على ١٤٠٥ وعلى الخط العادي",
-      "شاشة الراديو: حالة المحطة بلون تيل من ألوان التطبيق بدل البنفسجي، وكارت واحد لكل محطة",
-      "زرار تشغيل/إيقاف صغير على كارت المحطة نفسها، ومفيش كارت مكرر ولا مساحة فاضية كبيرة",
-      "الشريط السفلي بشكل جديد: 64dp وزاوية 26 وهوامش 12، وكبسولة 44×28 حول الأيقونة بس مش العنصر كله",
-      "أيقونات الستة كلها بخط واحد متجانس، وألوان النشط والغير نشط زي المواصفة، والوضع النهاري بسطوح فاتحة",
-      "سكريم أغمق تحت الشريط فمحتوى الصفحة مش بيشوّش على الأيقونات",
-      "تسميات التبويبات أصغر وبسطر واحد",
-      "شكلي المصحف ١٤٢١ والتجويد بيتحولوا تلقائياً لـ١٤٠٥ لحد ما بياناتهم تتبني من جديد"
+      "إطار اسم السورة بقى بارتفاع واحد ثابت لكل السور (٥٢dp) ومش بيتصغّر أو يتضغط حسب زحمة الصفحة، وشاراته مقروءة زي صفحة البقرة",
+      "البسملة بقت كتلة مستقلة بارتفاعها الحقيقي من مقاييس الخط، وحجمها نسبة ثابتة ٠٫٩٢ من حجم الآيات — مش بتتغير من صفحة لصفحة",
+      "مسافات صريحة بين الإطار والبسملة وبين البسملة وأول آية، فمفيش تداخل ولا تشكيل مقصوص",
+      "لو الصفحة مزحومة بيتصغّر حجم خط الآيات بس، والإطار والبسملة ثابتين",
+      "رقم الجزء في الشريط العلوي بقى صح (صفحة ٧٧ = جزء ٤)"
     ],
     "en": [
-      "The basmala is now sized from an ayah line measured in the page's own font, so its ink equals the ayah ink on both the 1405 layout and the plain font",
-      "Radio screen: each station's state in the app's teal instead of indigo, one card per station",
-      "A small play/stop control on the station's own card, with no duplicate card and no large empty block",
-      "New floating bar: 64dp tall, 26dp radius, 12dp margins, and a 44x28 capsule behind the icon only",
-      "All six icons in one line style, active and inactive colours per the spec, and light surfaces in the day theme",
-      "A deeper scrim under the bar so page content no longer shows through the icons",
-      "Smaller one-line tab labels",
-      "The 1421 and colour layouts are coerced to 1405 until their data is rebuilt"
+      "The surah banner is one fixed height for every surah (52dp) and is never squeezed by a crowded page; its badges stay readable as on page 2",
+      "The basmala is its own block with its real font-metrics height and a fixed 0.92 ratio of the ayah size, the same on every page",
+      "Explicit gaps between the banner and the basmala, and between the basmala and the first ayah, so nothing overlaps or gets clipped",
+      "A crowded page only shrinks the ayah text size; the banner and basmala stay fixed",
+      "The juz number in the top bar is correct again (page 77 is juz 4)"
     ],
     "fr": [
-      "The basmala is now sized from an ayah line measured in the page's own font, so its ink equals the ayah ink on both the 1405 layout and the plain font",
-      "Radio screen: each station's state in the app's teal instead of indigo, one card per station",
-      "A small play/stop control on the station's own card, with no duplicate card and no large empty block",
-      "New floating bar: 64dp tall, 26dp radius, 12dp margins, and a 44x28 capsule behind the icon only",
-      "All six icons in one line style, active and inactive colours per the spec, and light surfaces in the day theme",
-      "A deeper scrim under the bar so page content no longer shows through the icons",
-      "Smaller one-line tab labels",
-      "The 1421 and colour layouts are coerced to 1405 until their data is rebuilt"
+      "The surah banner is one fixed height for every surah (52dp) and is never squeezed by a crowded page; its badges stay readable as on page 2",
+      "The basmala is its own block with its real font-metrics height and a fixed 0.92 ratio of the ayah size, the same on every page",
+      "Explicit gaps between the banner and the basmala, and between the basmala and the first ayah, so nothing overlaps or gets clipped",
+      "A crowded page only shrinks the ayah text size; the banner and basmala stay fixed",
+      "The juz number in the top bar is correct again (page 77 is juz 4)"
     ],
     "de": [
-      "The basmala is now sized from an ayah line measured in the page's own font, so its ink equals the ayah ink on both the 1405 layout and the plain font",
-      "Radio screen: each station's state in the app's teal instead of indigo, one card per station",
-      "A small play/stop control on the station's own card, with no duplicate card and no large empty block",
-      "New floating bar: 64dp tall, 26dp radius, 12dp margins, and a 44x28 capsule behind the icon only",
-      "All six icons in one line style, active and inactive colours per the spec, and light surfaces in the day theme",
-      "A deeper scrim under the bar so page content no longer shows through the icons",
-      "Smaller one-line tab labels",
-      "The 1421 and colour layouts are coerced to 1405 until their data is rebuilt"
+      "The surah banner is one fixed height for every surah (52dp) and is never squeezed by a crowded page; its badges stay readable as on page 2",
+      "The basmala is its own block with its real font-metrics height and a fixed 0.92 ratio of the ayah size, the same on every page",
+      "Explicit gaps between the banner and the basmala, and between the basmala and the first ayah, so nothing overlaps or gets clipped",
+      "A crowded page only shrinks the ayah text size; the banner and basmala stay fixed",
+      "The juz number in the top bar is correct again (page 77 is juz 4)"
     ],
     "zh": [
-      "The basmala is now sized from an ayah line measured in the page's own font, so its ink equals the ayah ink on both the 1405 layout and the plain font",
-      "Radio screen: each station's state in the app's teal instead of indigo, one card per station",
-      "A small play/stop control on the station's own card, with no duplicate card and no large empty block",
-      "New floating bar: 64dp tall, 26dp radius, 12dp margins, and a 44x28 capsule behind the icon only",
-      "All six icons in one line style, active and inactive colours per the spec, and light surfaces in the day theme",
-      "A deeper scrim under the bar so page content no longer shows through the icons",
-      "Smaller one-line tab labels",
-      "The 1421 and colour layouts are coerced to 1405 until their data is rebuilt"
+      "The surah banner is one fixed height for every surah (52dp) and is never squeezed by a crowded page; its badges stay readable as on page 2",
+      "The basmala is its own block with its real font-metrics height and a fixed 0.92 ratio of the ayah size, the same on every page",
+      "Explicit gaps between the banner and the basmala, and between the basmala and the first ayah, so nothing overlaps or gets clipped",
+      "A crowded page only shrinks the ayah text size; the banner and basmala stay fixed",
+      "The juz number in the top bar is correct again (page 77 is juz 4)"
     ],
     "ja": [
-      "The basmala is now sized from an ayah line measured in the page's own font, so its ink equals the ayah ink on both the 1405 layout and the plain font",
-      "Radio screen: each station's state in the app's teal instead of indigo, one card per station",
-      "A small play/stop control on the station's own card, with no duplicate card and no large empty block",
-      "New floating bar: 64dp tall, 26dp radius, 12dp margins, and a 44x28 capsule behind the icon only",
-      "All six icons in one line style, active and inactive colours per the spec, and light surfaces in the day theme",
-      "A deeper scrim under the bar so page content no longer shows through the icons",
-      "Smaller one-line tab labels",
-      "The 1421 and colour layouts are coerced to 1405 until their data is rebuilt"
+      "The surah banner is one fixed height for every surah (52dp) and is never squeezed by a crowded page; its badges stay readable as on page 2",
+      "The basmala is its own block with its real font-metrics height and a fixed 0.92 ratio of the ayah size, the same on every page",
+      "Explicit gaps between the banner and the basmala, and between the basmala and the first ayah, so nothing overlaps or gets clipped",
+      "A crowded page only shrinks the ayah text size; the banner and basmala stay fixed",
+      "The juz number in the top bar is correct again (page 77 is juz 4)"
     ]
   }
 }
