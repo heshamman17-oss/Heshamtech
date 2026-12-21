@@ -1,31 +1,21 @@
 {
- "versionCode": 109,
- "versionName": "4.4.43",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.43/Fajr-Al-Furqan-4.4.43.apk",
- "sha256": "8edf65ef7dbe464bd7893f1486ab9376f61cf652ba625c76fad2e893a5707e2f",
+ "versionCode": 110,
+ "versionName": "4.4.44",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.44/Fajr-Al-Furqan-4.4.44.apk",
+ "sha256": "a728d4e6f68832dff7bf9bb817cb34f243a1e67ba40d65101994b8ff15295ef4",
  "size": 21480879,
  "changelog": "changelog.json",
- "notes": "• شاشة الإذاعة اتظبطت من الأول: شرايط تصنيفات فوق (الكل، إذاعات، تفسير وفتاوى، تلاوات، أذكار وأدعية، علوم) والقائمة بتتفلتر على التصنيف اللي تختاره\n• ١٦ محطة، كل واحدة اتجرّبت فعلاً واتسمع منها صوت قبل ما تنزل: القاهرة والسعودية من radiojar، و١٤ محطة من qurango.net شغّالة على https من الأول للآخر\n• مشغّل صغير تحت الشاشة بيفضل ظاهر طول ما فيه حاجة شغّالة، فيه اسم المحطة وحالتها وزرار إيقاف\n• كل محطة ليها حالتها على الكارت نفسه: جارٍ الاتصال / شغّالة الآن / لا يمكن الاتصال\n• البسملة بقت مظبوطة الحجم في كل السور: بتتقاس بخط كل صفحة وبتتظبط على قد كلام الآيات بالظبط، مش حجم واحد ثابت\n• أيقونة الترس في الشريط السفلي بقت ترس واحد متصل بست أسنان ومركز مفتوح، مش ست بتلات منفصلة\n• خلفية الشريط السفلي بقت أغمق (#FA142931) فأسماء السور اللي بتمرّ وراه مش بتبان من خلاله",
- "notesAr": "• شاشة الإذاعة اتظبطت من الأول: شرايط تصنيفات فوق (الكل، إذاعات، تفسير وفتاوى، تلاوات، أذكار وأدعية، علوم) والقائمة بتتفلتر على التصنيف اللي تختاره\n• ١٦ محطة، كل واحدة اتجرّبت فعلاً واتسمع منها صوت قبل ما تنزل: القاهرة والسعودية من radiojar، و١٤ محطة من qurango.net شغّالة على https من الأول للآخر\n• مشغّل صغير تحت الشاشة بيفضل ظاهر طول ما فيه حاجة شغّالة، فيه اسم المحطة وحالتها وزرار إيقاف\n• كل محطة ليها حالتها على الكارت نفسه: جارٍ الاتصال / شغّالة الآن / لا يمكن الاتصال\n• البسملة بقت مظبوطة الحجم في كل السور: بتتقاس بخط كل صفحة وبتتظبط على قد كلام الآيات بالظبط، مش حجم واحد ثابت\n• أيقونة الترس في الشريط السفلي بقت ترس واحد متصل بست أسنان ومركز مفتوح، مش ست بتلات منفصلة\n• خلفية الشريط السفلي بقت أغمق (#FA142931) فأسماء السور اللي بتمرّ وراه مش بتبان من خلاله",
- "notesEn": "• The radio screen is rebuilt: category chips at the top (All, Live radio, Tafsir & fatwa, Recitations, Adhkar & dua, Knowledge) and the list filters by the chosen category\n• 16 stations, each probed for real and heard before shipping: Cairo and Saudi Arabia on radiojar, and 14 qurango.net stations that stay on https end to end\n• A mini player stays at the bottom whenever something is on air, with the station name, its state and a stop button\n• Each station carries its own state on its card: connecting / playing now / cannot reach the station\n• The basmala is now sized per page: it is measured in each page's own font and matched to the ayah text, instead of one fixed size\n• The settings gear in the bottom bar is one connected gear with six teeth and an open centre, not six separate petals\n• The bottom bar background is more opaque (#FA142931) so surah names behind it no longer ghost through",
+ "notes": "• صف «سياسة الخصوصية» بقى جوه بلوك اللينكات في شاشة الضبط، تحت صف «تحميل التطبيق / التحديثات» بالظبط وبنفس شكله، وبيفتح الصفحة في المتصفح\n• حجم البسملة في الصفحات المتزحمة اترفع شوية (١٠٪ كحد أقصى) وبقى ثابت العلاقة مع كلام الآيات في كل الصفحات",
+ "notesAr": "• صف «سياسة الخصوصية» بقى جوه بلوك اللينكات في شاشة الضبط، تحت صف «تحميل التطبيق / التحديثات» بالظبط وبنفس شكله، وبيفتح الصفحة في المتصفح\n• حجم البسملة في الصفحات المتزحمة اترفع شوية (١٠٪ كحد أقصى) وبقى ثابت العلاقة مع كلام الآيات في كل الصفحات",
+ "notesEn": "• The privacy policy row is now inside the settings links block, directly under the download/updates row and styled like it, opening the page in the browser\n• The basmala on dense pages is slightly larger (capped at 10%) and keeps a steady relationship with the ayah text on every page",
  "notesI18n": {
   "ar": [
-   "شاشة الإذاعة اتظبطت من الأول: شرايط تصنيفات فوق (الكل، إذاعات، تفسير وفتاوى، تلاوات، أذكار وأدعية، علوم) والقائمة بتتفلتر على التصنيف اللي تختاره",
-   "١٦ محطة، كل واحدة اتجرّبت فعلاً واتسمع منها صوت قبل ما تنزل: القاهرة والسعودية من radiojar، و١٤ محطة من qurango.net شغّالة على https من الأول للآخر",
-   "مشغّل صغير تحت الشاشة بيفضل ظاهر طول ما فيه حاجة شغّالة، فيه اسم المحطة وحالتها وزرار إيقاف",
-   "كل محطة ليها حالتها على الكارت نفسه: جارٍ الاتصال / شغّالة الآن / لا يمكن الاتصال",
-   "البسملة بقت مظبوطة الحجم في كل السور: بتتقاس بخط كل صفحة وبتتظبط على قد كلام الآيات بالظبط، مش حجم واحد ثابت",
-   "أيقونة الترس في الشريط السفلي بقت ترس واحد متصل بست أسنان ومركز مفتوح، مش ست بتلات منفصلة",
-   "خلفية الشريط السفلي بقت أغمق (#FA142931) فأسماء السور اللي بتمرّ وراه مش بتبان من خلاله"
+   "صف «سياسة الخصوصية» بقى جوه بلوك اللينكات في شاشة الضبط، تحت صف «تحميل التطبيق / التحديثات» بالظبط وبنفس شكله، وبيفتح الصفحة في المتصفح",
+   "حجم البسملة في الصفحات المتزحمة اترفع شوية (١٠٪ كحد أقصى) وبقى ثابت العلاقة مع كلام الآيات في كل الصفحات"
   ],
   "en": [
-   "The radio screen is rebuilt: category chips at the top (All, Live radio, Tafsir & fatwa, Recitations, Adhkar & dua, Knowledge) and the list filters by the chosen category",
-   "16 stations, each probed for real and heard before shipping: Cairo and Saudi Arabia on radiojar, and 14 qurango.net stations that stay on https end to end",
-   "A mini player stays at the bottom whenever something is on air, with the station name, its state and a stop button",
-   "Each station carries its own state on its card: connecting / playing now / cannot reach the station",
-   "The basmala is now sized per page: it is measured in each page's own font and matched to the ayah text, instead of one fixed size",
-   "The settings gear in the bottom bar is one connected gear with six teeth and an open centre, not six separate petals",
-   "The bottom bar background is more opaque (#FA142931) so surah names behind it no longer ghost through"
+   "The privacy policy row is now inside the settings links block, directly under the download/updates row and styled like it, opening the page in the browser",
+   "The basmala on dense pages is slightly larger (capped at 10%) and keeps a steady relationship with the ayah text on every page"
   ]
  }
 }
