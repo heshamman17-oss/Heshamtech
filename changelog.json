@@ -1284,5 +1284,27 @@
       "1421: Die Basmala wird mit der 1405-Seitenschrift in Versgroesse gezeichnet statt mit falschen Buchstaben",
       "1405 ist unveraendert; die Daten von 1405 und 1421 sind byte-identisch mit 4.4.48"
     ]
+  },
+  "4.4.50": {
+    "ar": [
+      "المصحف الملوّن (١٤٤١) رجع لمساره في 4.4.48 بالحرف — بناء الصفحات وترتيبها وعدد السطور والبانر والبسملة اللي جاية من بيانات الصفحة نفسها، وصفر اختلاف في كود Qcf عن 4.4.48، وبياناته بنفس البصمة",
+      "البسملة في ١٤٢١ رجعت لمسار 4.4.40 اللي اتأكد منه: نص عربي عادي بخط amiri_quran، مش جليفات الفاتحة",
+      "١٤٠٥ زي ما هو"
+    ],
+    "en": [
+      "The coloured mushaf (1441) is back on its 4.4.48 path exactly: page building, page order, line count, banner, and the basmala that comes from the page data itself; Qcf is unchanged from 4.4.48 and the data is byte-identical",
+      "The 1421 basmala is back on the 4.4.40 path he confirmed: plain Arabic text in amiri_quran, never Al-Fatiha's glyphs",
+      "1405 is untouched"
+    ],
+    "fr": [
+      "Le mushaf en couleurs (1441) retrouve exactement son chemin de la 4.4.48 : pages, ordre, nombre de lignes, bandeau et basmala venant des donnees",
+      "La basmala 1421 retrouve le chemin de la 4.4.40 : texte arabe normal en amiri_quran",
+      "1405 est inchange"
+    ],
+    "de": [
+      "Der farbige Mushaf (1441) ist wieder exakt auf dem Pfad der 4.4.48: Seiten, Reihenfolge, Zeilenzahl, Banner und Basmala aus den Daten",
+      "Die 1421-Basmala ist wieder auf dem Pfad der 4.4.40: normaler arabischer Text in amiri_quran",
+      "1405 ist unveraendert"
+    ]
   }
 }
