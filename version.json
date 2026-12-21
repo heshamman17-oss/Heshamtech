@@ -1,43 +1,49 @@
 {
-  "versionCode": 82,
-  "versionName": "4.4.16",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.16/Fajr-Al-Furqan-4.4.16.apk",
-  "sha256": "ff32357cf8c85acbc131b144b7232eff0367e7724d50d5286fdc532f3546b84a",
-  "size": 21795177,
+  "versionCode": 83,
+  "versionName": "4.4.17",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.17/Fajr-Al-Furqan-4.4.17.apk",
+  "sha256": "2f76dbdf66d6557f253aab44bcacdd4db5cfc8ec13627dc81b75b786fe590102",
+  "size": 21893714,
   "changelog": "changelog.json",
-  "notes": "• شريط أقسام الأذكار بقى شبكة منتظمة ٤+٣ بعرض متساوي وارتفاع 40dp وحواف كبسولة وخط 14sp\n• الذكر العائم: ظبط الأنيميشن (دخول -24dp و0.94→1.0 في 320ms، وخروج -16dp في 260ms) بـDecelerateInterpolator\n• باقي بنود 4.4.15 زي ما هي",
-  "notesAr": "• شريط أقسام الأذكار بقى شبكة منتظمة ٤+٣ بعرض متساوي وارتفاع 40dp وحواف كبسولة وخط 14sp\n• الذكر العائم: ظبط الأنيميشن (دخول -24dp و0.94→1.0 في 320ms، وخروج -16dp في 260ms) بـDecelerateInterpolator\n• باقي بنود 4.4.15 زي ما هي",
-  "notesEn": "• The adhkar section bar is now a tidy 4+3 grid with equal widths, 40dp height, pill corners and 14sp text\n• Floating dhikr: the entrance (-24dp, 0.94 to 1.0, 320ms) and exit (-16dp, 260ms) animations are tuned with a decelerate interpolator\n• Everything from 4.4.15 stays",
+  "notes": "• شاشة السبحة اتبنت من جديد بمقاسات صريحة: هيدر ثابت، شريط أذكار، اسم الذكر، دايرة العداد بمقاس محسوب، نص التقدم، صف الهدف، وصف الاختصارات — كله فوق البار بمسافة 16dp\n• الضغط على الدايرة بيزوّد العداد باهتزاز خفيف، والضغط المطوّل بيفتح تأكيد التصفير\n• ثامبنيل لكل فيديو من الستة، مفيش مستطيل رمادي\n• كارت جديد «كل الفيديوهات (مجمّع)» في أول القايمة بحد ذهبي، 75 ثانية، معاينة وتحميل",
+  "notesAr": "• شاشة السبحة اتبنت من جديد بمقاسات صريحة: هيدر ثابت، شريط أذكار، اسم الذكر، دايرة العداد بمقاس محسوب، نص التقدم، صف الهدف، وصف الاختصارات — كله فوق البار بمسافة 16dp\n• الضغط على الدايرة بيزوّد العداد باهتزاز خفيف، والضغط المطوّل بيفتح تأكيد التصفير\n• ثامبنيل لكل فيديو من الستة، مفيش مستطيل رمادي\n• كارت جديد «كل الفيديوهات (مجمّع)» في أول القايمة بحد ذهبي، 75 ثانية، معاينة وتحميل",
+  "notesEn": "• The tasbih screen was rebuilt with explicit sizes: fixed header, dhikr strip, dhikr name, a computed counter circle, the progress text, the target row and the shortcuts row, all clearing the bar by 16dp\n• Tapping the circle increments with a light vibration; a long press opens the reset confirmation\n• Every one of the six videos now has a real thumbnail, no grey boxes\n• A new All videos (combined) card at the top of the list with a gold border, 75 seconds, preview and download",
   "notesI18n": {
     "ar": [
-      "شريط أقسام الأذكار بقى شبكة منتظمة ٤+٣ بعرض متساوي وارتفاع 40dp وحواف كبسولة وخط 14sp",
-      "الذكر العائم: ظبط الأنيميشن (دخول -24dp و0.94→1.0 في 320ms، وخروج -16dp في 260ms) بـDecelerateInterpolator",
-      "باقي بنود 4.4.15 زي ما هي"
+      "شاشة السبحة اتبنت من جديد بمقاسات صريحة: هيدر ثابت، شريط أذكار، اسم الذكر، دايرة العداد بمقاس محسوب، نص التقدم، صف الهدف، وصف الاختصارات — كله فوق البار بمسافة 16dp",
+      "الضغط على الدايرة بيزوّد العداد باهتزاز خفيف، والضغط المطوّل بيفتح تأكيد التصفير",
+      "ثامبنيل لكل فيديو من الستة، مفيش مستطيل رمادي",
+      "كارت جديد «كل الفيديوهات (مجمّع)» في أول القايمة بحد ذهبي، 75 ثانية، معاينة وتحميل"
     ],
     "en": [
-      "The adhkar section bar is now a tidy 4+3 grid with equal widths, 40dp height, pill corners and 14sp text",
-      "Floating dhikr: the entrance (-24dp, 0.94 to 1.0, 320ms) and exit (-16dp, 260ms) animations are tuned with a decelerate interpolator",
-      "Everything from 4.4.15 stays"
+      "The tasbih screen was rebuilt with explicit sizes: fixed header, dhikr strip, dhikr name, a computed counter circle, the progress text, the target row and the shortcuts row, all clearing the bar by 16dp",
+      "Tapping the circle increments with a light vibration; a long press opens the reset confirmation",
+      "Every one of the six videos now has a real thumbnail, no grey boxes",
+      "A new All videos (combined) card at the top of the list with a gold border, 75 seconds, preview and download"
     ],
     "fr": [
-      "The adhkar section bar is now a tidy 4+3 grid with equal widths, 40dp height, pill corners and 14sp text",
-      "Floating dhikr: the entrance (-24dp, 0.94 to 1.0, 320ms) and exit (-16dp, 260ms) animations are tuned with a decelerate interpolator",
-      "Everything from 4.4.15 stays"
+      "The tasbih screen was rebuilt with explicit sizes: fixed header, dhikr strip, dhikr name, a computed counter circle, the progress text, the target row and the shortcuts row, all clearing the bar by 16dp",
+      "Tapping the circle increments with a light vibration; a long press opens the reset confirmation",
+      "Every one of the six videos now has a real thumbnail, no grey boxes",
+      "A new All videos (combined) card at the top of the list with a gold border, 75 seconds, preview and download"
     ],
     "de": [
-      "The adhkar section bar is now a tidy 4+3 grid with equal widths, 40dp height, pill corners and 14sp text",
-      "Floating dhikr: the entrance (-24dp, 0.94 to 1.0, 320ms) and exit (-16dp, 260ms) animations are tuned with a decelerate interpolator",
-      "Everything from 4.4.15 stays"
+      "The tasbih screen was rebuilt with explicit sizes: fixed header, dhikr strip, dhikr name, a computed counter circle, the progress text, the target row and the shortcuts row, all clearing the bar by 16dp",
+      "Tapping the circle increments with a light vibration; a long press opens the reset confirmation",
+      "Every one of the six videos now has a real thumbnail, no grey boxes",
+      "A new All videos (combined) card at the top of the list with a gold border, 75 seconds, preview and download"
     ],
     "zh": [
-      "The adhkar section bar is now a tidy 4+3 grid with equal widths, 40dp height, pill corners and 14sp text",
-      "Floating dhikr: the entrance (-24dp, 0.94 to 1.0, 320ms) and exit (-16dp, 260ms) animations are tuned with a decelerate interpolator",
-      "Everything from 4.4.15 stays"
+      "The tasbih screen was rebuilt with explicit sizes: fixed header, dhikr strip, dhikr name, a computed counter circle, the progress text, the target row and the shortcuts row, all clearing the bar by 16dp",
+      "Tapping the circle increments with a light vibration; a long press opens the reset confirmation",
+      "Every one of the six videos now has a real thumbnail, no grey boxes",
+      "A new All videos (combined) card at the top of the list with a gold border, 75 seconds, preview and download"
     ],
     "ja": [
-      "The adhkar section bar is now a tidy 4+3 grid with equal widths, 40dp height, pill corners and 14sp text",
-      "Floating dhikr: the entrance (-24dp, 0.94 to 1.0, 320ms) and exit (-16dp, 260ms) animations are tuned with a decelerate interpolator",
-      "Everything from 4.4.15 stays"
+      "The tasbih screen was rebuilt with explicit sizes: fixed header, dhikr strip, dhikr name, a computed counter circle, the progress text, the target row and the shortcuts row, all clearing the bar by 16dp",
+      "Tapping the circle increments with a light vibration; a long press opens the reset confirmation",
+      "Every one of the six videos now has a real thumbnail, no grey boxes",
+      "A new All videos (combined) card at the top of the list with a gold border, 75 seconds, preview and download"
     ]
   }
 }
