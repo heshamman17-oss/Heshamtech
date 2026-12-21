@@ -1,0 +1,55 @@
+{
+  "versionCode": 87,
+  "versionName": "4.4.21",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.21/Fajr-Al-Furqan-4.4.21.apk",
+  "sha256": "93adadb7f1db43c93ff88b77d80a9df64a8a01b8a944a9f01d55ebfc9a3955e8",
+  "size": 21893714,
+  "changelog": "changelog.json",
+  "notes": "• شاشة التسبيح اتبنت من جديد كشاشة مستقلة: هيدر واحد فيه العنوان والأيقونتين جواه، والذكر بحجم مقروء وواضح، والعداد هو العنصر الأساسي في نص الشاشة\n• الشكل بقى ليه مساحة لوحده بمسافة فوقه وتحت، وصف الأهداف (بلا / 33 / 99 / 100 / 500 / 1000) في سطر مستقل، والشريط العائم آخر حاجة في الشاشة — مفيش أي عنصر متداخل ولا متغطي\n• رقم العداد بقى عالي التباين: غامق على الأشكال الفاتحة وفاتح على الغامقة\n• لوحة اللون والشكل بقت تفتح عند الطلب بس (زرار «الشكل» أو زرار الإعدادات) بأنيميشن، مش قاعدة على الشاشة\n• نافذة تصفير العداد بقت نافذة حقيقية فوق كل حاجة مع تعتيم للخلفية وأنيميشن دخول وخروج، واتجاه RTL مضبوط، وإلغاء على اليمين وتأكيد على الشمال، والنص: «تصفير العداد؟» و«العدد هيرجع صفر.»",
+  "notesAr": "• شاشة التسبيح اتبنت من جديد كشاشة مستقلة: هيدر واحد فيه العنوان والأيقونتين جواه، والذكر بحجم مقروء وواضح، والعداد هو العنصر الأساسي في نص الشاشة\n• الشكل بقى ليه مساحة لوحده بمسافة فوقه وتحت، وصف الأهداف (بلا / 33 / 99 / 100 / 500 / 1000) في سطر مستقل، والشريط العائم آخر حاجة في الشاشة — مفيش أي عنصر متداخل ولا متغطي\n• رقم العداد بقى عالي التباين: غامق على الأشكال الفاتحة وفاتح على الغامقة\n• لوحة اللون والشكل بقت تفتح عند الطلب بس (زرار «الشكل» أو زرار الإعدادات) بأنيميشن، مش قاعدة على الشاشة\n• نافذة تصفير العداد بقت نافذة حقيقية فوق كل حاجة مع تعتيم للخلفية وأنيميشن دخول وخروج، واتجاه RTL مضبوط، وإلغاء على اليمين وتأكيد على الشمال، والنص: «تصفير العداد؟» و«العدد هيرجع صفر.»",
+  "notesEn": "• The tasbih screen was rebuilt as its own clean screen: one header holding the title and both actions, a readable dhikr line, and the counter as the hero element\n• The shape has its own space with room above and below, the target row (none / 33 / 99 / 100 / 500 / 1000) sits on its own line, and the floating bar is the last element with nothing overlapping it\n• The count number now has high contrast: dark on light shapes and light on dark ones\n• The colour and shape panel opens on demand only (the shape button or the settings icon) with an animation instead of sitting on screen\n• The reset dialog is a real window above everything with a dimmed scrim, scale-and-fade in and out, correct RTL, cancel on the right and confirm on the left, reading \"Reset the counter?\" and \"The count goes back to zero.\"",
+  "notesI18n": {
+    "ar": [
+      "شاشة التسبيح اتبنت من جديد كشاشة مستقلة: هيدر واحد فيه العنوان والأيقونتين جواه، والذكر بحجم مقروء وواضح، والعداد هو العنصر الأساسي في نص الشاشة",
+      "الشكل بقى ليه مساحة لوحده بمسافة فوقه وتحت، وصف الأهداف (بلا / 33 / 99 / 100 / 500 / 1000) في سطر مستقل، والشريط العائم آخر حاجة في الشاشة — مفيش أي عنصر متداخل ولا متغطي",
+      "رقم العداد بقى عالي التباين: غامق على الأشكال الفاتحة وفاتح على الغامقة",
+      "لوحة اللون والشكل بقت تفتح عند الطلب بس (زرار «الشكل» أو زرار الإعدادات) بأنيميشن، مش قاعدة على الشاشة",
+      "نافذة تصفير العداد بقت نافذة حقيقية فوق كل حاجة مع تعتيم للخلفية وأنيميشن دخول وخروج، واتجاه RTL مضبوط، وإلغاء على اليمين وتأكيد على الشمال، والنص: «تصفير العداد؟» و«العدد هيرجع صفر.»"
+    ],
+    "en": [
+      "The tasbih screen was rebuilt as its own clean screen: one header holding the title and both actions, a readable dhikr line, and the counter as the hero element",
+      "The shape has its own space with room above and below, the target row (none / 33 / 99 / 100 / 500 / 1000) sits on its own line, and the floating bar is the last element with nothing overlapping it",
+      "The count number now has high contrast: dark on light shapes and light on dark ones",
+      "The colour and shape panel opens on demand only (the shape button or the settings icon) with an animation instead of sitting on screen",
+      "The reset dialog is a real window above everything with a dimmed scrim, scale-and-fade in and out, correct RTL, cancel on the right and confirm on the left, reading \"Reset the counter?\" and \"The count goes back to zero.\""
+    ],
+    "fr": [
+      "The tasbih screen was rebuilt as its own clean screen: one header holding the title and both actions, a readable dhikr line, and the counter as the hero element",
+      "The shape has its own space with room above and below, the target row (none / 33 / 99 / 100 / 500 / 1000) sits on its own line, and the floating bar is the last element with nothing overlapping it",
+      "The count number now has high contrast: dark on light shapes and light on dark ones",
+      "The colour and shape panel opens on demand only (the shape button or the settings icon) with an animation instead of sitting on screen",
+      "The reset dialog is a real window above everything with a dimmed scrim, scale-and-fade in and out, correct RTL, cancel on the right and confirm on the left, reading \"Reset the counter?\" and \"The count goes back to zero.\""
+    ],
+    "de": [
+      "The tasbih screen was rebuilt as its own clean screen: one header holding the title and both actions, a readable dhikr line, and the counter as the hero element",
+      "The shape has its own space with room above and below, the target row (none / 33 / 99 / 100 / 500 / 1000) sits on its own line, and the floating bar is the last element with nothing overlapping it",
+      "The count number now has high contrast: dark on light shapes and light on dark ones",
+      "The colour and shape panel opens on demand only (the shape button or the settings icon) with an animation instead of sitting on screen",
+      "The reset dialog is a real window above everything with a dimmed scrim, scale-and-fade in and out, correct RTL, cancel on the right and confirm on the left, reading \"Reset the counter?\" and \"The count goes back to zero.\""
+    ],
+    "zh": [
+      "The tasbih screen was rebuilt as its own clean screen: one header holding the title and both actions, a readable dhikr line, and the counter as the hero element",
+      "The shape has its own space with room above and below, the target row (none / 33 / 99 / 100 / 500 / 1000) sits on its own line, and the floating bar is the last element with nothing overlapping it",
+      "The count number now has high contrast: dark on light shapes and light on dark ones",
+      "The colour and shape panel opens on demand only (the shape button or the settings icon) with an animation instead of sitting on screen",
+      "The reset dialog is a real window above everything with a dimmed scrim, scale-and-fade in and out, correct RTL, cancel on the right and confirm on the left, reading \"Reset the counter?\" and \"The count goes back to zero.\""
+    ],
+    "ja": [
+      "The tasbih screen was rebuilt as its own clean screen: one header holding the title and both actions, a readable dhikr line, and the counter as the hero element",
+      "The shape has its own space with room above and below, the target row (none / 33 / 99 / 100 / 500 / 1000) sits on its own line, and the floating bar is the last element with nothing overlapping it",
+      "The count number now has high contrast: dark on light shapes and light on dark ones",
+      "The colour and shape panel opens on demand only (the shape button or the settings icon) with an animation instead of sitting on screen",
+      "The reset dialog is a real window above everything with a dimmed scrim, scale-and-fade in and out, correct RTL, cancel on the right and confirm on the left, reading \"Reset the counter?\" and \"The count goes back to zero.\""
+    ]
+  }
+}
