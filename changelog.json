@@ -1024,5 +1024,37 @@
       "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
       "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
     ]
+  },
+  "4.4.34": {
+    "ar": [
+      "صف الصلاة الحالي بقى بلون التيل بتاع التطبيق بدل البنفسجي، واسم الصلاة بلون واضح مقروء",
+      "شريحة «الآن» و«القادمة» في نفس المكان في كل الصفوف، وعمود الوقت ثابت مش بيتزحزح"
+    ],
+    "en": [
+      "The current prayer row now uses the app's own teal instead of an indigo, with the prayer name in a readable colour",
+      "The Now and Next chips sit in the same place in every row, and the time column no longer shifts"
+    ]
+  },
+  "4.4.35": {
+    "ar": [
+      "شاشة مواقيت الصلاة بشكل جديد: بطاقات الصلاة بالألوان المتفق عليها، والحالية والقادمة متمايزتين، وشريحة «الآن» و«القادمة» في مكان واحد ثابت جانب اسم الصلاة",
+      "التاريخ الهجري بترتيبه الصحيح (١٢ رجب ١٤٤٨ هـ) بدون تشكيل، وكل أرقام الشاشة بنمط واحد",
+      "العداد التنازلي: تسمية «الوقت المتبقي» وشريط تقدم أوضح",
+      "الشريط السفلي: كبسولة هادئة حول الأيقونة النشطة بدل الدائرة الكبيرة، وسكريم تحته عشان بطاقة العشاء متتقصّش",
+      "إذاعة القرآن الكريم جوّه التطبيق: محطتان، القاهرة والسعودية، من فوق قائمة القراء",
+      "البسمله في المصحف بحجم سطر آية بالظبط",
+      "ودجت الشاشة الرئيسية: ألوان مأخوذة من خلفية الهاتف، ومعاينات حقيقية، وتحجيم أدق",
+      "بين الشروق والظهر مفيش صلاة بتتعلّم «الآن»، ومفيش أي رابط بيفتح جوّه التطبيق"
+    ],
+    "en": [
+      "A new prayer-times screen: prayer cards in the agreed palette, current and next clearly distinct, and one fixed Now/Next chip beside the prayer name",
+      "The Hijri date in the right order (12 Rajab 1448 AH) without diacritics, and one numeral style across the screen",
+      "Countdown: a 'Time remaining' label and a clearer progress bar",
+      "Bottom bar: a quiet capsule around the active icon instead of the large circle, with a scrim behind it so the Isha card is never clipped",
+      "Live Quran radio in the app: two stations, Cairo and Saudi Arabia, above the reciters list",
+      "The mushaf basmala is sized from its own line height, inside its line box",
+      "Home-screen widgets: colours taken from the wallpaper, real previews, and tighter sizing",
+      "No prayer is marked as now between sunrise and dhuhr, and no link opens inside the app"
+    ]
   }
 }
