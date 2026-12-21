@@ -1480,5 +1480,25 @@
       "La pastille de la colonne active occupe toute la largeur de la colonne, coins de 10dp, hauteur fixe, centree sur le nom et l'heure, sans deborder",
       "L'en-tete passe a 68dp pour loger la ligne de l'heure sans serrer le compte a rebours"
     ]
+  },
+  "4.4.57": {
+    "ar": [
+      "البسملة رجعت زي ٣.٣.٧ بالحرف: نص عادي بخط المصحف في التلاتة — ١٤٠٥ و١٤٢١ والملون — والرموز المكسورة اختفت",
+      "المصحف الملون: كود وداتا ٣.٣.٧ رجعوا بالحرف، والخطوط اللي بتنزل بقت خطوط الصفحات الملوّنة نفسها، فألوان التجويد بقت ظاهرة",
+      "١٤٢١: داتا ٣.٣.٧ زي ما هي من غير أي تصحيح مننا",
+      "مفيش أي مسح للمصاحف المحمّلة في التحديث ده ولا اللي بعده — اللي متحمّل عندك بيفضل مكانه"
+    ],
+    "en": [
+      "The basmala is 3.3.7's again, word for word: plain text in the Quran face in all three packs - 1405, 1421 and the colour print - and the broken symbols are gone",
+      "The colour mushaf: 3.3.7's code and data are back verbatim, and the download is the colour page fonts themselves, so the tajweed colours show",
+      "1421: 3.3.7's data, unchanged, with no corrections from us",
+      "No mushaf pack is wiped in this update or the next one - whatever is already downloaded stays"
+    ],
+    "fr": [
+      "La basmala est de nouveau celle de 3.3.7, mot pour mot : texte simple dans la police du Coran pour les trois packs",
+      "Le Coran en couleurs : le code et les donnees de 3.3.7 sont revenus a l'identique, et le telechargement utilise les polices de pages en couleur",
+      "1421 : les donnees de 3.3.7, sans correction de notre part",
+      "Aucun pack de Coran n'est efface dans cette mise a jour"
+    ]
   }
 }
