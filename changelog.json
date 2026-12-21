@@ -1220,5 +1220,17 @@
       "The last station card now scrolls fully into view above the mini player instead of being clipped behind it",
       "The same fix on the About screen and the adhan video gallery: the bar no longer covers them"
     ]
+  },
+  "4.4.46": {
+    "ar": [
+      "زرار الرجوع في التلفون بقى يقفل شاشة الإذاعة ويرجعك لقسم القرآن زي ما فتحتها، ومش بيطلّع من التطبيق",
+      "نفس الحاجة في شاشة «عن التطبيق» ومعرض فيديو الأذان: الرجوع بيقفلهم ويرجّع الشريط السفلي مكانه",
+      "المصحف ليه سلوكه القديم في الرجوع زي ما هو"
+    ],
+    "en": [
+      "The phone's back button now closes the radio screen and returns to the Quran section it was opened from, instead of leaving the app",
+      "The same on the About screen and the adhan video gallery: back closes them and restores the bottom bar",
+      "The mushaf reader keeps its own back behaviour"
+    ]
   }
 }
