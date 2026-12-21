@@ -1,61 +1,67 @@
 {
-  "versionCode": 76,
-  "versionName": "4.4.10",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.10/Fajr-Al-Furqan-4.4.10.apk",
-  "sha256": "c79c9db825aba16629b2604d7bea12f6e834a82d2a2c6aa79a2d7d98530880ef",
+  "versionCode": 77,
+  "versionName": "4.4.11",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.11/Fajr-Al-Furqan-4.4.11.apk",
+  "sha256": "aaf122551c5c137e64a692c165bf9ce5ca4bb698dd013b0ef9f6fed956f924bb",
   "size": 22057461,
   "changelog": "changelog.json",
-  "notes": "• قايمة فيديوهات الأذان اتبنت من جديد بالفيديوهات التلاتة المعتمدة: مسجد وقت الفجر، مصحف مفتوح، فانوس ومحراب — التلاتة جوه التطبيق وبتشتغل أوفلاين، وكل واحد ليه صورة مصغّرة متولّدة من الفيديو\n• إصلاح كروت القايمة: عمود الاسم والحالة والأزرار كان بعرض صفر فماكانش بيترسم — بقى بعرض مرن، والكارت ارتفاعه طبيعي (ثامبنيل 88×56 + الاسم + الحالة + أزرار)\n• الهيدر ثابت فوق (العنوان + الشرح + زر الإغلاق) من غير فراغ ميت ولا نص مقصوص، والحشو السفلي بيغطي البار العائم\n• مفيش كارت فاضي ولا سبينر دايم، ومفيش أي طلب شبكة لتحميل القايمة\n• شاشة المعاينة بنسبة الفيديو الصحيحة بدل 9:16 المحشور، وبتقفل بمفتاح الرجوع أو ×، وأي فشل بيظهر كرسالة جوه المشغل\n• الفيديوهات مضغوطة (720×1280) عشان حجم الـAPK ما يزيدش عن 22 ميجا تقريبًا",
-  "notesAr": "• قايمة فيديوهات الأذان اتبنت من جديد بالفيديوهات التلاتة المعتمدة: مسجد وقت الفجر، مصحف مفتوح، فانوس ومحراب — التلاتة جوه التطبيق وبتشتغل أوفلاين، وكل واحد ليه صورة مصغّرة متولّدة من الفيديو\n• إصلاح كروت القايمة: عمود الاسم والحالة والأزرار كان بعرض صفر فماكانش بيترسم — بقى بعرض مرن، والكارت ارتفاعه طبيعي (ثامبنيل 88×56 + الاسم + الحالة + أزرار)\n• الهيدر ثابت فوق (العنوان + الشرح + زر الإغلاق) من غير فراغ ميت ولا نص مقصوص، والحشو السفلي بيغطي البار العائم\n• مفيش كارت فاضي ولا سبينر دايم، ومفيش أي طلب شبكة لتحميل القايمة\n• شاشة المعاينة بنسبة الفيديو الصحيحة بدل 9:16 المحشور، وبتقفل بمفتاح الرجوع أو ×، وأي فشل بيظهر كرسالة جوه المشغل\n• الفيديوهات مضغوطة (720×1280) عشان حجم الـAPK ما يزيدش عن 22 ميجا تقريبًا",
-  "notesEn": "• The Adhan video list is rebuilt around the three approved clips: Mosque at dawn, Open mushaf, Lantern and mihrab - all inside the app and working offline, each with a thumbnail taken from the clip itself\n• Fixed the list cards: the name, state and buttons column had zero width and never rendered - it now flexes, with a natural card height (88x56 thumbnail, name, state, buttons)\n• The header stays fixed (title, one-line description, close button) with no dead space or clipped text, and the bottom padding clears the floating bar\n• No empty card and no permanent spinner, and the list makes no network request at all\n• The preview screen now uses the video's real aspect ratio instead of a squashed 9:16 box, closes with back or the close button, and any failure shows a message inside the player\n• Clips are re-encoded at 720x1280 so the APK stays around 22 MB",
+  "notes": "• الذكر العائم اتعاد تصميمه: بطاقة كبسولة بحواف 24dp في نص الشاشة بالظبط، خلفية كحلي مخضر شبه شفافة بتدرج خفيف وظل ناعم، وحد ذهبي شفاف 1dp بدل الإطار المصمت\n• خط ذهبي رأسي 3dp على اليمين RTL، والكلمة الحالية بالذهبي والباقي كريمي، وحجم الخط بيتظبط حسب طول الذكر عشان مفيش كلمة يتيمة\n• مؤشر وقت: شريط ذهبي 2dp بيتناقص بنعومة، وبيتوقف مؤقتاً بالضغطة المطوّلة\n• حركة دخول وخروج ناعمة (300ms / 280ms) بدل الاختفاء المفاجئ، وسحب لأعلى أو ضغطة سريعة بيقفلوا البطاقة\n• اتشال زر الإغلاق المزنوق وسطر «اضغط للإخفاء»\n• إعدادات جديدة: مدة ظهور الذكر (4–20 ث) ومكانه (أعلى/وسط/أسفل) وبتنعكس فوراً\n• النافذة مابتحجبش اللمس خارج البطاقة ومابتداخلش مع شريط الحالة",
+  "notesAr": "• الذكر العائم اتعاد تصميمه: بطاقة كبسولة بحواف 24dp في نص الشاشة بالظبط، خلفية كحلي مخضر شبه شفافة بتدرج خفيف وظل ناعم، وحد ذهبي شفاف 1dp بدل الإطار المصمت\n• خط ذهبي رأسي 3dp على اليمين RTL، والكلمة الحالية بالذهبي والباقي كريمي، وحجم الخط بيتظبط حسب طول الذكر عشان مفيش كلمة يتيمة\n• مؤشر وقت: شريط ذهبي 2dp بيتناقص بنعومة، وبيتوقف مؤقتاً بالضغطة المطوّلة\n• حركة دخول وخروج ناعمة (300ms / 280ms) بدل الاختفاء المفاجئ، وسحب لأعلى أو ضغطة سريعة بيقفلوا البطاقة\n• اتشال زر الإغلاق المزنوق وسطر «اضغط للإخفاء»\n• إعدادات جديدة: مدة ظهور الذكر (4–20 ث) ومكانه (أعلى/وسط/أسفل) وبتنعكس فوراً\n• النافذة مابتحجبش اللمس خارج البطاقة ومابتداخلش مع شريط الحالة",
+  "notesEn": "• The floating dhikr was redesigned: a 24dp pill card exactly centred, dark greenish navy at ~90% opacity with a soft vertical gradient and shadow, and a 1dp translucent gold border instead of the solid frame\n• A 3dp vertical gold accent on the right (RTL), the current word in gold and the rest cream, with the font size following the dhikr length so no single word is orphaned\n• A countdown: a 2dp gold bar that shrinks smoothly and pauses on a long press\n• Smooth enter and exit animations (300ms / 280ms) instead of an abrupt disappearance; swipe up or a quick tap closes the card\n• The cramped close button and the tap-to-dismiss line are gone\n• New settings: display time (4-20s) and position (top/middle/bottom), applied immediately\n• The window no longer blocks touches outside the card and never overlaps the status bar",
   "notesI18n": {
     "ar": [
-      "قايمة فيديوهات الأذان اتبنت من جديد بالفيديوهات التلاتة المعتمدة: مسجد وقت الفجر، مصحف مفتوح، فانوس ومحراب — التلاتة جوه التطبيق وبتشتغل أوفلاين، وكل واحد ليه صورة مصغّرة متولّدة من الفيديو",
-      "إصلاح كروت القايمة: عمود الاسم والحالة والأزرار كان بعرض صفر فماكانش بيترسم — بقى بعرض مرن، والكارت ارتفاعه طبيعي (ثامبنيل 88×56 + الاسم + الحالة + أزرار)",
-      "الهيدر ثابت فوق (العنوان + الشرح + زر الإغلاق) من غير فراغ ميت ولا نص مقصوص، والحشو السفلي بيغطي البار العائم",
-      "مفيش كارت فاضي ولا سبينر دايم، ومفيش أي طلب شبكة لتحميل القايمة",
-      "شاشة المعاينة بنسبة الفيديو الصحيحة بدل 9:16 المحشور، وبتقفل بمفتاح الرجوع أو ×، وأي فشل بيظهر كرسالة جوه المشغل",
-      "الفيديوهات مضغوطة (720×1280) عشان حجم الـAPK ما يزيدش عن 22 ميجا تقريبًا"
+      "الذكر العائم اتعاد تصميمه: بطاقة كبسولة بحواف 24dp في نص الشاشة بالظبط، خلفية كحلي مخضر شبه شفافة بتدرج خفيف وظل ناعم، وحد ذهبي شفاف 1dp بدل الإطار المصمت",
+      "خط ذهبي رأسي 3dp على اليمين RTL، والكلمة الحالية بالذهبي والباقي كريمي، وحجم الخط بيتظبط حسب طول الذكر عشان مفيش كلمة يتيمة",
+      "مؤشر وقت: شريط ذهبي 2dp بيتناقص بنعومة، وبيتوقف مؤقتاً بالضغطة المطوّلة",
+      "حركة دخول وخروج ناعمة (300ms / 280ms) بدل الاختفاء المفاجئ، وسحب لأعلى أو ضغطة سريعة بيقفلوا البطاقة",
+      "اتشال زر الإغلاق المزنوق وسطر «اضغط للإخفاء»",
+      "إعدادات جديدة: مدة ظهور الذكر (4–20 ث) ومكانه (أعلى/وسط/أسفل) وبتنعكس فوراً",
+      "النافذة مابتحجبش اللمس خارج البطاقة ومابتداخلش مع شريط الحالة"
     ],
     "en": [
-      "The Adhan video list is rebuilt around the three approved clips: Mosque at dawn, Open mushaf, Lantern and mihrab - all inside the app and working offline, each with a thumbnail taken from the clip itself",
-      "Fixed the list cards: the name, state and buttons column had zero width and never rendered - it now flexes, with a natural card height (88x56 thumbnail, name, state, buttons)",
-      "The header stays fixed (title, one-line description, close button) with no dead space or clipped text, and the bottom padding clears the floating bar",
-      "No empty card and no permanent spinner, and the list makes no network request at all",
-      "The preview screen now uses the video's real aspect ratio instead of a squashed 9:16 box, closes with back or the close button, and any failure shows a message inside the player",
-      "Clips are re-encoded at 720x1280 so the APK stays around 22 MB"
+      "The floating dhikr was redesigned: a 24dp pill card exactly centred, dark greenish navy at ~90% opacity with a soft vertical gradient and shadow, and a 1dp translucent gold border instead of the solid frame",
+      "A 3dp vertical gold accent on the right (RTL), the current word in gold and the rest cream, with the font size following the dhikr length so no single word is orphaned",
+      "A countdown: a 2dp gold bar that shrinks smoothly and pauses on a long press",
+      "Smooth enter and exit animations (300ms / 280ms) instead of an abrupt disappearance; swipe up or a quick tap closes the card",
+      "The cramped close button and the tap-to-dismiss line are gone",
+      "New settings: display time (4-20s) and position (top/middle/bottom), applied immediately",
+      "The window no longer blocks touches outside the card and never overlaps the status bar"
     ],
     "fr": [
-      "The Adhan video list is rebuilt around the three approved clips: Mosque at dawn, Open mushaf, Lantern and mihrab - all inside the app and working offline, each with a thumbnail taken from the clip itself",
-      "Fixed the list cards: the name, state and buttons column had zero width and never rendered - it now flexes, with a natural card height (88x56 thumbnail, name, state, buttons)",
-      "The header stays fixed (title, one-line description, close button) with no dead space or clipped text, and the bottom padding clears the floating bar",
-      "No empty card and no permanent spinner, and the list makes no network request at all",
-      "The preview screen now uses the video's real aspect ratio instead of a squashed 9:16 box, closes with back or the close button, and any failure shows a message inside the player",
-      "Clips are re-encoded at 720x1280 so the APK stays around 22 MB"
+      "The floating dhikr was redesigned: a 24dp pill card exactly centred, dark greenish navy at ~90% opacity with a soft vertical gradient and shadow, and a 1dp translucent gold border instead of the solid frame",
+      "A 3dp vertical gold accent on the right (RTL), the current word in gold and the rest cream, with the font size following the dhikr length so no single word is orphaned",
+      "A countdown: a 2dp gold bar that shrinks smoothly and pauses on a long press",
+      "Smooth enter and exit animations (300ms / 280ms) instead of an abrupt disappearance; swipe up or a quick tap closes the card",
+      "The cramped close button and the tap-to-dismiss line are gone",
+      "New settings: display time (4-20s) and position (top/middle/bottom), applied immediately",
+      "The window no longer blocks touches outside the card and never overlaps the status bar"
     ],
     "de": [
-      "The Adhan video list is rebuilt around the three approved clips: Mosque at dawn, Open mushaf, Lantern and mihrab - all inside the app and working offline, each with a thumbnail taken from the clip itself",
-      "Fixed the list cards: the name, state and buttons column had zero width and never rendered - it now flexes, with a natural card height (88x56 thumbnail, name, state, buttons)",
-      "The header stays fixed (title, one-line description, close button) with no dead space or clipped text, and the bottom padding clears the floating bar",
-      "No empty card and no permanent spinner, and the list makes no network request at all",
-      "The preview screen now uses the video's real aspect ratio instead of a squashed 9:16 box, closes with back or the close button, and any failure shows a message inside the player",
-      "Clips are re-encoded at 720x1280 so the APK stays around 22 MB"
+      "The floating dhikr was redesigned: a 24dp pill card exactly centred, dark greenish navy at ~90% opacity with a soft vertical gradient and shadow, and a 1dp translucent gold border instead of the solid frame",
+      "A 3dp vertical gold accent on the right (RTL), the current word in gold and the rest cream, with the font size following the dhikr length so no single word is orphaned",
+      "A countdown: a 2dp gold bar that shrinks smoothly and pauses on a long press",
+      "Smooth enter and exit animations (300ms / 280ms) instead of an abrupt disappearance; swipe up or a quick tap closes the card",
+      "The cramped close button and the tap-to-dismiss line are gone",
+      "New settings: display time (4-20s) and position (top/middle/bottom), applied immediately",
+      "The window no longer blocks touches outside the card and never overlaps the status bar"
     ],
     "zh": [
-      "The Adhan video list is rebuilt around the three approved clips: Mosque at dawn, Open mushaf, Lantern and mihrab - all inside the app and working offline, each with a thumbnail taken from the clip itself",
-      "Fixed the list cards: the name, state and buttons column had zero width and never rendered - it now flexes, with a natural card height (88x56 thumbnail, name, state, buttons)",
-      "The header stays fixed (title, one-line description, close button) with no dead space or clipped text, and the bottom padding clears the floating bar",
-      "No empty card and no permanent spinner, and the list makes no network request at all",
-      "The preview screen now uses the video's real aspect ratio instead of a squashed 9:16 box, closes with back or the close button, and any failure shows a message inside the player",
-      "Clips are re-encoded at 720x1280 so the APK stays around 22 MB"
+      "The floating dhikr was redesigned: a 24dp pill card exactly centred, dark greenish navy at ~90% opacity with a soft vertical gradient and shadow, and a 1dp translucent gold border instead of the solid frame",
+      "A 3dp vertical gold accent on the right (RTL), the current word in gold and the rest cream, with the font size following the dhikr length so no single word is orphaned",
+      "A countdown: a 2dp gold bar that shrinks smoothly and pauses on a long press",
+      "Smooth enter and exit animations (300ms / 280ms) instead of an abrupt disappearance; swipe up or a quick tap closes the card",
+      "The cramped close button and the tap-to-dismiss line are gone",
+      "New settings: display time (4-20s) and position (top/middle/bottom), applied immediately",
+      "The window no longer blocks touches outside the card and never overlaps the status bar"
     ],
     "ja": [
-      "The Adhan video list is rebuilt around the three approved clips: Mosque at dawn, Open mushaf, Lantern and mihrab - all inside the app and working offline, each with a thumbnail taken from the clip itself",
-      "Fixed the list cards: the name, state and buttons column had zero width and never rendered - it now flexes, with a natural card height (88x56 thumbnail, name, state, buttons)",
-      "The header stays fixed (title, one-line description, close button) with no dead space or clipped text, and the bottom padding clears the floating bar",
-      "No empty card and no permanent spinner, and the list makes no network request at all",
-      "The preview screen now uses the video's real aspect ratio instead of a squashed 9:16 box, closes with back or the close button, and any failure shows a message inside the player",
-      "Clips are re-encoded at 720x1280 so the APK stays around 22 MB"
+      "The floating dhikr was redesigned: a 24dp pill card exactly centred, dark greenish navy at ~90% opacity with a soft vertical gradient and shadow, and a 1dp translucent gold border instead of the solid frame",
+      "A 3dp vertical gold accent on the right (RTL), the current word in gold and the rest cream, with the font size following the dhikr length so no single word is orphaned",
+      "A countdown: a 2dp gold bar that shrinks smoothly and pauses on a long press",
+      "Smooth enter and exit animations (300ms / 280ms) instead of an abrupt disappearance; swipe up or a quick tap closes the card",
+      "The cramped close button and the tap-to-dismiss line are gone",
+      "New settings: display time (4-20s) and position (top/middle/bottom), applied immediately",
+      "The window no longer blocks touches outside the card and never overlaps the status bar"
     ]
   }
 }
