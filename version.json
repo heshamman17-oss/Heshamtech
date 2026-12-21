@@ -1,49 +1,43 @@
 {
-  "versionCode": 83,
-  "versionName": "4.4.17",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.17/Fajr-Al-Furqan-4.4.17.apk",
-  "sha256": "2f76dbdf66d6557f253aab44bcacdd4db5cfc8ec13627dc81b75b786fe590102",
+  "versionCode": 84,
+  "versionName": "4.4.18",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.18/Fajr-Al-Furqan-4.4.18.apk",
+  "sha256": "9b3f30b291cd0e60051f43effc0b9950cdb6a3ebad1ea448b0854ef3d3bfd520",
   "size": 21893714,
   "changelog": "changelog.json",
-  "notes": "• شاشة السبحة اتبنت من جديد بمقاسات صريحة: هيدر ثابت، شريط أذكار، اسم الذكر، دايرة العداد بمقاس محسوب، نص التقدم، صف الهدف، وصف الاختصارات — كله فوق البار بمسافة 16dp\n• الضغط على الدايرة بيزوّد العداد باهتزاز خفيف، والضغط المطوّل بيفتح تأكيد التصفير\n• ثامبنيل لكل فيديو من الستة، مفيش مستطيل رمادي\n• كارت جديد «كل الفيديوهات (مجمّع)» في أول القايمة بحد ذهبي، 75 ثانية، معاينة وتحميل",
-  "notesAr": "• شاشة السبحة اتبنت من جديد بمقاسات صريحة: هيدر ثابت، شريط أذكار، اسم الذكر، دايرة العداد بمقاس محسوب، نص التقدم، صف الهدف، وصف الاختصارات — كله فوق البار بمسافة 16dp\n• الضغط على الدايرة بيزوّد العداد باهتزاز خفيف، والضغط المطوّل بيفتح تأكيد التصفير\n• ثامبنيل لكل فيديو من الستة، مفيش مستطيل رمادي\n• كارت جديد «كل الفيديوهات (مجمّع)» في أول القايمة بحد ذهبي، 75 ثانية، معاينة وتحميل",
-  "notesEn": "• The tasbih screen was rebuilt with explicit sizes: fixed header, dhikr strip, dhikr name, a computed counter circle, the progress text, the target row and the shortcuts row, all clearing the bar by 16dp\n• Tapping the circle increments with a light vibration; a long press opens the reset confirmation\n• Every one of the six videos now has a real thumbnail, no grey boxes\n• A new All videos (combined) card at the top of the list with a gold border, 75 seconds, preview and download",
+  "notes": "• الفوتر واسم المطور: حشو سفلي ثابت 140dp على سكرول الإعدادات + هامش 140dp على آخر سطر مع clipToPadding=false، وشلت الحساب الديناميكي من الإعدادات\n• شرائح أقسام الأذكار: خط 13sp وحشو 4dp بدون ellipsize، فالتاء المربوطة في «بعد الصلاة» بقت تبان\n• باقي بنود 4.4.17: السبحة الجديدة، ثامبنيل كل الفيديوهات، وكارت «كل الفيديوهات (مجمّع)»",
+  "notesAr": "• الفوتر واسم المطور: حشو سفلي ثابت 140dp على سكرول الإعدادات + هامش 140dp على آخر سطر مع clipToPadding=false، وشلت الحساب الديناميكي من الإعدادات\n• شرائح أقسام الأذكار: خط 13sp وحشو 4dp بدون ellipsize، فالتاء المربوطة في «بعد الصلاة» بقت تبان\n• باقي بنود 4.4.17: السبحة الجديدة، ثامبنيل كل الفيديوهات، وكارت «كل الفيديوهات (مجمّع)»",
+  "notesEn": "• Footer and developer name: a fixed 140dp bottom padding on the settings scroll plus a 140dp margin on the last row with clipToPadding=false; the dynamic maths is gone from settings\n• Adhkar chips: 13sp text with 4dp padding and no ellipsize, so the final letter of After prayer shows\n• Everything from 4.4.17: the rebuilt tasbih, thumbnails for all videos, and the All videos (combined) card",
   "notesI18n": {
     "ar": [
-      "شاشة السبحة اتبنت من جديد بمقاسات صريحة: هيدر ثابت، شريط أذكار، اسم الذكر، دايرة العداد بمقاس محسوب، نص التقدم، صف الهدف، وصف الاختصارات — كله فوق البار بمسافة 16dp",
-      "الضغط على الدايرة بيزوّد العداد باهتزاز خفيف، والضغط المطوّل بيفتح تأكيد التصفير",
-      "ثامبنيل لكل فيديو من الستة، مفيش مستطيل رمادي",
-      "كارت جديد «كل الفيديوهات (مجمّع)» في أول القايمة بحد ذهبي، 75 ثانية، معاينة وتحميل"
+      "الفوتر واسم المطور: حشو سفلي ثابت 140dp على سكرول الإعدادات + هامش 140dp على آخر سطر مع clipToPadding=false، وشلت الحساب الديناميكي من الإعدادات",
+      "شرائح أقسام الأذكار: خط 13sp وحشو 4dp بدون ellipsize، فالتاء المربوطة في «بعد الصلاة» بقت تبان",
+      "باقي بنود 4.4.17: السبحة الجديدة، ثامبنيل كل الفيديوهات، وكارت «كل الفيديوهات (مجمّع)»"
     ],
     "en": [
-      "The tasbih screen was rebuilt with explicit sizes: fixed header, dhikr strip, dhikr name, a computed counter circle, the progress text, the target row and the shortcuts row, all clearing the bar by 16dp",
-      "Tapping the circle increments with a light vibration; a long press opens the reset confirmation",
-      "Every one of the six videos now has a real thumbnail, no grey boxes",
-      "A new All videos (combined) card at the top of the list with a gold border, 75 seconds, preview and download"
+      "Footer and developer name: a fixed 140dp bottom padding on the settings scroll plus a 140dp margin on the last row with clipToPadding=false; the dynamic maths is gone from settings",
+      "Adhkar chips: 13sp text with 4dp padding and no ellipsize, so the final letter of After prayer shows",
+      "Everything from 4.4.17: the rebuilt tasbih, thumbnails for all videos, and the All videos (combined) card"
     ],
     "fr": [
-      "The tasbih screen was rebuilt with explicit sizes: fixed header, dhikr strip, dhikr name, a computed counter circle, the progress text, the target row and the shortcuts row, all clearing the bar by 16dp",
-      "Tapping the circle increments with a light vibration; a long press opens the reset confirmation",
-      "Every one of the six videos now has a real thumbnail, no grey boxes",
-      "A new All videos (combined) card at the top of the list with a gold border, 75 seconds, preview and download"
+      "Footer and developer name: a fixed 140dp bottom padding on the settings scroll plus a 140dp margin on the last row with clipToPadding=false; the dynamic maths is gone from settings",
+      "Adhkar chips: 13sp text with 4dp padding and no ellipsize, so the final letter of After prayer shows",
+      "Everything from 4.4.17: the rebuilt tasbih, thumbnails for all videos, and the All videos (combined) card"
     ],
     "de": [
-      "The tasbih screen was rebuilt with explicit sizes: fixed header, dhikr strip, dhikr name, a computed counter circle, the progress text, the target row and the shortcuts row, all clearing the bar by 16dp",
-      "Tapping the circle increments with a light vibration; a long press opens the reset confirmation",
-      "Every one of the six videos now has a real thumbnail, no grey boxes",
-      "A new All videos (combined) card at the top of the list with a gold border, 75 seconds, preview and download"
+      "Footer and developer name: a fixed 140dp bottom padding on the settings scroll plus a 140dp margin on the last row with clipToPadding=false; the dynamic maths is gone from settings",
+      "Adhkar chips: 13sp text with 4dp padding and no ellipsize, so the final letter of After prayer shows",
+      "Everything from 4.4.17: the rebuilt tasbih, thumbnails for all videos, and the All videos (combined) card"
     ],
     "zh": [
-      "The tasbih screen was rebuilt with explicit sizes: fixed header, dhikr strip, dhikr name, a computed counter circle, the progress text, the target row and the shortcuts row, all clearing the bar by 16dp",
-      "Tapping the circle increments with a light vibration; a long press opens the reset confirmation",
-      "Every one of the six videos now has a real thumbnail, no grey boxes",
-      "A new All videos (combined) card at the top of the list with a gold border, 75 seconds, preview and download"
+      "Footer and developer name: a fixed 140dp bottom padding on the settings scroll plus a 140dp margin on the last row with clipToPadding=false; the dynamic maths is gone from settings",
+      "Adhkar chips: 13sp text with 4dp padding and no ellipsize, so the final letter of After prayer shows",
+      "Everything from 4.4.17: the rebuilt tasbih, thumbnails for all videos, and the All videos (combined) card"
     ],
     "ja": [
-      "The tasbih screen was rebuilt with explicit sizes: fixed header, dhikr strip, dhikr name, a computed counter circle, the progress text, the target row and the shortcuts row, all clearing the bar by 16dp",
-      "Tapping the circle increments with a light vibration; a long press opens the reset confirmation",
-      "Every one of the six videos now has a real thumbnail, no grey boxes",
-      "A new All videos (combined) card at the top of the list with a gold border, 75 seconds, preview and download"
+      "Footer and developer name: a fixed 140dp bottom padding on the settings scroll plus a 140dp margin on the last row with clipToPadding=false; the dynamic maths is gone from settings",
+      "Adhkar chips: 13sp text with 4dp padding and no ellipsize, so the final letter of After prayer shows",
+      "Everything from 4.4.17: the rebuilt tasbih, thumbnails for all videos, and the All videos (combined) card"
     ]
   }
 }
