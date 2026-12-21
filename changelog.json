@@ -1328,5 +1328,35 @@
       "1421: Die Basmala entspricht der Tinte der Verszeile",
       "1405 ist unveraendert"
     ]
+  },
+  "4.4.52": {
+    "ar": [
+      "المصحف الملوّن بقى بياناته وكوده من 3.3.7 بالبايت — نفس ملف الداتا ونفس مسار الرسم (بناء الصفحة، سطر الفتح والبانر، البسملة، خطوط الصفحات الملونة)، والتعديل الوحيد إنه متوصل بواجهة القراءة الحالية",
+      "مسح المصاحف المتحملة مرة واحدة عند تثبيت النسخة دي: أي داتا أو خطوط قديمة بتتمسح والتطبيق بيطلب تنزيلها من جديد",
+      "اختيار شكل المصحف بقى بيثبت: لو اخترت الملوّن وهو مش متحمل، الاختيار بيتحفظ والتطبيق بيطلب التنزيل — مش بيرجع لـ١٤٢١",
+      "صفحة ٧٧ في ١٤٢١ رجعت ١٥ سطر زي المطبوع بدل ١٦",
+      "١٤٠٥ زي ما هو"
+    ],
+    "en": [
+      "The coloured mushaf now uses 3.3.7's data and code byte for byte: same data file and the same drawing path (page building, opening line and banner, basmala, coloured page fonts), wired to the current reader",
+      "A one-time wipe of downloaded mushaf packs on installing this build; old data and fonts are removed and downloaded again",
+      "The mushaf style choice sticks: picking the coloured style with its pack missing keeps the choice and asks for the download instead of falling back to 1421",
+      "Page 77 in 1421 is back to 15 lines as printed, instead of 16",
+      "1405 is untouched"
+    ],
+    "fr": [
+      "Le mushaf colore reprend les donnees et le code de la 3.3.7 octet pour octet, relie a la lecture actuelle",
+      "Effacement unique des packs de mushaf telecharges a l'installation",
+      "Le choix du style est conserve et demande le telechargement au lieu de revenir a 1421",
+      "Page 77 en 1421 revient a 15 lignes",
+      "1405 est inchange"
+    ],
+    "de": [
+      "Der farbige Mushaf nutzt Daten und Code der 3.3.7 byte-genau, verbunden mit der aktuellen Ansicht",
+      "Einmaliges Loeschen geladener Mushaf-Pakete bei der Installation",
+      "Die Stilwahl bleibt erhalten und verlangt den Download statt auf 1421 zurueckzufallen",
+      "Seite 77 in 1421 wieder 15 Zeilen",
+      "1405 ist unveraendert"
+    ]
   }
 }
