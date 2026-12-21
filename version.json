@@ -1,37 +1,37 @@
 {
-  "versionCode": 94,
-  "versionName": "4.4.28",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.28/Fajr-Al-Furqan-4.4.28.apk",
-  "sha256": "93d666c10d678f3ee05faf81cc016c2b3994ee314b552b492c63efa58c1d81ce",
+  "versionCode": 96,
+  "versionName": "4.4.30",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.30/Fajr-Al-Furqan-4.4.30.apk",
+  "sha256": "cfddb1c6f8b2bbd4a8c50f844679108a4ac39f9a5817aefdf62dcbcadf1918e0",
   "size": 21898113,
   "changelog": "changelog.json",
-  "notes": "• البسمله في المصحف: بعد تصغير الحجم، الـbaseline بيتحسب من جديد بنفس معادلة السطر (نص ارتفاع السطر − نصف ascent+descent الجديد) فالسطر بيفضل بين البانر وأول آية من غير تداخل\n• إصلاح التثبيت من داخل التطبيق منشور في 4.4.27 (جلسة PackageInstaller بدل مجلد التنزيلات)",
-  "notesAr": "• البسمله في المصحف: بعد تصغير الحجم، الـbaseline بيتحسب من جديد بنفس معادلة السطر (نص ارتفاع السطر − نصف ascent+descent الجديد) فالسطر بيفضل بين البانر وأول آية من غير تداخل\n• إصلاح التثبيت من داخل التطبيق منشور في 4.4.27 (جلسة PackageInstaller بدل مجلد التنزيلات)",
-  "notesEn": "• The mushaf basmala: after the size clamp the baseline is recomputed with the same line formula, so the line sits between the banner and the first ayah with no overlap\n• The in-app installer fix shipped in 4.4.27 (PackageInstaller session instead of the Downloads folder)",
+  "notes": "• شاشة الفتح: بار التنقل السفلي وشريط الحالة مابقوش يظهروا فوقها في أول ثانية، وشاشة الفتح بقت أعلى حاجة على الشاشة، ولون الشريطين بياخد لونها ويرجع بعد ما تختفي\n• البسمله في المصحف: تصغير بس لو السطر أوسع من الصفحة، والرسم على نفس الـbaseline الأصلي المحسوب قبل أي تغيير في الحجم",
+  "notesAr": "• شاشة الفتح: بار التنقل السفلي وشريط الحالة مابقوش يظهروا فوقها في أول ثانية، وشاشة الفتح بقت أعلى حاجة على الشاشة، ولون الشريطين بياخد لونها ويرجع بعد ما تختفي\n• البسمله في المصحف: تصغير بس لو السطر أوسع من الصفحة، والرسم على نفس الـbaseline الأصلي المحسوب قبل أي تغيير في الحجم",
+  "notesEn": "• Splash screen: the bottom nav bar and the system bars no longer draw over it in the first second; the splash is the topmost view and the bars take its colour until it is dismissed\n• The mushaf basmala: shrink only when the line is wider than the page, drawn on the original baseline computed before any size change",
   "notesI18n": {
     "ar": [
-      "البسمله في المصحف: بعد تصغير الحجم، الـbaseline بيتحسب من جديد بنفس معادلة السطر (نص ارتفاع السطر − نصف ascent+descent الجديد) فالسطر بيفضل بين البانر وأول آية من غير تداخل",
-      "إصلاح التثبيت من داخل التطبيق منشور في 4.4.27 (جلسة PackageInstaller بدل مجلد التنزيلات)"
+      "شاشة الفتح: بار التنقل السفلي وشريط الحالة مابقوش يظهروا فوقها في أول ثانية، وشاشة الفتح بقت أعلى حاجة على الشاشة، ولون الشريطين بياخد لونها ويرجع بعد ما تختفي",
+      "البسمله في المصحف: تصغير بس لو السطر أوسع من الصفحة، والرسم على نفس الـbaseline الأصلي المحسوب قبل أي تغيير في الحجم"
     ],
     "en": [
-      "The mushaf basmala: after the size clamp the baseline is recomputed with the same line formula, so the line sits between the banner and the first ayah with no overlap",
-      "The in-app installer fix shipped in 4.4.27 (PackageInstaller session instead of the Downloads folder)"
+      "Splash screen: the bottom nav bar and the system bars no longer draw over it in the first second; the splash is the topmost view and the bars take its colour until it is dismissed",
+      "The mushaf basmala: shrink only when the line is wider than the page, drawn on the original baseline computed before any size change"
     ],
     "fr": [
-      "The mushaf basmala: after the size clamp the baseline is recomputed with the same line formula, so the line sits between the banner and the first ayah with no overlap",
-      "The in-app installer fix shipped in 4.4.27 (PackageInstaller session instead of the Downloads folder)"
+      "Splash screen: the bottom nav bar and the system bars no longer draw over it in the first second; the splash is the topmost view and the bars take its colour until it is dismissed",
+      "The mushaf basmala: shrink only when the line is wider than the page, drawn on the original baseline computed before any size change"
     ],
     "de": [
-      "The mushaf basmala: after the size clamp the baseline is recomputed with the same line formula, so the line sits between the banner and the first ayah with no overlap",
-      "The in-app installer fix shipped in 4.4.27 (PackageInstaller session instead of the Downloads folder)"
+      "Splash screen: the bottom nav bar and the system bars no longer draw over it in the first second; the splash is the topmost view and the bars take its colour until it is dismissed",
+      "The mushaf basmala: shrink only when the line is wider than the page, drawn on the original baseline computed before any size change"
     ],
     "zh": [
-      "The mushaf basmala: after the size clamp the baseline is recomputed with the same line formula, so the line sits between the banner and the first ayah with no overlap",
-      "The in-app installer fix shipped in 4.4.27 (PackageInstaller session instead of the Downloads folder)"
+      "Splash screen: the bottom nav bar and the system bars no longer draw over it in the first second; the splash is the topmost view and the bars take its colour until it is dismissed",
+      "The mushaf basmala: shrink only when the line is wider than the page, drawn on the original baseline computed before any size change"
     ],
     "ja": [
-      "The mushaf basmala: after the size clamp the baseline is recomputed with the same line formula, so the line sits between the banner and the first ayah with no overlap",
-      "The in-app installer fix shipped in 4.4.27 (PackageInstaller session instead of the Downloads folder)"
+      "Splash screen: the bottom nav bar and the system bars no longer draw over it in the first second; the splash is the topmost view and the bars take its colour until it is dismissed",
+      "The mushaf basmala: shrink only when the line is wider than the page, drawn on the original baseline computed before any size change"
     ]
   }
 }
