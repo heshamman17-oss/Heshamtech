@@ -1056,5 +1056,27 @@
       "Home-screen widgets: colours taken from the wallpaper, real previews, and tighter sizing",
       "No prayer is marked as now between sunrise and dhuhr, and no link opens inside the app"
     ]
+  },
+  "4.4.36": {
+    "ar": [
+      "شريحة «الآن» و«القادمة» بخط بوزن أثقل زي المواصفة",
+      "شريط تقدم العداد: مسار #26FFFFFF وامتلاء ذهبي صريح",
+      "أيقونات متجهة بدل الإيموجي: الموقع، الراديو، التحديث، إيقاف الأذان، وعلامة الصح",
+      "البسمله: حد القص بقى على حدود الحبر مش صندوق السطر، فمفيش قص في التشكيل",
+      "عمود الوقت في الواجهة الإنجليزية بقى أوسع فمفيش لفّ في سطرين",
+      "الراديو بيقف ويسيب تركيز الصوت للأذان أو القارئ ومش بيرجع لوحده",
+      "المسافة تحت قائمة الصلوات بقت الشريط + 24dp من غير احتساب الهوامش مرتين",
+      "صف «سياسة الخصوصية» في الإعدادات، بيفتح الصفحة في المتصفح زي باقي الروابط"
+    ],
+    "en": [
+      "The Now/Next chip is drawn at medium weight as the spec asks",
+      "Countdown progress bar: #26FFFFFF track and a flat gold fill",
+      "Vector icons instead of emoji for location, radio, refresh, stop-adhan and the check mark",
+      "Basmala: the clip band follows the ink box instead of the line box, so no diacritic is sliced",
+      "A wider time column in the English UI, so no row wraps to two lines",
+      "The radio stops and hands audio focus to the adhan or the Quran player, and cannot come back on its own",
+      "The space under the prayer list is now the bar plus 24dp, with no margin counted twice",
+      "A Privacy policy row in Settings that opens the page in the browser, like the other links"
+    ]
   }
 }
