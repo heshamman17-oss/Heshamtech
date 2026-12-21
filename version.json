@@ -1,31 +1,31 @@
 {
- "versionCode": 123,
- "versionName": "4.4.57",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.57/Fajr-Al-Furqan-4.4.57.apk",
- "sha256": "28e8ae419746786266ffc56e6bd6c42c858a00b5352e1c6be4e764c76622b0ca",
+ "versionCode": 124,
+ "versionName": "4.4.58",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.58/Fajr-Al-Furqan-4.4.58.apk",
+ "sha256": "7a4b546d04320f48e92e440274659d44cc211a5466778a4ad8ef2622093ea63b",
  "size": 21480953,
  "changelog": "changelog.json",
- "notes": "• البسملة رجعت زي ٣.٣.٧ بالحرف: نص عادي بخط المصحف في التلاتة — ١٤٠٥ و١٤٢١ والملون — والرموز المكسورة اختفت\n• المصحف الملون: كود وداتا ٣.٣.٧ رجعوا بالحرف، والخطوط اللي بتنزل بقت خطوط الصفحات الملوّنة نفسها، فألوان التجويد بقت ظاهرة\n• ١٤٢١: داتا ٣.٣.٧ زي ما هي من غير أي تصحيح مننا\n• مفيش أي مسح للمصاحف المحمّلة في التحديث ده ولا اللي بعده — اللي متحمّل عندك بيفضل مكانه",
- "notesAr": "• البسملة رجعت زي ٣.٣.٧ بالحرف: نص عادي بخط المصحف في التلاتة — ١٤٠٥ و١٤٢١ والملون — والرموز المكسورة اختفت\n• المصحف الملون: كود وداتا ٣.٣.٧ رجعوا بالحرف، والخطوط اللي بتنزل بقت خطوط الصفحات الملوّنة نفسها، فألوان التجويد بقت ظاهرة\n• ١٤٢١: داتا ٣.٣.٧ زي ما هي من غير أي تصحيح مننا\n• مفيش أي مسح للمصاحف المحمّلة في التحديث ده ولا اللي بعده — اللي متحمّل عندك بيفضل مكانه",
- "notesEn": "• The basmala is 3.3.7's again, word for word: plain text in the Quran face in all three packs - 1405, 1421 and the colour print - and the broken symbols are gone\n• The colour mushaf: 3.3.7's code and data are back verbatim, and the download is the colour page fonts themselves, so the tajweed colours show\n• 1421: 3.3.7's data, unchanged, with no corrections from us\n• No mushaf pack is wiped in this update or the next one - whatever is already downloaded stays",
+ "notes": "• نص المصحف الملوّن اتبنى من مصدر QCF الرسمي: 604 صفحة، 8820 سطر، 6236 آية كلها موجودة مرة واحدة وبالترتيب، و0 كود ناقص على 604 خط\n• ١٤٢١ رجع الملف الكامل السليم بعد ما كان ناقص 25 سطر فيه آيات\n• ودجت الجلاس: مفيش تراكب — الساعة في سطر، العدّاد في سطر، «بقي على» في سطر، واسم الصلاة على اليمين، ونصوص اللياوت مخفية على الجلاس\n• مفيش أي مسح للمصاحف المحمّلة",
+ "notesAr": "• نص المصحف الملوّن اتبنى من مصدر QCF الرسمي: 604 صفحة، 8820 سطر، 6236 آية كلها موجودة مرة واحدة وبالترتيب، و0 كود ناقص على 604 خط\n• ١٤٢١ رجع الملف الكامل السليم بعد ما كان ناقص 25 سطر فيه آيات\n• ودجت الجلاس: مفيش تراكب — الساعة في سطر، العدّاد في سطر، «بقي على» في سطر، واسم الصلاة على اليمين، ونصوص اللياوت مخفية على الجلاس\n• مفيش أي مسح للمصاحف المحمّلة",
+ "notesEn": "• The colour mushaf text is built from the official QCF source: 604 pages, 8820 lines, all 6236 ayahs present once in order, and 0 missing glyph codes across 604 fonts\n• 1421 gets its complete file back after 25 lines carrying real ayahs were missing\n• Glass widget: no more overlap - the clock, the countdown and the 'left for' line each sit on their own line, the prayer name stays on the right, and the layout's own text is hidden on glass\n• No mushaf pack is wiped",
  "notesI18n": {
   "ar": [
-   "البسملة رجعت زي ٣.٣.٧ بالحرف: نص عادي بخط المصحف في التلاتة — ١٤٠٥ و١٤٢١ والملون — والرموز المكسورة اختفت",
-   "المصحف الملون: كود وداتا ٣.٣.٧ رجعوا بالحرف، والخطوط اللي بتنزل بقت خطوط الصفحات الملوّنة نفسها، فألوان التجويد بقت ظاهرة",
-   "١٤٢١: داتا ٣.٣.٧ زي ما هي من غير أي تصحيح مننا",
-   "مفيش أي مسح للمصاحف المحمّلة في التحديث ده ولا اللي بعده — اللي متحمّل عندك بيفضل مكانه"
+   "نص المصحف الملوّن اتبنى من مصدر QCF الرسمي: 604 صفحة، 8820 سطر، 6236 آية كلها موجودة مرة واحدة وبالترتيب، و0 كود ناقص على 604 خط",
+   "١٤٢١ رجع الملف الكامل السليم بعد ما كان ناقص 25 سطر فيه آيات",
+   "ودجت الجلاس: مفيش تراكب — الساعة في سطر، العدّاد في سطر، «بقي على» في سطر، واسم الصلاة على اليمين، ونصوص اللياوت مخفية على الجلاس",
+   "مفيش أي مسح للمصاحف المحمّلة"
   ],
   "en": [
-   "The basmala is 3.3.7's again, word for word: plain text in the Quran face in all three packs - 1405, 1421 and the colour print - and the broken symbols are gone",
-   "The colour mushaf: 3.3.7's code and data are back verbatim, and the download is the colour page fonts themselves, so the tajweed colours show",
-   "1421: 3.3.7's data, unchanged, with no corrections from us",
-   "No mushaf pack is wiped in this update or the next one - whatever is already downloaded stays"
+   "The colour mushaf text is built from the official QCF source: 604 pages, 8820 lines, all 6236 ayahs present once in order, and 0 missing glyph codes across 604 fonts",
+   "1421 gets its complete file back after 25 lines carrying real ayahs were missing",
+   "Glass widget: no more overlap - the clock, the countdown and the 'left for' line each sit on their own line, the prayer name stays on the right, and the layout's own text is hidden on glass",
+   "No mushaf pack is wiped"
   ],
   "fr": [
-   "La basmala est de nouveau celle de 3.3.7, mot pour mot : texte simple dans la police du Coran pour les trois packs",
-   "Le Coran en couleurs : le code et les donnees de 3.3.7 sont revenus a l'identique, et le telechargement utilise les polices de pages en couleur",
-   "1421 : les donnees de 3.3.7, sans correction de notre part",
-   "Aucun pack de Coran n'est efface dans cette mise a jour"
+   "Le texte du Coran en couleurs vient de la source officielle QCF : 604 pages, 8820 lignes, les 6236 versets une seule fois dans l'ordre, 0 code manquant",
+   "1421 retrouve son fichier complet apres 25 lignes manquantes",
+   "Widget en verre : plus de chevauchement entre l'heure, le compte a rebours et la ligne 'restant'",
+   "Aucun pack de Coran n'est efface"
   ]
  }
 }
