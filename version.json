@@ -1,26 +1,28 @@
 {
- "versionCode": 118,
- "versionName": "4.4.52",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.52/Fajr-Al-Furqan-4.4.52.apk",
- "sha256": "eee437d7c03aeb1171cf7e5287cf455c33e593a98cbdf71fbab3ff1a3e224b66",
- "size": 21480879,
+ "versionCode": 119,
+ "versionName": "4.4.53",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.53/Fajr-Al-Furqan-4.4.53.apk",
+ "sha256": "adfc3c93266e6b3b4ff12fa0551b29892336f6b5856cfa6d6e1b6b975539d2b9",
+ "size": 21468591,
  "changelog": "changelog.json",
- "notes": "• المصحف الملوّن بقى بياناته وكوده من 3.3.7 بالبايت — نفس ملف الداتا ونفس مسار الرسم (بناء الصفحة، سطر الفتح والبانر، البسملة، خطوط الصفحات الملونة)، والتعديل الوحيد إنه متوصل بواجهة القراءة الحالية\n• مسح المصاحف المتحملة مرة واحدة عند تثبيت النسخة دي: أي داتا أو خطوط قديمة بتتمسح والتطبيق بيطلب تنزيلها من جديد\n• اختيار شكل المصحف بقى بيثبت: لو اخترت الملوّن وهو مش متحمل، الاختيار بيتحفظ والتطبيق بيطلب التنزيل — مش بيرجع لـ١٤٢١\n• صفحة ٧٧ في ١٤٢١ رجعت ١٥ سطر زي المطبوع بدل ١٦\n• ١٤٠٥ زي ما هو",
- "notesAr": "• المصحف الملوّن بقى بياناته وكوده من 3.3.7 بالبايت — نفس ملف الداتا ونفس مسار الرسم (بناء الصفحة، سطر الفتح والبانر، البسملة، خطوط الصفحات الملونة)، والتعديل الوحيد إنه متوصل بواجهة القراءة الحالية\n• مسح المصاحف المتحملة مرة واحدة عند تثبيت النسخة دي: أي داتا أو خطوط قديمة بتتمسح والتطبيق بيطلب تنزيلها من جديد\n• اختيار شكل المصحف بقى بيثبت: لو اخترت الملوّن وهو مش متحمل، الاختيار بيتحفظ والتطبيق بيطلب التنزيل — مش بيرجع لـ١٤٢١\n• صفحة ٧٧ في ١٤٢١ رجعت ١٥ سطر زي المطبوع بدل ١٦\n• ١٤٠٥ زي ما هو",
- "notesEn": "• The coloured mushaf now uses 3.3.7's data and code byte for byte: same data file and the same drawing path (page building, opening line and banner, basmala, coloured page fonts), wired to the current reader\n• A one-time wipe of downloaded mushaf packs on installing this build; old data and fonts are removed and downloaded again\n• The mushaf style choice sticks: picking the coloured style with its pack missing keeps the choice and asks for the download instead of falling back to 1421\n• Page 77 in 1421 is back to 15 lines as printed, instead of 16\n• 1405 is untouched",
+ "notes": "• داتا المصحف الملوّن رجعت لنسخة 4.4.51 المصلّحة (بلا الصفحات المكسورة اللي كانت في داتا 3.3.7)\n• البسملة في الملوّن بتترسم بجليفات خط الصفحة الملوّن نفسه — مش بخط تاني وسط الصفحة\n• بانر السورة بقى بيطلع لكل الـ١١٤ سورة، بما فيهم ٨٠ و٨٦ اللي كانوا ناقصين\n• اختيار شكل المصحف: لو الملفات مش متحملة، التطبيق بيفضل على اختيارك ويطلب التنزيل، ومبيرسمش مصحف تاني مكانه\n• مسح المصاحف المتحملة بقى على ثريد خلفي، فمفيش تعليق وقت الفتح\n• ١٤٠٥ زي ما هو",
+ "notesAr": "• داتا المصحف الملوّن رجعت لنسخة 4.4.51 المصلّحة (بلا الصفحات المكسورة اللي كانت في داتا 3.3.7)\n• البسملة في الملوّن بتترسم بجليفات خط الصفحة الملوّن نفسه — مش بخط تاني وسط الصفحة\n• بانر السورة بقى بيطلع لكل الـ١١٤ سورة، بما فيهم ٨٠ و٨٦ اللي كانوا ناقصين\n• اختيار شكل المصحف: لو الملفات مش متحملة، التطبيق بيفضل على اختيارك ويطلب التنزيل، ومبيرسمش مصحف تاني مكانه\n• مسح المصاحف المتحملة بقى على ثريد خلفي، فمفيش تعليق وقت الفتح\n• ١٤٠٥ زي ما هو",
+ "notesEn": "• The coloured mushaf data is back on the fixed 4.4.51 set (without the broken pages 3.3.7's data carried)\n• The coloured basmala is drawn with the coloured page font's own glyphs, never in another font\n• The surah banner now appears for all 114 surahs, including 80 and 86\n• Mushaf style choice: with the pack missing the app keeps your choice and asks for the download instead of drawing another mushaf\n• The one-time wipe of downloaded packs runs on a background thread, so launch never hangs\n• 1405 is untouched",
  "notesI18n": {
   "ar": [
-   "المصحف الملوّن بقى بياناته وكوده من 3.3.7 بالبايت — نفس ملف الداتا ونفس مسار الرسم (بناء الصفحة، سطر الفتح والبانر، البسملة، خطوط الصفحات الملونة)، والتعديل الوحيد إنه متوصل بواجهة القراءة الحالية",
-   "مسح المصاحف المتحملة مرة واحدة عند تثبيت النسخة دي: أي داتا أو خطوط قديمة بتتمسح والتطبيق بيطلب تنزيلها من جديد",
-   "اختيار شكل المصحف بقى بيثبت: لو اخترت الملوّن وهو مش متحمل، الاختيار بيتحفظ والتطبيق بيطلب التنزيل — مش بيرجع لـ١٤٢١",
-   "صفحة ٧٧ في ١٤٢١ رجعت ١٥ سطر زي المطبوع بدل ١٦",
+   "داتا المصحف الملوّن رجعت لنسخة 4.4.51 المصلّحة (بلا الصفحات المكسورة اللي كانت في داتا 3.3.7)",
+   "البسملة في الملوّن بتترسم بجليفات خط الصفحة الملوّن نفسه — مش بخط تاني وسط الصفحة",
+   "بانر السورة بقى بيطلع لكل الـ١١٤ سورة، بما فيهم ٨٠ و٨٦ اللي كانوا ناقصين",
+   "اختيار شكل المصحف: لو الملفات مش متحملة، التطبيق بيفضل على اختيارك ويطلب التنزيل، ومبيرسمش مصحف تاني مكانه",
+   "مسح المصاحف المتحملة بقى على ثريد خلفي، فمفيش تعليق وقت الفتح",
    "١٤٠٥ زي ما هو"
   ],
   "en": [
-   "The coloured mushaf now uses 3.3.7's data and code byte for byte: same data file and the same drawing path (page building, opening line and banner, basmala, coloured page fonts), wired to the current reader",
-   "A one-time wipe of downloaded mushaf packs on installing this build; old data and fonts are removed and downloaded again",
-   "The mushaf style choice sticks: picking the coloured style with its pack missing keeps the choice and asks for the download instead of falling back to 1421",
-   "Page 77 in 1421 is back to 15 lines as printed, instead of 16",
+   "The coloured mushaf data is back on the fixed 4.4.51 set (without the broken pages 3.3.7's data carried)",
+   "The coloured basmala is drawn with the coloured page font's own glyphs, never in another font",
+   "The surah banner now appears for all 114 surahs, including 80 and 86",
+   "Mushaf style choice: with the pack missing the app keeps your choice and asks for the download instead of drawing another mushaf",
+   "The one-time wipe of downloaded packs runs on a background thread, so launch never hangs",
    "1405 is untouched"
   ]
  }
