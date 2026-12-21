@@ -1,1558 +1,1581 @@
 {
-  "4.2.5": {
-    "ar": [
-      "رجوع لكود 4.2.2 بالحرف — 4.2.4 كان بيقفل عند الفتح",
-      "مفيش أي كود جديد بيتنفذ وقت الفتح",
-      "رقم الإصدار 56 فالتحديث يتركب فوق 4.2.4 عادي",
-      "تعديلات شريط التنقل وبحث الضبط هترجع في نسخة مبنية من السورس بعد اختبارها"
-    ],
-    "en": [
-      "A literal return to the 4.2.2 code; 4.2.4 crashed on launch",
-      "No new code runs at startup",
-      "versionCode 56, so the update installs over 4.2.4",
-      "The navigation-bar and search fixes will return in a build made from source, after testing"
-    ],
-    "fr": [
-      "Retour au code de la 4.2.2 a l'identique ; la 4.2.4 plantait au demarrage",
-      "Aucun nouveau code ne s'execute au demarrage",
-      "versionCode 56 : la mise a jour s'installe par-dessus la 4.2.4",
-      "Les correctifs de la barre de navigation et de la recherche reviendront dans une version compilee depuis le code source, apres test"
-    ],
-    "de": [
-      "Woertliche Rueckkehr zum Code von 4.2.2; 4.2.4 stuerzte beim Start ab",
-      "Beim Start laeuft kein neuer Code",
-      "versionCode 56, damit das Update ueber 4.2.4 installiert wird",
-      "Die Korrekturen an Navigationsleiste und Suche kommen in einem aus dem Quellcode gebauten Release zurueck, nach dem Test"
-    ],
-    "zh": [
-      "完全回到 4.2.2 的代码；4.2.4 一打开就崩溃",
-      "启动时不运行任何新代码",
-      "versionCode 为 56，可直接覆盖安装 4.2.4",
-      "导航栏和搜索的修复会在从源码构建并测试后回归"
-    ],
-    "ja": [
-      "4.2.2 のコードにそのまま戻しました。4.2.4 は起動時に落ちていました",
-      "起動時に新しいコードは動きません",
-      "versionCode 56 なので 4.2.4 の上に更新できます",
-      "ナビゲーションバーと検索の修正は、ソースからビルドしてテストした版で戻します"
-    ]
-  },
-  "4.2.4": {
-    "ar": [
-      "مؤشر متزحلق في الشريط السفلي بحركة مرنة بدل القفز",
-      "البار عائم وخلفية شريط تنقل النظام بنفس لون الشاشة — اختفى البلوك الكحلي",
-      "بحث الضبط: حقل واحد بس، والعدسة بتقفله",
-      "رقم الإصدار ظاهر جوه شاشة الضبط"
-    ],
-    "en": [
-      "A sliding indicator in the bottom bar with a springy motion instead of jumping",
-      "The bar floats and the system navigation bar matches the screen colour, so the navy block is gone",
-      "Settings search: one field only, and the lens closes it",
-      "The version number is shown inside Settings"
-    ],
-    "fr": [
-      "Un indicateur coulissant dans la barre inférieure, avec un mouvement élastique au lieu d'un saut",
-      "La barre flotte et la barre de navigation système reprend la couleur de l'écran : le bloc bleu marine a disparu",
-      "Recherche des réglages : un seul champ, et la loupe le ferme",
-      "Le numéro de version s'affiche dans les réglages"
-    ],
-    "de": [
-      "Ein gleitender Indikator in der unteren Leiste mit federnder Bewegung statt eines Sprungs",
-      "Die Leiste schwebt und die Systemnavigationsleiste entspricht der Bildschirmfarbe; der navyfarbene Block ist weg",
-      "Einstellungssuche: nur ein Feld, und die Lupe schließt es",
-      "Die Versionsnummer wird in den Einstellungen angezeigt"
-    ],
-    "zh": [
-      "底部栏新增滑动指示器，以弹性动画代替跳变",
-      "底部栏悬浮，系统导航栏与屏幕同色，深蓝色块已消失",
-      "设置搜索：只有一个输入框，放大镜可关闭它",
-      "版本号显示在设置页内"
-    ],
-    "ja": [
-      "下部バーにスライドするインジケーターを追加。跳ねるような動きで移動します",
-      "バーが浮き、システムナビゲーションバーが画面の色に一致。紺色のブロックが消えました",
-      "設定検索：入力欄は 1 つだけ、虫眼鏡で閉じます",
-      "バージョン番号が設定画面に表示されます"
-    ]
-  },
-  "4.2.3": {
-    "ar": [
-      "اختفى البلوك الكحلي تحت البار: شريط تنقل النظام بقى بنفس لون خلفية الشاشة",
-      "بحث الضبط بيفلتر الصفوف نفسها والحقل بيتضاف مرة واحدة",
-      "البار السفلي بمسافة طبيعية 16dp فوق شريط النظام",
-      "رقم الإصدار ظاهر جوه شاشة الضبط"
-    ],
-    "en": [
-      "The navy block under the bar is gone: the system navigation bar now matches the screen background",
-      "Settings search filters whole rows and the field is added only once",
-      "The bottom bar sits a natural 16dp above the system navigation bar",
-      "The version number is shown inside Settings"
-    ],
-    "fr": [
-      "Le bloc bleu marine sous la barre a disparu : la barre de navigation système reprend la couleur de l'écran",
-      "La recherche des réglages filtre des lignes entières et le champ n'est ajouté qu'une fois",
-      "La barre inférieure se trouve à 16 dp au-dessus de la barre de navigation système",
-      "Le numéro de version s'affiche dans les réglages"
-    ],
-    "de": [
-      "Der navyfarbene Block unter der Leiste ist weg: die Systemnavigationsleiste entspricht nun dem Bildschirmhintergrund",
-      "Die Einstellungssuche filtert ganze Zeilen und das Feld wird nur einmal hinzugefügt",
-      "Die untere Leiste liegt 16 dp über der Systemnavigationsleiste",
-      "Die Versionsnummer wird in den Einstellungen angezeigt"
-    ],
-    "zh": [
-      "底部栏下方的深蓝色块已消失：系统导航栏现在与屏幕背景一致",
-      "设置搜索按整行过滤，搜索框只添加一次",
-      "底部栏位于系统导航栏上方 16dp",
-      "版本号显示在设置页内"
-    ],
-    "ja": [
-      "下部バー下の紺色のブロックが消えました：システムナビゲーションバーが画面の背景色に一致します",
-      "設定検索は行単位で絞り込み、検索欄は 1 回だけ追加されます",
-      "下部バーはシステムナビゲーションバーの 16dp 上にあります",
-      "バージョン番号が設定画面に表示されます"
-    ]
-  },
-  "4.2.2": {
-    "ar": [
-      "إصلاح تكرار حقل البحث — بقى بيتضاف مرة واحدة بس والضغط على العدسة تاني بيقفله",
-      "بحث الضبط بيفلتر الصفوف نفسها فالصف المطابق بيظهر بشكله الحقيقي وقابل للضغط",
-      "البار السفلي بمسافة طبيعية 16dp فوق شريط تنقل النظام",
-      "رقم الإصدار ظاهر جوه شاشة الضبط"
-    ],
-    "en": [
-      "Fixed the duplicated search field; it is added once and tapping the lens again closes it",
-      "Settings search filters whole rows, so a match appears as the real row and is tappable",
-      "The bottom bar sits 16dp above the system navigation bar",
-      "The version number is shown inside Settings"
-    ],
-    "fr": [
-      "Correction du champ de recherche dupliqué ; il n'est ajouté qu'une fois et un second appui sur la loupe le ferme",
-      "La recherche filtre des lignes entières : le résultat apparaît sous sa vraie forme et reste cliquable",
-      "La barre inférieure se trouve à 16 dp au-dessus de la barre de navigation système",
-      "Le numéro de version s'affiche dans les réglages"
-    ],
-    "de": [
-      "Doppeltes Suchfeld behoben; es wird nur einmal hinzugefügt und ein zweites Tippen auf die Lupe schließt es",
-      "Die Einstellungssuche filtert ganze Zeilen, Treffer erscheinen als echte Zeile und sind antippbar",
-      "Die untere Leiste liegt 16 dp über der Systemnavigationsleiste",
-      "Die Versionsnummer wird in den Einstellungen angezeigt"
-    ],
-    "zh": [
-      "修复重复的搜索框；现在只添加一次，再次点按放大镜会关闭它",
-      "设置搜索按整行过滤，匹配项以真实行显示并可点按",
-      "底部栏位于系统导航栏上方 16dp",
-      "版本号显示在设置页内"
-    ],
-    "ja": [
-      "検索欄の重複を修正。1 回だけ追加され、虫眼鏡をもう一度タップすると閉じます",
-      "設定検索は行単位で絞り込み、一致した行は実際の形で表示されタップできます",
-      "下部バーはシステムナビゲーションバーの 16dp 上にあります",
-      "バージョン番号が設定画面に表示されます"
-    ]
-  },
-  "4.2.1": {
-    "ar": [
-      "بحث الضبط بيفلتر الصفوف نفسها، فالصف المطابق بيظهر بشكله الحقيقي (أيقونته وسويتشه) وبقى قابل للضغط",
-      "الكتابة في البحث بتوديك على أول صف مطابق تلقائيًا",
-      "البار السفلي بمسافة طبيعية 16dp فوق شريط تنقل النظام، من غير أي بلوك لون مختلف تحته",
-      "رقم الإصدار ظاهر جوه شاشة الضبط"
-    ],
-    "en": [
-      "Settings search filters whole rows, so a matching row shows in its real form (icon, switch) and is tappable again",
-      "Typing jumps to the first matching row automatically",
-      "The bottom bar sits 16dp above the system navigation bar, with no differently coloured block underneath",
-      "The version number is shown inside the Settings screen"
-    ],
-    "fr": [
-      "La recherche des réglages filtre des lignes entières : la ligne correspondante apparaît sous sa vraie forme (icône, interrupteur) et redevient cliquable",
-      "La saisie mène automatiquement à la première ligne correspondante",
-      "La barre inférieure se trouve à 16 dp au-dessus de la barre de navigation système, sans bloc de couleur différente en dessous",
-      "Le numéro de version s'affiche dans les réglages"
-    ],
-    "de": [
-      "Die Einstellungssuche filtert ganze Zeilen: die passende Zeile erscheint in ihrer echten Form (Symbol, Schalter) und ist wieder antippbar",
-      "Tippen springt automatisch zur ersten passenden Zeile",
-      "Die untere Leiste liegt 16 dp über der Systemnavigationsleiste, ohne andersfarbigen Block darunter",
-      "Die Versionsnummer wird in den Einstellungen angezeigt"
-    ],
-    "zh": [
-      "设置搜索按整行过滤，匹配行以真实样式（图标、开关）显示并可再次点按",
-      "输入会自动跳到第一个匹配行",
-      "底部栏位于系统导航栏上方 16dp，下方没有不同颜色的色块",
-      "版本号显示在设置页内"
-    ],
-    "ja": [
-      "設定検索が行単位で絞り込むようになり、一致した行は実際の見た目（アイコン、スイッチ）で表示され、再びタップできます",
-      "入力すると自動的に最初の一致行へ移動します",
-      "下部バーはシステムナビゲーションバーの 16dp 上にあり、下に色の異なるブロックはありません",
-      "バージョン番号が設定画面に表示されます"
-    ]
-  },
-  "4.2.0": {
-    "ar": [
-      "رقم الإصدار ظاهر جوه شاشة الضبط تحت الهيدر مباشرة",
-      "بحث الإعدادات أبسط وأأمن: عدسة تفتح الحقل، والكتابة بتفلتر وتوديك على أول نتيجة، بدون معالجات لمس مخصصة",
-      "البار السفلي عائم بمسافة حقيقية من تحت: 16dp + مسافة شريط تنقل النظام (ولو النظام مابلّغش بنستخدم 24dp)",
-      "الانتقال بين الأقسام أوضح: 260ms وانزلاق 36dp في اتجاه القسم"
-    ],
-    "en": [
-      "The version number is now shown inside Settings right under the header",
-      "Simpler, safer settings search: a lens opens the field, typing filters and takes you to the first match, with no custom touch handling",
-      "The bottom bar floats with a real gap: 16dp plus the system navigation inset (24dp when the system reports none)",
-      "Clearer section transitions: 260ms with a 36dp slide in the section's direction"
-    ],
-    "fr": [
-      "Le numéro de version s'affiche désormais dans les réglages, sous l'en-tête",
-      "Recherche des réglages plus simple et plus sûre : une loupe ouvre le champ, la saisie filtre et mène au premier résultat, sans gestion tactile personnalisée",
-      "La barre inférieure flotte avec un vrai espace : 16 dp plus l'encart de navigation système (24 dp si le système n'en signale aucun)",
-      "Transitions plus nettes : 260 ms avec un glissement de 36 dp"
-    ],
-    "de": [
-      "Die Versionsnummer steht jetzt in den Einstellungen direkt unter der Kopfzeile",
-      "Einfachere, sicherere Einstellungssuche: eine Lupe öffnet das Feld, Tippen filtert und springt zum ersten Treffer, ohne eigene Touch-Behandlung",
-      "Die untere Leiste schwebt mit echtem Abstand: 16 dp plus Systemnavigations-Insets (24 dp, wenn das System keine meldet)",
-      "Klarere Übergänge: 260 ms mit 36-dp-Schieben"
-    ],
-    "zh": [
-      "版本号现在显示在设置页标题下方",
-      "设置搜索更简单更安全：放大镜打开输入框，输入即筛选并跳到第一个匹配项，无自定义触摸处理",
-      "底部栏以真实间距悬浮：16dp 加系统导航内边距（系统未报告时使用 24dp）",
-      "分区切换更清晰：260ms，沿分区方向滑动 36dp"
-    ],
-    "ja": [
-      "バージョン番号が設定画面のヘッダー直下に表示されるようになりました",
-      "設定検索がよりシンプルで安全に：虫眼鏡で入力欄が開き、入力で絞り込んで最初の一致へ移動。独自のタッチ処理はありません",
-      "下部バーが実際の余白で浮きます：16dp にシステムナビゲーションのインセットを加算（報告がない場合は 24dp）",
-      "セクション切り替えがより明確に：260ms、36dp スライド"
-    ]
-  },
-  "4.1.9": {
-    "ar": [
-      "انتقال ناعم بين أقسام الشريط السفلي (fade + انزلاق 28dp في اتجاه القسم، 220ms) والشريط ثابت",
-      "بحث الإعدادات زي بحث القرآن: عدسة في الهيدر تفتح البحث، والضغط على النتيجة يوديك على الإعداد نفسه مع scroll وتحديد ١.٥ ثانية",
-      "البار السفلي بقى عائم فعلاً بهامش 16dp فوق شريط تنقل النظام (WindowInsets)",
-      "إصلاح عرض نص «ما الجديد» بالعربي مع نص احتياطي مدمج"
-    ],
-    "en": [
-      "Smooth transitions between bottom-bar sections (fade + a 28dp slide in the section's direction, 220ms) while the bar stays fixed",
-      "Settings search matches the Quran search: a header lens opens it, and tapping a result scrolls to that setting and highlights it for 1.5s",
-      "The bottom bar now truly floats with a 16dp margin above the system navigation bar (WindowInsets)",
-      "Fixed the Arabic What's new text, with built-in fallback notes"
-    ],
-    "fr": [
-      "Transitions fluides entre les sections de la barre inférieure (fondu + glissement de 28 dp, 220 ms), la barre restant fixe",
-      "La recherche des réglages reprend celle du Coran : une loupe dans l'en-tête l'ouvre, et toucher un résultat fait défiler jusqu'au réglage et le surligne 1,5 s",
-      "La barre inférieure flotte vraiment, avec une marge de 16 dp au-dessus de la barre de navigation système (WindowInsets)",
-      "Correction du texte arabe de « Nouveautés », avec un texte de secours intégré"
-    ],
-    "de": [
-      "Sanfte Übergänge zwischen den Bereichen der unteren Leiste (Fade + 28-dp-Schieben, 220 ms), die Leiste bleibt fest",
-      "Die Einstellungssuche entspricht der Koran-Suche: eine Lupe in der Kopfzeile öffnet sie, ein Tipp auf ein Ergebnis scrollt zur Einstellung und hebt sie 1,5 s hervor",
-      "Die untere Leiste schwebt jetzt wirklich, mit 16 dp Abstand über der Systemnavigationsleiste (WindowInsets)",
-      "Arabischer Text unter „Was ist neu“ korrigiert, mit eingebautem Ersatztext"
-    ],
-    "zh": [
-      "底部栏各分区之间平滑过渡（淡入 + 28dp 滑动，220ms），栏本身保持固定",
-      "设置搜索与古兰经搜索一致：标题栏的放大镜打开搜索，点按结果会滚动到该设置并高亮 1.5 秒",
-      "底部栏现在真正悬浮，位于系统导航栏上方 16dp（WindowInsets）",
-      "修复「新功能」的阿拉伯语文本，并内置备用说明"
-    ],
-    "ja": [
-      "下部バーの各セクション間を滑らかに遷移（フェード + 28dp スライド、220ms）、バー自体は固定",
-      "設定の検索はコーラン検索と同じ：ヘッダーの虫眼鏡で開き、結果をタップするとその設定までスクロールして 1.5 秒ハイライト",
-      "下部バーが本当に浮くようになり、システムナビゲーションバーの上に 16dp の余白（WindowInsets）",
-      "「新機能」のアラビア語テキストを修正し、内蔵の代替テキストを追加"
-    ]
-  },
-  "4.1.8": {
-    "ar": [
-      "الشريط السفلي العائم بقى منفصل فعلاً عن المحتوى بهوامش 16dp، والمحتوى بيمرّر وراه",
-      "بحث الإعدادات بقى بنفس شكل حقل بحث القرآن بالحرف وثابت في أول شاشة الضبط بدون أي أيقونة",
-      "إصلاح «ما الجديد» اللي كان بيطلع فاضي تمامًا، وبقى بيعرض النص بكل اللغات الست مع نص احتياطي مدمج"
-    ],
-    "en": [
-      "The bottom bar now floats clear of the content with real 16dp margins, and the content scrolls behind it",
-      "Settings search now matches the Quran search field exactly and stays at the top of the Settings screen, with no icon",
-      "Fixed What's new rendering blank; notes now show in all six languages with built-in fallback text"
-    ],
-    "fr": [
-      "La barre inférieure flotte désormais au-dessus du contenu avec de vraies marges de 16 dp, et le contenu défile derrière elle",
-      "La recherche des réglages reprend exactement le champ de recherche du Coran et reste en haut de l'écran des réglages, sans icône",
-      "Correction de « Nouveautés » qui s'affichait vide ; les notes s'affichent maintenant dans les six langues avec un texte de secours intégré"
-    ],
-    "de": [
-      "Die untere Leiste schwebt jetzt mit echten 16-dp-Abständen über dem Inhalt, und der Inhalt scrollt dahinter",
-      "Die Einstellungssuche entspricht jetzt genau dem Koran-Suchfeld und bleibt ohne Symbol oben im Einstellungsbildschirm",
-      "„Was ist neu“ wird nicht mehr leer angezeigt; die Hinweise erscheinen nun in allen sechs Sprachen, mit eingebautem Ersatztext"
-    ],
-    "zh": [
-      "底部栏现在以真正的 16dp 边距浮在内容之上，内容在其后方滚动",
-      "设置搜索现在与古兰经搜索框完全一致，并固定在设置页顶部，不带图标",
-      "修复了「新功能」显示空白的问题；说明现在以全部六种语言显示，并内置备用文本"
-    ],
-    "ja": [
-      "下部バーが実際に 16dp の余白でコンテンツの上に浮き、コンテンツはその背後をスクロールします",
-      "設定の検索はコーラン検索欄とまったく同じ見た目になり、アイコンなしで設定画面の先頭に固定されます",
-      "「新機能」が真っ白になる問題を修正しました。6 言語すべてで表示され、読み込みに失敗した場合は内蔵の代替テキストを表示します"
-    ]
-  },
-  "4.1.6": {
-    "ar": [
-      "مسافات ٢٤dp بين أقسام شاشة السبحة (العداد، الأذكار، الهدف، التصفير، اللون، الشكل، البطاقة العائمة)",
-      "«ما الجديد» بقت بكل لغات التطبيق الست وتتبع لغة الواجهة لحظة العرض",
-      "تحسينات استقرار عامة"
-    ],
-    "en": [
-      "24dp spacing between the Sebha screen sections (counter, athkar chips, target, reset, colour, shape, floating card)",
-      "What's new now covers all six app languages and follows the UI language at the moment it is shown",
-      "General stability improvements"
-    ],
-    "fr": [
-      "Espacement de 24 dp entre les sections de l'écran Sebha (compteur, puces d'adhkar, objectif, remise à zéro, couleur, forme, carte flottante)",
-      "« Nouveautés » couvre désormais les six langues de l'application et suit la langue de l'interface au moment de l'affichage",
-      "Améliorations générales de stabilité"
-    ],
-    "de": [
-      "24 dp Abstand zwischen den Bereichen des Sebha-Bildschirms (Zähler, Adhkar-Chips, Ziel, Zurücksetzen, Farbe, Form, schwebende Karte)",
-      "„Neuigkeiten“ deckt jetzt alle sechs App-Sprachen ab und folgt der Oberflächensprache im Moment der Anzeige",
-      "Allgemeine Stabilitätsverbesserungen"
-    ],
-    "zh": [
-      "赞珠页面各区块之间增加 24dp 间距（计数器、念词标签、目标、归零、颜色、形状、浮动卡片）",
-      "“新功能”现已覆盖应用的六种语言，并在显示时跟随界面语言",
-      "整体稳定性改进"
-    ],
-    "ja": [
-      "セブハ画面の各セクション間の余白を 24dp に（カウンター、アスカールチップ、目標、リセット、色、形、フローティングカード）",
-      "「新機能」がアプリの 6 言語すべてに対応し、表示時点の画面言語に従います",
-      "全体的な安定性の改善"
-    ]
-  },
-  "4.1.5": {
-    "ar": [
-      "إصلاح صف «التحديث جاهز للتثبيت» — مش بيظهر غير لما يكون فيه ملف APK حقيقي بفيرجن أحدث",
-      "مسافات أوسع أعلى شاشات السبحة والقبلة والأذكار (٢٤dp)",
-      "رجوع كود البحث والإعدادات لأصل ٣٫٣٫١١ لضمان الاستقرار"
-    ],
-    "en": [
-      "Fixed the 'update ready to install' row: only appears with a real newer APK file",
-      "More breathing room at the top of Sebha, Qibla and Athkar (24dp)",
-      "Search and Settings code restored to 3.3.11 for stability"
-    ],
-    "fr": [
-      "Correction de la ligne « mise à jour prête à installer » : elle n'apparaît qu'avec un vrai fichier APK plus récent",
-      "Plus d'espace en haut des écrans Sebha, Qibla et Athkar (24 dp)",
-      "Code de recherche et de réglages restauré depuis la 3.3.11 pour plus de stabilité"
-    ],
-    "de": [
-      "Zeile „Update bereit zur Installation“ korrigiert: erscheint nur bei einer wirklich neueren APK-Datei",
-      "Mehr Abstand oben auf den Bildschirmen Sebha, Qibla und Athkar (24 dp)",
-      "Such- und Einstellungscode für mehr Stabilität auf 3.3.11 zurückgesetzt"
-    ],
-    "zh": [
-      "修复“更新已可安装”提示行：仅在确实存在更新版本的 APK 文件时显示",
-      "赞珠、朝向和念词页面顶部留白更大（24dp）",
-      "恢复 3.3.11 的搜索与设置代码以提升稳定性"
-    ],
-    "ja": [
-      "「アップデートの準備ができました」行を修正：実際に新しい APK がある場合のみ表示",
-      "セブハ・キブラ・アスカール画面の上部余白を広げました（24dp）",
-      "安定性のため検索と設定のコードを 3.3.11 に戻しました"
-    ]
-  },
-  "4.1.4": {
-    "ar": [
-      "إصلاح الكراش عند فتح الإعدادات",
-      "أيقونات شريط التنقل رجعت لأصلها في ٣٫٣٫١١ بالحرف",
-      "الأذكار والصلوات رجعوا لمسافاتهم وخطهم الأصلي",
-      "هايلايت الصلاة الحالية بقى إطار رفيع بدل البلوك الأصفر",
-      "«ما الجديد» بلغة التطبيق مع رجوع للغة التانية"
-    ],
-    "en": [
-      "Fixed the crash when opening Settings",
-      "Navigation icons restored to their 3.3.11 originals",
-      "Athkar and prayer screens back to their original spacing and font",
-      "Current-prayer highlight is now a thin border instead of a yellow block",
-      "What's new follows the app language with a fallback"
-    ]
-  },
-  "4.1.3": {
-    "ar": [
-      "إصلاح الكراش عند فتح الإعدادات",
-      "«ما الجديد» بقى بلغة التطبيق (عربي/إنجليزي) مع رجوع للغة التانية لو النص ناقص",
-      "إعادة بناء نظيفة على أساس ٣٫٣١١"
-    ],
-    "en": [
-      "Fixed the crash when opening Settings",
-      "What's new now follows the app language with a fallback to the other language",
-      "Clean rebuild on the 3.3.11 base"
-    ]
-  },
-  "4.1.2": {
-    "ar": [
-      "إصلاح الكراش عند فتح الإعدادات (VerifyError في SettingsTab)",
-      "إعادة بناء نظيفة على أساس ٣٫٣١١",
-      "نفس التصميم والألوان والشريط العائم"
-    ],
-    "en": [
-      "Fixed the crash when opening Settings (VerifyError in SettingsTab)",
-      "Clean rebuild on the 3.3.11 base",
-      "Same design, colors and floating bar"
-    ]
-  },
-  "4.1.0": {
-    "ar": [
-      "تصميم جديد بروح One UI: مساحات أوسع وعناوين أكبر وبطاقات أنعم",
-      "ألوان أهدأ: الكحلي أساسي والذهبي للتمييز بس",
-      "شريط تنقل جديد بأيقونات خطية موحدة",
-      "تذكير التثبيت بقى جوه الإعدادات، وبيختفي فورًا بعد التثبيت",
-      "الملف المنزّل بيتمسح تلقائيًا بعد التحديث",
-      "بحث الإعدادات بالحقل المدوّر والعدسة الذهبية",
-      "شاشة «ما الجديد» بتعرض المميزات قبل وأثناء التنزيل"
-    ],
-    "en": [
-      "A new One UI-inspired look: wider spacing, larger titles, softer cards",
-      "Calmer colors: navy base with gold used only for emphasis",
-      "A new bottom bar with unified line icons",
-      "Install reminder moved into Settings and disappears right after installing",
-      "The downloaded file is cleaned up automatically after the update",
-      "Settings search with the rounded field and gold magnifier",
-      "A What's new screen shows the features before and during the download"
-    ]
-  },
-  "3.3.11": {
-    "ar": [
-      "بحث الإعدادات بقى أيقونة عدسة في شريط العنوان بدل الزرار الكبير",
-      "شريط بحث أنيق تحت العنوان والقائمة بتتفلتر في مكانها",
-      "زر إلغاء يرجّع الصفحة لشكلها الطبيعي"
-    ],
-    "en": [
-      "Settings search is now a magnifier icon in the title bar instead of the big button",
-      "A clean search bar under the title that filters the list in place",
-      "A close button restores the normal page"
-    ]
-  },
-  "3.3.10": {
-    "ar": [
-      "خيار جديد: إيقاف الأذان بزر خفض الصوت (مفعّل افتراضيًا)",
-      "زرار «جرّب صوت الأذان» تحت سلايدر الصوت مباشرة",
-      "سلايدر صوت الأذان بقى مربوط بمسار التشغيل الفعلي",
-      "زرار «إيقاف الصوت» ظاهر في شاشة اختيار المؤذن",
-      "بحث في الإعدادات بالعربي والإنجليزي"
-    ],
-    "en": [
-      "New option: stop the adhan with the volume-down button (on by default)",
-      "A \"Try the adhan volume\" button right under the volume slider",
-      "The adhan volume slider is now bound to the real playback path",
-      "A visible \"Stop the sound\" button in the muezzin picker",
-      "Search across the settings in Arabic and English"
-    ]
-  },
-  "3.3.9": {
-    "ar": [
-      "مصدر التحديث بقى من GitHub مباشرة بدل رابط درايف الثابت",
-      "فحص المساحة قبل التحميل مع رسالة واضحة لو المساحة مش كافية",
-      "التحقق من بصمة الملف (SHA-256) قبل التثبيت",
-      "شاشة تحديث جديدة بتصميم كحلي وذهبي وفيها الجديد في كل إصدار",
-      "ظبط مستوى صوت الأذان بدقة أعلى من غير تخفيت مضاعف"
-    ],
-    "en": [
-      "Update source moved to GitHub instead of a fixed Drive link",
-      "Free-space check before download with a clear message",
-      "SHA-256 checksum verification before install",
-      "New navy-and-gold update screen with per-version release notes",
-      "More accurate adhan volume without double attenuation"
-    ]
-  },
-  "3.3.8": {
-    "ar": [
-      "إصلاح مشكلة صوت الأذان اللي مكنش بيسمع في التطبيق",
-      "ضبط مستوى صوت الأذان من داخل الإعدادات بقى شغال فعليًا",
-      "أذان أوضح مع إصلاح انقطاع الصوت عند تغيير مستوى الصوت"
-    ],
-    "en": [
-      "Fixed the adhan volume issue inside the app",
-      "The in-app adhan volume slider now actually works",
-      "Clearer adhan playback with volume-change handling"
-    ]
-  },
-  "4.2.6": {
-    "ar": [
-      "أول نسخة مبنية من السورس مش من ترقيع smali",
-      "البار السفلي: خلفية الشاشة بنفس لون البار، مؤشر متزحلق 260ms، الأيقونة المختارة بتكبر 1.15",
-      "بحث الضبط: حقل واحد بس مستحيل يتكرر، والنتيجة بتحدد الصف ١.٥ ثانية",
-      "انتقالات أنعم بين الأقسام: خروج 150ms ودخول fade + انزلاق ٢٤dp"
-    ],
-    "en": [
-      "First build made from the source, not from smali patching",
-      "Bottom bar: screen-coloured background, 260ms sliding indicator, selected icon scales 1.15",
-      "Settings search: a single field that cannot duplicate; tapping a result highlights the row for 1.5s",
-      "Smoother section transitions: 150ms fade out, fade in + 24dp slide"
-    ],
-    "fr": [
-      "Première version compilee depuis le code source, pas depuis du smali",
-      "Barre du bas : fond aux couleurs de l'ecran, indicateur coulissant 260ms, icone selectionnee agrandie 1,15",
-      "Recherche des reglages : un seul champ, impossible a dupliquer",
-      "Transitions plus douces entre les sections"
-    ],
-    "de": [
-      "Erste aus dem Quellcode gebaute Version statt Smali-Patches",
-      "Untere Leiste: Bildschirmfarbe, gleitender Indikator 260ms, ausgewaehltes Symbol 1,15x",
-      "Einstellungssuche: nur ein Feld, keine Duplikate",
-      "Weichere Uebergaenge zwischen den Bereichen"
-    ],
-    "zh": [
-      "首个从源代码构建的版本，而非 smali 补丁",
-      "底部栏：与屏幕同色，260ms 滑动指示器，选中图标放大 1.15",
-      "设置搜索：只有一个输入框，不会重复",
-      "更平滑的分区切换动画"
-    ],
-    "ja": [
-      "smali パッチではなくソースからビルドした初版",
-      "下部バー：画面と同じ色、260ms のスライドインジケーター、選択アイコンは 1.15 倍",
-      "設定検索：入力欄は 1 つだけ",
-      "セクション切り替えのアニメーションを改善"
-    ]
-  },
-  "4.2.7": {
-    "ar": [
-      "إصلاح ٩ ميثودز كانت stub بترمي UnsupportedOperationException — منها القبلة اللي كانت بتكرش",
-      "حساس البوصلة والأذان والمشغّل والمنبّهات والتحميل والمصحف والتفسير كلهم رجعوا للكود الأصلي",
-      "البناء بيفشل تلقائيًا لو أي stub فضل موجود",
-      "المحتوى بقى يمرّ ورا البار السفلي لحد آخر الشاشة"
-    ],
-    "en": [
-      "Fixed 9 methods that were jadx stubs throwing UnsupportedOperationException, including the Qibla sensor that crashed",
-      "Compass, adhan, audio player, alarms, downloads, mushaf and tafsir restored to their original code",
-      "The build now fails automatically if any stub remains",
-      "Content now scrolls behind the bottom bar"
-    ],
-    "fr": [
-      "Correction de 9 methodes stub qui levaient UnsupportedOperationException, dont le capteur de la Qibla",
-      "Boussole, adhan, lecteur, alarmes, telechargements, mushaf et tafsir restaures",
-      "Le build echoue automatiquement s'il reste un stub",
-      "Le contenu defile derriere la barre du bas"
-    ],
-    "de": [
-      "9 Stub-Methoden behoben, die UnsupportedOperationException warfen, darunter der Qibla-Sensor",
-      "Kompass, Adhan, Player, Alarme, Downloads, Mushaf und Tafsir wiederhergestellt",
-      "Der Build schlaegt automatisch fehl, wenn ein Stub bleibt",
-      "Inhalte laufen jetzt hinter der unteren Leiste"
-    ],
-    "zh": [
-      "修复 9 个抛出 UnsupportedOperationException 的占位方法，包括导致崩溃的朝向传感器",
-      "指南针、宣礼、播放器、闹钟、下载、经卷和经注已恢复",
-      "若仍有占位方法，构建会自动失败",
-      "内容现在从底部栏后方滚过"
-    ],
-    "ja": [
-      "UnsupportedOperationException を投げていた 9 個のスタブを修正（クラッシュしたキブラのセンサーを含む）",
-      "コンパス、アザーン、プレーヤー、アラーム、ダウンロード、ムスハフ、タフスィールを復元",
-      "スタブが残っていればビルドは自動的に失敗",
-      "コンテンツが下部バーの後ろを流れるようになりました"
-    ]
-  },
-  "4.2.8": {
-    "ar": [
-      "هيدر الضبط بقى ثابت فوق — علامة البحث متاحة في أي مكان في القائمة",
-      "القائمة بتتحرك تحت الهيدر، والهيدر ليه خلفية بلون الشاشة وظل خفيف",
-      "حقل البحث بيتضاف فوق أول صف، والتصفية على الصفوف بس",
-      "المحتوى بيمرّ ورا البار السفلي لحد آخر الشاشة"
-    ],
-    "en": [
-      "Settings header is now sticky — the search icon is reachable anywhere in the list",
-      "The list scrolls under the header, which has the screen colour and a light shadow",
-      "The search field sits above the first row; filtering applies to rows only",
-      "Content scrolls behind the bottom bar"
-    ],
-    "fr": [
-      "L'en-tete des reglages est fixe : l'icone de recherche reste accessible",
-      "La liste defile sous l'en-tete, fond aux couleurs de l'ecran et ombre legere",
-      "Le champ de recherche est au-dessus de la premiere ligne",
-      "Le contenu defile derriere la barre du bas"
-    ],
-    "de": [
-      "Die Einstellungs-Kopfzeile ist jetzt fix — die Suche ist ueberall erreichbar",
-      "Die Liste laeuft unter der Kopfzeile durch, mit Bildschirmfarbe und leichtem Schatten",
-      "Das Suchfeld steht ueber der ersten Zeile",
-      "Inhalte laufen hinter der unteren Leiste"
-    ],
-    "zh": [
-      "设置页顶部栏固定，搜索图标随时可用",
-      "列表在顶部栏下方滚动，顶部栏使用屏幕色并带轻阴影",
-      "搜索框位于第一行上方，过滤仅作用于列表行",
-      "内容从底部栏后方滚过"
-    ],
-    "ja": [
-      "設定画面のヘッダーを固定し、検索アイコンをいつでも使えるように",
-      "リストはヘッダーの下をスクロールし、ヘッダーは画面色と薄い影",
-      "検索欄は先頭行の上に表示",
-      "コンテンツは下部バーの後ろを流れる"
-    ]
-  },
-  "4.2.9": {
-    "ar": [
-      "آخر عنصر في أي قائمة بقى بيبان كامل — مساحة تحت المحتوى = ارتفاع البار + هامشه + شريط النظام",
-      "المحتوى لسه بيمرّ ورا البار زي OneDrive",
-      "هيدر الضبط ثابت وعلامة البحث متاحة في أي مكان في القائمة",
-      "القائمة بتتحرك تحت الهيدر بخلفية بلون الشاشة وظل خفيف"
-    ],
-    "en": [
-      "The last item in every list is fully visible — bottom space equals the bar plus its margin plus the system inset",
-      "Content still scrolls behind the bar",
-      "Settings header is sticky; search is reachable anywhere",
-      "The list scrolls under the header"
-    ],
-    "fr": [
-      "Le dernier element de chaque liste est entierement visible",
-      "Le contenu defile toujours derriere la barre",
-      "L'en-tete des reglages est fixe, la recherche reste accessible",
-      "La liste defile sous l'en-tete"
-    ],
-    "de": [
-      "Das letzte Element jeder Liste ist vollstaendig sichtbar",
-      "Inhalte laufen weiter hinter der Leiste",
-      "Die Einstellungs-Kopfzeile ist fix, die Suche ueberall erreichbar",
-      "Die Liste laeuft unter der Kopfzeile"
-    ],
-    "zh": [
-      "每个列表的最后一项都能完整显示",
-      "内容仍从底部栏后方滚过",
-      "设置页顶部栏固定，搜索随时可用",
-      "列表在顶部栏下方滚动"
-    ],
-    "ja": [
-      "各リストの最後の項目まで fully 表示",
-      "コンテンツは引き続きバーの後ろを流れる",
-      "設定ヘッダーは固定で検索はいつでも使える",
-      "リストはヘッダーの下をスクロール"
-    ]
-  },
-  "4.2.10": {
-    "ar": [
-      "إيقاف الأذان بزرار خفض الصوت بقى شغال حتى والتلفون مقفول على شاشة القفل",
-      "التطبيق بقى بيملك MediaSession وقت الأذان فالأزرار بتتوجه للصوت مش للرينجر",
-      "حارس الصوت بيراقب الموسيقى والمنبّه والرينجر — أي انخفاض فيهم بيوقف الأذان",
-      "تنظيف تلقائي للـMediaSession وحارس الصوت بعد نهاية الأذان"
-    ],
-    "en": [
-      "Volume-down now stops the adhan even with the phone locked",
-      "The app holds a MediaSession during the adhan so the keys control media, not the ringer",
-      "The volume guard watches music, alarm and ringer streams",
-      "The MediaSession and guard are cleaned up when the adhan ends"
-    ],
-    "fr": [
-      "Baisser le volume arrete l'adhan meme telephone verrouille",
-      "L'application tient une MediaSession pendant l'adhan",
-      "Le garde surveille les flux musique, alarme et sonnerie",
-      "Nettoyage automatique a la fin de l'adhan"
-    ],
-    "de": [
-      "Leiser-Taste stoppt den Adhan auch bei gesperrtem Telefon",
-      "Die App haelt waehrend des Adhans eine MediaSession",
-      "Die Lautstaerke-Ueberwachung prueft Musik, Alarm und Klingelton",
-      "Aufraeumen am Ende des Adhans"
-    ],
-    "zh": [
-      "手机锁屏时按下音量键也能停止宣礼",
-      "宣礼期间应用持有 MediaSession，音量键控制媒体音量",
-      "音量守护监控音乐、闹钟和铃声三个通道",
-      "宣礼结束后自动清理"
-    ],
-    "ja": [
-      "画面ロック中でも音量ボタンでアザーンを停止できます",
-      "アザーン中は MediaSession を保持し、音量キーがメディアを操作",
-      "音楽・アラーム・着信音の3ストリームを監視",
-      "終了時に自動で解放"
-    ]
-  },
-  "4.3.0": {
-    "ar": [
-      "إصلاح سبب تهنيج التطبيق عند فتح المصحف — نظام المساحة السفلية كان بيعمل لوب layout",
-      "المساحة السفلية بقت بتتحسب مرة واحدة بس بعد أول رسم لكل تاب",
-      "فيديو أذان الحرم المكي (اختياري من الضبط، مقفول افتراضيًا)",
-      "الهيدر الثابت في قسم القرآن",
-      "زر خفض الصوت بيوقف الأذان حتى على شاشة القفل"
-    ],
-    "en": [
-      "Fixed the freeze when opening the mushaf: the bottom-padding system was causing a layout loop",
-      "Bottom padding is now applied once after the first layout of each tab",
-      "Makkah adhan video (optional in Settings, off by default)",
-      "Sticky header in the Quran section",
-      "Volume-down stops the adhan even on the lock screen"
-    ],
-    "fr": [
-      "Correction du blocage a l'ouverture du mushaf",
-      "La marge du bas est appliquee une seule fois",
-      "Video de l'adhan de La Mecque (optionnelle)",
-      "En-tete fixe dans la section Coran",
-      "Baisser le volume arrete l'adhan meme verrouille"
-    ],
-    "de": [
-      "Absturz beim Offnen des Mushaf behoben",
-      "Der Abstand unten wird nur einmal gesetzt",
-      "Mekka-Adhan-Video (optional)",
-      "Fester Kopfbereich im Koran-Bereich",
-      "Leiser-Taste stoppt den Adhan auch bei gesperrtem Telefon"
-    ],
-    "zh": [
-      "修复打开古兰经页面时的卡死问题",
-      "底部间距只应用一次",
-      "麦加宣礼视频（可选）",
-      "古兰经部分固定页眉",
-      "锁屏时音量键也能停止宣礼"
-    ],
-    "ja": [
-      "ムスハフを開くときのフリーズを修正",
-      "下部の余白は一度だけ適用",
-      "マッカのアザーン動画（任意）",
-      "コーランセクションの固定ヘッダー",
-      "ロック画面でも音量キーで停止"
-    ]
-  },
-  "4.3.1": {
-    "ar": [
-      "شيلنا مستمع الـinsets بالكامل وكل تعديل بيلف على شجرة الـviews",
-      "المساحة السفلية بقت ثابتة 88dp زي الأصل بالظبط",
-      "التحديث بقى بيكمل من آخر بايت بدل ما يبدأ من الأول",
-      "لو خرجت من شاشة التحديث ورجعت داس «افحص»، التحميل بيكمل من مكانه",
-      "التحقق من البصمة (sha256) والتوقيع قبل شاشة التثبيت"
-    ],
-    "en": [
-      "Removed the window-insets listener and every view-tree walk",
-      "Bottom padding is a fixed 88dp again, exactly like the original",
-      "Update downloads resume from the last byte instead of restarting",
-      "Leaving the update screen and tapping Check again continues the download",
-      "SHA-256 and signature are verified before the install screen"
-    ],
-    "fr": [
-      "Suppression de l'ecouteur d'insets et de tout parcours de l'arbre de vues",
-      "Marge du bas fixe a 88dp comme l'original",
-      "Le telechargement reprend au dernier octet",
-      "Quitter puis relancer continue le telechargement",
-      "Verification SHA-256 et signature avant l'installation"
-    ],
-    "de": [
-      "Insets-Listener und Baumsuche entfernt",
-      "Fester Abstand unten von 88dp wie im Original",
-      "Download wird ab dem letzten Byte fortgesetzt",
-      "Verlassen und erneut Prufen setzt den Download fort",
-      "SHA-256 und Signatur vor der Installation gepruft"
-    ],
-    "zh": [
-      "移除窗口内边距监听和所有视图树遍历",
-      "底部间距恢复为固定的 88dp",
-      "下载从上次中断处继续",
-      "离开更新页再检查会继续下载",
-      "安装前校验 SHA-256 与签名"
-    ],
-    "ja": [
-      "インセット監視とビュー走査を削除",
-      "下部余白は元と同じ固定 88dp",
-      "ダウンロードが途中から再開",
-      "更新画面を離れて再確認しても継続",
-      "インストール前に SHA-256 と署名を検証"
-    ]
-  },
-  "4.3.2": {
-    "ar": [
-      "المساحة السفلية بقت محسوبة من ارتفاع البار الحقيقي + الهامش + inset شريط النظام + ٢٤dp تنفّس (حوالي ١٠٤dp)",
-      "سطر الإصدار في الضبط بقى بيقرا من الباكدج نفسه — مش نص ثابت",
-      "شيلنا مستمع الـinsets بالكامل وكل تعديل بيلف على شجرة الـviews",
-      "التحديث بقى بيكمل من آخر بايت بدل ما يبدأ من الأول",
-      "التحقق من البصمة (sha256) والتوقيع قبل شاشة التثبيت"
-    ],
-    "en": [
-      "Bottom padding is now computed from the real bar height + margin + system inset + 24dp breathing room (about 104dp)",
-      "The Settings version line now reads from the package instead of a hardcoded string",
-      "Removed the window-insets listener and every view-tree walk",
-      "Update downloads resume from the last byte",
-      "SHA-256 and signature verified before the install screen"
-    ],
-    "fr": [
-      "Marge du bas calculee depuis la hauteur reelle de la barre + marge + inset + 24dp",
-      "La ligne de version dans les reglages lit le paquet",
-      "Suppression de l'ecouteur d'insets et des parcours d'arbre",
-      "Le telechargement reprend au dernier octet",
-      "Verification SHA-256 avant installation"
-    ],
-    "de": [
-      "Abstand unten aus echter Balkenhohe + Rand + Inset + 24dp berechnet",
-      "Versionszeile in den Einstellungen liest das Paket",
-      "Insets-Listener und Baumsuche entfernt",
-      "Download ab dem letzten Byte",
-      "SHA-256 vor der Installation gepruft"
-    ],
-    "zh": [
-      "底部间距根据真实栏高+边距+系统 inset+24dp 计算",
-      "设置中的版本号改为读取安装包",
-      "移除窗口内边距监听和视图树遍历",
-      "下载从上次中断处继续",
-      "安装前校验 SHA-256"
-    ],
-    "ja": [
-      "下部余白を実際のバー高さ+余白+インセット+24dpで計算",
-      "設定のバージョン行をパッケージから取得",
-      "インセット監視とビュー走査を削除",
-      "ダウンロードが途中から再開",
-      "インストール前に SHA-256 を検証"
-    ]
-  },
-  "4.4.0": {
-    "ar": [
-      "البار بقى كبسولة ستاتيكية زي سامسونج: العنصر المختار على سطح أفتح، ظل 2dp، حواف كاملة",
-      "شيلنا كل حسابات الـlayout وقت التشغيل من البار — صفر post وصفر listeners",
-      "المساحة السفلية ثابتة 104dp",
-      "فتح المصحف محصّن + watchdog: لو ما ظهرش في ثانيتين بيقفل ويعرض رسالة بدل التعليق",
-      "تنبيه لكل صلاة (٥ مفاتيح) + تنبيه قبل الصلاة",
-      "التحديث بيكمل من آخر بايت وبيعرض «هيكمّل من …%»",
-      "سطر الإصدار في الضبط من الباكدج",
-      "فيديو الحرم: زرار الرجوع بيوقف الأذان، ونسبة العرض 16:9"
-    ],
-    "en": [
-      "Static capsule nav bar like Samsung: selected item on a lighter surface, 2dp shadow, full rounded edges",
-      "All runtime layout math removed from the bar - no posts, no listeners",
-      "Fixed 104dp bottom padding",
-      "Mushaf opening is guarded with a 2s watchdog instead of freezing",
-      "Per-prayer notification toggles (5) plus the pre-prayer alert",
-      "Updates resume from the last byte and show the resume percentage",
-      "Settings version line reads from the package",
-      "Haram video: back stops the adhan, 16:9 aspect"
-    ],
-    "fr": [
-      "Barre capsule statique comme Samsung",
-      "Plus aucun calcul de layout a l'execution",
-      "Marge du bas fixe 104dp",
-      "Ouverture du mushaf protegee par un watchdog",
-      "Interrupteurs de notification par priere",
-      "Reprise du telechargement",
-      "Version lue depuis le paquet",
-      "Video: retour arrete l'adhan, 16:9"
-    ],
-    "de": [
-      "Statische Kapsel-Navigationsleiste wie Samsung",
-      "Keine Layout-Berechnung zur Laufzeit",
-      "Fester Abstand unten 104dp",
-      "Mushaf mit Watchdog abgesichert",
-      "Benachrichtigung pro Gebet",
-      "Download wird fortgesetzt",
-      "Version aus dem Paket",
-      "Video: Zuruck stoppt den Adhan, 16:9"
-    ],
-    "zh": [
-      "静态胶囊导航栏（类似三星）",
-      "移除运行时布局计算",
-      "底部间距固定 104dp",
-      "打开古兰经带看门狗保护",
-      "每个礼拜的提醒开关",
-      "断点续传",
-      "版本号读取安装包",
-      "视频：返回键停止宣礼，16:9"
-    ],
-    "ja": [
-      "静的なカプセルナビバー",
-      "実行時のレイアウト計算を削除",
-      "下部余白を104dpに固定",
-      "ムスハフ表示にウォッチドッグ",
-      "礼拝ごとの通知スイッチ",
-      "ダウンロード再開",
-      "バージョンはパッケージから",
-      "動画：戻るでアザーン停止、16:9"
-    ]
-  },
-  "4.4.1": {
-    "ar": [
-      "أيقونة جديدة حديثة: نجمة ثمانية ذهبية فيها مصحف، على كحلي",
-      "أيقونة تكيّفية (adaptive) لكل الكثافات + أيقونة دائرية",
-      "مفيش أي تغيير في السلوك — الأيقونة بس"
-    ],
-    "en": [
-      "New modern icon: gold eight-point star with a mushaf, on navy",
-      "Adaptive icon for all densities plus a round icon",
-      "No behaviour changes - icon only"
-    ],
-    "fr": [
-      "Nouvelle icone moderne : etoile a huit branches doree avec un mushaf sur fond marine",
-      "Icone adaptative pour toutes les densites + icone ronde",
-      "Aucun changement de comportement"
-    ],
-    "de": [
-      "Neues modernes Icon: goldener achtzackiger Stern mit Mushaf auf Marineblau",
-      "Adaptives Icon fur alle Dichten plus rundes Icon",
-      "Keine Verhaltensanderungen"
-    ],
-    "zh": [
-      "全新图标：深蓝底金色八角星内含古兰经",
-      "自适应图标覆盖所有密度并含圆形图标",
-      "无行为变更"
-    ],
-    "ja": [
-      "新しいアイコン：ネイビー地に金色の八角星とムスハフ",
-      "全密度のアダプティブアイコンと丸アイコン",
-      "動作変更なし"
-    ]
-  },
-  "4.4.2": {
-    "ar": [
-      "البار السفلي: كبسولة خفيفة بدل الدايرة الصفراء، وحركة انزلاق ناعمة 180ms",
-      "الأرقام جوه النص العربي بقت بتظهر صح (القبلة، الإصدار، المسافات)",
-      "إعدادات الأذان: صف واضح لكل صلاة بسويتش وصوت الصلاة تحته",
-      "شرائح الأذكار بقت بتلف على سطرين — مفيش قطع من الطرفين",
-      "عدّاد المسبحة بشكل مسطح حديث بدل الكورة اللامعة",
-      "المحتوى بقى يمتد لحد البار — مفيش فراغ ميت ولا صف مقطوع",
-      "حدود الكروت بقت أنعم"
-    ],
-    "en": [
-      "Bottom bar: a light capsule instead of the yellow blob, with a smooth 180ms slide",
-      "Numbers inside Arabic text now display correctly (qibla, version, distances)",
-      "Adhan settings: one clear row per prayer with a switch and its sound underneath",
-      "Athkar category chips now wrap to a second row - nothing clipped",
-      "Tasbih counter is flat and modern instead of the glossy ball",
-      "Content extends to the bar - no dead space and no cut row",
-      "Softer card borders"
-    ],
-    "fr": [
-      "Barre du bas : capsule claire au lieu du rond jaune, glissement fluide de 180 ms",
-      "Les chiffres dans le texte arabe s'affichent correctement (qibla, version, distances)",
-      "Reglages de l'adhan : une ligne claire par priere avec un interrupteur",
-      "Les categories d'athkar passent sur deux lignes - rien n'est coupe",
-      "Le compteur de tasbih est plat et moderne",
-      "Le contenu va jusqu'a la barre - plus d'espace mort",
-      "Bordures de cartes plus douces"
-    ],
-    "de": [
-      "Untere Leiste: leichte Kapsel statt des gelben Kreises, weiches 180-ms-Gleiten",
-      "Zahlen im arabischen Text werden korrekt angezeigt (Qibla, Version, Entfernungen)",
-      "Adhan-Einstellungen: eine klare Zeile pro Gebet mit Schalter",
-      "Athkar-Kategorien umbrechen auf zwei Zeilen - nichts abgeschnitten",
-      "Tasbih-Zaehler flach und modern",
-      "Inhalt reicht bis zur Leiste - kein toter Raum",
-      "Weichere Kartenraender"
-    ],
-    "zh": [
-      "底栏：浅色胶囊取代黄色圆块，180 毫秒平滑滑动",
-      "阿拉伯文中的数字显示正确（朝向、版本、距离）",
-      "宣礼设置：每个礼拜一行，带开关",
-      "赞念分类自动换行，不再被截断",
-      "念珠计数器改为扁平现代样式",
-      "内容延伸到栏底，无空白无截断",
-      "更柔和的卡片边框"
-    ],
-    "ja": [
-      "下部バー：黄色い円を淡いカプセルに、180msの滑らかな移動",
-      "アラビア語文中の数字が正しく表示（キブラ、バージョン、距離）",
-      "アザーン設定：礼拝ごとに1行とスイッチ",
-      "ズィクルのカテゴリが2行に折り返し、切れない",
-      "タスビーフのカウンターをフラットでモダンに",
-      "コンテンツがバーまで届き、空白も切れもなし",
-      "カードの境界線を柔らかく"
-    ]
-  },
-  "4.4.3": {
-    "ar": [
-      "لو المصحف مفتحش، التطبيق بقى يعرض رسالة واضحة فيها سبب المشكلة بدل ما يفضل واقف",
-      "بيتكتب ملف بالتفاصيل في Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
-      "إصلاح لحالة كانت بتخلي الضغط على السورة يتجاهل لو فيه محاولة فتح سابقة معلقة",
-      "لو حصل خطأ مفاجئ، نوعه ورسالته وأول سطور الستاك بيظهروا على الشاشة"
-    ],
-    "en": [
-      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
-      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
-      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
-      "Unexpected errors now show their type, message and the first stack lines on screen"
-    ],
-    "fr": [
-      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
-      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
-      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
-      "Unexpected errors now show their type, message and the first stack lines on screen"
-    ],
-    "de": [
-      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
-      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
-      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
-      "Unexpected errors now show their type, message and the first stack lines on screen"
-    ],
-    "zh": [
-      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
-      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
-      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
-      "Unexpected errors now show their type, message and the first stack lines on screen"
-    ],
-    "ja": [
-      "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
-      "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
-      "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
-      "Unexpected errors now show their type, message and the first stack lines on screen"
-    ]
-  },
-  "4.4.4": {
-    "ar": [
-      "إصلاح التجميد الكامل: لو ملف خط مصحف كان تالف، التطبيق كان بيدخل حلقة لا نهائية ويقف — دلوقتي بيتخطاه ويكمل",
-      "المحتوى بقى يمتد لحد آخر الشاشة ويمرّ ورا البار — آخر عنصر بيبان كامل من غير فراغ ميت",
-      "البار ملزوق في القاع بمسافة شريط النظام + 8dp، مش طاير فوق",
-      "المساحة السفلية بتتحسب من ارتفاع البار الحقيقي وشريط النظام، مش من رقم ثابت"
-    ],
-    "en": [
-      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
-      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
-      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
-      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
-    ],
-    "fr": [
-      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
-      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
-      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
-      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
-    ],
-    "de": [
-      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
-      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
-      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
-      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
-    ],
-    "zh": [
-      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
-      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
-      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
-      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
-    ],
-    "ja": [
-      "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
-      "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
-      "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
-      "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
-    ]
-  },
-  "4.4.34": {
-    "ar": [
-      "صف الصلاة الحالي بقى بلون التيل بتاع التطبيق بدل البنفسجي، واسم الصلاة بلون واضح مقروء",
-      "شريحة «الآن» و«القادمة» في نفس المكان في كل الصفوف، وعمود الوقت ثابت مش بيتزحزح"
-    ],
-    "en": [
-      "The current prayer row now uses the app's own teal instead of an indigo, with the prayer name in a readable colour",
-      "The Now and Next chips sit in the same place in every row, and the time column no longer shifts"
-    ]
-  },
-  "4.4.35": {
-    "ar": [
-      "شاشة مواقيت الصلاة بشكل جديد: بطاقات الصلاة بالألوان المتفق عليها، والحالية والقادمة متمايزتين، وشريحة «الآن» و«القادمة» في مكان واحد ثابت جانب اسم الصلاة",
-      "التاريخ الهجري بترتيبه الصحيح (١٢ رجب ١٤٤٨ هـ) بدون تشكيل، وكل أرقام الشاشة بنمط واحد",
-      "العداد التنازلي: تسمية «الوقت المتبقي» وشريط تقدم أوضح",
-      "الشريط السفلي: كبسولة هادئة حول الأيقونة النشطة بدل الدائرة الكبيرة، وسكريم تحته عشان بطاقة العشاء متتقصّش",
-      "إذاعة القرآن الكريم جوّه التطبيق: محطتان، القاهرة والسعودية، من فوق قائمة القراء",
-      "البسمله في المصحف بحجم سطر آية بالظبط",
-      "ودجت الشاشة الرئيسية: ألوان مأخوذة من خلفية الهاتف، ومعاينات حقيقية، وتحجيم أدق",
-      "بين الشروق والظهر مفيش صلاة بتتعلّم «الآن»، ومفيش أي رابط بيفتح جوّه التطبيق"
-    ],
-    "en": [
-      "A new prayer-times screen: prayer cards in the agreed palette, current and next clearly distinct, and one fixed Now/Next chip beside the prayer name",
-      "The Hijri date in the right order (12 Rajab 1448 AH) without diacritics, and one numeral style across the screen",
-      "Countdown: a 'Time remaining' label and a clearer progress bar",
-      "Bottom bar: a quiet capsule around the active icon instead of the large circle, with a scrim behind it so the Isha card is never clipped",
-      "Live Quran radio in the app: two stations, Cairo and Saudi Arabia, above the reciters list",
-      "The mushaf basmala is sized from its own line height, inside its line box",
-      "Home-screen widgets: colours taken from the wallpaper, real previews, and tighter sizing",
-      "No prayer is marked as now between sunrise and dhuhr, and no link opens inside the app"
-    ]
-  },
-  "4.4.36": {
-    "ar": [
-      "شريحة «الآن» و«القادمة» بخط بوزن أثقل زي المواصفة",
-      "شريط تقدم العداد: مسار #26FFFFFF وامتلاء ذهبي صريح",
-      "أيقونات متجهة بدل الإيموجي: الموقع، الراديو، التحديث، إيقاف الأذان، وعلامة الصح",
-      "البسمله: حد القص بقى على حدود الحبر مش صندوق السطر، فمفيش قص في التشكيل",
-      "عمود الوقت في الواجهة الإنجليزية بقى أوسع فمفيش لفّ في سطرين",
-      "الراديو بيقف ويسيب تركيز الصوت للأذان أو القارئ ومش بيرجع لوحده",
-      "المسافة تحت قائمة الصلوات بقت الشريط + 24dp من غير احتساب الهوامش مرتين",
-      "صف «سياسة الخصوصية» في الإعدادات، بيفتح الصفحة في المتصفح زي باقي الروابط"
-    ],
-    "en": [
-      "The Now/Next chip is drawn at medium weight as the spec asks",
-      "Countdown progress bar: #26FFFFFF track and a flat gold fill",
-      "Vector icons instead of emoji for location, radio, refresh, stop-adhan and the check mark",
-      "Basmala: the clip band follows the ink box instead of the line box, so no diacritic is sliced",
-      "A wider time column in the English UI, so no row wraps to two lines",
-      "The radio stops and hands audio focus to the adhan or the Quran player, and cannot come back on its own",
-      "The space under the prayer list is now the bar plus 24dp, with no margin counted twice",
-      "A Privacy policy row in Settings that opens the page in the browser, like the other links"
-    ]
-  },
-  "4.4.37": {
-    "ar": [
-      "افتتاحية السورة بقت وحدة واحدة: إطار السورة الكامل بشاراته + البسملة + أول آية في نفس الصفحة، ومفيش إطار مبتور آخر الصفحة اللي قبلها",
-      "شريحة «الآن» و«القادمة» بخط بوزن أثقل زي المواصفة",
-      "شريط تقدم العداد: مسار #26FFFFFF وامتلاء ذهبي صريح",
-      "أيقونات متجهة بدل الإيموجي: الموقع، الراديو، التحديث، إيقاف الأذان، وعلامة الصح",
-      "عمود الوقت في الواجهة الإنجليزية بقى أوسع فمفيش لفّ في سطرين",
-      "الراديو بيقف ويسيب تركيز الصوت للأذان أو القارئ ومش بيرجع لوحده",
-      "المسافة تحت قائمة الصلوات بقت الشريط + 24dp من غير احتساب الهوامش مرتين",
-      "صف «سياسة الخصوصية» في الإعدادات، بيفتح الصفحة في المتصفح زي باقي الروابط"
-    ],
-    "en": [
-      "A surah opening is now one unit: the full decorated banner with both badges, the basmala and the first ayah on the same page, with no truncated banner left at the bottom of the page before it",
-      "The Now/Next chip is drawn at medium weight as the spec asks",
-      "Countdown progress bar: #26FFFFFF track and a flat gold fill",
-      "Vector icons instead of emoji for location, radio, refresh, stop-adhan and the check mark",
-      "A wider time column in the English UI, so no row wraps to two lines",
-      "The radio stops and hands audio focus to the adhan or the Quran player, and cannot come back on its own",
-      "The space under the prayer list is now the bar plus 24dp, with no margin counted twice",
-      "A Privacy policy row in Settings that opens the page in the browser, like the other links"
-    ]
-  },
-  "4.4.38": {
-    "ar": [
-      "إصلاح انهيار المصحف عند الفتح: رسم البسمله اتنقل لكود Java بدل تعديل الـsmali، فمفيش أي خطأ تحقق في الأصناف",
-      "مقاس البسمله بقى ٠٫٨٦ × مقاس النص ثابت، بدل قياس على حروف QCF مالهاش جليف في خط البسمله",
-      "شكل المصحف: ١٤٠٥ فقط — شكلي ١٤٢١ والتجويد اتشالوا من الإعدادات لأن في صفحات فيهم ترتيب الآيات مقلوب",
-      "شريحة «الآن»/«القادمة» بخطها الحقيقي بدون bold مصطنع",
-      "علامة الصح في آخر النص بقت أيقونة متجهة زي اللي في أوله",
-      "المسافة تحت القوائم بقت ارتفاع الشريط + هامشه مرة واحدة بدون تكرار"
-    ],
-    "en": [
-      "Fixed the mushaf crash on open: the basmala drawing moved into Java instead of a hand-edited smali method, so no class fails verification",
-      "The basmala is a flat 0.86 x text size instead of measuring QCF glyphs that the basmala font does not have",
-      "Mushaf style: 1405 only; the 1421 and colour layouts are removed from settings because some of their pages run the ayahs out of order",
-      "The Now/Next chip uses its real face, without synthetic bold",
-      "A check mark at the end of a label now becomes a vector icon too",
-      "List bottom spacing is the bar plus its margin, once, with no double count"
-    ]
-  },
-  "4.4.39": {
-    "ar": [
-      "البسمله بقت بمقاس محسوب من سطر آية في نفس الصفحة بخطها هي (مش بخط البسمله)، فحبرها يساوي حبر الآية على ١٤٠٥ وعلى الخط العادي",
-      "شاشة الراديو: حالة المحطة بلون تيل من ألوان التطبيق بدل البنفسجي، وكارت واحد لكل محطة",
-      "زرار تشغيل/إيقاف صغير على كارت المحطة نفسها، ومفيش كارت مكرر ولا مساحة فاضية كبيرة",
-      "الشريط السفلي بشكل جديد: 64dp وزاوية 26 وهوامش 12، وكبسولة 44×28 حول الأيقونة بس مش العنصر كله",
-      "أيقونات الستة كلها بخط واحد متجانس، وألوان النشط والغير نشط زي المواصفة، والوضع النهاري بسطوح فاتحة",
-      "سكريم أغمق تحت الشريط فمحتوى الصفحة مش بيشوّش على الأيقونات",
-      "تسميات التبويبات أصغر وبسطر واحد",
-      "شكلي المصحف ١٤٢١ والتجويد بيتحولوا تلقائياً لـ١٤٠٥ لحد ما بياناتهم تتبني من جديد"
-    ],
-    "en": [
-      "The basmala is now sized from an ayah line measured in the page's own font, so its ink equals the ayah ink on both the 1405 layout and the plain font",
-      "Radio screen: each station's state in the app's teal instead of indigo, one card per station",
-      "A small play/stop control on the station's own card, with no duplicate card and no large empty block",
-      "New floating bar: 64dp tall, 26dp radius, 12dp margins, and a 44x28 capsule behind the icon only",
-      "All six icons in one line style, active and inactive colours per the spec, and light surfaces in the day theme",
-      "A deeper scrim under the bar so page content no longer shows through the icons",
-      "Smaller one-line tab labels",
-      "The 1421 and colour layouts are coerced to 1405 until their data is rebuilt"
-    ]
-  },
-  "4.4.40": {
-    "ar": [
-      "إطار اسم السورة بقى بارتفاع واحد ثابت لكل السور (٥٢dp) ومش بيتصغّر أو يتضغط حسب زحمة الصفحة، وشاراته مقروءة زي صفحة البقرة",
-      "البسملة بقت كتلة مستقلة بارتفاعها الحقيقي من مقاييس الخط، وحجمها نسبة ثابتة ٠٫٩٢ من حجم الآيات — مش بتتغير من صفحة لصفحة",
-      "مسافات صريحة بين الإطار والبسملة وبين البسملة وأول آية، فمفيش تداخل ولا تشكيل مقصوص",
-      "لو الصفحة مزحومة بيتصغّر حجم خط الآيات بس، والإطار والبسملة ثابتين",
-      "رقم الجزء في الشريط العلوي بقى صح (صفحة ٧٧ = جزء ٤)"
-    ],
-    "en": [
-      "The surah banner is one fixed height for every surah (52dp) and is never squeezed by a crowded page; its badges stay readable as on page 2",
-      "The basmala is its own block with its real font-metrics height and a fixed 0.92 ratio of the ayah size, the same on every page",
-      "Explicit gaps between the banner and the basmala, and between the basmala and the first ayah, so nothing overlaps or gets clipped",
-      "A crowded page only shrinks the ayah text size; the banner and basmala stay fixed",
-      "The juz number in the top bar is correct again (page 77 is juz 4)"
-    ]
-  },
-  "4.4.41": {
-    "ar": [
-      "البسملة بقت بنفس حروف الفاتحة بالظبط: بتترسم من نفس الجليفات اللي في بيانات صفحة ١ (آية ١) بخط المصحف نفسه وبنفس حجم الآيات، فالتشكيل كله في مكانه ومفيش أي علامة زيادة",
-      "صفحة ٢ وصفحة ٧٧ بقت تبدأ من نفس الارتفاع: المسافة فوق إطار اسم السورة ثابتة ١٠dp في كل الصفحات",
-      "الصفحة القصيرة زي الفاتحة بتفتح أسطرها على باقي الصفحة بدل ما تسيب فراغ كبير تحت",
-      "اسم السورة جوه اللوحة بقى أكبر شوية وبيملا اللوحة زي صفحة ٧٧",
-      "أيقونات الشريط السفلي اترسمت من الأول كخطوط رفيعة (٢٢dp بسُمك ١٫٧٥) بدل الأيقونات الممتلئة",
-      "التوبة لسه من غير بسملة، والفاتحة بسملتها آية ١ جوه الآيات"
-    ],
-    "en": [
-      "The basmala is now literally Al-Fatiha's own glyphs: it is drawn from the page-1 data (ayah 1) in the mushaf font at the ayah size, so every mark sits where it belongs with no extra marks",
-      "Pages 2 and 77 now start at the same height: the gap above the surah banner is a fixed 10dp on every page",
-      "A short page such as Al-Fatiha opens its lines down the page instead of leaving a big gap at the bottom",
-      "The surah name inside the plaque is slightly larger and fills it the way page 77 does",
-      "The bottom-bar icons are redrawn as thin outlines (22dp, 1.75 stroke) instead of filled icons",
-      "At-Tawbah still has no basmala, and Al-Fatiha's basmala stays ayah 1 in the ayah text"
-    ]
-  },
-  "4.4.43": {
-    "ar": [
-      "شاشة الإذاعة اتظبطت من الأول: شرايط تصنيفات فوق (الكل، إذاعات، تفسير وفتاوى، تلاوات، أذكار وأدعية، علوم) والقائمة بتتفلتر على التصنيف اللي تختاره",
-      "١٦ محطة، كل واحدة اتجرّبت فعلاً واتسمع منها صوت قبل ما تنزل: القاهرة والسعودية من radiojar، و١٤ محطة من qurango.net شغّالة على https من الأول للآخر",
-      "مشغّل صغير تحت الشاشة بيفضل ظاهر طول ما فيه حاجة شغّالة، فيه اسم المحطة وحالتها وزرار إيقاف",
-      "كل محطة ليها حالتها على الكارت نفسه: جارٍ الاتصال / شغّالة الآن / لا يمكن الاتصال",
-      "البسملة بقت مظبوطة الحجم في كل السور: بتتقاس بخط كل صفحة وبتتظبط على قد كلام الآيات بالظبط، مش حجم واحد ثابت",
-      "أيقونة الترس في الشريط السفلي بقت ترس واحد متصل بست أسنان ومركز مفتوح، مش ست بتلات منفصلة",
-      "خلفية الشريط السفلي بقت أغمق (#FA142931) فأسماء السور اللي بتمرّ وراه مش بتبان من خلاله"
-    ],
-    "en": [
-      "The radio screen is rebuilt: category chips at the top (All, Live radio, Tafsir & fatwa, Recitations, Adhkar & dua, Knowledge) and the list filters by the chosen category",
-      "16 stations, each probed for real and heard before shipping: Cairo and Saudi Arabia on radiojar, and 14 qurango.net stations that stay on https end to end",
-      "A mini player stays at the bottom whenever something is on air, with the station name, its state and a stop button",
-      "Each station carries its own state on its card: connecting / playing now / cannot reach the station",
-      "The basmala is now sized per page: it is measured in each page's own font and matched to the ayah text, instead of one fixed size",
-      "The settings gear in the bottom bar is one connected gear with six teeth and an open centre, not six separate petals",
-      "The bottom bar background is more opaque (#FA142931) so surah names behind it no longer ghost through"
-    ]
-  },
-  "4.4.44": {
-    "ar": [
-      "صف «سياسة الخصوصية» بقى جوه بلوك اللينكات في شاشة الضبط، تحت صف «تحميل التطبيق / التحديثات» بالظبط وبنفس شكله، وبيفتح الصفحة في المتصفح",
-      "حجم البسملة في الصفحات المتزحمة اترفع شوية (١٠٪ كحد أقصى) وبقى ثابت العلاقة مع كلام الآيات في كل الصفحات"
-    ],
-    "en": [
-      "The privacy policy row is now inside the settings links block, directly under the download/updates row and styled like it, opening the page in the browser",
-      "The basmala on dense pages is slightly larger (capped at 10%) and keeps a steady relationship with the ayah text on every page"
-    ]
-  },
-  "4.4.45": {
-    "ar": [
-      "الشريط السفلي العائم مبقاش يظهر فوق شاشة الإذاعة: بيتخفي وهي مفتوحة ويرجع أول ما تقفلها",
-      "المشغّل الصغير بقى ظاهر تحت القائمة على طول، وآخر محطة بتتسجّل وترجع تظهر لما تفتح الشاشة تاني",
-      "زرار تحديث (⟳) في شريط الإذاعة بيعيد الاتصال بالمحطة الشغالة ويحدّث القائمة",
-      "آخر كارت في قائمة المحطات بقى بيظهر كامل فوق المشغّل الصغير بدل ما يتقص وراه",
-      "نفس الإصلاح في شاشة «عن التطبيق» ومعرض فيديو الأذان — الشريط مش بيغطيهم"
-    ],
-    "en": [
-      "The floating bottom bar no longer sits over the radio screen: it hides while the screen is open and comes back when it closes",
-      "The mini player is always visible under the list, and the last station is remembered and shown again when the screen opens",
-      "A refresh button in the radio header reconnects the station that is on air and reloads the list",
-      "The last station card now scrolls fully into view above the mini player instead of being clipped behind it",
-      "The same fix on the About screen and the adhan video gallery: the bar no longer covers them"
-    ]
-  },
-  "4.4.46": {
-    "ar": [
-      "زرار الرجوع في التلفون بقى يقفل شاشة الإذاعة ويرجعك لقسم القرآن زي ما فتحتها، ومش بيطلّع من التطبيق",
-      "نفس الحاجة في شاشة «عن التطبيق» ومعرض فيديو الأذان: الرجوع بيقفلهم ويرجّع الشريط السفلي مكانه",
-      "المصحف ليه سلوكه القديم في الرجوع زي ما هو"
-    ],
-    "en": [
-      "The phone's back button now closes the radio screen and returns to the Quran section it was opened from, instead of leaving the app",
-      "The same on the About screen and the adhan video gallery: back closes them and restores the bottom bar",
-      "The mushaf reader keeps its own back behaviour"
-    ]
-  },
-  "4.4.47": {
-    "ar": [
-      "مصحف المدينة ١٤٢١ رجع في الإعدادات (شكل المصحف) — بيانات صفحاته اتبنت من جديد من التخطيط الأصلي سطر بسطر، مش بإعادة تقسيم أسطر من عندنا",
-      "اتأكدت من كل الـ ٦٠٤ صفحة: ٦٢٣٦ آية بترتيب صاعد من غير فجوات ولا تكرار، وكل سورة على صفحتها الصح، وإطار السورة والبسملة زي ١٤٠٥ بالظبط (التوبة من غير بسملة، والفاتحة بسملتها آية ١)",
-      "مصحف الألوان لسه مش ظاهر، لأن مفيش تخطيط أسطر أصلي ليه لحد الآن — مش هنخترع تقسيم أسطر"
-    ],
-    "en": [
-      "The 1421 Madinah mushaf is back in settings: its page data was rebuilt line by line from the authentic layout, not re-flowed by us",
-      "All 604 pages verified: 6236 ayahs in ascending order with no gaps and no repeats, every surah on its correct page, and the same surah banner and basmala rules as 1405 (no basmala for At-Tawbah, Al-Fatiha's basmala is ayah 1)",
-      "The colour mushaf stays hidden for now because no authentic line layout exists for it — we will not invent line breaks"
-    ]
-  },
-  "4.4.48": {
-    "ar": [
-      "مصحف المدينة الملوّن ١٤٤١ رجع في «شكل المصحف» — بياناته مبنية من تخطيط أسطره الأصلي (٦٠٤ صفحة × ١٥ سطر)، وكل صفحة بتستخدم الخط اللي بياناتها بتسميه (٤٧ خط، كل خط بيتحمّل مرة واحدة وقت ما تفتح أول صفحة منه)",
-      "في المصحف الملوّن البسملة وإطار السورة جايين في بيانات الصفحة نفسها — مش بنرسمهم من عندنا خالص",
-      "التحقق: ٦٢٣٦ آية بترتيب صاعد على طول المصحف، مفيش فجوات ولا تكرار، وكل سورة على صفحتها الصح، و١١٢ بسملة (كل السور ما عدا الفاتحة والتوبة)",
-      "١٤٠٥ و١٤٢١ زي ما هما بالحرف — بياناتهم متطابقة بايت ببايت مع النسخة اللي قبلها، وكود بناء صفحاتهم متطابق كذلك"
-    ],
-    "en": [
-      "The coloured 1441 Madinah mushaf is back in the mushaf style setting: its pages are built from the authentic per-line layout (604 pages x 15 lines), and each page uses the font its own data names (47 fonts, each downloaded once when you first open one of its pages)",
-      "In the coloured mushaf the basmala and the surah banner come from the page data itself, so we draw nothing of our own there",
-      "Verified: 6236 ayahs in ascending order across the whole mushaf, no gaps and no repeats, every surah on its correct page, and 112 basmalas (every surah except Al-Fatiha and At-Tawbah)",
-      "The 1405 and 1421 layouts are unchanged: their page data is byte-identical to the previous build and their page-building code is identical too"
-    ]
-  },
-  "4.4.49": {
-    "ar": [
-      "المصحف الملوّن (١٤٤١) رجع لكوده الأصلي من المرجع المستقر — بيانات لاي أوت الصفحات الأصلية، والخطوط بتسمية p{page}.ttf، وتحميل خطوط الصفحات الملونة من مسار hafs/v4/colrv1، والشرط الأصلي إن الجهاز يدعم COLRv1 (أندرويد ١٤ فأعلى) عشان الشكل ده يتفعّل",
-      "شيلنا خريطة أسماء خطوط ١٤٤١ ومسار التحميل البديل، فمفيش أي أثر لشغلنا في المصحف الملوّن",
-      "١٤٢١: البسملة بقت بتترسم بخط ١٤٠٥ بتاع نفس الصفحة (الخط اللي فيه جليفات البسملة) وبنفس مقاس سطر الآيات، بدل الحروف الغلط اللي كانت بتطلع",
-      "١٤٠٥ زي ما هو بالحرف، وبيانات ١٤٠٥ و١٤٢١ متطابقة بايت ببايت مع 4.4.48"
-    ],
-    "en": [
-      "The coloured mushaf (1441) is back on its original code from the stable reference: its original page-layout data, page fonts back to the p{page}.ttf naming, coloured page fonts downloaded from hafs/v4/colrv1, and the original COLRv1 requirement (Android 14+) for that style to select itself",
-      "The 1441 font-name map and the alternative download path are gone, so nothing of our work remains in the coloured mushaf",
-      "1421: the bismillah is now drawn with the 1405 page font that carries those glyphs, at the page's ayah size, instead of the wrong letters it showed",
-      "1405 is untouched, and the 1405 and 1421 data are byte-identical to 4.4.48"
-    ],
-    "fr": [
-      "Le mushaf en couleurs (1441) retrouve son code d'origine de la reference stable : donnees de mise en page d'origine, polices p{page}.ttf, polices colorees depuis hafs/v4/colrv1, et l'exigence COLRv1 d'origine (Android 14+)",
-      "La table des noms de polices 1441 et le telechargement alternatif sont supprimes",
-      "1421 : la basmala est dessinee avec la police 1405 de la page, a la taille du verset, au lieu des lettres erronees",
-      "1405 est inchange, et les donnees 1405 et 1421 sont identiques octet pour octet a la 4.4.48"
-    ],
-    "de": [
-      "Der farbige Mushaf (1441) laeuft wieder mit seinem Originalcode aus der stabilen Referenz: urspruengliche Seitendaten, p{page}.ttf-Schriften, farbige Schriften von hafs/v4/colrv1 und die urspruengliche COLRv1-Anforderung (Android 14+)",
-      "Die 1441-Schriftnamensliste und der alternative Downloadpfad sind entfernt",
-      "1421: Die Basmala wird mit der 1405-Seitenschrift in Versgroesse gezeichnet statt mit falschen Buchstaben",
-      "1405 ist unveraendert; die Daten von 1405 und 1421 sind byte-identisch mit 4.4.48"
-    ]
-  },
-  "4.4.50": {
-    "ar": [
-      "المصحف الملوّن (١٤٤١) رجع لمساره في 4.4.48 بالحرف — بناء الصفحات وترتيبها وعدد السطور والبانر والبسملة اللي جاية من بيانات الصفحة نفسها، وصفر اختلاف في كود Qcf عن 4.4.48، وبياناته بنفس البصمة",
-      "البسملة في ١٤٢١ رجعت لمسار 4.4.40 اللي اتأكد منه: نص عربي عادي بخط amiri_quran، مش جليفات الفاتحة",
-      "١٤٠٥ زي ما هو"
-    ],
-    "en": [
-      "The coloured mushaf (1441) is back on its 4.4.48 path exactly: page building, page order, line count, banner, and the basmala that comes from the page data itself; Qcf is unchanged from 4.4.48 and the data is byte-identical",
-      "The 1421 basmala is back on the 4.4.40 path he confirmed: plain Arabic text in amiri_quran, never Al-Fatiha's glyphs",
-      "1405 is untouched"
-    ],
-    "fr": [
-      "Le mushaf en couleurs (1441) retrouve exactement son chemin de la 4.4.48 : pages, ordre, nombre de lignes, bandeau et basmala venant des donnees",
-      "La basmala 1421 retrouve le chemin de la 4.4.40 : texte arabe normal en amiri_quran",
-      "1405 est inchange"
-    ],
-    "de": [
-      "Der farbige Mushaf (1441) ist wieder exakt auf dem Pfad der 4.4.48: Seiten, Reihenfolge, Zeilenzahl, Banner und Basmala aus den Daten",
-      "Die 1421-Basmala ist wieder auf dem Pfad der 4.4.40: normaler arabischer Text in amiri_quran",
-      "1405 ist unveraendert"
-    ]
-  },
-  "4.4.51": {
-    "ar": [
-      "المصحف الملوّن (١٤٤١): بانر السورة بيترسم من الكود مرة واحدة عند كل فتح سورة، وسطر الداتا اللي كان بيطلع «بِسْمِ» لوحده فوق البسملة اتخطّى — البسملة مرة واحدة من بيانات الصفحة والآيات كاملة",
-      "١٤٢١: حجم البسملة اتظبط على حبر سطر الآية نفسه بدل ما كانت أكبر منه بحوالي ٦٠٪",
-      "١٤٠٥ زي ما هو"
-    ],
-    "en": [
-      "Coloured mushaf (1441): the surah banner is drawn from code once per surah opening, and the data line that showed «بِسْمِ» alone above the basmala is skipped; the basmala comes once from the page data and every ayah is intact",
-      "1421: the basmala is sized to the ayah line's own ink instead of running about 60% larger",
-      "1405 is untouched"
-    ],
-    "fr": [
-      "Mushaf colore (1441) : bandeau dessine une fois par ouverture de sourate, ligne de donnee «bism» ignoree, basmala une fois depuis les donnees",
-      "1421 : la basmala est dimensionnee sur l'encre de la ligne de verset",
-      "1405 est inchange"
-    ],
-    "de": [
-      "Farbiger Mushaf (1441): Banner einmal pro Surenbeginn aus dem Code, die Datenspalte mit «bism» wird uebersprungen, Basmala einmal aus den Daten",
-      "1421: Die Basmala entspricht der Tinte der Verszeile",
-      "1405 ist unveraendert"
-    ]
-  },
-  "4.4.52": {
-    "ar": [
-      "المصحف الملوّن بقى بياناته وكوده من 3.3.7 بالبايت — نفس ملف الداتا ونفس مسار الرسم (بناء الصفحة، سطر الفتح والبانر، البسملة، خطوط الصفحات الملونة)، والتعديل الوحيد إنه متوصل بواجهة القراءة الحالية",
-      "مسح المصاحف المتحملة مرة واحدة عند تثبيت النسخة دي: أي داتا أو خطوط قديمة بتتمسح والتطبيق بيطلب تنزيلها من جديد",
-      "اختيار شكل المصحف بقى بيثبت: لو اخترت الملوّن وهو مش متحمل، الاختيار بيتحفظ والتطبيق بيطلب التنزيل — مش بيرجع لـ١٤٢١",
-      "صفحة ٧٧ في ١٤٢١ رجعت ١٥ سطر زي المطبوع بدل ١٦",
-      "١٤٠٥ زي ما هو"
-    ],
-    "en": [
-      "The coloured mushaf now uses 3.3.7's data and code byte for byte: same data file and the same drawing path (page building, opening line and banner, basmala, coloured page fonts), wired to the current reader",
-      "A one-time wipe of downloaded mushaf packs on installing this build; old data and fonts are removed and downloaded again",
-      "The mushaf style choice sticks: picking the coloured style with its pack missing keeps the choice and asks for the download instead of falling back to 1421",
-      "Page 77 in 1421 is back to 15 lines as printed, instead of 16",
-      "1405 is untouched"
-    ],
-    "fr": [
-      "Le mushaf colore reprend les donnees et le code de la 3.3.7 octet pour octet, relie a la lecture actuelle",
-      "Effacement unique des packs de mushaf telecharges a l'installation",
-      "Le choix du style est conserve et demande le telechargement au lieu de revenir a 1421",
-      "Page 77 en 1421 revient a 15 lignes",
-      "1405 est inchange"
-    ],
-    "de": [
-      "Der farbige Mushaf nutzt Daten und Code der 3.3.7 byte-genau, verbunden mit der aktuellen Ansicht",
-      "Einmaliges Loeschen geladener Mushaf-Pakete bei der Installation",
-      "Die Stilwahl bleibt erhalten und verlangt den Download statt auf 1421 zurueckzufallen",
-      "Seite 77 in 1421 wieder 15 Zeilen",
-      "1405 ist unveraendert"
-    ]
-  },
-  "4.4.53": {
-    "ar": [
-      "داتا المصحف الملوّن رجعت لنسخة 4.4.51 المصلّحة (بلا الصفحات المكسورة اللي كانت في داتا 3.3.7)",
-      "البسملة في الملوّن بتترسم بجليفات خط الصفحة الملوّن نفسه — مش بخط تاني وسط الصفحة",
-      "بانر السورة بقى بيطلع لكل الـ١١٤ سورة، بما فيهم ٨٠ و٨٦ اللي كانوا ناقصين",
-      "اختيار شكل المصحف: لو الملفات مش متحملة، التطبيق بيفضل على اختيارك ويطلب التنزيل، ومبيرسمش مصحف تاني مكانه",
-      "مسح المصاحف المتحملة بقى على ثريد خلفي، فمفيش تعليق وقت الفتح",
-      "١٤٠٥ زي ما هو"
-    ],
-    "en": [
-      "The coloured mushaf data is back on the fixed 4.4.51 set (without the broken pages 3.3.7's data carried)",
-      "The coloured basmala is drawn with the coloured page font's own glyphs, never in another font",
-      "The surah banner now appears for all 114 surahs, including 80 and 86",
-      "Mushaf style choice: with the pack missing the app keeps your choice and asks for the download instead of drawing another mushaf",
-      "The one-time wipe of downloaded packs runs on a background thread, so launch never hangs",
-      "1405 is untouched"
-    ],
-    "fr": [
-      "Donnees du mushaf colore de nouveau sur le jeu corrige de la 4.4.51",
-      "La basmala coloree est dessinee avec la police de la page",
-      "Bandeau pour les 114 sourates, y compris 80 et 86",
-      "Le choix de style est conserve et demande le telechargement",
-      "L'effacement se fait en arriere-plan",
-      "1405 est inchange"
-    ],
-    "de": [
-      "Daten des farbigen Mushafs wieder auf dem korrigierten Satz der 4.4.51",
-      "Die farbige Basmala nutzt die Schrift der Seite",
-      "Banner fuer alle 114 Suren, auch 80 und 86",
-      "Die Stilwahl bleibt und verlangt den Download",
-      "Loeschen laeuft im Hintergrund",
-      "1405 ist unveraendert"
-    ]
-  },
-  "4.4.54": {
-    "ar": [
-      "المصحف الملوّن رجع لتوليفة 4.4.51 السليمة: بياناته مع خريطة خطوطه كاملة، فمفيش أي مربع فاضي في أي صفحة",
-      "بانر السورة بيطلع لكل الـ١١٤ سورة، بما فيهم ٨٠ و٨٦",
-      "اختيار شكل المصحف: لو الملفات مش متحملة، التطبيق بيفضل على اختيارك ويطلب التنزيل، ومبيرسمش مصحف تاني مكانه",
-      "مسح المصاحف المتحملة بقى على ثريد خلفي، فمفيش تعليق وقت الفتح",
-      "صفحة ٧٧ في ١٤٢١ بقت ١٥ سطر زي المطبوع",
-      "١٤٠٥ و١٤٢١ زي 4.4.51"
-    ],
-    "en": [
-      "The coloured mushaf is back on 4.4.51's working pairing: its data with its own font map, so no page shows an empty box",
-      "The surah banner appears for all 114 surahs, including 80 and 86",
-      "Mushaf style choice: with the pack missing the app keeps your choice and asks for the download instead of drawing another mushaf",
-      "The one-time wipe of downloaded packs runs on a background thread, so launch never hangs",
-      "Page 77 in 1421 is 15 lines as printed",
-      "1405 and 1421 behave exactly as in 4.4.51"
-    ],
-    "fr": [
-      "Mushaf colore de nouveau sur l'appairage 4.4.51, aucun carre vide",
-      "Bandeau pour les 114 sourates",
-      "Le choix de style est conserve et demande le telechargement",
-      "Effacement en arriere-plan",
-      "Page 77 en 1421 : 15 lignes",
-      "1405 et 1421 comme en 4.4.51"
-    ],
-    "de": [
-      "Farbiger Mushaf wieder mit der Paarung der 4.4.51, keine leeren Kaesten",
-      "Banner fuer alle 114 Suren",
-      "Die Stilwahl bleibt und verlangt den Download",
-      "Loeschen im Hintergrund",
-      "Seite 77 in 1421: 15 Zeilen",
-      "1405 und 1421 wie in 4.4.51"
-    ]
-  },
-  "4.4.55": {
-    "ar": [
-      "الودجت الزجاجي اتصمم من جديد على مستوى Glassify: رقم كبير واحد (العد التنازلي ٢٦sp)، هيدر ٦٠dp، شريط الخمس صلوات، والعمود النشط بـpill مليان ٦٪ + وزن + opacity مش بإطار ومش بلون",
-      "وزنين خط بس (400 و500-600)، الليبل ١٠sp بشفافية ٥٥٪ والقيم ١٤sp",
-      "الذهبي في مكانين بالظبط: الشرطة الصغيرة في الهيدر، وزخرفة ۞ على طرفي الآية",
-      "سطح الكارت: كحلي #0E1E36 فوق بلور الخلفية + تعتيم ١٢٪ + بوردر hairline ١٢٪، كورنر ٢٠dp وpadding ١٦dp في الودجتين",
-      "ودجت الآية: النص ٢٦sp، سطر «سورة الليل • آية ٥» ١٠sp بنقطة ذهبية، والترجمة ١١sp بشفافية ٥٠٪ في سطر واحد",
-      "تحكم حجم الخط scale من ٠٫٨٥ لـ١٫٣ على الـsp بس، والودجت السادة والملون زي ما هم"
-    ],
-    "en": [
-      "The glass widget is redesigned on Glassify's level: one hero number (26sp countdown), a 60dp header, the five-prayer strip, and the active prayer marked by a filled 6% pill plus weight and opacity",
-      "Two weights only (400 and 500-600); labels 10sp at 55%, values 14sp",
-      "Gold in exactly two places: the small header bar and the ۞ ornament at both ends of the verse",
-      "Card surface: navy #0E1E36 over the blurred wallpaper plus a 12% scrim, hairline border at 12%, 20dp radius, 16dp padding on both widgets",
-      "Verse widget: verse 26sp, the reference line 10sp with a real gold dot, translation 11sp at 50% on one line",
-      "Font-size control is a 0.85-1.3 scale on sp only; the solid and colour widgets are untouched"
-    ],
-    "fr": [
-      "Le widget verre est refait au niveau de Glassify",
-      "Deux graisses seulement",
-      "Or a deux endroits",
-      "Surface navy sur le fond flou",
-      "Widget de verset ajuste",
-      "Echelle de police 0.85-1.3 ; les widgets uni et couleur sont intacts"
-    ],
-    "de": [
-      "Das Glas-Widget neu im Glassify-Stil",
-      "Nur zwei Schriftschnitte",
-      "Gold an genau zwei Stellen",
-      "Navy-Oberflaeche ueber dem unscharfen Hintergrund",
-      "Verse-Widget angepasst",
-      "Schriftgroesse 0.85-1.3 ; einfarbige und farbige Widgets unveraendert"
-    ]
-  },
-  "4.4.56": {
-    "ar": [
-      "ترتيب شريط الصلوات اتصلّح: الفجر بقى على أقصى اليمين والعشاء على أقصى الشمال زي ودجتك الحالي",
-      "الوقت الحالي رجع يظهر في الودجت الزجاجي — سطر ١٢sp بشفافية ٥٥٪ فوق العد التنازلي",
-      "الـpill بتاع العمود النشط بقى بعرض العمود بالكامل بكورنر ١٠dp وارتفاع ثابت ومتوسّط على الاسم والوقت، ومش بيدخل في العمود اللي جنبه",
-      "الهيدر بقى ٦٨dp عشان يستوعب سطر الساعة من غير ما يزنق العد التنازلي"
-    ],
-    "en": [
-      "The prayer strip order is fixed: Fajr now sits on the far right and Isha on the far left, matching your current widget",
-      "The current time is back in the glass widget: a 12sp line at 55% opacity above the countdown",
-      "The active pill now spans the full column width with 10dp corners and a fixed height, centred on the name and time, so it no longer runs into the next column",
-      "The header is 68dp so the clock line fits without crowding the countdown"
-    ],
-    "fr": [
-      "L'ordre de la bande des prieres est corrige : Fajr est desormais tout a droite et Isha tout a gauche, comme ton widget actuel",
-      "L'heure actuelle est de retour dans le widget en verre : une ligne de 12sp a 55% d'opacite au-dessus du compte a rebours",
-      "La pastille de la colonne active occupe toute la largeur de la colonne, coins de 10dp, hauteur fixe, centree sur le nom et l'heure, sans deborder",
-      "L'en-tete passe a 68dp pour loger la ligne de l'heure sans serrer le compte a rebours"
-    ]
-  },
-  "4.4.57": {
-    "ar": [
-      "البسملة رجعت زي ٣.٣.٧ بالحرف: نص عادي بخط المصحف في التلاتة — ١٤٠٥ و١٤٢١ والملون — والرموز المكسورة اختفت",
-      "المصحف الملون: كود وداتا ٣.٣.٧ رجعوا بالحرف، والخطوط اللي بتنزل بقت خطوط الصفحات الملوّنة نفسها، فألوان التجويد بقت ظاهرة",
-      "١٤٢١: داتا ٣.٣.٧ زي ما هي من غير أي تصحيح مننا",
-      "مفيش أي مسح للمصاحف المحمّلة في التحديث ده ولا اللي بعده — اللي متحمّل عندك بيفضل مكانه"
-    ],
-    "en": [
-      "The basmala is 3.3.7's again, word for word: plain text in the Quran face in all three packs - 1405, 1421 and the colour print - and the broken symbols are gone",
-      "The colour mushaf: 3.3.7's code and data are back verbatim, and the download is the colour page fonts themselves, so the tajweed colours show",
-      "1421: 3.3.7's data, unchanged, with no corrections from us",
-      "No mushaf pack is wiped in this update or the next one - whatever is already downloaded stays"
-    ],
-    "fr": [
-      "La basmala est de nouveau celle de 3.3.7, mot pour mot : texte simple dans la police du Coran pour les trois packs",
-      "Le Coran en couleurs : le code et les donnees de 3.3.7 sont revenus a l'identique, et le telechargement utilise les polices de pages en couleur",
-      "1421 : les donnees de 3.3.7, sans correction de notre part",
-      "Aucun pack de Coran n'est efface dans cette mise a jour"
-    ]
-  },
-  "4.4.58": {
-    "ar": [
-      "نص المصحف الملوّن اتبنى من مصدر QCF الرسمي: 604 صفحة، 8820 سطر، 6236 آية كلها موجودة مرة واحدة وبالترتيب، و0 كود ناقص على 604 خط",
-      "١٤٢١ رجع الملف الكامل السليم بعد ما كان ناقص 25 سطر فيه آيات",
-      "ودجت الجلاس: مفيش تراكب — الساعة في سطر، العدّاد في سطر، «بقي على» في سطر، واسم الصلاة على اليمين، ونصوص اللياوت مخفية على الجلاس",
-      "مفيش أي مسح للمصاحف المحمّلة"
-    ],
-    "en": [
-      "The colour mushaf text is built from the official QCF source: 604 pages, 8820 lines, all 6236 ayahs present once in order, and 0 missing glyph codes across 604 fonts",
-      "1421 gets its complete file back after 25 lines carrying real ayahs were missing",
-      "Glass widget: no more overlap - the clock, the countdown and the 'left for' line each sit on their own line, the prayer name stays on the right, and the layout's own text is hidden on glass",
-      "No mushaf pack is wiped"
-    ],
-    "fr": [
-      "Le texte du Coran en couleurs vient de la source officielle QCF : 604 pages, 8820 lignes, les 6236 versets une seule fois dans l'ordre, 0 code manquant",
-      "1421 retrouve son fichier complet apres 25 lignes manquantes",
-      "Widget en verre : plus de chevauchement entre l'heure, le compte a rebours et la ligne 'restant'",
-      "Aucun pack de Coran n'est efface"
-    ]
-  },
-  "5.5.0": {
-    "ar": [
-      "المصحف الملوّن: النص كامل من مصدر QCF الرسمي — 604 صفحة، 8820 سطر، 6236 آية مرة واحدة بالترتيب، وعلامة نهاية الآية موجودة على كل آية",
-      "١٤٢١: أعيد بناء الملف بنفس ترقيم أسطر ١٤٠٥ والملوّن — بانر السورة والبسملة بقوا بيظهروا في نص الصفحة زي المصحف",
-      "ودجت الجلاس بقى زجاج حقيقي: خلفية مموّهة، شفافية منخفضة، حد لامع بتدرّج، وتدرّج داخلي خفيف — مش كارت غامق",
-      "مفيش أي مسح للمصاحف المحمّلة"
-    ],
-    "en": [
-      "The colour mushaf text is complete from the official QCF source: 604 pages, 8820 lines, all 6236 ayahs once in order, every ayah carrying its end marker",
-      "1421: the file is rebuilt on the same line numbering as 1405 and the colour print, so the surah banner and basmala appear mid-page as in the printed mushaf",
-      "The glass widget is real glass now: a blurred backdrop, low alpha, a gradient rim and a soft inner gradient instead of a flat dark card",
-      "No mushaf pack is wiped"
-    ],
-    "fr": [
-      "Le texte du Coran en couleurs est complet depuis la source officielle QCF : 604 pages, 8820 lignes, les 6236 versets une fois dans l'ordre",
-      "1421 : le fichier est reconstruit sur la meme numerotation de lignes que 1405 et le Coran en couleurs",
-      "Le widget en verre devient du vrai verre : fond floute, faible opacite, bord en degrade",
-      "Aucun pack de Coran n'est efface"
-    ]
-  },
-  "5.5.1": {
-    "ar": [
-      "ودجت الجلاس بقى زجاج حقيقي: خلفية مموّهة، tint كحلي 30%، تدرّج غامق جوّه الكارت (45% فوق → 15% تحت) عشان النص الأبيض يبان على أي خلفية، وحد لامع بتدرّج — والظل الخارجي اتشال",
-      "إذاعة القرآن الكريم: زرار الإغلاق وإعادة التحميل بقوا 48dp دايري وبينهم 16dp مسافة، مش لازقين في بعض"
-    ],
-    "en": [
-      "The glass widget is real glass: a blurred backdrop, a 30% navy tint and a dark gradient inside the card (45% top to 15% bottom) so white text holds on any wallpaper, with a gradient rim and no outer shadow",
-      "Holy Quran radio: the close and reload buttons are 48dp circles with a 16dp gap between them"
-    ],
-    "fr": [
-      "Le widget en verre devient du vrai verre : fond floute, teinte marine 30% et degrade sombre interieur pour un texte lisible sur tout fond",
-      "Radio du Coran : boutons fermer et recharger de 48dp avec 16dp d'ecart"
-    ]
-  }
+ "4.2.5": {
+  "ar": [
+   "رجوع لكود 4.2.2 بالحرف — 4.2.4 كان بيقفل عند الفتح",
+   "مفيش أي كود جديد بيتنفذ وقت الفتح",
+   "رقم الإصدار 56 فالتحديث يتركب فوق 4.2.4 عادي",
+   "تعديلات شريط التنقل وبحث الضبط هترجع في نسخة مبنية من السورس بعد اختبارها"
+  ],
+  "en": [
+   "A literal return to the 4.2.2 code; 4.2.4 crashed on launch",
+   "No new code runs at startup",
+   "versionCode 56, so the update installs over 4.2.4",
+   "The navigation-bar and search fixes will return in a build made from source, after testing"
+  ],
+  "fr": [
+   "Retour au code de la 4.2.2 a l'identique ; la 4.2.4 plantait au demarrage",
+   "Aucun nouveau code ne s'execute au demarrage",
+   "versionCode 56 : la mise a jour s'installe par-dessus la 4.2.4",
+   "Les correctifs de la barre de navigation et de la recherche reviendront dans une version compilee depuis le code source, apres test"
+  ],
+  "de": [
+   "Woertliche Rueckkehr zum Code von 4.2.2; 4.2.4 stuerzte beim Start ab",
+   "Beim Start laeuft kein neuer Code",
+   "versionCode 56, damit das Update ueber 4.2.4 installiert wird",
+   "Die Korrekturen an Navigationsleiste und Suche kommen in einem aus dem Quellcode gebauten Release zurueck, nach dem Test"
+  ],
+  "zh": [
+   "完全回到 4.2.2 的代码；4.2.4 一打开就崩溃",
+   "启动时不运行任何新代码",
+   "versionCode 为 56，可直接覆盖安装 4.2.4",
+   "导航栏和搜索的修复会在从源码构建并测试后回归"
+  ],
+  "ja": [
+   "4.2.2 のコードにそのまま戻しました。4.2.4 は起動時に落ちていました",
+   "起動時に新しいコードは動きません",
+   "versionCode 56 なので 4.2.4 の上に更新できます",
+   "ナビゲーションバーと検索の修正は、ソースからビルドしてテストした版で戻します"
+  ]
+ },
+ "4.2.4": {
+  "ar": [
+   "مؤشر متزحلق في الشريط السفلي بحركة مرنة بدل القفز",
+   "البار عائم وخلفية شريط تنقل النظام بنفس لون الشاشة — اختفى البلوك الكحلي",
+   "بحث الضبط: حقل واحد بس، والعدسة بتقفله",
+   "رقم الإصدار ظاهر جوه شاشة الضبط"
+  ],
+  "en": [
+   "A sliding indicator in the bottom bar with a springy motion instead of jumping",
+   "The bar floats and the system navigation bar matches the screen colour, so the navy block is gone",
+   "Settings search: one field only, and the lens closes it",
+   "The version number is shown inside Settings"
+  ],
+  "fr": [
+   "Un indicateur coulissant dans la barre inférieure, avec un mouvement élastique au lieu d'un saut",
+   "La barre flotte et la barre de navigation système reprend la couleur de l'écran : le bloc bleu marine a disparu",
+   "Recherche des réglages : un seul champ, et la loupe le ferme",
+   "Le numéro de version s'affiche dans les réglages"
+  ],
+  "de": [
+   "Ein gleitender Indikator in der unteren Leiste mit federnder Bewegung statt eines Sprungs",
+   "Die Leiste schwebt und die Systemnavigationsleiste entspricht der Bildschirmfarbe; der navyfarbene Block ist weg",
+   "Einstellungssuche: nur ein Feld, und die Lupe schließt es",
+   "Die Versionsnummer wird in den Einstellungen angezeigt"
+  ],
+  "zh": [
+   "底部栏新增滑动指示器，以弹性动画代替跳变",
+   "底部栏悬浮，系统导航栏与屏幕同色，深蓝色块已消失",
+   "设置搜索：只有一个输入框，放大镜可关闭它",
+   "版本号显示在设置页内"
+  ],
+  "ja": [
+   "下部バーにスライドするインジケーターを追加。跳ねるような動きで移動します",
+   "バーが浮き、システムナビゲーションバーが画面の色に一致。紺色のブロックが消えました",
+   "設定検索：入力欄は 1 つだけ、虫眼鏡で閉じます",
+   "バージョン番号が設定画面に表示されます"
+  ]
+ },
+ "4.2.3": {
+  "ar": [
+   "اختفى البلوك الكحلي تحت البار: شريط تنقل النظام بقى بنفس لون خلفية الشاشة",
+   "بحث الضبط بيفلتر الصفوف نفسها والحقل بيتضاف مرة واحدة",
+   "البار السفلي بمسافة طبيعية 16dp فوق شريط النظام",
+   "رقم الإصدار ظاهر جوه شاشة الضبط"
+  ],
+  "en": [
+   "The navy block under the bar is gone: the system navigation bar now matches the screen background",
+   "Settings search filters whole rows and the field is added only once",
+   "The bottom bar sits a natural 16dp above the system navigation bar",
+   "The version number is shown inside Settings"
+  ],
+  "fr": [
+   "Le bloc bleu marine sous la barre a disparu : la barre de navigation système reprend la couleur de l'écran",
+   "La recherche des réglages filtre des lignes entières et le champ n'est ajouté qu'une fois",
+   "La barre inférieure se trouve à 16 dp au-dessus de la barre de navigation système",
+   "Le numéro de version s'affiche dans les réglages"
+  ],
+  "de": [
+   "Der navyfarbene Block unter der Leiste ist weg: die Systemnavigationsleiste entspricht nun dem Bildschirmhintergrund",
+   "Die Einstellungssuche filtert ganze Zeilen und das Feld wird nur einmal hinzugefügt",
+   "Die untere Leiste liegt 16 dp über der Systemnavigationsleiste",
+   "Die Versionsnummer wird in den Einstellungen angezeigt"
+  ],
+  "zh": [
+   "底部栏下方的深蓝色块已消失：系统导航栏现在与屏幕背景一致",
+   "设置搜索按整行过滤，搜索框只添加一次",
+   "底部栏位于系统导航栏上方 16dp",
+   "版本号显示在设置页内"
+  ],
+  "ja": [
+   "下部バー下の紺色のブロックが消えました：システムナビゲーションバーが画面の背景色に一致します",
+   "設定検索は行単位で絞り込み、検索欄は 1 回だけ追加されます",
+   "下部バーはシステムナビゲーションバーの 16dp 上にあります",
+   "バージョン番号が設定画面に表示されます"
+  ]
+ },
+ "4.2.2": {
+  "ar": [
+   "إصلاح تكرار حقل البحث — بقى بيتضاف مرة واحدة بس والضغط على العدسة تاني بيقفله",
+   "بحث الضبط بيفلتر الصفوف نفسها فالصف المطابق بيظهر بشكله الحقيقي وقابل للضغط",
+   "البار السفلي بمسافة طبيعية 16dp فوق شريط تنقل النظام",
+   "رقم الإصدار ظاهر جوه شاشة الضبط"
+  ],
+  "en": [
+   "Fixed the duplicated search field; it is added once and tapping the lens again closes it",
+   "Settings search filters whole rows, so a match appears as the real row and is tappable",
+   "The bottom bar sits 16dp above the system navigation bar",
+   "The version number is shown inside Settings"
+  ],
+  "fr": [
+   "Correction du champ de recherche dupliqué ; il n'est ajouté qu'une fois et un second appui sur la loupe le ferme",
+   "La recherche filtre des lignes entières : le résultat apparaît sous sa vraie forme et reste cliquable",
+   "La barre inférieure se trouve à 16 dp au-dessus de la barre de navigation système",
+   "Le numéro de version s'affiche dans les réglages"
+  ],
+  "de": [
+   "Doppeltes Suchfeld behoben; es wird nur einmal hinzugefügt und ein zweites Tippen auf die Lupe schließt es",
+   "Die Einstellungssuche filtert ganze Zeilen, Treffer erscheinen als echte Zeile und sind antippbar",
+   "Die untere Leiste liegt 16 dp über der Systemnavigationsleiste",
+   "Die Versionsnummer wird in den Einstellungen angezeigt"
+  ],
+  "zh": [
+   "修复重复的搜索框；现在只添加一次，再次点按放大镜会关闭它",
+   "设置搜索按整行过滤，匹配项以真实行显示并可点按",
+   "底部栏位于系统导航栏上方 16dp",
+   "版本号显示在设置页内"
+  ],
+  "ja": [
+   "検索欄の重複を修正。1 回だけ追加され、虫眼鏡をもう一度タップすると閉じます",
+   "設定検索は行単位で絞り込み、一致した行は実際の形で表示されタップできます",
+   "下部バーはシステムナビゲーションバーの 16dp 上にあります",
+   "バージョン番号が設定画面に表示されます"
+  ]
+ },
+ "4.2.1": {
+  "ar": [
+   "بحث الضبط بيفلتر الصفوف نفسها، فالصف المطابق بيظهر بشكله الحقيقي (أيقونته وسويتشه) وبقى قابل للضغط",
+   "الكتابة في البحث بتوديك على أول صف مطابق تلقائيًا",
+   "البار السفلي بمسافة طبيعية 16dp فوق شريط تنقل النظام، من غير أي بلوك لون مختلف تحته",
+   "رقم الإصدار ظاهر جوه شاشة الضبط"
+  ],
+  "en": [
+   "Settings search filters whole rows, so a matching row shows in its real form (icon, switch) and is tappable again",
+   "Typing jumps to the first matching row automatically",
+   "The bottom bar sits 16dp above the system navigation bar, with no differently coloured block underneath",
+   "The version number is shown inside the Settings screen"
+  ],
+  "fr": [
+   "La recherche des réglages filtre des lignes entières : la ligne correspondante apparaît sous sa vraie forme (icône, interrupteur) et redevient cliquable",
+   "La saisie mène automatiquement à la première ligne correspondante",
+   "La barre inférieure se trouve à 16 dp au-dessus de la barre de navigation système, sans bloc de couleur différente en dessous",
+   "Le numéro de version s'affiche dans les réglages"
+  ],
+  "de": [
+   "Die Einstellungssuche filtert ganze Zeilen: die passende Zeile erscheint in ihrer echten Form (Symbol, Schalter) und ist wieder antippbar",
+   "Tippen springt automatisch zur ersten passenden Zeile",
+   "Die untere Leiste liegt 16 dp über der Systemnavigationsleiste, ohne andersfarbigen Block darunter",
+   "Die Versionsnummer wird in den Einstellungen angezeigt"
+  ],
+  "zh": [
+   "设置搜索按整行过滤，匹配行以真实样式（图标、开关）显示并可再次点按",
+   "输入会自动跳到第一个匹配行",
+   "底部栏位于系统导航栏上方 16dp，下方没有不同颜色的色块",
+   "版本号显示在设置页内"
+  ],
+  "ja": [
+   "設定検索が行単位で絞り込むようになり、一致した行は実際の見た目（アイコン、スイッチ）で表示され、再びタップできます",
+   "入力すると自動的に最初の一致行へ移動します",
+   "下部バーはシステムナビゲーションバーの 16dp 上にあり、下に色の異なるブロックはありません",
+   "バージョン番号が設定画面に表示されます"
+  ]
+ },
+ "4.2.0": {
+  "ar": [
+   "رقم الإصدار ظاهر جوه شاشة الضبط تحت الهيدر مباشرة",
+   "بحث الإعدادات أبسط وأأمن: عدسة تفتح الحقل، والكتابة بتفلتر وتوديك على أول نتيجة، بدون معالجات لمس مخصصة",
+   "البار السفلي عائم بمسافة حقيقية من تحت: 16dp + مسافة شريط تنقل النظام (ولو النظام مابلّغش بنستخدم 24dp)",
+   "الانتقال بين الأقسام أوضح: 260ms وانزلاق 36dp في اتجاه القسم"
+  ],
+  "en": [
+   "The version number is now shown inside Settings right under the header",
+   "Simpler, safer settings search: a lens opens the field, typing filters and takes you to the first match, with no custom touch handling",
+   "The bottom bar floats with a real gap: 16dp plus the system navigation inset (24dp when the system reports none)",
+   "Clearer section transitions: 260ms with a 36dp slide in the section's direction"
+  ],
+  "fr": [
+   "Le numéro de version s'affiche désormais dans les réglages, sous l'en-tête",
+   "Recherche des réglages plus simple et plus sûre : une loupe ouvre le champ, la saisie filtre et mène au premier résultat, sans gestion tactile personnalisée",
+   "La barre inférieure flotte avec un vrai espace : 16 dp plus l'encart de navigation système (24 dp si le système n'en signale aucun)",
+   "Transitions plus nettes : 260 ms avec un glissement de 36 dp"
+  ],
+  "de": [
+   "Die Versionsnummer steht jetzt in den Einstellungen direkt unter der Kopfzeile",
+   "Einfachere, sicherere Einstellungssuche: eine Lupe öffnet das Feld, Tippen filtert und springt zum ersten Treffer, ohne eigene Touch-Behandlung",
+   "Die untere Leiste schwebt mit echtem Abstand: 16 dp plus Systemnavigations-Insets (24 dp, wenn das System keine meldet)",
+   "Klarere Übergänge: 260 ms mit 36-dp-Schieben"
+  ],
+  "zh": [
+   "版本号现在显示在设置页标题下方",
+   "设置搜索更简单更安全：放大镜打开输入框，输入即筛选并跳到第一个匹配项，无自定义触摸处理",
+   "底部栏以真实间距悬浮：16dp 加系统导航内边距（系统未报告时使用 24dp）",
+   "分区切换更清晰：260ms，沿分区方向滑动 36dp"
+  ],
+  "ja": [
+   "バージョン番号が設定画面のヘッダー直下に表示されるようになりました",
+   "設定検索がよりシンプルで安全に：虫眼鏡で入力欄が開き、入力で絞り込んで最初の一致へ移動。独自のタッチ処理はありません",
+   "下部バーが実際の余白で浮きます：16dp にシステムナビゲーションのインセットを加算（報告がない場合は 24dp）",
+   "セクション切り替えがより明確に：260ms、36dp スライド"
+  ]
+ },
+ "4.1.9": {
+  "ar": [
+   "انتقال ناعم بين أقسام الشريط السفلي (fade + انزلاق 28dp في اتجاه القسم، 220ms) والشريط ثابت",
+   "بحث الإعدادات زي بحث القرآن: عدسة في الهيدر تفتح البحث، والضغط على النتيجة يوديك على الإعداد نفسه مع scroll وتحديد ١.٥ ثانية",
+   "البار السفلي بقى عائم فعلاً بهامش 16dp فوق شريط تنقل النظام (WindowInsets)",
+   "إصلاح عرض نص «ما الجديد» بالعربي مع نص احتياطي مدمج"
+  ],
+  "en": [
+   "Smooth transitions between bottom-bar sections (fade + a 28dp slide in the section's direction, 220ms) while the bar stays fixed",
+   "Settings search matches the Quran search: a header lens opens it, and tapping a result scrolls to that setting and highlights it for 1.5s",
+   "The bottom bar now truly floats with a 16dp margin above the system navigation bar (WindowInsets)",
+   "Fixed the Arabic What's new text, with built-in fallback notes"
+  ],
+  "fr": [
+   "Transitions fluides entre les sections de la barre inférieure (fondu + glissement de 28 dp, 220 ms), la barre restant fixe",
+   "La recherche des réglages reprend celle du Coran : une loupe dans l'en-tête l'ouvre, et toucher un résultat fait défiler jusqu'au réglage et le surligne 1,5 s",
+   "La barre inférieure flotte vraiment, avec une marge de 16 dp au-dessus de la barre de navigation système (WindowInsets)",
+   "Correction du texte arabe de « Nouveautés », avec un texte de secours intégré"
+  ],
+  "de": [
+   "Sanfte Übergänge zwischen den Bereichen der unteren Leiste (Fade + 28-dp-Schieben, 220 ms), die Leiste bleibt fest",
+   "Die Einstellungssuche entspricht der Koran-Suche: eine Lupe in der Kopfzeile öffnet sie, ein Tipp auf ein Ergebnis scrollt zur Einstellung und hebt sie 1,5 s hervor",
+   "Die untere Leiste schwebt jetzt wirklich, mit 16 dp Abstand über der Systemnavigationsleiste (WindowInsets)",
+   "Arabischer Text unter „Was ist neu“ korrigiert, mit eingebautem Ersatztext"
+  ],
+  "zh": [
+   "底部栏各分区之间平滑过渡（淡入 + 28dp 滑动，220ms），栏本身保持固定",
+   "设置搜索与古兰经搜索一致：标题栏的放大镜打开搜索，点按结果会滚动到该设置并高亮 1.5 秒",
+   "底部栏现在真正悬浮，位于系统导航栏上方 16dp（WindowInsets）",
+   "修复「新功能」的阿拉伯语文本，并内置备用说明"
+  ],
+  "ja": [
+   "下部バーの各セクション間を滑らかに遷移（フェード + 28dp スライド、220ms）、バー自体は固定",
+   "設定の検索はコーラン検索と同じ：ヘッダーの虫眼鏡で開き、結果をタップするとその設定までスクロールして 1.5 秒ハイライト",
+   "下部バーが本当に浮くようになり、システムナビゲーションバーの上に 16dp の余白（WindowInsets）",
+   "「新機能」のアラビア語テキストを修正し、内蔵の代替テキストを追加"
+  ]
+ },
+ "4.1.8": {
+  "ar": [
+   "الشريط السفلي العائم بقى منفصل فعلاً عن المحتوى بهوامش 16dp، والمحتوى بيمرّر وراه",
+   "بحث الإعدادات بقى بنفس شكل حقل بحث القرآن بالحرف وثابت في أول شاشة الضبط بدون أي أيقونة",
+   "إصلاح «ما الجديد» اللي كان بيطلع فاضي تمامًا، وبقى بيعرض النص بكل اللغات الست مع نص احتياطي مدمج"
+  ],
+  "en": [
+   "The bottom bar now floats clear of the content with real 16dp margins, and the content scrolls behind it",
+   "Settings search now matches the Quran search field exactly and stays at the top of the Settings screen, with no icon",
+   "Fixed What's new rendering blank; notes now show in all six languages with built-in fallback text"
+  ],
+  "fr": [
+   "La barre inférieure flotte désormais au-dessus du contenu avec de vraies marges de 16 dp, et le contenu défile derrière elle",
+   "La recherche des réglages reprend exactement le champ de recherche du Coran et reste en haut de l'écran des réglages, sans icône",
+   "Correction de « Nouveautés » qui s'affichait vide ; les notes s'affichent maintenant dans les six langues avec un texte de secours intégré"
+  ],
+  "de": [
+   "Die untere Leiste schwebt jetzt mit echten 16-dp-Abständen über dem Inhalt, und der Inhalt scrollt dahinter",
+   "Die Einstellungssuche entspricht jetzt genau dem Koran-Suchfeld und bleibt ohne Symbol oben im Einstellungsbildschirm",
+   "„Was ist neu“ wird nicht mehr leer angezeigt; die Hinweise erscheinen nun in allen sechs Sprachen, mit eingebautem Ersatztext"
+  ],
+  "zh": [
+   "底部栏现在以真正的 16dp 边距浮在内容之上，内容在其后方滚动",
+   "设置搜索现在与古兰经搜索框完全一致，并固定在设置页顶部，不带图标",
+   "修复了「新功能」显示空白的问题；说明现在以全部六种语言显示，并内置备用文本"
+  ],
+  "ja": [
+   "下部バーが実際に 16dp の余白でコンテンツの上に浮き、コンテンツはその背後をスクロールします",
+   "設定の検索はコーラン検索欄とまったく同じ見た目になり、アイコンなしで設定画面の先頭に固定されます",
+   "「新機能」が真っ白になる問題を修正しました。6 言語すべてで表示され、読み込みに失敗した場合は内蔵の代替テキストを表示します"
+  ]
+ },
+ "4.1.6": {
+  "ar": [
+   "مسافات ٢٤dp بين أقسام شاشة السبحة (العداد، الأذكار، الهدف، التصفير، اللون، الشكل، البطاقة العائمة)",
+   "«ما الجديد» بقت بكل لغات التطبيق الست وتتبع لغة الواجهة لحظة العرض",
+   "تحسينات استقرار عامة"
+  ],
+  "en": [
+   "24dp spacing between the Sebha screen sections (counter, athkar chips, target, reset, colour, shape, floating card)",
+   "What's new now covers all six app languages and follows the UI language at the moment it is shown",
+   "General stability improvements"
+  ],
+  "fr": [
+   "Espacement de 24 dp entre les sections de l'écran Sebha (compteur, puces d'adhkar, objectif, remise à zéro, couleur, forme, carte flottante)",
+   "« Nouveautés » couvre désormais les six langues de l'application et suit la langue de l'interface au moment de l'affichage",
+   "Améliorations générales de stabilité"
+  ],
+  "de": [
+   "24 dp Abstand zwischen den Bereichen des Sebha-Bildschirms (Zähler, Adhkar-Chips, Ziel, Zurücksetzen, Farbe, Form, schwebende Karte)",
+   "„Neuigkeiten“ deckt jetzt alle sechs App-Sprachen ab und folgt der Oberflächensprache im Moment der Anzeige",
+   "Allgemeine Stabilitätsverbesserungen"
+  ],
+  "zh": [
+   "赞珠页面各区块之间增加 24dp 间距（计数器、念词标签、目标、归零、颜色、形状、浮动卡片）",
+   "“新功能”现已覆盖应用的六种语言，并在显示时跟随界面语言",
+   "整体稳定性改进"
+  ],
+  "ja": [
+   "セブハ画面の各セクション間の余白を 24dp に（カウンター、アスカールチップ、目標、リセット、色、形、フローティングカード）",
+   "「新機能」がアプリの 6 言語すべてに対応し、表示時点の画面言語に従います",
+   "全体的な安定性の改善"
+  ]
+ },
+ "4.1.5": {
+  "ar": [
+   "إصلاح صف «التحديث جاهز للتثبيت» — مش بيظهر غير لما يكون فيه ملف APK حقيقي بفيرجن أحدث",
+   "مسافات أوسع أعلى شاشات السبحة والقبلة والأذكار (٢٤dp)",
+   "رجوع كود البحث والإعدادات لأصل ٣٫٣٫١١ لضمان الاستقرار"
+  ],
+  "en": [
+   "Fixed the 'update ready to install' row: only appears with a real newer APK file",
+   "More breathing room at the top of Sebha, Qibla and Athkar (24dp)",
+   "Search and Settings code restored to 3.3.11 for stability"
+  ],
+  "fr": [
+   "Correction de la ligne « mise à jour prête à installer » : elle n'apparaît qu'avec un vrai fichier APK plus récent",
+   "Plus d'espace en haut des écrans Sebha, Qibla et Athkar (24 dp)",
+   "Code de recherche et de réglages restauré depuis la 3.3.11 pour plus de stabilité"
+  ],
+  "de": [
+   "Zeile „Update bereit zur Installation“ korrigiert: erscheint nur bei einer wirklich neueren APK-Datei",
+   "Mehr Abstand oben auf den Bildschirmen Sebha, Qibla und Athkar (24 dp)",
+   "Such- und Einstellungscode für mehr Stabilität auf 3.3.11 zurückgesetzt"
+  ],
+  "zh": [
+   "修复“更新已可安装”提示行：仅在确实存在更新版本的 APK 文件时显示",
+   "赞珠、朝向和念词页面顶部留白更大（24dp）",
+   "恢复 3.3.11 的搜索与设置代码以提升稳定性"
+  ],
+  "ja": [
+   "「アップデートの準備ができました」行を修正：実際に新しい APK がある場合のみ表示",
+   "セブハ・キブラ・アスカール画面の上部余白を広げました（24dp）",
+   "安定性のため検索と設定のコードを 3.3.11 に戻しました"
+  ]
+ },
+ "4.1.4": {
+  "ar": [
+   "إصلاح الكراش عند فتح الإعدادات",
+   "أيقونات شريط التنقل رجعت لأصلها في ٣٫٣٫١١ بالحرف",
+   "الأذكار والصلوات رجعوا لمسافاتهم وخطهم الأصلي",
+   "هايلايت الصلاة الحالية بقى إطار رفيع بدل البلوك الأصفر",
+   "«ما الجديد» بلغة التطبيق مع رجوع للغة التانية"
+  ],
+  "en": [
+   "Fixed the crash when opening Settings",
+   "Navigation icons restored to their 3.3.11 originals",
+   "Athkar and prayer screens back to their original spacing and font",
+   "Current-prayer highlight is now a thin border instead of a yellow block",
+   "What's new follows the app language with a fallback"
+  ]
+ },
+ "4.1.3": {
+  "ar": [
+   "إصلاح الكراش عند فتح الإعدادات",
+   "«ما الجديد» بقى بلغة التطبيق (عربي/إنجليزي) مع رجوع للغة التانية لو النص ناقص",
+   "إعادة بناء نظيفة على أساس ٣٫٣١١"
+  ],
+  "en": [
+   "Fixed the crash when opening Settings",
+   "What's new now follows the app language with a fallback to the other language",
+   "Clean rebuild on the 3.3.11 base"
+  ]
+ },
+ "4.1.2": {
+  "ar": [
+   "إصلاح الكراش عند فتح الإعدادات (VerifyError في SettingsTab)",
+   "إعادة بناء نظيفة على أساس ٣٫٣١١",
+   "نفس التصميم والألوان والشريط العائم"
+  ],
+  "en": [
+   "Fixed the crash when opening Settings (VerifyError in SettingsTab)",
+   "Clean rebuild on the 3.3.11 base",
+   "Same design, colors and floating bar"
+  ]
+ },
+ "4.1.0": {
+  "ar": [
+   "تصميم جديد بروح One UI: مساحات أوسع وعناوين أكبر وبطاقات أنعم",
+   "ألوان أهدأ: الكحلي أساسي والذهبي للتمييز بس",
+   "شريط تنقل جديد بأيقونات خطية موحدة",
+   "تذكير التثبيت بقى جوه الإعدادات، وبيختفي فورًا بعد التثبيت",
+   "الملف المنزّل بيتمسح تلقائيًا بعد التحديث",
+   "بحث الإعدادات بالحقل المدوّر والعدسة الذهبية",
+   "شاشة «ما الجديد» بتعرض المميزات قبل وأثناء التنزيل"
+  ],
+  "en": [
+   "A new One UI-inspired look: wider spacing, larger titles, softer cards",
+   "Calmer colors: navy base with gold used only for emphasis",
+   "A new bottom bar with unified line icons",
+   "Install reminder moved into Settings and disappears right after installing",
+   "The downloaded file is cleaned up automatically after the update",
+   "Settings search with the rounded field and gold magnifier",
+   "A What's new screen shows the features before and during the download"
+  ]
+ },
+ "3.3.11": {
+  "ar": [
+   "بحث الإعدادات بقى أيقونة عدسة في شريط العنوان بدل الزرار الكبير",
+   "شريط بحث أنيق تحت العنوان والقائمة بتتفلتر في مكانها",
+   "زر إلغاء يرجّع الصفحة لشكلها الطبيعي"
+  ],
+  "en": [
+   "Settings search is now a magnifier icon in the title bar instead of the big button",
+   "A clean search bar under the title that filters the list in place",
+   "A close button restores the normal page"
+  ]
+ },
+ "3.3.10": {
+  "ar": [
+   "خيار جديد: إيقاف الأذان بزر خفض الصوت (مفعّل افتراضيًا)",
+   "زرار «جرّب صوت الأذان» تحت سلايدر الصوت مباشرة",
+   "سلايدر صوت الأذان بقى مربوط بمسار التشغيل الفعلي",
+   "زرار «إيقاف الصوت» ظاهر في شاشة اختيار المؤذن",
+   "بحث في الإعدادات بالعربي والإنجليزي"
+  ],
+  "en": [
+   "New option: stop the adhan with the volume-down button (on by default)",
+   "A \"Try the adhan volume\" button right under the volume slider",
+   "The adhan volume slider is now bound to the real playback path",
+   "A visible \"Stop the sound\" button in the muezzin picker",
+   "Search across the settings in Arabic and English"
+  ]
+ },
+ "3.3.9": {
+  "ar": [
+   "مصدر التحديث بقى من GitHub مباشرة بدل رابط درايف الثابت",
+   "فحص المساحة قبل التحميل مع رسالة واضحة لو المساحة مش كافية",
+   "التحقق من بصمة الملف (SHA-256) قبل التثبيت",
+   "شاشة تحديث جديدة بتصميم كحلي وذهبي وفيها الجديد في كل إصدار",
+   "ظبط مستوى صوت الأذان بدقة أعلى من غير تخفيت مضاعف"
+  ],
+  "en": [
+   "Update source moved to GitHub instead of a fixed Drive link",
+   "Free-space check before download with a clear message",
+   "SHA-256 checksum verification before install",
+   "New navy-and-gold update screen with per-version release notes",
+   "More accurate adhan volume without double attenuation"
+  ]
+ },
+ "3.3.8": {
+  "ar": [
+   "إصلاح مشكلة صوت الأذان اللي مكنش بيسمع في التطبيق",
+   "ضبط مستوى صوت الأذان من داخل الإعدادات بقى شغال فعليًا",
+   "أذان أوضح مع إصلاح انقطاع الصوت عند تغيير مستوى الصوت"
+  ],
+  "en": [
+   "Fixed the adhan volume issue inside the app",
+   "The in-app adhan volume slider now actually works",
+   "Clearer adhan playback with volume-change handling"
+  ]
+ },
+ "4.2.6": {
+  "ar": [
+   "أول نسخة مبنية من السورس مش من ترقيع smali",
+   "البار السفلي: خلفية الشاشة بنفس لون البار، مؤشر متزحلق 260ms، الأيقونة المختارة بتكبر 1.15",
+   "بحث الضبط: حقل واحد بس مستحيل يتكرر، والنتيجة بتحدد الصف ١.٥ ثانية",
+   "انتقالات أنعم بين الأقسام: خروج 150ms ودخول fade + انزلاق ٢٤dp"
+  ],
+  "en": [
+   "First build made from the source, not from smali patching",
+   "Bottom bar: screen-coloured background, 260ms sliding indicator, selected icon scales 1.15",
+   "Settings search: a single field that cannot duplicate; tapping a result highlights the row for 1.5s",
+   "Smoother section transitions: 150ms fade out, fade in + 24dp slide"
+  ],
+  "fr": [
+   "Première version compilee depuis le code source, pas depuis du smali",
+   "Barre du bas : fond aux couleurs de l'ecran, indicateur coulissant 260ms, icone selectionnee agrandie 1,15",
+   "Recherche des reglages : un seul champ, impossible a dupliquer",
+   "Transitions plus douces entre les sections"
+  ],
+  "de": [
+   "Erste aus dem Quellcode gebaute Version statt Smali-Patches",
+   "Untere Leiste: Bildschirmfarbe, gleitender Indikator 260ms, ausgewaehltes Symbol 1,15x",
+   "Einstellungssuche: nur ein Feld, keine Duplikate",
+   "Weichere Uebergaenge zwischen den Bereichen"
+  ],
+  "zh": [
+   "首个从源代码构建的版本，而非 smali 补丁",
+   "底部栏：与屏幕同色，260ms 滑动指示器，选中图标放大 1.15",
+   "设置搜索：只有一个输入框，不会重复",
+   "更平滑的分区切换动画"
+  ],
+  "ja": [
+   "smali パッチではなくソースからビルドした初版",
+   "下部バー：画面と同じ色、260ms のスライドインジケーター、選択アイコンは 1.15 倍",
+   "設定検索：入力欄は 1 つだけ",
+   "セクション切り替えのアニメーションを改善"
+  ]
+ },
+ "4.2.7": {
+  "ar": [
+   "إصلاح ٩ ميثودز كانت stub بترمي UnsupportedOperationException — منها القبلة اللي كانت بتكرش",
+   "حساس البوصلة والأذان والمشغّل والمنبّهات والتحميل والمصحف والتفسير كلهم رجعوا للكود الأصلي",
+   "البناء بيفشل تلقائيًا لو أي stub فضل موجود",
+   "المحتوى بقى يمرّ ورا البار السفلي لحد آخر الشاشة"
+  ],
+  "en": [
+   "Fixed 9 methods that were jadx stubs throwing UnsupportedOperationException, including the Qibla sensor that crashed",
+   "Compass, adhan, audio player, alarms, downloads, mushaf and tafsir restored to their original code",
+   "The build now fails automatically if any stub remains",
+   "Content now scrolls behind the bottom bar"
+  ],
+  "fr": [
+   "Correction de 9 methodes stub qui levaient UnsupportedOperationException, dont le capteur de la Qibla",
+   "Boussole, adhan, lecteur, alarmes, telechargements, mushaf et tafsir restaures",
+   "Le build echoue automatiquement s'il reste un stub",
+   "Le contenu defile derriere la barre du bas"
+  ],
+  "de": [
+   "9 Stub-Methoden behoben, die UnsupportedOperationException warfen, darunter der Qibla-Sensor",
+   "Kompass, Adhan, Player, Alarme, Downloads, Mushaf und Tafsir wiederhergestellt",
+   "Der Build schlaegt automatisch fehl, wenn ein Stub bleibt",
+   "Inhalte laufen jetzt hinter der unteren Leiste"
+  ],
+  "zh": [
+   "修复 9 个抛出 UnsupportedOperationException 的占位方法，包括导致崩溃的朝向传感器",
+   "指南针、宣礼、播放器、闹钟、下载、经卷和经注已恢复",
+   "若仍有占位方法，构建会自动失败",
+   "内容现在从底部栏后方滚过"
+  ],
+  "ja": [
+   "UnsupportedOperationException を投げていた 9 個のスタブを修正（クラッシュしたキブラのセンサーを含む）",
+   "コンパス、アザーン、プレーヤー、アラーム、ダウンロード、ムスハフ、タフスィールを復元",
+   "スタブが残っていればビルドは自動的に失敗",
+   "コンテンツが下部バーの後ろを流れるようになりました"
+  ]
+ },
+ "4.2.8": {
+  "ar": [
+   "هيدر الضبط بقى ثابت فوق — علامة البحث متاحة في أي مكان في القائمة",
+   "القائمة بتتحرك تحت الهيدر، والهيدر ليه خلفية بلون الشاشة وظل خفيف",
+   "حقل البحث بيتضاف فوق أول صف، والتصفية على الصفوف بس",
+   "المحتوى بيمرّ ورا البار السفلي لحد آخر الشاشة"
+  ],
+  "en": [
+   "Settings header is now sticky — the search icon is reachable anywhere in the list",
+   "The list scrolls under the header, which has the screen colour and a light shadow",
+   "The search field sits above the first row; filtering applies to rows only",
+   "Content scrolls behind the bottom bar"
+  ],
+  "fr": [
+   "L'en-tete des reglages est fixe : l'icone de recherche reste accessible",
+   "La liste defile sous l'en-tete, fond aux couleurs de l'ecran et ombre legere",
+   "Le champ de recherche est au-dessus de la premiere ligne",
+   "Le contenu defile derriere la barre du bas"
+  ],
+  "de": [
+   "Die Einstellungs-Kopfzeile ist jetzt fix — die Suche ist ueberall erreichbar",
+   "Die Liste laeuft unter der Kopfzeile durch, mit Bildschirmfarbe und leichtem Schatten",
+   "Das Suchfeld steht ueber der ersten Zeile",
+   "Inhalte laufen hinter der unteren Leiste"
+  ],
+  "zh": [
+   "设置页顶部栏固定，搜索图标随时可用",
+   "列表在顶部栏下方滚动，顶部栏使用屏幕色并带轻阴影",
+   "搜索框位于第一行上方，过滤仅作用于列表行",
+   "内容从底部栏后方滚过"
+  ],
+  "ja": [
+   "設定画面のヘッダーを固定し、検索アイコンをいつでも使えるように",
+   "リストはヘッダーの下をスクロールし、ヘッダーは画面色と薄い影",
+   "検索欄は先頭行の上に表示",
+   "コンテンツは下部バーの後ろを流れる"
+  ]
+ },
+ "4.2.9": {
+  "ar": [
+   "آخر عنصر في أي قائمة بقى بيبان كامل — مساحة تحت المحتوى = ارتفاع البار + هامشه + شريط النظام",
+   "المحتوى لسه بيمرّ ورا البار زي OneDrive",
+   "هيدر الضبط ثابت وعلامة البحث متاحة في أي مكان في القائمة",
+   "القائمة بتتحرك تحت الهيدر بخلفية بلون الشاشة وظل خفيف"
+  ],
+  "en": [
+   "The last item in every list is fully visible — bottom space equals the bar plus its margin plus the system inset",
+   "Content still scrolls behind the bar",
+   "Settings header is sticky; search is reachable anywhere",
+   "The list scrolls under the header"
+  ],
+  "fr": [
+   "Le dernier element de chaque liste est entierement visible",
+   "Le contenu defile toujours derriere la barre",
+   "L'en-tete des reglages est fixe, la recherche reste accessible",
+   "La liste defile sous l'en-tete"
+  ],
+  "de": [
+   "Das letzte Element jeder Liste ist vollstaendig sichtbar",
+   "Inhalte laufen weiter hinter der Leiste",
+   "Die Einstellungs-Kopfzeile ist fix, die Suche ueberall erreichbar",
+   "Die Liste laeuft unter der Kopfzeile"
+  ],
+  "zh": [
+   "每个列表的最后一项都能完整显示",
+   "内容仍从底部栏后方滚过",
+   "设置页顶部栏固定，搜索随时可用",
+   "列表在顶部栏下方滚动"
+  ],
+  "ja": [
+   "各リストの最後の項目まで fully 表示",
+   "コンテンツは引き続きバーの後ろを流れる",
+   "設定ヘッダーは固定で検索はいつでも使える",
+   "リストはヘッダーの下をスクロール"
+  ]
+ },
+ "4.2.10": {
+  "ar": [
+   "إيقاف الأذان بزرار خفض الصوت بقى شغال حتى والتلفون مقفول على شاشة القفل",
+   "التطبيق بقى بيملك MediaSession وقت الأذان فالأزرار بتتوجه للصوت مش للرينجر",
+   "حارس الصوت بيراقب الموسيقى والمنبّه والرينجر — أي انخفاض فيهم بيوقف الأذان",
+   "تنظيف تلقائي للـMediaSession وحارس الصوت بعد نهاية الأذان"
+  ],
+  "en": [
+   "Volume-down now stops the adhan even with the phone locked",
+   "The app holds a MediaSession during the adhan so the keys control media, not the ringer",
+   "The volume guard watches music, alarm and ringer streams",
+   "The MediaSession and guard are cleaned up when the adhan ends"
+  ],
+  "fr": [
+   "Baisser le volume arrete l'adhan meme telephone verrouille",
+   "L'application tient une MediaSession pendant l'adhan",
+   "Le garde surveille les flux musique, alarme et sonnerie",
+   "Nettoyage automatique a la fin de l'adhan"
+  ],
+  "de": [
+   "Leiser-Taste stoppt den Adhan auch bei gesperrtem Telefon",
+   "Die App haelt waehrend des Adhans eine MediaSession",
+   "Die Lautstaerke-Ueberwachung prueft Musik, Alarm und Klingelton",
+   "Aufraeumen am Ende des Adhans"
+  ],
+  "zh": [
+   "手机锁屏时按下音量键也能停止宣礼",
+   "宣礼期间应用持有 MediaSession，音量键控制媒体音量",
+   "音量守护监控音乐、闹钟和铃声三个通道",
+   "宣礼结束后自动清理"
+  ],
+  "ja": [
+   "画面ロック中でも音量ボタンでアザーンを停止できます",
+   "アザーン中は MediaSession を保持し、音量キーがメディアを操作",
+   "音楽・アラーム・着信音の3ストリームを監視",
+   "終了時に自動で解放"
+  ]
+ },
+ "4.3.0": {
+  "ar": [
+   "إصلاح سبب تهنيج التطبيق عند فتح المصحف — نظام المساحة السفلية كان بيعمل لوب layout",
+   "المساحة السفلية بقت بتتحسب مرة واحدة بس بعد أول رسم لكل تاب",
+   "فيديو أذان الحرم المكي (اختياري من الضبط، مقفول افتراضيًا)",
+   "الهيدر الثابت في قسم القرآن",
+   "زر خفض الصوت بيوقف الأذان حتى على شاشة القفل"
+  ],
+  "en": [
+   "Fixed the freeze when opening the mushaf: the bottom-padding system was causing a layout loop",
+   "Bottom padding is now applied once after the first layout of each tab",
+   "Makkah adhan video (optional in Settings, off by default)",
+   "Sticky header in the Quran section",
+   "Volume-down stops the adhan even on the lock screen"
+  ],
+  "fr": [
+   "Correction du blocage a l'ouverture du mushaf",
+   "La marge du bas est appliquee une seule fois",
+   "Video de l'adhan de La Mecque (optionnelle)",
+   "En-tete fixe dans la section Coran",
+   "Baisser le volume arrete l'adhan meme verrouille"
+  ],
+  "de": [
+   "Absturz beim Offnen des Mushaf behoben",
+   "Der Abstand unten wird nur einmal gesetzt",
+   "Mekka-Adhan-Video (optional)",
+   "Fester Kopfbereich im Koran-Bereich",
+   "Leiser-Taste stoppt den Adhan auch bei gesperrtem Telefon"
+  ],
+  "zh": [
+   "修复打开古兰经页面时的卡死问题",
+   "底部间距只应用一次",
+   "麦加宣礼视频（可选）",
+   "古兰经部分固定页眉",
+   "锁屏时音量键也能停止宣礼"
+  ],
+  "ja": [
+   "ムスハフを開くときのフリーズを修正",
+   "下部の余白は一度だけ適用",
+   "マッカのアザーン動画（任意）",
+   "コーランセクションの固定ヘッダー",
+   "ロック画面でも音量キーで停止"
+  ]
+ },
+ "4.3.1": {
+  "ar": [
+   "شيلنا مستمع الـinsets بالكامل وكل تعديل بيلف على شجرة الـviews",
+   "المساحة السفلية بقت ثابتة 88dp زي الأصل بالظبط",
+   "التحديث بقى بيكمل من آخر بايت بدل ما يبدأ من الأول",
+   "لو خرجت من شاشة التحديث ورجعت داس «افحص»، التحميل بيكمل من مكانه",
+   "التحقق من البصمة (sha256) والتوقيع قبل شاشة التثبيت"
+  ],
+  "en": [
+   "Removed the window-insets listener and every view-tree walk",
+   "Bottom padding is a fixed 88dp again, exactly like the original",
+   "Update downloads resume from the last byte instead of restarting",
+   "Leaving the update screen and tapping Check again continues the download",
+   "SHA-256 and signature are verified before the install screen"
+  ],
+  "fr": [
+   "Suppression de l'ecouteur d'insets et de tout parcours de l'arbre de vues",
+   "Marge du bas fixe a 88dp comme l'original",
+   "Le telechargement reprend au dernier octet",
+   "Quitter puis relancer continue le telechargement",
+   "Verification SHA-256 et signature avant l'installation"
+  ],
+  "de": [
+   "Insets-Listener und Baumsuche entfernt",
+   "Fester Abstand unten von 88dp wie im Original",
+   "Download wird ab dem letzten Byte fortgesetzt",
+   "Verlassen und erneut Prufen setzt den Download fort",
+   "SHA-256 und Signatur vor der Installation gepruft"
+  ],
+  "zh": [
+   "移除窗口内边距监听和所有视图树遍历",
+   "底部间距恢复为固定的 88dp",
+   "下载从上次中断处继续",
+   "离开更新页再检查会继续下载",
+   "安装前校验 SHA-256 与签名"
+  ],
+  "ja": [
+   "インセット監視とビュー走査を削除",
+   "下部余白は元と同じ固定 88dp",
+   "ダウンロードが途中から再開",
+   "更新画面を離れて再確認しても継続",
+   "インストール前に SHA-256 と署名を検証"
+  ]
+ },
+ "4.3.2": {
+  "ar": [
+   "المساحة السفلية بقت محسوبة من ارتفاع البار الحقيقي + الهامش + inset شريط النظام + ٢٤dp تنفّس (حوالي ١٠٤dp)",
+   "سطر الإصدار في الضبط بقى بيقرا من الباكدج نفسه — مش نص ثابت",
+   "شيلنا مستمع الـinsets بالكامل وكل تعديل بيلف على شجرة الـviews",
+   "التحديث بقى بيكمل من آخر بايت بدل ما يبدأ من الأول",
+   "التحقق من البصمة (sha256) والتوقيع قبل شاشة التثبيت"
+  ],
+  "en": [
+   "Bottom padding is now computed from the real bar height + margin + system inset + 24dp breathing room (about 104dp)",
+   "The Settings version line now reads from the package instead of a hardcoded string",
+   "Removed the window-insets listener and every view-tree walk",
+   "Update downloads resume from the last byte",
+   "SHA-256 and signature verified before the install screen"
+  ],
+  "fr": [
+   "Marge du bas calculee depuis la hauteur reelle de la barre + marge + inset + 24dp",
+   "La ligne de version dans les reglages lit le paquet",
+   "Suppression de l'ecouteur d'insets et des parcours d'arbre",
+   "Le telechargement reprend au dernier octet",
+   "Verification SHA-256 avant installation"
+  ],
+  "de": [
+   "Abstand unten aus echter Balkenhohe + Rand + Inset + 24dp berechnet",
+   "Versionszeile in den Einstellungen liest das Paket",
+   "Insets-Listener und Baumsuche entfernt",
+   "Download ab dem letzten Byte",
+   "SHA-256 vor der Installation gepruft"
+  ],
+  "zh": [
+   "底部间距根据真实栏高+边距+系统 inset+24dp 计算",
+   "设置中的版本号改为读取安装包",
+   "移除窗口内边距监听和视图树遍历",
+   "下载从上次中断处继续",
+   "安装前校验 SHA-256"
+  ],
+  "ja": [
+   "下部余白を実際のバー高さ+余白+インセット+24dpで計算",
+   "設定のバージョン行をパッケージから取得",
+   "インセット監視とビュー走査を削除",
+   "ダウンロードが途中から再開",
+   "インストール前に SHA-256 を検証"
+  ]
+ },
+ "4.4.0": {
+  "ar": [
+   "البار بقى كبسولة ستاتيكية زي سامسونج: العنصر المختار على سطح أفتح، ظل 2dp، حواف كاملة",
+   "شيلنا كل حسابات الـlayout وقت التشغيل من البار — صفر post وصفر listeners",
+   "المساحة السفلية ثابتة 104dp",
+   "فتح المصحف محصّن + watchdog: لو ما ظهرش في ثانيتين بيقفل ويعرض رسالة بدل التعليق",
+   "تنبيه لكل صلاة (٥ مفاتيح) + تنبيه قبل الصلاة",
+   "التحديث بيكمل من آخر بايت وبيعرض «هيكمّل من …%»",
+   "سطر الإصدار في الضبط من الباكدج",
+   "فيديو الحرم: زرار الرجوع بيوقف الأذان، ونسبة العرض 16:9"
+  ],
+  "en": [
+   "Static capsule nav bar like Samsung: selected item on a lighter surface, 2dp shadow, full rounded edges",
+   "All runtime layout math removed from the bar - no posts, no listeners",
+   "Fixed 104dp bottom padding",
+   "Mushaf opening is guarded with a 2s watchdog instead of freezing",
+   "Per-prayer notification toggles (5) plus the pre-prayer alert",
+   "Updates resume from the last byte and show the resume percentage",
+   "Settings version line reads from the package",
+   "Haram video: back stops the adhan, 16:9 aspect"
+  ],
+  "fr": [
+   "Barre capsule statique comme Samsung",
+   "Plus aucun calcul de layout a l'execution",
+   "Marge du bas fixe 104dp",
+   "Ouverture du mushaf protegee par un watchdog",
+   "Interrupteurs de notification par priere",
+   "Reprise du telechargement",
+   "Version lue depuis le paquet",
+   "Video: retour arrete l'adhan, 16:9"
+  ],
+  "de": [
+   "Statische Kapsel-Navigationsleiste wie Samsung",
+   "Keine Layout-Berechnung zur Laufzeit",
+   "Fester Abstand unten 104dp",
+   "Mushaf mit Watchdog abgesichert",
+   "Benachrichtigung pro Gebet",
+   "Download wird fortgesetzt",
+   "Version aus dem Paket",
+   "Video: Zuruck stoppt den Adhan, 16:9"
+  ],
+  "zh": [
+   "静态胶囊导航栏（类似三星）",
+   "移除运行时布局计算",
+   "底部间距固定 104dp",
+   "打开古兰经带看门狗保护",
+   "每个礼拜的提醒开关",
+   "断点续传",
+   "版本号读取安装包",
+   "视频：返回键停止宣礼，16:9"
+  ],
+  "ja": [
+   "静的なカプセルナビバー",
+   "実行時のレイアウト計算を削除",
+   "下部余白を104dpに固定",
+   "ムスハフ表示にウォッチドッグ",
+   "礼拝ごとの通知スイッチ",
+   "ダウンロード再開",
+   "バージョンはパッケージから",
+   "動画：戻るでアザーン停止、16:9"
+  ]
+ },
+ "4.4.1": {
+  "ar": [
+   "أيقونة جديدة حديثة: نجمة ثمانية ذهبية فيها مصحف، على كحلي",
+   "أيقونة تكيّفية (adaptive) لكل الكثافات + أيقونة دائرية",
+   "مفيش أي تغيير في السلوك — الأيقونة بس"
+  ],
+  "en": [
+   "New modern icon: gold eight-point star with a mushaf, on navy",
+   "Adaptive icon for all densities plus a round icon",
+   "No behaviour changes - icon only"
+  ],
+  "fr": [
+   "Nouvelle icone moderne : etoile a huit branches doree avec un mushaf sur fond marine",
+   "Icone adaptative pour toutes les densites + icone ronde",
+   "Aucun changement de comportement"
+  ],
+  "de": [
+   "Neues modernes Icon: goldener achtzackiger Stern mit Mushaf auf Marineblau",
+   "Adaptives Icon fur alle Dichten plus rundes Icon",
+   "Keine Verhaltensanderungen"
+  ],
+  "zh": [
+   "全新图标：深蓝底金色八角星内含古兰经",
+   "自适应图标覆盖所有密度并含圆形图标",
+   "无行为变更"
+  ],
+  "ja": [
+   "新しいアイコン：ネイビー地に金色の八角星とムスハフ",
+   "全密度のアダプティブアイコンと丸アイコン",
+   "動作変更なし"
+  ]
+ },
+ "4.4.2": {
+  "ar": [
+   "البار السفلي: كبسولة خفيفة بدل الدايرة الصفراء، وحركة انزلاق ناعمة 180ms",
+   "الأرقام جوه النص العربي بقت بتظهر صح (القبلة، الإصدار، المسافات)",
+   "إعدادات الأذان: صف واضح لكل صلاة بسويتش وصوت الصلاة تحته",
+   "شرائح الأذكار بقت بتلف على سطرين — مفيش قطع من الطرفين",
+   "عدّاد المسبحة بشكل مسطح حديث بدل الكورة اللامعة",
+   "المحتوى بقى يمتد لحد البار — مفيش فراغ ميت ولا صف مقطوع",
+   "حدود الكروت بقت أنعم"
+  ],
+  "en": [
+   "Bottom bar: a light capsule instead of the yellow blob, with a smooth 180ms slide",
+   "Numbers inside Arabic text now display correctly (qibla, version, distances)",
+   "Adhan settings: one clear row per prayer with a switch and its sound underneath",
+   "Athkar category chips now wrap to a second row - nothing clipped",
+   "Tasbih counter is flat and modern instead of the glossy ball",
+   "Content extends to the bar - no dead space and no cut row",
+   "Softer card borders"
+  ],
+  "fr": [
+   "Barre du bas : capsule claire au lieu du rond jaune, glissement fluide de 180 ms",
+   "Les chiffres dans le texte arabe s'affichent correctement (qibla, version, distances)",
+   "Reglages de l'adhan : une ligne claire par priere avec un interrupteur",
+   "Les categories d'athkar passent sur deux lignes - rien n'est coupe",
+   "Le compteur de tasbih est plat et moderne",
+   "Le contenu va jusqu'a la barre - plus d'espace mort",
+   "Bordures de cartes plus douces"
+  ],
+  "de": [
+   "Untere Leiste: leichte Kapsel statt des gelben Kreises, weiches 180-ms-Gleiten",
+   "Zahlen im arabischen Text werden korrekt angezeigt (Qibla, Version, Entfernungen)",
+   "Adhan-Einstellungen: eine klare Zeile pro Gebet mit Schalter",
+   "Athkar-Kategorien umbrechen auf zwei Zeilen - nichts abgeschnitten",
+   "Tasbih-Zaehler flach und modern",
+   "Inhalt reicht bis zur Leiste - kein toter Raum",
+   "Weichere Kartenraender"
+  ],
+  "zh": [
+   "底栏：浅色胶囊取代黄色圆块，180 毫秒平滑滑动",
+   "阿拉伯文中的数字显示正确（朝向、版本、距离）",
+   "宣礼设置：每个礼拜一行，带开关",
+   "赞念分类自动换行，不再被截断",
+   "念珠计数器改为扁平现代样式",
+   "内容延伸到栏底，无空白无截断",
+   "更柔和的卡片边框"
+  ],
+  "ja": [
+   "下部バー：黄色い円を淡いカプセルに、180msの滑らかな移動",
+   "アラビア語文中の数字が正しく表示（キブラ、バージョン、距離）",
+   "アザーン設定：礼拝ごとに1行とスイッチ",
+   "ズィクルのカテゴリが2行に折り返し、切れない",
+   "タスビーフのカウンターをフラットでモダンに",
+   "コンテンツがバーまで届き、空白も切れもなし",
+   "カードの境界線を柔らかく"
+  ]
+ },
+ "4.4.3": {
+  "ar": [
+   "لو المصحف مفتحش، التطبيق بقى يعرض رسالة واضحة فيها سبب المشكلة بدل ما يفضل واقف",
+   "بيتكتب ملف بالتفاصيل في Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
+   "إصلاح لحالة كانت بتخلي الضغط على السورة يتجاهل لو فيه محاولة فتح سابقة معلقة",
+   "لو حصل خطأ مفاجئ، نوعه ورسالته وأول سطور الستاك بيظهروا على الشاشة"
+  ],
+  "en": [
+   "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
+   "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
+   "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
+   "Unexpected errors now show their type, message and the first stack lines on screen"
+  ],
+  "fr": [
+   "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
+   "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
+   "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
+   "Unexpected errors now show their type, message and the first stack lines on screen"
+  ],
+  "de": [
+   "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
+   "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
+   "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
+   "Unexpected errors now show their type, message and the first stack lines on screen"
+  ],
+  "zh": [
+   "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
+   "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
+   "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
+   "Unexpected errors now show their type, message and the first stack lines on screen"
+  ],
+  "ja": [
+   "If the mushaf does not open, the app now shows a clear message with the reason instead of doing nothing",
+   "The details are written to Android/data/com.hesham.fajralfurqan/files/mushaf-error.txt",
+   "Fixed a case where tapping a surah was ignored when a previous open attempt was stuck",
+   "Unexpected errors now show their type, message and the first stack lines on screen"
+  ]
+ },
+ "4.4.4": {
+  "ar": [
+   "إصلاح التجميد الكامل: لو ملف خط مصحف كان تالف، التطبيق كان بيدخل حلقة لا نهائية ويقف — دلوقتي بيتخطاه ويكمل",
+   "المحتوى بقى يمتد لحد آخر الشاشة ويمرّ ورا البار — آخر عنصر بيبان كامل من غير فراغ ميت",
+   "البار ملزوق في القاع بمسافة شريط النظام + 8dp، مش طاير فوق",
+   "المساحة السفلية بتتحسب من ارتفاع البار الحقيقي وشريط النظام، مش من رقم ثابت"
+  ],
+  "en": [
+   "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
+   "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
+   "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
+   "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
+  ],
+  "fr": [
+   "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
+   "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
+   "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
+   "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
+  ],
+  "de": [
+   "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
+   "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
+   "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
+   "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
+  ],
+  "zh": [
+   "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
+   "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
+   "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
+   "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
+  ],
+  "ja": [
+   "Fixed a full app freeze: a corrupt mushaf font file sent the app into an endless loop - it is now skipped",
+   "Content now runs to the bottom of the screen and passes behind the bar - the last item shows in full with no dead space",
+   "The bar sits at the bottom with the system bar inset plus 8dp instead of floating",
+   "Bottom spacing is derived from the real bar height and the system inset, not a fixed number"
+  ]
+ },
+ "4.4.34": {
+  "ar": [
+   "صف الصلاة الحالي بقى بلون التيل بتاع التطبيق بدل البنفسجي، واسم الصلاة بلون واضح مقروء",
+   "شريحة «الآن» و«القادمة» في نفس المكان في كل الصفوف، وعمود الوقت ثابت مش بيتزحزح"
+  ],
+  "en": [
+   "The current prayer row now uses the app's own teal instead of an indigo, with the prayer name in a readable colour",
+   "The Now and Next chips sit in the same place in every row, and the time column no longer shifts"
+  ]
+ },
+ "4.4.35": {
+  "ar": [
+   "شاشة مواقيت الصلاة بشكل جديد: بطاقات الصلاة بالألوان المتفق عليها، والحالية والقادمة متمايزتين، وشريحة «الآن» و«القادمة» في مكان واحد ثابت جانب اسم الصلاة",
+   "التاريخ الهجري بترتيبه الصحيح (١٢ رجب ١٤٤٨ هـ) بدون تشكيل، وكل أرقام الشاشة بنمط واحد",
+   "العداد التنازلي: تسمية «الوقت المتبقي» وشريط تقدم أوضح",
+   "الشريط السفلي: كبسولة هادئة حول الأيقونة النشطة بدل الدائرة الكبيرة، وسكريم تحته عشان بطاقة العشاء متتقصّش",
+   "إذاعة القرآن الكريم جوّه التطبيق: محطتان، القاهرة والسعودية، من فوق قائمة القراء",
+   "البسمله في المصحف بحجم سطر آية بالظبط",
+   "ودجت الشاشة الرئيسية: ألوان مأخوذة من خلفية الهاتف، ومعاينات حقيقية، وتحجيم أدق",
+   "بين الشروق والظهر مفيش صلاة بتتعلّم «الآن»، ومفيش أي رابط بيفتح جوّه التطبيق"
+  ],
+  "en": [
+   "A new prayer-times screen: prayer cards in the agreed palette, current and next clearly distinct, and one fixed Now/Next chip beside the prayer name",
+   "The Hijri date in the right order (12 Rajab 1448 AH) without diacritics, and one numeral style across the screen",
+   "Countdown: a 'Time remaining' label and a clearer progress bar",
+   "Bottom bar: a quiet capsule around the active icon instead of the large circle, with a scrim behind it so the Isha card is never clipped",
+   "Live Quran radio in the app: two stations, Cairo and Saudi Arabia, above the reciters list",
+   "The mushaf basmala is sized from its own line height, inside its line box",
+   "Home-screen widgets: colours taken from the wallpaper, real previews, and tighter sizing",
+   "No prayer is marked as now between sunrise and dhuhr, and no link opens inside the app"
+  ]
+ },
+ "4.4.36": {
+  "ar": [
+   "شريحة «الآن» و«القادمة» بخط بوزن أثقل زي المواصفة",
+   "شريط تقدم العداد: مسار #26FFFFFF وامتلاء ذهبي صريح",
+   "أيقونات متجهة بدل الإيموجي: الموقع، الراديو، التحديث، إيقاف الأذان، وعلامة الصح",
+   "البسمله: حد القص بقى على حدود الحبر مش صندوق السطر، فمفيش قص في التشكيل",
+   "عمود الوقت في الواجهة الإنجليزية بقى أوسع فمفيش لفّ في سطرين",
+   "الراديو بيقف ويسيب تركيز الصوت للأذان أو القارئ ومش بيرجع لوحده",
+   "المسافة تحت قائمة الصلوات بقت الشريط + 24dp من غير احتساب الهوامش مرتين",
+   "صف «سياسة الخصوصية» في الإعدادات، بيفتح الصفحة في المتصفح زي باقي الروابط"
+  ],
+  "en": [
+   "The Now/Next chip is drawn at medium weight as the spec asks",
+   "Countdown progress bar: #26FFFFFF track and a flat gold fill",
+   "Vector icons instead of emoji for location, radio, refresh, stop-adhan and the check mark",
+   "Basmala: the clip band follows the ink box instead of the line box, so no diacritic is sliced",
+   "A wider time column in the English UI, so no row wraps to two lines",
+   "The radio stops and hands audio focus to the adhan or the Quran player, and cannot come back on its own",
+   "The space under the prayer list is now the bar plus 24dp, with no margin counted twice",
+   "A Privacy policy row in Settings that opens the page in the browser, like the other links"
+  ]
+ },
+ "4.4.37": {
+  "ar": [
+   "افتتاحية السورة بقت وحدة واحدة: إطار السورة الكامل بشاراته + البسملة + أول آية في نفس الصفحة، ومفيش إطار مبتور آخر الصفحة اللي قبلها",
+   "شريحة «الآن» و«القادمة» بخط بوزن أثقل زي المواصفة",
+   "شريط تقدم العداد: مسار #26FFFFFF وامتلاء ذهبي صريح",
+   "أيقونات متجهة بدل الإيموجي: الموقع، الراديو، التحديث، إيقاف الأذان، وعلامة الصح",
+   "عمود الوقت في الواجهة الإنجليزية بقى أوسع فمفيش لفّ في سطرين",
+   "الراديو بيقف ويسيب تركيز الصوت للأذان أو القارئ ومش بيرجع لوحده",
+   "المسافة تحت قائمة الصلوات بقت الشريط + 24dp من غير احتساب الهوامش مرتين",
+   "صف «سياسة الخصوصية» في الإعدادات، بيفتح الصفحة في المتصفح زي باقي الروابط"
+  ],
+  "en": [
+   "A surah opening is now one unit: the full decorated banner with both badges, the basmala and the first ayah on the same page, with no truncated banner left at the bottom of the page before it",
+   "The Now/Next chip is drawn at medium weight as the spec asks",
+   "Countdown progress bar: #26FFFFFF track and a flat gold fill",
+   "Vector icons instead of emoji for location, radio, refresh, stop-adhan and the check mark",
+   "A wider time column in the English UI, so no row wraps to two lines",
+   "The radio stops and hands audio focus to the adhan or the Quran player, and cannot come back on its own",
+   "The space under the prayer list is now the bar plus 24dp, with no margin counted twice",
+   "A Privacy policy row in Settings that opens the page in the browser, like the other links"
+  ]
+ },
+ "4.4.38": {
+  "ar": [
+   "إصلاح انهيار المصحف عند الفتح: رسم البسمله اتنقل لكود Java بدل تعديل الـsmali، فمفيش أي خطأ تحقق في الأصناف",
+   "مقاس البسمله بقى ٠٫٨٦ × مقاس النص ثابت، بدل قياس على حروف QCF مالهاش جليف في خط البسمله",
+   "شكل المصحف: ١٤٠٥ فقط — شكلي ١٤٢١ والتجويد اتشالوا من الإعدادات لأن في صفحات فيهم ترتيب الآيات مقلوب",
+   "شريحة «الآن»/«القادمة» بخطها الحقيقي بدون bold مصطنع",
+   "علامة الصح في آخر النص بقت أيقونة متجهة زي اللي في أوله",
+   "المسافة تحت القوائم بقت ارتفاع الشريط + هامشه مرة واحدة بدون تكرار"
+  ],
+  "en": [
+   "Fixed the mushaf crash on open: the basmala drawing moved into Java instead of a hand-edited smali method, so no class fails verification",
+   "The basmala is a flat 0.86 x text size instead of measuring QCF glyphs that the basmala font does not have",
+   "Mushaf style: 1405 only; the 1421 and colour layouts are removed from settings because some of their pages run the ayahs out of order",
+   "The Now/Next chip uses its real face, without synthetic bold",
+   "A check mark at the end of a label now becomes a vector icon too",
+   "List bottom spacing is the bar plus its margin, once, with no double count"
+  ]
+ },
+ "4.4.39": {
+  "ar": [
+   "البسمله بقت بمقاس محسوب من سطر آية في نفس الصفحة بخطها هي (مش بخط البسمله)، فحبرها يساوي حبر الآية على ١٤٠٥ وعلى الخط العادي",
+   "شاشة الراديو: حالة المحطة بلون تيل من ألوان التطبيق بدل البنفسجي، وكارت واحد لكل محطة",
+   "زرار تشغيل/إيقاف صغير على كارت المحطة نفسها، ومفيش كارت مكرر ولا مساحة فاضية كبيرة",
+   "الشريط السفلي بشكل جديد: 64dp وزاوية 26 وهوامش 12، وكبسولة 44×28 حول الأيقونة بس مش العنصر كله",
+   "أيقونات الستة كلها بخط واحد متجانس، وألوان النشط والغير نشط زي المواصفة، والوضع النهاري بسطوح فاتحة",
+   "سكريم أغمق تحت الشريط فمحتوى الصفحة مش بيشوّش على الأيقونات",
+   "تسميات التبويبات أصغر وبسطر واحد",
+   "شكلي المصحف ١٤٢١ والتجويد بيتحولوا تلقائياً لـ١٤٠٥ لحد ما بياناتهم تتبني من جديد"
+  ],
+  "en": [
+   "The basmala is now sized from an ayah line measured in the page's own font, so its ink equals the ayah ink on both the 1405 layout and the plain font",
+   "Radio screen: each station's state in the app's teal instead of indigo, one card per station",
+   "A small play/stop control on the station's own card, with no duplicate card and no large empty block",
+   "New floating bar: 64dp tall, 26dp radius, 12dp margins, and a 44x28 capsule behind the icon only",
+   "All six icons in one line style, active and inactive colours per the spec, and light surfaces in the day theme",
+   "A deeper scrim under the bar so page content no longer shows through the icons",
+   "Smaller one-line tab labels",
+   "The 1421 and colour layouts are coerced to 1405 until their data is rebuilt"
+  ]
+ },
+ "4.4.40": {
+  "ar": [
+   "إطار اسم السورة بقى بارتفاع واحد ثابت لكل السور (٥٢dp) ومش بيتصغّر أو يتضغط حسب زحمة الصفحة، وشاراته مقروءة زي صفحة البقرة",
+   "البسملة بقت كتلة مستقلة بارتفاعها الحقيقي من مقاييس الخط، وحجمها نسبة ثابتة ٠٫٩٢ من حجم الآيات — مش بتتغير من صفحة لصفحة",
+   "مسافات صريحة بين الإطار والبسملة وبين البسملة وأول آية، فمفيش تداخل ولا تشكيل مقصوص",
+   "لو الصفحة مزحومة بيتصغّر حجم خط الآيات بس، والإطار والبسملة ثابتين",
+   "رقم الجزء في الشريط العلوي بقى صح (صفحة ٧٧ = جزء ٤)"
+  ],
+  "en": [
+   "The surah banner is one fixed height for every surah (52dp) and is never squeezed by a crowded page; its badges stay readable as on page 2",
+   "The basmala is its own block with its real font-metrics height and a fixed 0.92 ratio of the ayah size, the same on every page",
+   "Explicit gaps between the banner and the basmala, and between the basmala and the first ayah, so nothing overlaps or gets clipped",
+   "A crowded page only shrinks the ayah text size; the banner and basmala stay fixed",
+   "The juz number in the top bar is correct again (page 77 is juz 4)"
+  ]
+ },
+ "4.4.41": {
+  "ar": [
+   "البسملة بقت بنفس حروف الفاتحة بالظبط: بتترسم من نفس الجليفات اللي في بيانات صفحة ١ (آية ١) بخط المصحف نفسه وبنفس حجم الآيات، فالتشكيل كله في مكانه ومفيش أي علامة زيادة",
+   "صفحة ٢ وصفحة ٧٧ بقت تبدأ من نفس الارتفاع: المسافة فوق إطار اسم السورة ثابتة ١٠dp في كل الصفحات",
+   "الصفحة القصيرة زي الفاتحة بتفتح أسطرها على باقي الصفحة بدل ما تسيب فراغ كبير تحت",
+   "اسم السورة جوه اللوحة بقى أكبر شوية وبيملا اللوحة زي صفحة ٧٧",
+   "أيقونات الشريط السفلي اترسمت من الأول كخطوط رفيعة (٢٢dp بسُمك ١٫٧٥) بدل الأيقونات الممتلئة",
+   "التوبة لسه من غير بسملة، والفاتحة بسملتها آية ١ جوه الآيات"
+  ],
+  "en": [
+   "The basmala is now literally Al-Fatiha's own glyphs: it is drawn from the page-1 data (ayah 1) in the mushaf font at the ayah size, so every mark sits where it belongs with no extra marks",
+   "Pages 2 and 77 now start at the same height: the gap above the surah banner is a fixed 10dp on every page",
+   "A short page such as Al-Fatiha opens its lines down the page instead of leaving a big gap at the bottom",
+   "The surah name inside the plaque is slightly larger and fills it the way page 77 does",
+   "The bottom-bar icons are redrawn as thin outlines (22dp, 1.75 stroke) instead of filled icons",
+   "At-Tawbah still has no basmala, and Al-Fatiha's basmala stays ayah 1 in the ayah text"
+  ]
+ },
+ "4.4.43": {
+  "ar": [
+   "شاشة الإذاعة اتظبطت من الأول: شرايط تصنيفات فوق (الكل، إذاعات، تفسير وفتاوى، تلاوات، أذكار وأدعية، علوم) والقائمة بتتفلتر على التصنيف اللي تختاره",
+   "١٦ محطة، كل واحدة اتجرّبت فعلاً واتسمع منها صوت قبل ما تنزل: القاهرة والسعودية من radiojar، و١٤ محطة من qurango.net شغّالة على https من الأول للآخر",
+   "مشغّل صغير تحت الشاشة بيفضل ظاهر طول ما فيه حاجة شغّالة، فيه اسم المحطة وحالتها وزرار إيقاف",
+   "كل محطة ليها حالتها على الكارت نفسه: جارٍ الاتصال / شغّالة الآن / لا يمكن الاتصال",
+   "البسملة بقت مظبوطة الحجم في كل السور: بتتقاس بخط كل صفحة وبتتظبط على قد كلام الآيات بالظبط، مش حجم واحد ثابت",
+   "أيقونة الترس في الشريط السفلي بقت ترس واحد متصل بست أسنان ومركز مفتوح، مش ست بتلات منفصلة",
+   "خلفية الشريط السفلي بقت أغمق (#FA142931) فأسماء السور اللي بتمرّ وراه مش بتبان من خلاله"
+  ],
+  "en": [
+   "The radio screen is rebuilt: category chips at the top (All, Live radio, Tafsir & fatwa, Recitations, Adhkar & dua, Knowledge) and the list filters by the chosen category",
+   "16 stations, each probed for real and heard before shipping: Cairo and Saudi Arabia on radiojar, and 14 qurango.net stations that stay on https end to end",
+   "A mini player stays at the bottom whenever something is on air, with the station name, its state and a stop button",
+   "Each station carries its own state on its card: connecting / playing now / cannot reach the station",
+   "The basmala is now sized per page: it is measured in each page's own font and matched to the ayah text, instead of one fixed size",
+   "The settings gear in the bottom bar is one connected gear with six teeth and an open centre, not six separate petals",
+   "The bottom bar background is more opaque (#FA142931) so surah names behind it no longer ghost through"
+  ]
+ },
+ "4.4.44": {
+  "ar": [
+   "صف «سياسة الخصوصية» بقى جوه بلوك اللينكات في شاشة الضبط، تحت صف «تحميل التطبيق / التحديثات» بالظبط وبنفس شكله، وبيفتح الصفحة في المتصفح",
+   "حجم البسملة في الصفحات المتزحمة اترفع شوية (١٠٪ كحد أقصى) وبقى ثابت العلاقة مع كلام الآيات في كل الصفحات"
+  ],
+  "en": [
+   "The privacy policy row is now inside the settings links block, directly under the download/updates row and styled like it, opening the page in the browser",
+   "The basmala on dense pages is slightly larger (capped at 10%) and keeps a steady relationship with the ayah text on every page"
+  ]
+ },
+ "4.4.45": {
+  "ar": [
+   "الشريط السفلي العائم مبقاش يظهر فوق شاشة الإذاعة: بيتخفي وهي مفتوحة ويرجع أول ما تقفلها",
+   "المشغّل الصغير بقى ظاهر تحت القائمة على طول، وآخر محطة بتتسجّل وترجع تظهر لما تفتح الشاشة تاني",
+   "زرار تحديث (⟳) في شريط الإذاعة بيعيد الاتصال بالمحطة الشغالة ويحدّث القائمة",
+   "آخر كارت في قائمة المحطات بقى بيظهر كامل فوق المشغّل الصغير بدل ما يتقص وراه",
+   "نفس الإصلاح في شاشة «عن التطبيق» ومعرض فيديو الأذان — الشريط مش بيغطيهم"
+  ],
+  "en": [
+   "The floating bottom bar no longer sits over the radio screen: it hides while the screen is open and comes back when it closes",
+   "The mini player is always visible under the list, and the last station is remembered and shown again when the screen opens",
+   "A refresh button in the radio header reconnects the station that is on air and reloads the list",
+   "The last station card now scrolls fully into view above the mini player instead of being clipped behind it",
+   "The same fix on the About screen and the adhan video gallery: the bar no longer covers them"
+  ]
+ },
+ "4.4.46": {
+  "ar": [
+   "زرار الرجوع في التلفون بقى يقفل شاشة الإذاعة ويرجعك لقسم القرآن زي ما فتحتها، ومش بيطلّع من التطبيق",
+   "نفس الحاجة في شاشة «عن التطبيق» ومعرض فيديو الأذان: الرجوع بيقفلهم ويرجّع الشريط السفلي مكانه",
+   "المصحف ليه سلوكه القديم في الرجوع زي ما هو"
+  ],
+  "en": [
+   "The phone's back button now closes the radio screen and returns to the Quran section it was opened from, instead of leaving the app",
+   "The same on the About screen and the adhan video gallery: back closes them and restores the bottom bar",
+   "The mushaf reader keeps its own back behaviour"
+  ]
+ },
+ "4.4.47": {
+  "ar": [
+   "مصحف المدينة ١٤٢١ رجع في الإعدادات (شكل المصحف) — بيانات صفحاته اتبنت من جديد من التخطيط الأصلي سطر بسطر، مش بإعادة تقسيم أسطر من عندنا",
+   "اتأكدت من كل الـ ٦٠٤ صفحة: ٦٢٣٦ آية بترتيب صاعد من غير فجوات ولا تكرار، وكل سورة على صفحتها الصح، وإطار السورة والبسملة زي ١٤٠٥ بالظبط (التوبة من غير بسملة، والفاتحة بسملتها آية ١)",
+   "مصحف الألوان لسه مش ظاهر، لأن مفيش تخطيط أسطر أصلي ليه لحد الآن — مش هنخترع تقسيم أسطر"
+  ],
+  "en": [
+   "The 1421 Madinah mushaf is back in settings: its page data was rebuilt line by line from the authentic layout, not re-flowed by us",
+   "All 604 pages verified: 6236 ayahs in ascending order with no gaps and no repeats, every surah on its correct page, and the same surah banner and basmala rules as 1405 (no basmala for At-Tawbah, Al-Fatiha's basmala is ayah 1)",
+   "The colour mushaf stays hidden for now because no authentic line layout exists for it — we will not invent line breaks"
+  ]
+ },
+ "4.4.48": {
+  "ar": [
+   "مصحف المدينة الملوّن ١٤٤١ رجع في «شكل المصحف» — بياناته مبنية من تخطيط أسطره الأصلي (٦٠٤ صفحة × ١٥ سطر)، وكل صفحة بتستخدم الخط اللي بياناتها بتسميه (٤٧ خط، كل خط بيتحمّل مرة واحدة وقت ما تفتح أول صفحة منه)",
+   "في المصحف الملوّن البسملة وإطار السورة جايين في بيانات الصفحة نفسها — مش بنرسمهم من عندنا خالص",
+   "التحقق: ٦٢٣٦ آية بترتيب صاعد على طول المصحف، مفيش فجوات ولا تكرار، وكل سورة على صفحتها الصح، و١١٢ بسملة (كل السور ما عدا الفاتحة والتوبة)",
+   "١٤٠٥ و١٤٢١ زي ما هما بالحرف — بياناتهم متطابقة بايت ببايت مع النسخة اللي قبلها، وكود بناء صفحاتهم متطابق كذلك"
+  ],
+  "en": [
+   "The coloured 1441 Madinah mushaf is back in the mushaf style setting: its pages are built from the authentic per-line layout (604 pages x 15 lines), and each page uses the font its own data names (47 fonts, each downloaded once when you first open one of its pages)",
+   "In the coloured mushaf the basmala and the surah banner come from the page data itself, so we draw nothing of our own there",
+   "Verified: 6236 ayahs in ascending order across the whole mushaf, no gaps and no repeats, every surah on its correct page, and 112 basmalas (every surah except Al-Fatiha and At-Tawbah)",
+   "The 1405 and 1421 layouts are unchanged: their page data is byte-identical to the previous build and their page-building code is identical too"
+  ]
+ },
+ "4.4.49": {
+  "ar": [
+   "المصحف الملوّن (١٤٤١) رجع لكوده الأصلي من المرجع المستقر — بيانات لاي أوت الصفحات الأصلية، والخطوط بتسمية p{page}.ttf، وتحميل خطوط الصفحات الملونة من مسار hafs/v4/colrv1، والشرط الأصلي إن الجهاز يدعم COLRv1 (أندرويد ١٤ فأعلى) عشان الشكل ده يتفعّل",
+   "شيلنا خريطة أسماء خطوط ١٤٤١ ومسار التحميل البديل، فمفيش أي أثر لشغلنا في المصحف الملوّن",
+   "١٤٢١: البسملة بقت بتترسم بخط ١٤٠٥ بتاع نفس الصفحة (الخط اللي فيه جليفات البسملة) وبنفس مقاس سطر الآيات، بدل الحروف الغلط اللي كانت بتطلع",
+   "١٤٠٥ زي ما هو بالحرف، وبيانات ١٤٠٥ و١٤٢١ متطابقة بايت ببايت مع 4.4.48"
+  ],
+  "en": [
+   "The coloured mushaf (1441) is back on its original code from the stable reference: its original page-layout data, page fonts back to the p{page}.ttf naming, coloured page fonts downloaded from hafs/v4/colrv1, and the original COLRv1 requirement (Android 14+) for that style to select itself",
+   "The 1441 font-name map and the alternative download path are gone, so nothing of our work remains in the coloured mushaf",
+   "1421: the bismillah is now drawn with the 1405 page font that carries those glyphs, at the page's ayah size, instead of the wrong letters it showed",
+   "1405 is untouched, and the 1405 and 1421 data are byte-identical to 4.4.48"
+  ],
+  "fr": [
+   "Le mushaf en couleurs (1441) retrouve son code d'origine de la reference stable : donnees de mise en page d'origine, polices p{page}.ttf, polices colorees depuis hafs/v4/colrv1, et l'exigence COLRv1 d'origine (Android 14+)",
+   "La table des noms de polices 1441 et le telechargement alternatif sont supprimes",
+   "1421 : la basmala est dessinee avec la police 1405 de la page, a la taille du verset, au lieu des lettres erronees",
+   "1405 est inchange, et les donnees 1405 et 1421 sont identiques octet pour octet a la 4.4.48"
+  ],
+  "de": [
+   "Der farbige Mushaf (1441) laeuft wieder mit seinem Originalcode aus der stabilen Referenz: urspruengliche Seitendaten, p{page}.ttf-Schriften, farbige Schriften von hafs/v4/colrv1 und die urspruengliche COLRv1-Anforderung (Android 14+)",
+   "Die 1441-Schriftnamensliste und der alternative Downloadpfad sind entfernt",
+   "1421: Die Basmala wird mit der 1405-Seitenschrift in Versgroesse gezeichnet statt mit falschen Buchstaben",
+   "1405 ist unveraendert; die Daten von 1405 und 1421 sind byte-identisch mit 4.4.48"
+  ]
+ },
+ "4.4.50": {
+  "ar": [
+   "المصحف الملوّن (١٤٤١) رجع لمساره في 4.4.48 بالحرف — بناء الصفحات وترتيبها وعدد السطور والبانر والبسملة اللي جاية من بيانات الصفحة نفسها، وصفر اختلاف في كود Qcf عن 4.4.48، وبياناته بنفس البصمة",
+   "البسملة في ١٤٢١ رجعت لمسار 4.4.40 اللي اتأكد منه: نص عربي عادي بخط amiri_quran، مش جليفات الفاتحة",
+   "١٤٠٥ زي ما هو"
+  ],
+  "en": [
+   "The coloured mushaf (1441) is back on its 4.4.48 path exactly: page building, page order, line count, banner, and the basmala that comes from the page data itself; Qcf is unchanged from 4.4.48 and the data is byte-identical",
+   "The 1421 basmala is back on the 4.4.40 path he confirmed: plain Arabic text in amiri_quran, never Al-Fatiha's glyphs",
+   "1405 is untouched"
+  ],
+  "fr": [
+   "Le mushaf en couleurs (1441) retrouve exactement son chemin de la 4.4.48 : pages, ordre, nombre de lignes, bandeau et basmala venant des donnees",
+   "La basmala 1421 retrouve le chemin de la 4.4.40 : texte arabe normal en amiri_quran",
+   "1405 est inchange"
+  ],
+  "de": [
+   "Der farbige Mushaf (1441) ist wieder exakt auf dem Pfad der 4.4.48: Seiten, Reihenfolge, Zeilenzahl, Banner und Basmala aus den Daten",
+   "Die 1421-Basmala ist wieder auf dem Pfad der 4.4.40: normaler arabischer Text in amiri_quran",
+   "1405 ist unveraendert"
+  ]
+ },
+ "4.4.51": {
+  "ar": [
+   "المصحف الملوّن (١٤٤١): بانر السورة بيترسم من الكود مرة واحدة عند كل فتح سورة، وسطر الداتا اللي كان بيطلع «بِسْمِ» لوحده فوق البسملة اتخطّى — البسملة مرة واحدة من بيانات الصفحة والآيات كاملة",
+   "١٤٢١: حجم البسملة اتظبط على حبر سطر الآية نفسه بدل ما كانت أكبر منه بحوالي ٦٠٪",
+   "١٤٠٥ زي ما هو"
+  ],
+  "en": [
+   "Coloured mushaf (1441): the surah banner is drawn from code once per surah opening, and the data line that showed «بِسْمِ» alone above the basmala is skipped; the basmala comes once from the page data and every ayah is intact",
+   "1421: the basmala is sized to the ayah line's own ink instead of running about 60% larger",
+   "1405 is untouched"
+  ],
+  "fr": [
+   "Mushaf colore (1441) : bandeau dessine une fois par ouverture de sourate, ligne de donnee «bism» ignoree, basmala une fois depuis les donnees",
+   "1421 : la basmala est dimensionnee sur l'encre de la ligne de verset",
+   "1405 est inchange"
+  ],
+  "de": [
+   "Farbiger Mushaf (1441): Banner einmal pro Surenbeginn aus dem Code, die Datenspalte mit «bism» wird uebersprungen, Basmala einmal aus den Daten",
+   "1421: Die Basmala entspricht der Tinte der Verszeile",
+   "1405 ist unveraendert"
+  ]
+ },
+ "4.4.52": {
+  "ar": [
+   "المصحف الملوّن بقى بياناته وكوده من 3.3.7 بالبايت — نفس ملف الداتا ونفس مسار الرسم (بناء الصفحة، سطر الفتح والبانر، البسملة، خطوط الصفحات الملونة)، والتعديل الوحيد إنه متوصل بواجهة القراءة الحالية",
+   "مسح المصاحف المتحملة مرة واحدة عند تثبيت النسخة دي: أي داتا أو خطوط قديمة بتتمسح والتطبيق بيطلب تنزيلها من جديد",
+   "اختيار شكل المصحف بقى بيثبت: لو اخترت الملوّن وهو مش متحمل، الاختيار بيتحفظ والتطبيق بيطلب التنزيل — مش بيرجع لـ١٤٢١",
+   "صفحة ٧٧ في ١٤٢١ رجعت ١٥ سطر زي المطبوع بدل ١٦",
+   "١٤٠٥ زي ما هو"
+  ],
+  "en": [
+   "The coloured mushaf now uses 3.3.7's data and code byte for byte: same data file and the same drawing path (page building, opening line and banner, basmala, coloured page fonts), wired to the current reader",
+   "A one-time wipe of downloaded mushaf packs on installing this build; old data and fonts are removed and downloaded again",
+   "The mushaf style choice sticks: picking the coloured style with its pack missing keeps the choice and asks for the download instead of falling back to 1421",
+   "Page 77 in 1421 is back to 15 lines as printed, instead of 16",
+   "1405 is untouched"
+  ],
+  "fr": [
+   "Le mushaf colore reprend les donnees et le code de la 3.3.7 octet pour octet, relie a la lecture actuelle",
+   "Effacement unique des packs de mushaf telecharges a l'installation",
+   "Le choix du style est conserve et demande le telechargement au lieu de revenir a 1421",
+   "Page 77 en 1421 revient a 15 lignes",
+   "1405 est inchange"
+  ],
+  "de": [
+   "Der farbige Mushaf nutzt Daten und Code der 3.3.7 byte-genau, verbunden mit der aktuellen Ansicht",
+   "Einmaliges Loeschen geladener Mushaf-Pakete bei der Installation",
+   "Die Stilwahl bleibt erhalten und verlangt den Download statt auf 1421 zurueckzufallen",
+   "Seite 77 in 1421 wieder 15 Zeilen",
+   "1405 ist unveraendert"
+  ]
+ },
+ "4.4.53": {
+  "ar": [
+   "داتا المصحف الملوّن رجعت لنسخة 4.4.51 المصلّحة (بلا الصفحات المكسورة اللي كانت في داتا 3.3.7)",
+   "البسملة في الملوّن بتترسم بجليفات خط الصفحة الملوّن نفسه — مش بخط تاني وسط الصفحة",
+   "بانر السورة بقى بيطلع لكل الـ١١٤ سورة، بما فيهم ٨٠ و٨٦ اللي كانوا ناقصين",
+   "اختيار شكل المصحف: لو الملفات مش متحملة، التطبيق بيفضل على اختيارك ويطلب التنزيل، ومبيرسمش مصحف تاني مكانه",
+   "مسح المصاحف المتحملة بقى على ثريد خلفي، فمفيش تعليق وقت الفتح",
+   "١٤٠٥ زي ما هو"
+  ],
+  "en": [
+   "The coloured mushaf data is back on the fixed 4.4.51 set (without the broken pages 3.3.7's data carried)",
+   "The coloured basmala is drawn with the coloured page font's own glyphs, never in another font",
+   "The surah banner now appears for all 114 surahs, including 80 and 86",
+   "Mushaf style choice: with the pack missing the app keeps your choice and asks for the download instead of drawing another mushaf",
+   "The one-time wipe of downloaded packs runs on a background thread, so launch never hangs",
+   "1405 is untouched"
+  ],
+  "fr": [
+   "Donnees du mushaf colore de nouveau sur le jeu corrige de la 4.4.51",
+   "La basmala coloree est dessinee avec la police de la page",
+   "Bandeau pour les 114 sourates, y compris 80 et 86",
+   "Le choix de style est conserve et demande le telechargement",
+   "L'effacement se fait en arriere-plan",
+   "1405 est inchange"
+  ],
+  "de": [
+   "Daten des farbigen Mushafs wieder auf dem korrigierten Satz der 4.4.51",
+   "Die farbige Basmala nutzt die Schrift der Seite",
+   "Banner fuer alle 114 Suren, auch 80 und 86",
+   "Die Stilwahl bleibt und verlangt den Download",
+   "Loeschen laeuft im Hintergrund",
+   "1405 ist unveraendert"
+  ]
+ },
+ "4.4.54": {
+  "ar": [
+   "المصحف الملوّن رجع لتوليفة 4.4.51 السليمة: بياناته مع خريطة خطوطه كاملة، فمفيش أي مربع فاضي في أي صفحة",
+   "بانر السورة بيطلع لكل الـ١١٤ سورة، بما فيهم ٨٠ و٨٦",
+   "اختيار شكل المصحف: لو الملفات مش متحملة، التطبيق بيفضل على اختيارك ويطلب التنزيل، ومبيرسمش مصحف تاني مكانه",
+   "مسح المصاحف المتحملة بقى على ثريد خلفي، فمفيش تعليق وقت الفتح",
+   "صفحة ٧٧ في ١٤٢١ بقت ١٥ سطر زي المطبوع",
+   "١٤٠٥ و١٤٢١ زي 4.4.51"
+  ],
+  "en": [
+   "The coloured mushaf is back on 4.4.51's working pairing: its data with its own font map, so no page shows an empty box",
+   "The surah banner appears for all 114 surahs, including 80 and 86",
+   "Mushaf style choice: with the pack missing the app keeps your choice and asks for the download instead of drawing another mushaf",
+   "The one-time wipe of downloaded packs runs on a background thread, so launch never hangs",
+   "Page 77 in 1421 is 15 lines as printed",
+   "1405 and 1421 behave exactly as in 4.4.51"
+  ],
+  "fr": [
+   "Mushaf colore de nouveau sur l'appairage 4.4.51, aucun carre vide",
+   "Bandeau pour les 114 sourates",
+   "Le choix de style est conserve et demande le telechargement",
+   "Effacement en arriere-plan",
+   "Page 77 en 1421 : 15 lignes",
+   "1405 et 1421 comme en 4.4.51"
+  ],
+  "de": [
+   "Farbiger Mushaf wieder mit der Paarung der 4.4.51, keine leeren Kaesten",
+   "Banner fuer alle 114 Suren",
+   "Die Stilwahl bleibt und verlangt den Download",
+   "Loeschen im Hintergrund",
+   "Seite 77 in 1421: 15 Zeilen",
+   "1405 und 1421 wie in 4.4.51"
+  ]
+ },
+ "4.4.55": {
+  "ar": [
+   "الودجت الزجاجي اتصمم من جديد على مستوى Glassify: رقم كبير واحد (العد التنازلي ٢٦sp)، هيدر ٦٠dp، شريط الخمس صلوات، والعمود النشط بـpill مليان ٦٪ + وزن + opacity مش بإطار ومش بلون",
+   "وزنين خط بس (400 و500-600)، الليبل ١٠sp بشفافية ٥٥٪ والقيم ١٤sp",
+   "الذهبي في مكانين بالظبط: الشرطة الصغيرة في الهيدر، وزخرفة ۞ على طرفي الآية",
+   "سطح الكارت: كحلي #0E1E36 فوق بلور الخلفية + تعتيم ١٢٪ + بوردر hairline ١٢٪، كورنر ٢٠dp وpadding ١٦dp في الودجتين",
+   "ودجت الآية: النص ٢٦sp، سطر «سورة الليل • آية ٥» ١٠sp بنقطة ذهبية، والترجمة ١١sp بشفافية ٥٠٪ في سطر واحد",
+   "تحكم حجم الخط scale من ٠٫٨٥ لـ١٫٣ على الـsp بس، والودجت السادة والملون زي ما هم"
+  ],
+  "en": [
+   "The glass widget is redesigned on Glassify's level: one hero number (26sp countdown), a 60dp header, the five-prayer strip, and the active prayer marked by a filled 6% pill plus weight and opacity",
+   "Two weights only (400 and 500-600); labels 10sp at 55%, values 14sp",
+   "Gold in exactly two places: the small header bar and the ۞ ornament at both ends of the verse",
+   "Card surface: navy #0E1E36 over the blurred wallpaper plus a 12% scrim, hairline border at 12%, 20dp radius, 16dp padding on both widgets",
+   "Verse widget: verse 26sp, the reference line 10sp with a real gold dot, translation 11sp at 50% on one line",
+   "Font-size control is a 0.85-1.3 scale on sp only; the solid and colour widgets are untouched"
+  ],
+  "fr": [
+   "Le widget verre est refait au niveau de Glassify",
+   "Deux graisses seulement",
+   "Or a deux endroits",
+   "Surface navy sur le fond flou",
+   "Widget de verset ajuste",
+   "Echelle de police 0.85-1.3 ; les widgets uni et couleur sont intacts"
+  ],
+  "de": [
+   "Das Glas-Widget neu im Glassify-Stil",
+   "Nur zwei Schriftschnitte",
+   "Gold an genau zwei Stellen",
+   "Navy-Oberflaeche ueber dem unscharfen Hintergrund",
+   "Verse-Widget angepasst",
+   "Schriftgroesse 0.85-1.3 ; einfarbige und farbige Widgets unveraendert"
+  ]
+ },
+ "4.4.56": {
+  "ar": [
+   "ترتيب شريط الصلوات اتصلّح: الفجر بقى على أقصى اليمين والعشاء على أقصى الشمال زي ودجتك الحالي",
+   "الوقت الحالي رجع يظهر في الودجت الزجاجي — سطر ١٢sp بشفافية ٥٥٪ فوق العد التنازلي",
+   "الـpill بتاع العمود النشط بقى بعرض العمود بالكامل بكورنر ١٠dp وارتفاع ثابت ومتوسّط على الاسم والوقت، ومش بيدخل في العمود اللي جنبه",
+   "الهيدر بقى ٦٨dp عشان يستوعب سطر الساعة من غير ما يزنق العد التنازلي"
+  ],
+  "en": [
+   "The prayer strip order is fixed: Fajr now sits on the far right and Isha on the far left, matching your current widget",
+   "The current time is back in the glass widget: a 12sp line at 55% opacity above the countdown",
+   "The active pill now spans the full column width with 10dp corners and a fixed height, centred on the name and time, so it no longer runs into the next column",
+   "The header is 68dp so the clock line fits without crowding the countdown"
+  ],
+  "fr": [
+   "L'ordre de la bande des prieres est corrige : Fajr est desormais tout a droite et Isha tout a gauche, comme ton widget actuel",
+   "L'heure actuelle est de retour dans le widget en verre : une ligne de 12sp a 55% d'opacite au-dessus du compte a rebours",
+   "La pastille de la colonne active occupe toute la largeur de la colonne, coins de 10dp, hauteur fixe, centree sur le nom et l'heure, sans deborder",
+   "L'en-tete passe a 68dp pour loger la ligne de l'heure sans serrer le compte a rebours"
+  ]
+ },
+ "4.4.57": {
+  "ar": [
+   "البسملة رجعت زي ٣.٣.٧ بالحرف: نص عادي بخط المصحف في التلاتة — ١٤٠٥ و١٤٢١ والملون — والرموز المكسورة اختفت",
+   "المصحف الملون: كود وداتا ٣.٣.٧ رجعوا بالحرف، والخطوط اللي بتنزل بقت خطوط الصفحات الملوّنة نفسها، فألوان التجويد بقت ظاهرة",
+   "١٤٢١: داتا ٣.٣.٧ زي ما هي من غير أي تصحيح مننا",
+   "مفيش أي مسح للمصاحف المحمّلة في التحديث ده ولا اللي بعده — اللي متحمّل عندك بيفضل مكانه"
+  ],
+  "en": [
+   "The basmala is 3.3.7's again, word for word: plain text in the Quran face in all three packs - 1405, 1421 and the colour print - and the broken symbols are gone",
+   "The colour mushaf: 3.3.7's code and data are back verbatim, and the download is the colour page fonts themselves, so the tajweed colours show",
+   "1421: 3.3.7's data, unchanged, with no corrections from us",
+   "No mushaf pack is wiped in this update or the next one - whatever is already downloaded stays"
+  ],
+  "fr": [
+   "La basmala est de nouveau celle de 3.3.7, mot pour mot : texte simple dans la police du Coran pour les trois packs",
+   "Le Coran en couleurs : le code et les donnees de 3.3.7 sont revenus a l'identique, et le telechargement utilise les polices de pages en couleur",
+   "1421 : les donnees de 3.3.7, sans correction de notre part",
+   "Aucun pack de Coran n'est efface dans cette mise a jour"
+  ]
+ },
+ "4.4.58": {
+  "ar": [
+   "نص المصحف الملوّن اتبنى من مصدر QCF الرسمي: 604 صفحة، 8820 سطر، 6236 آية كلها موجودة مرة واحدة وبالترتيب، و0 كود ناقص على 604 خط",
+   "١٤٢١ رجع الملف الكامل السليم بعد ما كان ناقص 25 سطر فيه آيات",
+   "ودجت الجلاس: مفيش تراكب — الساعة في سطر، العدّاد في سطر، «بقي على» في سطر، واسم الصلاة على اليمين، ونصوص اللياوت مخفية على الجلاس",
+   "مفيش أي مسح للمصاحف المحمّلة"
+  ],
+  "en": [
+   "The colour mushaf text is built from the official QCF source: 604 pages, 8820 lines, all 6236 ayahs present once in order, and 0 missing glyph codes across 604 fonts",
+   "1421 gets its complete file back after 25 lines carrying real ayahs were missing",
+   "Glass widget: no more overlap - the clock, the countdown and the 'left for' line each sit on their own line, the prayer name stays on the right, and the layout's own text is hidden on glass",
+   "No mushaf pack is wiped"
+  ],
+  "fr": [
+   "Le texte du Coran en couleurs vient de la source officielle QCF : 604 pages, 8820 lignes, les 6236 versets une seule fois dans l'ordre, 0 code manquant",
+   "1421 retrouve son fichier complet apres 25 lignes manquantes",
+   "Widget en verre : plus de chevauchement entre l'heure, le compte a rebours et la ligne 'restant'",
+   "Aucun pack de Coran n'est efface"
+  ]
+ },
+ "5.5.0": {
+  "ar": [
+   "المصحف الملوّن: النص كامل من مصدر QCF الرسمي — 604 صفحة، 8820 سطر، 6236 آية مرة واحدة بالترتيب، وعلامة نهاية الآية موجودة على كل آية",
+   "١٤٢١: أعيد بناء الملف بنفس ترقيم أسطر ١٤٠٥ والملوّن — بانر السورة والبسملة بقوا بيظهروا في نص الصفحة زي المصحف",
+   "ودجت الجلاس بقى زجاج حقيقي: خلفية مموّهة، شفافية منخفضة، حد لامع بتدرّج، وتدرّج داخلي خفيف — مش كارت غامق",
+   "مفيش أي مسح للمصاحف المحمّلة"
+  ],
+  "en": [
+   "The colour mushaf text is complete from the official QCF source: 604 pages, 8820 lines, all 6236 ayahs once in order, every ayah carrying its end marker",
+   "1421: the file is rebuilt on the same line numbering as 1405 and the colour print, so the surah banner and basmala appear mid-page as in the printed mushaf",
+   "The glass widget is real glass now: a blurred backdrop, low alpha, a gradient rim and a soft inner gradient instead of a flat dark card",
+   "No mushaf pack is wiped"
+  ],
+  "fr": [
+   "Le texte du Coran en couleurs est complet depuis la source officielle QCF : 604 pages, 8820 lignes, les 6236 versets une fois dans l'ordre",
+   "1421 : le fichier est reconstruit sur la meme numerotation de lignes que 1405 et le Coran en couleurs",
+   "Le widget en verre devient du vrai verre : fond floute, faible opacite, bord en degrade",
+   "Aucun pack de Coran n'est efface"
+  ]
+ },
+ "5.5.1": {
+  "ar": [
+   "ودجت الجلاس بقى زجاج حقيقي: خلفية مموّهة، tint كحلي 30%، تدرّج غامق جوّه الكارت (45% فوق → 15% تحت) عشان النص الأبيض يبان على أي خلفية، وحد لامع بتدرّج — والظل الخارجي اتشال",
+   "إذاعة القرآن الكريم: زرار الإغلاق وإعادة التحميل بقوا 48dp دايري وبينهم 16dp مسافة، مش لازقين في بعض"
+  ],
+  "en": [
+   "The glass widget is real glass: a blurred backdrop, a 30% navy tint and a dark gradient inside the card (45% top to 15% bottom) so white text holds on any wallpaper, with a gradient rim and no outer shadow",
+   "Holy Quran radio: the close and reload buttons are 48dp circles with a 16dp gap between them"
+  ],
+  "fr": [
+   "Le widget en verre devient du vrai verre : fond floute, teinte marine 30% et degrade sombre interieur pour un texte lisible sur tout fond",
+   "Radio du Coran : boutons fermer et recharger de 48dp avec 16dp d'ecart"
+  ]
+ },
+ "5.5.2": {
+  "ar": [
+   "سطر رقم الإصدار اتشال من هيدر الإعدادات، وبقى في آخر صفحة الإعدادات بخط صغير وباهت (11sp) تحت بيانات المطور",
+   "ودجت المواقيت اتصمم من جديد: العدّاد بقى البطل (32sp وأثقل وزن)، اسم الصلاة 16sp على يمينه في نفس الباند، الساعة الحالية 16sp واضحة، وصف الصلوات أسماؤه 11sp وأوقاته 13sp، والصلاة النشطة ذهبي جوه pill بحد ذهبي — والمسافات بقت متساوية والصف متوسّط في الكارت مش لازق في الآخر",
+   "ودجت الآية بقى بيرسم الآية بخط مصحف ١٤٠٥ من صفحتها نفسها (نفس جليفات المصحف) بدل الخط العادي، ومتوسّطة أفقيًا ورأسيًا، وسطرين لو الآية طويلة",
+   "المصحف العادي (الخط الافتراضي) اتلغى خالص — مصحف المدينة ١٤٠٥ بقى الأساس",
+   "أول ما تفتح القرآن لازم تنزّل خطوط ١٤٠٥ مرة واحدة قبل ما تقرأ، وبعدها بتعمل دون إنترنت. مصحف ١٤٢١ والملوّن فضلوا اختياريين زي ما هم"
+  ],
+  "en": [
+   "The version line left the settings header and now sits at the very end of the settings page, small and dim at 11sp under the developer credit",
+   "The prayer widget is redesigned: the countdown is the hero (32sp at the heaviest weight), the prayer name sits at 16sp on its right on the same band, the clock is a readable 16sp, the prayer row is 11sp names and 13sp times, and the active prayer is gold inside a pill with a gold hairline - with equal spacing and the row centred in the card instead of stuck at the end",
+   "The verse widget now draws the ayah with the 1405 Madinah mushaf font of its own page, from the mushaf's own glyph codes instead of a plain font, centred horizontally and vertically, on two lines when the ayah is long",
+   "The plain-font mushaf is gone: the 1405 mushaf is the base",
+   "Opening the Quran the first time asks for the 1405 fonts once before any reading, then it works offline. The 1421 and colour mushafs stay optional"
+  ],
+  "fr": [
+   "La ligne de version quitte l'en-tete des reglages et se place a la fin de la page, en petit et discret",
+   "Le widget des prieres est redessine : le compte a rebours est le heros (32sp), le nom de la priere a 16sp sur sa droite, l'horloge lisible a 16sp, la ligne des prieres en 11sp et 13sp, et la priere active en or dans une pastille avec un liseré dore, avec des espacements egaux et la ligne centree dans la carte",
+   "Le widget du verset dessine desormais l'ayah avec la police du mushaf 1405 de sa propre page, a partir des glyphes du mushaf, centree horizontalement et verticalement, sur deux lignes si l'ayah est longue",
+   "Le mushaf en police simple est supprime : le mushaf 1405 devient la base",
+   "A la premiere ouverture du Coran, les polices 1405 se telechargent une fois avant toute lecture, puis tout fonctionne hors ligne. Les mushafs 1421 et en couleur restent optionnels"
+  ]
+ }
 }
