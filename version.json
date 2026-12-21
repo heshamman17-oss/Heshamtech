@@ -1,59 +1,49 @@
 {
- "versionCode": 131,
- "versionName": "5.5.6",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v5.5.6/Fajr-Al-Furqan-5.5.6.apk",
- "sha256": "b938b303e4d7a1de50d9dcee8e14760aa2d36c1d139e63bec753b0cd66ba5fbd",
- "size": 21505595,
+ "versionCode": 133,
+ "versionName": "5.5.8",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v5.5.8/Fajr-Al-Furqan-5.5.8.apk",
+ "sha256": "04b773d09008ed77bd4d85020e597eca6a55ae782e00c2be55992bd029a7cc91",
+ "size": 21517883,
  "changelog": "changelog.json",
- "notes": "• أيقونة قناة فجر الفرقان في تاب القرآن بقت صورة القناة نفسها (جوه الـAPK) — مفيش دايرة سودا في أي حال\n• قسم القناة بيجيب آخر فيديوهات القناة لايف من يوتيوب، بكاش ١٠ دقايق، وسحب لأسفل للتحديث، وتحديث تلقائي أول ما تفتح الشاشة لو الكاش قديم\n• لو النت قطع: آخر فيديوهات محفوظة تفضل معروضة مع سطر «آخر تحديث …» — الشاشة مش بتفضى\n• الفيديو الجديد بيظهر أول واحد في القائمة\n• صف «تواصل معنا» في الإعدادات بيفتح صفحة التواصل في المتصفح الخارجي\n• صف الإغلاق والتحديث في هيدر شاشة القناة والإذاعة بقى فيه 12dp بين الدايره والتانية، ونفس القطر 48dp ونفس سماكة الحدود، ومتوسّطين مع العنوان\n• ودجت المواقيت: صفوف صريحة (العدّاد والساعة فوق، والكابشن واسم الصلاة تحته) — مفيش تراكب، والعدّاد 0.14×ارتفاع الكارت، والساعة 18sp Bold، والكابشن 9.5sp رمادي 60%",
- "notesAr": "• أيقونة قناة فجر الفرقان في تاب القرآن بقت صورة القناة نفسها (جوه الـAPK) — مفيش دايرة سودا في أي حال\n• قسم القناة بيجيب آخر فيديوهات القناة لايف من يوتيوب، بكاش ١٠ دقايق، وسحب لأسفل للتحديث، وتحديث تلقائي أول ما تفتح الشاشة لو الكاش قديم\n• لو النت قطع: آخر فيديوهات محفوظة تفضل معروضة مع سطر «آخر تحديث …» — الشاشة مش بتفضى\n• الفيديو الجديد بيظهر أول واحد في القائمة\n• صف «تواصل معنا» في الإعدادات بيفتح صفحة التواصل في المتصفح الخارجي\n• صف الإغلاق والتحديث في هيدر شاشة القناة والإذاعة بقى فيه 12dp بين الدايره والتانية، ونفس القطر 48dp ونفس سماكة الحدود، ومتوسّطين مع العنوان\n• ودجت المواقيت: صفوف صريحة (العدّاد والساعة فوق، والكابشن واسم الصلاة تحته) — مفيش تراكب، والعدّاد 0.14×ارتفاع الكارت، والساعة 18sp Bold، والكابشن 9.5sp رمادي 60%",
- "notesEn": "• The channel icon in the Quran tab is now the channel's own picture shipped in the apk - no black circle in any state\n• The channel section reads the channel's latest videos live from YouTube, caches them for ten minutes, refreshes on pull-down, and refreshes on open when the cache is old\n• Offline, the last videos stay on screen with a small \"Updated ...\" line - the screen never goes empty\n• A new video appears first in the list\n• A Contact us row in Settings opens the contact page in the external browser\n• The close and refresh circles in the channel and radio headers now have 12dp between them, the same 48dp size and border, centred with the title\n• The prayer widget lays out in explicit rows (countdown and clock on top, caption and prayer name under them) with no overlap, a 0.14x-height countdown, an 18sp bold clock and a 9.5sp 60% caption",
+ "notes": "• صفحة ٧٦: أول كلمة كانت باهتة بسبب تسطيح الطبقة البرمجية — شيلنا التسطيح فالكلمة رجعت بكامل لونها\n• رقم الآية في الوضع الفاتح بقى واضح ومقروء\n• ودجت المواقيت: الآية الطويلة بتتصغّر لحد ١٢dp بدل ما تنزل لـ٨dp\n• نهاية التقليب اتنضفت: الورقة بتنزلق برة الصفحة من غير أي تلاشي بالشفافية، والظل بيتحرك معاها ويختفي مع خروجها، ومفيش أي أثر لضهر الورقة فوق الصفحة — آخر فريم صفحة نضيفة ١٠٠٪",
+ "notesAr": "• صفحة ٧٦: أول كلمة كانت باهتة بسبب تسطيح الطبقة البرمجية — شيلنا التسطيح فالكلمة رجعت بكامل لونها\n• رقم الآية في الوضع الفاتح بقى واضح ومقروء\n• ودجت المواقيت: الآية الطويلة بتتصغّر لحد ١٢dp بدل ما تنزل لـ٨dp\n• نهاية التقليب اتنضفت: الورقة بتنزلق برة الصفحة من غير أي تلاشي بالشفافية، والظل بيتحرك معاها ويختفي مع خروجها، ومفيش أي أثر لضهر الورقة فوق الصفحة — آخر فريم صفحة نضيفة ١٠٠٪",
+ "notesEn": "• Page 76: the first word was faded because the view was flattened to a software layer; removing that restores its full colour\n• The ayah number is clearly readable in light mode\n• Prayer widget: a long verse now shrinks to a 12dp floor instead of 8dp\n• The end of the page turn is clean: the sheet slides off the page with no alpha fade, its shadow leaves with it, and no part of the back face stays over the page - the last frame is a 100% clean page",
  "notesI18n": {
   "ar": [
-   "أيقونة قناة فجر الفرقان في تاب القرآن بقت صورة القناة نفسها (جوه الـAPK) — مفيش دايرة سودا في أي حال",
-   "قسم القناة بيجيب آخر فيديوهات القناة لايف من يوتيوب، بكاش ١٠ دقايق، وسحب لأسفل للتحديث، وتحديث تلقائي أول ما تفتح الشاشة لو الكاش قديم",
-   "لو النت قطع: آخر فيديوهات محفوظة تفضل معروضة مع سطر «آخر تحديث …» — الشاشة مش بتفضى",
-   "الفيديو الجديد بيظهر أول واحد في القائمة",
-   "صف «تواصل معنا» في الإعدادات بيفتح صفحة التواصل في المتصفح الخارجي",
-   "صف الإغلاق والتحديث في هيدر شاشة القناة والإذاعة بقى فيه 12dp بين الدايره والتانية، ونفس القطر 48dp ونفس سماكة الحدود، ومتوسّطين مع العنوان",
-   "ودجت المواقيت: صفوف صريحة (العدّاد والساعة فوق، والكابشن واسم الصلاة تحته) — مفيش تراكب، والعدّاد 0.14×ارتفاع الكارت، والساعة 18sp Bold، والكابشن 9.5sp رمادي 60%"
+   "صفحة ٧٦: أول كلمة كانت باهتة بسبب تسطيح الطبقة البرمجية — شيلنا التسطيح فالكلمة رجعت بكامل لونها",
+   "رقم الآية في الوضع الفاتح بقى واضح ومقروء",
+   "ودجت المواقيت: الآية الطويلة بتتصغّر لحد ١٢dp بدل ما تنزل لـ٨dp",
+   "نهاية التقليب اتنضفت: الورقة بتنزلق برة الصفحة من غير أي تلاشي بالشفافية، والظل بيتحرك معاها ويختفي مع خروجها، ومفيش أي أثر لضهر الورقة فوق الصفحة — آخر فريم صفحة نضيفة ١٠٠٪"
   ],
   "en": [
-   "The channel icon in the Quran tab is now the channel's own picture shipped in the apk - no black circle in any state",
-   "The channel section reads the channel's latest videos live from YouTube, caches them for ten minutes, refreshes on pull-down, and refreshes on open when the cache is old",
-   "Offline, the last videos stay on screen with a small \"Updated ...\" line - the screen never goes empty",
-   "A new video appears first in the list",
-   "A Contact us row in Settings opens the contact page in the external browser",
-   "The close and refresh circles in the channel and radio headers now have 12dp between them, the same 48dp size and border, centred with the title",
-   "The prayer widget lays out in explicit rows (countdown and clock on top, caption and prayer name under them) with no overlap, a 0.14x-height countdown, an 18sp bold clock and a 9.5sp 60% caption"
+   "Page 76: the first word was faded because the view was flattened to a software layer; removing that restores its full colour",
+   "The ayah number is clearly readable in light mode",
+   "Prayer widget: a long verse now shrinks to a 12dp floor instead of 8dp",
+   "The end of the page turn is clean: the sheet slides off the page with no alpha fade, its shadow leaves with it, and no part of the back face stays over the page - the last frame is a 100% clean page"
   ],
   "fr": [
-   "L'icone de la chaine dans l'onglet Coran est l'image de la chaine incluse dans l'apk - plus de cercle noir",
-   "La section lit les dernieres videos en direct, cache de dix minutes, rafraichissement par glissement et a l'ouverture si le cache est vieux",
-   "Hors ligne, les dernieres videos restent avec une ligne \"Mis a jour ...\" - l'ecran ne se vide jamais",
-   "Une nouvelle video apparait en premier",
-   "Une ligne Contact dans les reglages ouvre la page dans le navigateur"
+   "Page 76 : le premier mot etait pale a cause de la couche logicielle ; le mot retrouve sa couleur",
+   "Le numero du verset est lisible en mode clair",
+   "Widget : un verset long descend a 12dp au lieu de 8dp",
+   "Fin de tourne-page propre : la feuille glisse hors de la page sans fondu, son ombre part avec elle"
   ],
   "de": [
-   "Das Kanal-Symbol im Koran-Tab ist jetzt das Bild des Kanals aus der apk - kein schwarzer Kreis",
-   "Der Bereich liest die neuesten Videos live, zehn Minuten Cache, Aktualisierung beim Ziehen und beim Oeffnen bei altem Cache",
-   "Offline bleiben die letzten Videos mit einer Zeile \"Aktualisiert ...\" - der Bildschirm wird nie leer",
-   "Ein neues Video erscheint zuerst",
-   "Eine Kontakt-Zeile in den Einstellungen oeffnet die Seite im Browser"
+   "Seite 76: das erste Wort war blass durch die Software-Ebene; jetzt wieder volle Farbe",
+   "Die Versnummer ist im hellen Modus klar lesbar",
+   "Widget: ein langer Vers schrumpft auf 12dp statt 8dp",
+   "Sauberes Ende des Umblatterns: das Blatt gleitet ohne Ausblenden von der Seite, sein Schatten geht mit"
   ],
   "zh": [
-   "古兰经标签页的频道图标改用应用内置的频道图片，任何情况下都不会是黑圆",
-   "频道区实时读取最新视频，缓存十分钟，下拉刷新，打开时缓存过期会自动刷新",
-   "离线时保留最后的视频并显示“最后更新”一行，页面不会变空",
-   "新视频排在最前",
-   "设置中新增“联系我们”一行，在外部浏览器打开"
+   "第 76 页：因软件图层导致首个词变淡，现已恢复完整颜色",
+   "浅色模式下经文编号清晰可读",
+   "礼拜小组件：长经文缩到 12dp 而不是 8dp",
+   "翻页结尾干净：纸张滑出页面，无透明度淡出，阴影随纸离开"
   ],
   "ja": [
-   "コーランタブのチャンネルアイコンはアプリ内蔵のチャンネル画像になりました（黒い円になりません）",
-   "チャンネル欄は最新動画をライブで取得し、10分キャッシュ、引き下げ更新、開いたときにキャッシュが古ければ自動更新",
-   "オフラインでも最後の動画と「最終更新」の行が残ります",
-   "新しい動画が先頭に表示されます",
-   "設定に「お問い合わせ」行を追加し、外部ブラウザで開きます"
+   "76ページ：ソフトウェアレイヤーで最初の語が薄くなっていたのを修正",
+   "ライトモードでアヤ番号が読みやすくなりました",
+   "ウィジェット：長い節は8dpではなく12dpまで縮小",
+   "ページめくりの最後がきれい：紙は透明フェードなしでページ外へ滑り出し、影も一緒に消えます"
   ]
  }
 }

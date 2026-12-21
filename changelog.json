@@ -1,5 +1,43 @@
 {
- "5.5.7":  {
+ "5.5.8": {
+  "ar": [
+   "صفحة ٧٦: أول كلمة كانت باهتة بسبب تسطيح الطبقة البرمجية — شيلنا التسطيح فالكلمة رجعت بكامل لونها",
+   "رقم الآية في الوضع الفاتح بقى واضح ومقروء",
+   "ودجت المواقيت: الآية الطويلة بتتصغّر لحد ١٢dp بدل ما تنزل لـ٨dp",
+   "نهاية التقليب اتنضفت: الورقة بتنزلق برة الصفحة من غير أي تلاشي بالشفافية، والظل بيتحرك معاها ويختفي مع خروجها، ومفيش أي أثر لضهر الورقة فوق الصفحة — آخر فريم صفحة نضيفة ١٠٠٪"
+  ],
+  "en": [
+   "Page 76: the first word was faded because the view was flattened to a software layer; removing that restores its full colour",
+   "The ayah number is clearly readable in light mode",
+   "Prayer widget: a long verse now shrinks to a 12dp floor instead of 8dp",
+   "The end of the page turn is clean: the sheet slides off the page with no alpha fade, its shadow leaves with it, and no part of the back face stays over the page - the last frame is a 100% clean page"
+  ],
+  "fr": [
+   "Page 76 : le premier mot etait pale a cause de la couche logicielle ; le mot retrouve sa couleur",
+   "Le numero du verset est lisible en mode clair",
+   "Widget : un verset long descend a 12dp au lieu de 8dp",
+   "Fin de tourne-page propre : la feuille glisse hors de la page sans fondu, son ombre part avec elle"
+  ],
+  "de": [
+   "Seite 76: das erste Wort war blass durch die Software-Ebene; jetzt wieder volle Farbe",
+   "Die Versnummer ist im hellen Modus klar lesbar",
+   "Widget: ein langer Vers schrumpft auf 12dp statt 8dp",
+   "Sauberes Ende des Umblatterns: das Blatt gleitet ohne Ausblenden von der Seite, sein Schatten geht mit"
+  ],
+  "zh": [
+   "第 76 页：因软件图层导致首个词变淡，现已恢复完整颜色",
+   "浅色模式下经文编号清晰可读",
+   "礼拜小组件：长经文缩到 12dp 而不是 8dp",
+   "翻页结尾干净：纸张滑出页面，无透明度淡出，阴影随纸离开"
+  ],
+  "ja": [
+   "76ページ：ソフトウェアレイヤーで最初の語が薄くなっていたのを修正",
+   "ライトモードでアヤ番号が読みやすくなりました",
+   "ウィジェット：長い節は8dpではなく12dpまで縮小",
+   "ページめくりの最後がきれい：紙は透明フェードなしでページ外へ滑り出し、影も一緒に消えます"
+  ]
+ },
+ "5.5.7": {
   "ar": [
    "ودجت المواقيت بقى بتصميم زجاجي (Liquid Glass): طبقة داكنة شفافة، لمعة قطرية، إطار متدرّج 1px، هايلايت داخلي وظل ناعم — بدل الكارت المصمت",
    "الهيرو: «بقي على …» والعدّاد بقوا بلوك واحد على الشمال، واسم الصلاة على اليمين مع شيب «الآن» منفصل وهادي",
