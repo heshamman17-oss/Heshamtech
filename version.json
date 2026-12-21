@@ -1,22 +1,22 @@
 {
- "versionCode": 116,
- "versionName": "4.4.50",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.50/Fajr-Al-Furqan-4.4.50.apk",
- "sha256": "2110738016ca2536d577edd329a47b0fe7e892f92880aa588e5d05eca0b7f732",
- "size": 21464569,
+ "versionCode": 117,
+ "versionName": "4.4.51",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.51/Fajr-Al-Furqan-4.4.51.apk",
+ "sha256": "02bf5c6114cb6f73d18293f90e7049085548663690dc1223e8e06440c356a483",
+ "size": 21468665,
  "changelog": "changelog.json",
- "notes": "• المصحف الملوّن (١٤٤١) رجع لمساره في 4.4.48 بالحرف — بناء الصفحات وترتيبها وعدد السطور والبانر والبسملة اللي جاية من بيانات الصفحة نفسها، وصفر اختلاف في كود Qcf عن 4.4.48، وبياناته بنفس البصمة\n• البسملة في ١٤٢١ رجعت لمسار 4.4.40 اللي اتأكد منه: نص عربي عادي بخط amiri_quran، مش جليفات الفاتحة\n• ١٤٠٥ زي ما هو",
- "notesAr": "• المصحف الملوّن (١٤٤١) رجع لمساره في 4.4.48 بالحرف — بناء الصفحات وترتيبها وعدد السطور والبانر والبسملة اللي جاية من بيانات الصفحة نفسها، وصفر اختلاف في كود Qcf عن 4.4.48، وبياناته بنفس البصمة\n• البسملة في ١٤٢١ رجعت لمسار 4.4.40 اللي اتأكد منه: نص عربي عادي بخط amiri_quran، مش جليفات الفاتحة\n• ١٤٠٥ زي ما هو",
- "notesEn": "• The coloured mushaf (1441) is back on its 4.4.48 path exactly: page building, page order, line count, banner, and the basmala that comes from the page data itself; Qcf is unchanged from 4.4.48 and the data is byte-identical\n• The 1421 basmala is back on the 4.4.40 path he confirmed: plain Arabic text in amiri_quran, never Al-Fatiha's glyphs\n• 1405 is untouched",
+ "notes": "• المصحف الملوّن (١٤٤١): بانر السورة بيترسم من الكود مرة واحدة عند كل فتح سورة، وسطر الداتا اللي كان بيطلع «بِسْمِ» لوحده فوق البسملة اتخطّى — البسملة مرة واحدة من بيانات الصفحة والآيات كاملة\n• ١٤٢١: حجم البسملة اتظبط على حبر سطر الآية نفسه بدل ما كانت أكبر منه بحوالي ٦٠٪\n• ١٤٠٥ زي ما هو",
+ "notesAr": "• المصحف الملوّن (١٤٤١): بانر السورة بيترسم من الكود مرة واحدة عند كل فتح سورة، وسطر الداتا اللي كان بيطلع «بِسْمِ» لوحده فوق البسملة اتخطّى — البسملة مرة واحدة من بيانات الصفحة والآيات كاملة\n• ١٤٢١: حجم البسملة اتظبط على حبر سطر الآية نفسه بدل ما كانت أكبر منه بحوالي ٦٠٪\n• ١٤٠٥ زي ما هو",
+ "notesEn": "• Coloured mushaf (1441): the surah banner is drawn from code once per surah opening, and the data line that showed «بِسْمِ» alone above the basmala is skipped; the basmala comes once from the page data and every ayah is intact\n• 1421: the basmala is sized to the ayah line's own ink instead of running about 60% larger\n• 1405 is untouched",
  "notesI18n": {
   "ar": [
-   "المصحف الملوّن (١٤٤١) رجع لمساره في 4.4.48 بالحرف — بناء الصفحات وترتيبها وعدد السطور والبانر والبسملة اللي جاية من بيانات الصفحة نفسها، وصفر اختلاف في كود Qcf عن 4.4.48، وبياناته بنفس البصمة",
-   "البسملة في ١٤٢١ رجعت لمسار 4.4.40 اللي اتأكد منه: نص عربي عادي بخط amiri_quran، مش جليفات الفاتحة",
+   "المصحف الملوّن (١٤٤١): بانر السورة بيترسم من الكود مرة واحدة عند كل فتح سورة، وسطر الداتا اللي كان بيطلع «بِسْمِ» لوحده فوق البسملة اتخطّى — البسملة مرة واحدة من بيانات الصفحة والآيات كاملة",
+   "١٤٢١: حجم البسملة اتظبط على حبر سطر الآية نفسه بدل ما كانت أكبر منه بحوالي ٦٠٪",
    "١٤٠٥ زي ما هو"
   ],
   "en": [
-   "The coloured mushaf (1441) is back on its 4.4.48 path exactly: page building, page order, line count, banner, and the basmala that comes from the page data itself; Qcf is unchanged from 4.4.48 and the data is byte-identical",
-   "The 1421 basmala is back on the 4.4.40 path he confirmed: plain Arabic text in amiri_quran, never Al-Fatiha's glyphs",
+   "Coloured mushaf (1441): the surah banner is drawn from code once per surah opening, and the data line that showed «بِسْمِ» alone above the basmala is skipped; the basmala comes once from the page data and every ayah is intact",
+   "1421: the basmala is sized to the ayah line's own ink instead of running about 60% larger",
    "1405 is untouched"
   ]
  }
