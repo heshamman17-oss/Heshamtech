@@ -1232,5 +1232,17 @@
       "The same on the About screen and the adhan video gallery: back closes them and restores the bottom bar",
       "The mushaf reader keeps its own back behaviour"
     ]
+  },
+  "4.4.47": {
+    "ar": [
+      "مصحف المدينة ١٤٢١ رجع في الإعدادات (شكل المصحف) — بيانات صفحاته اتبنت من جديد من التخطيط الأصلي سطر بسطر، مش بإعادة تقسيم أسطر من عندنا",
+      "اتأكدت من كل الـ ٦٠٤ صفحة: ٦٢٣٦ آية بترتيب صاعد من غير فجوات ولا تكرار، وكل سورة على صفحتها الصح، وإطار السورة والبسملة زي ١٤٠٥ بالظبط (التوبة من غير بسملة، والفاتحة بسملتها آية ١)",
+      "مصحف الألوان لسه مش ظاهر، لأن مفيش تخطيط أسطر أصلي ليه لحد الآن — مش هنخترع تقسيم أسطر"
+    ],
+    "en": [
+      "The 1421 Madinah mushaf is back in settings: its page data was rebuilt line by line from the authentic layout, not re-flowed by us",
+      "All 604 pages verified: 6236 ayahs in ascending order with no gaps and no repeats, every surah on its correct page, and the same surah banner and basmala rules as 1405 (no basmala for At-Tawbah, Al-Fatiha's basmala is ayah 1)",
+      "The colour mushaf stays hidden for now because no authentic line layout exists for it — we will not invent line breaks"
+    ]
   }
 }
