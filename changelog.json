@@ -1244,5 +1244,19 @@
       "All 604 pages verified: 6236 ayahs in ascending order with no gaps and no repeats, every surah on its correct page, and the same surah banner and basmala rules as 1405 (no basmala for At-Tawbah, Al-Fatiha's basmala is ayah 1)",
       "The colour mushaf stays hidden for now because no authentic line layout exists for it — we will not invent line breaks"
     ]
+  },
+  "4.4.48": {
+    "ar": [
+      "مصحف المدينة الملوّن ١٤٤١ رجع في «شكل المصحف» — بياناته مبنية من تخطيط أسطره الأصلي (٦٠٤ صفحة × ١٥ سطر)، وكل صفحة بتستخدم الخط اللي بياناتها بتسميه (٤٧ خط، كل خط بيتحمّل مرة واحدة وقت ما تفتح أول صفحة منه)",
+      "في المصحف الملوّن البسملة وإطار السورة جايين في بيانات الصفحة نفسها — مش بنرسمهم من عندنا خالص",
+      "التحقق: ٦٢٣٦ آية بترتيب صاعد على طول المصحف، مفيش فجوات ولا تكرار، وكل سورة على صفحتها الصح، و١١٢ بسملة (كل السور ما عدا الفاتحة والتوبة)",
+      "١٤٠٥ و١٤٢١ زي ما هما بالحرف — بياناتهم متطابقة بايت ببايت مع النسخة اللي قبلها، وكود بناء صفحاتهم متطابق كذلك"
+    ],
+    "en": [
+      "The coloured 1441 Madinah mushaf is back in the mushaf style setting: its pages are built from the authentic per-line layout (604 pages x 15 lines), and each page uses the font its own data names (47 fonts, each downloaded once when you first open one of its pages)",
+      "In the coloured mushaf the basmala and the surah banner come from the page data itself, so we draw nothing of our own there",
+      "Verified: 6236 ayahs in ascending order across the whole mushaf, no gaps and no repeats, every surah on its correct page, and 112 basmalas (every surah except Al-Fatiha and At-Tawbah)",
+      "The 1405 and 1421 layouts are unchanged: their page data is byte-identical to the previous build and their page-building code is identical too"
+    ]
   }
 }
