@@ -1,31 +1,25 @@
 {
- "versionCode": 125,
- "versionName": "5.5.0",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v5.5.0/Fajr-Al-Furqan-5.5.0.apk",
- "sha256": "d32921c6ef7e52383f68abfbd6228e059d389eea9ed0f227a1c764bd7f82c6e1",
+ "versionCode": 126,
+ "versionName": "5.5.1",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v5.5.1/Fajr-Al-Furqan-5.5.1.apk",
+ "sha256": "20a8d805c3a0fc8f0c6a2f0015853d0848f000387c0dc0e379bf74c136ec62b0",
  "size": 21468665,
  "changelog": "changelog.json",
- "notes": "• المصحف الملوّن: النص كامل من مصدر QCF الرسمي — 604 صفحة، 8820 سطر، 6236 آية مرة واحدة بالترتيب، وعلامة نهاية الآية موجودة على كل آية\n• ١٤٢١: أعيد بناء الملف بنفس ترقيم أسطر ١٤٠٥ والملوّن — بانر السورة والبسملة بقوا بيظهروا في نص الصفحة زي المصحف\n• ودجت الجلاس بقى زجاج حقيقي: خلفية مموّهة، شفافية منخفضة، حد لامع بتدرّج، وتدرّج داخلي خفيف — مش كارت غامق\n• مفيش أي مسح للمصاحف المحمّلة",
- "notesAr": "• المصحف الملوّن: النص كامل من مصدر QCF الرسمي — 604 صفحة، 8820 سطر، 6236 آية مرة واحدة بالترتيب، وعلامة نهاية الآية موجودة على كل آية\n• ١٤٢١: أعيد بناء الملف بنفس ترقيم أسطر ١٤٠٥ والملوّن — بانر السورة والبسملة بقوا بيظهروا في نص الصفحة زي المصحف\n• ودجت الجلاس بقى زجاج حقيقي: خلفية مموّهة، شفافية منخفضة، حد لامع بتدرّج، وتدرّج داخلي خفيف — مش كارت غامق\n• مفيش أي مسح للمصاحف المحمّلة",
- "notesEn": "• The colour mushaf text is complete from the official QCF source: 604 pages, 8820 lines, all 6236 ayahs once in order, every ayah carrying its end marker\n• 1421: the file is rebuilt on the same line numbering as 1405 and the colour print, so the surah banner and basmala appear mid-page as in the printed mushaf\n• The glass widget is real glass now: a blurred backdrop, low alpha, a gradient rim and a soft inner gradient instead of a flat dark card\n• No mushaf pack is wiped",
+ "notes": "• ودجت الجلاس بقى زجاج حقيقي: خلفية مموّهة، tint كحلي 30%، تدرّج غامق جوّه الكارت (45% فوق → 15% تحت) عشان النص الأبيض يبان على أي خلفية، وحد لامع بتدرّج — والظل الخارجي اتشال\n• إذاعة القرآن الكريم: زرار الإغلاق وإعادة التحميل بقوا 48dp دايري وبينهم 16dp مسافة، مش لازقين في بعض",
+ "notesAr": "• ودجت الجلاس بقى زجاج حقيقي: خلفية مموّهة، tint كحلي 30%، تدرّج غامق جوّه الكارت (45% فوق → 15% تحت) عشان النص الأبيض يبان على أي خلفية، وحد لامع بتدرّج — والظل الخارجي اتشال\n• إذاعة القرآن الكريم: زرار الإغلاق وإعادة التحميل بقوا 48dp دايري وبينهم 16dp مسافة، مش لازقين في بعض",
+ "notesEn": "• The glass widget is real glass: a blurred backdrop, a 30% navy tint and a dark gradient inside the card (45% top to 15% bottom) so white text holds on any wallpaper, with a gradient rim and no outer shadow\n• Holy Quran radio: the close and reload buttons are 48dp circles with a 16dp gap between them",
  "notesI18n": {
   "ar": [
-   "المصحف الملوّن: النص كامل من مصدر QCF الرسمي — 604 صفحة، 8820 سطر، 6236 آية مرة واحدة بالترتيب، وعلامة نهاية الآية موجودة على كل آية",
-   "١٤٢١: أعيد بناء الملف بنفس ترقيم أسطر ١٤٠٥ والملوّن — بانر السورة والبسملة بقوا بيظهروا في نص الصفحة زي المصحف",
-   "ودجت الجلاس بقى زجاج حقيقي: خلفية مموّهة، شفافية منخفضة، حد لامع بتدرّج، وتدرّج داخلي خفيف — مش كارت غامق",
-   "مفيش أي مسح للمصاحف المحمّلة"
+   "ودجت الجلاس بقى زجاج حقيقي: خلفية مموّهة، tint كحلي 30%، تدرّج غامق جوّه الكارت (45% فوق → 15% تحت) عشان النص الأبيض يبان على أي خلفية، وحد لامع بتدرّج — والظل الخارجي اتشال",
+   "إذاعة القرآن الكريم: زرار الإغلاق وإعادة التحميل بقوا 48dp دايري وبينهم 16dp مسافة، مش لازقين في بعض"
   ],
   "en": [
-   "The colour mushaf text is complete from the official QCF source: 604 pages, 8820 lines, all 6236 ayahs once in order, every ayah carrying its end marker",
-   "1421: the file is rebuilt on the same line numbering as 1405 and the colour print, so the surah banner and basmala appear mid-page as in the printed mushaf",
-   "The glass widget is real glass now: a blurred backdrop, low alpha, a gradient rim and a soft inner gradient instead of a flat dark card",
-   "No mushaf pack is wiped"
+   "The glass widget is real glass: a blurred backdrop, a 30% navy tint and a dark gradient inside the card (45% top to 15% bottom) so white text holds on any wallpaper, with a gradient rim and no outer shadow",
+   "Holy Quran radio: the close and reload buttons are 48dp circles with a 16dp gap between them"
   ],
   "fr": [
-   "Le texte du Coran en couleurs est complet depuis la source officielle QCF : 604 pages, 8820 lignes, les 6236 versets une fois dans l'ordre",
-   "1421 : le fichier est reconstruit sur la meme numerotation de lignes que 1405 et le Coran en couleurs",
-   "Le widget en verre devient du vrai verre : fond floute, faible opacite, bord en degrade",
-   "Aucun pack de Coran n'est efface"
+   "Le widget en verre devient du vrai verre : fond floute, teinte marine 30% et degrade sombre interieur pour un texte lisible sur tout fond",
+   "Radio du Coran : boutons fermer et recharger de 48dp avec 16dp d'ecart"
   ]
  }
 }
