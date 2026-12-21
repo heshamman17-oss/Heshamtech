@@ -1,49 +1,49 @@
 {
-  "versionCode": 98,
-  "versionName": "4.4.32",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.32/Fajr-Al-Furqan-4.4.32.apk",
-  "sha256": "7c61770c89508f8c9d085fd36001ed3fa5387ec9eea4d51f42d36d49e9f33873",
-  "size": 21906793,
+  "versionCode": 99,
+  "versionName": "4.4.33",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.33/Fajr-Al-Furqan-4.4.33.apk",
+  "sha256": "45ce6cdf510f3c027a9f5cc7fe3e48693550e6aaf7d672bd63035e4defbdfd28",
+  "size": 21456234,
   "changelog": "changelog.json",
-  "notes": "• البسمله في المصحف بقت بحجم سطر آية بالظبط: الحجم مقاس من رموز الصفحة نفسها والسطر مرسوم جوّه صندوقه\n• تظليل مواقيت الصلاة: الحالية بلون وشريحة «الآن»، والقادمة بلون تاني وشريحة «القادمة»\n• فيديو الأذان: اللي تختاره هو اللي يتشغّل، والاختيار بيبدأ تحميله أوتوماتيك\n• الودجت: ألوان من ورق الحائط، معاينة حقيقية في القائمة، ومسافات وترتيب أوضح في صف المواقيت والآية",
-  "notesAr": "• البسمله في المصحف بقت بحجم سطر آية بالظبط: الحجم مقاس من رموز الصفحة نفسها والسطر مرسوم جوّه صندوقه\n• تظليل مواقيت الصلاة: الحالية بلون وشريحة «الآن»، والقادمة بلون تاني وشريحة «القادمة»\n• فيديو الأذان: اللي تختاره هو اللي يتشغّل، والاختيار بيبدأ تحميله أوتوماتيك\n• الودجت: ألوان من ورق الحائط، معاينة حقيقية في القائمة، ومسافات وترتيب أوضح في صف المواقيت والآية",
-  "notesEn": "• The mushaf basmala now matches an ayah line: its size is measured from the page's own glyph run and it is drawn inside its own line box\n• Prayer rows: the prayer in progress in one colour with a Now chip, the next in another with a Next chip\n• Adhan video: the clip you pick is the clip that plays, and picking one starts its download\n• Widgets: wallpaper palette, real previews in the picker, clearer spacing and hierarchy in the times row and the verse card",
+  "notes": "• إذاعة القرآن الكريم جوّه التطبيق: محطتان (القاهرة والسعودية) من فوق قائمة القراء، مع حالة لكل محطة وإعادة اتصال وإشعار في الخلفية\n• البسمله في المصحف بحجم سطر آية محسوب من ارتفاع سطرها، جوّه صندوقها\n• بين الشروق والظهر مفيش صلاة بتتعلّم «الآن»\n• شاشة الفتح بلون واحد من أول فريم، ومفيش أي رابط بيفتح جوّه التطبيق",
+  "notesAr": "• إذاعة القرآن الكريم جوّه التطبيق: محطتان (القاهرة والسعودية) من فوق قائمة القراء، مع حالة لكل محطة وإعادة اتصال وإشعار في الخلفية\n• البسمله في المصحف بحجم سطر آية محسوب من ارتفاع سطرها، جوّه صندوقها\n• بين الشروق والظهر مفيش صلاة بتتعلّم «الآن»\n• شاشة الفتح بلون واحد من أول فريم، ومفيش أي رابط بيفتح جوّه التطبيق",
+  "notesEn": "• Live Quran radio in the app: two stations (Cairo and Saudi Arabia) above the reciters list, with per-station state, auto-reconnect and a background notification\n• The mushaf basmala is sized from its own line height, inside its line box\n• No prayer is marked as now between sunrise and dhuhr\n• One colour from the first frame of the splash, and no link opens inside the app",
   "notesI18n": {
     "ar": [
-      "البسمله في المصحف بقت بحجم سطر آية بالظبط: الحجم مقاس من رموز الصفحة نفسها والسطر مرسوم جوّه صندوقه",
-      "تظليل مواقيت الصلاة: الحالية بلون وشريحة «الآن»، والقادمة بلون تاني وشريحة «القادمة»",
-      "فيديو الأذان: اللي تختاره هو اللي يتشغّل، والاختيار بيبدأ تحميله أوتوماتيك",
-      "الودجت: ألوان من ورق الحائط، معاينة حقيقية في القائمة، ومسافات وترتيب أوضح في صف المواقيت والآية"
+      "إذاعة القرآن الكريم جوّه التطبيق: محطتان (القاهرة والسعودية) من فوق قائمة القراء، مع حالة لكل محطة وإعادة اتصال وإشعار في الخلفية",
+      "البسمله في المصحف بحجم سطر آية محسوب من ارتفاع سطرها، جوّه صندوقها",
+      "بين الشروق والظهر مفيش صلاة بتتعلّم «الآن»",
+      "شاشة الفتح بلون واحد من أول فريم، ومفيش أي رابط بيفتح جوّه التطبيق"
     ],
     "en": [
-      "The mushaf basmala now matches an ayah line: its size is measured from the page's own glyph run and it is drawn inside its own line box",
-      "Prayer rows: the prayer in progress in one colour with a Now chip, the next in another with a Next chip",
-      "Adhan video: the clip you pick is the clip that plays, and picking one starts its download",
-      "Widgets: wallpaper palette, real previews in the picker, clearer spacing and hierarchy in the times row and the verse card"
+      "Live Quran radio in the app: two stations (Cairo and Saudi Arabia) above the reciters list, with per-station state, auto-reconnect and a background notification",
+      "The mushaf basmala is sized from its own line height, inside its line box",
+      "No prayer is marked as now between sunrise and dhuhr",
+      "One colour from the first frame of the splash, and no link opens inside the app"
     ],
     "fr": [
-      "The mushaf basmala now matches an ayah line: its size is measured from the page's own glyph run and it is drawn inside its own line box",
-      "Prayer rows: the prayer in progress in one colour with a Now chip, the next in another with a Next chip",
-      "Adhan video: the clip you pick is the clip that plays, and picking one starts its download",
-      "Widgets: wallpaper palette, real previews in the picker, clearer spacing and hierarchy in the times row and the verse card"
+      "Live Quran radio in the app: two stations (Cairo and Saudi Arabia) above the reciters list, with per-station state, auto-reconnect and a background notification",
+      "The mushaf basmala is sized from its own line height, inside its line box",
+      "No prayer is marked as now between sunrise and dhuhr",
+      "One colour from the first frame of the splash, and no link opens inside the app"
     ],
     "de": [
-      "The mushaf basmala now matches an ayah line: its size is measured from the page's own glyph run and it is drawn inside its own line box",
-      "Prayer rows: the prayer in progress in one colour with a Now chip, the next in another with a Next chip",
-      "Adhan video: the clip you pick is the clip that plays, and picking one starts its download",
-      "Widgets: wallpaper palette, real previews in the picker, clearer spacing and hierarchy in the times row and the verse card"
+      "Live Quran radio in the app: two stations (Cairo and Saudi Arabia) above the reciters list, with per-station state, auto-reconnect and a background notification",
+      "The mushaf basmala is sized from its own line height, inside its line box",
+      "No prayer is marked as now between sunrise and dhuhr",
+      "One colour from the first frame of the splash, and no link opens inside the app"
     ],
     "zh": [
-      "The mushaf basmala now matches an ayah line: its size is measured from the page's own glyph run and it is drawn inside its own line box",
-      "Prayer rows: the prayer in progress in one colour with a Now chip, the next in another with a Next chip",
-      "Adhan video: the clip you pick is the clip that plays, and picking one starts its download",
-      "Widgets: wallpaper palette, real previews in the picker, clearer spacing and hierarchy in the times row and the verse card"
+      "Live Quran radio in the app: two stations (Cairo and Saudi Arabia) above the reciters list, with per-station state, auto-reconnect and a background notification",
+      "The mushaf basmala is sized from its own line height, inside its line box",
+      "No prayer is marked as now between sunrise and dhuhr",
+      "One colour from the first frame of the splash, and no link opens inside the app"
     ],
     "ja": [
-      "The mushaf basmala now matches an ayah line: its size is measured from the page's own glyph run and it is drawn inside its own line box",
-      "Prayer rows: the prayer in progress in one colour with a Now chip, the next in another with a Next chip",
-      "Adhan video: the clip you pick is the clip that plays, and picking one starts its download",
-      "Widgets: wallpaper palette, real previews in the picker, clearer spacing and hierarchy in the times row and the verse card"
+      "Live Quran radio in the app: two stations (Cairo and Saudi Arabia) above the reciters list, with per-station state, auto-reconnect and a background notification",
+      "The mushaf basmala is sized from its own line height, inside its line box",
+      "No prayer is marked as now between sunrise and dhuhr",
+      "One colour from the first frame of the splash, and no link opens inside the app"
     ]
   }
 }
