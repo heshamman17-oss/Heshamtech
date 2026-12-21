@@ -1,43 +1,37 @@
 {
-  "versionCode": 88,
-  "versionName": "4.4.22",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.22/Fajr-Al-Furqan-4.4.22.apk",
-  "sha256": "33ff0cec2a67ae5ca8833369cb168ac4f33c14ea645c5156f245ecfad95277a4",
-  "size": 21893714,
+  "versionCode": 89,
+  "versionName": "4.4.23",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.23/Fajr-Al-Furqan-4.4.23.apk",
+  "sha256": "422c19714259700994030f82e29fa197a699e7b9f3b6a7dfca6143bd92b64a54",
+  "size": 21897965,
   "changelog": "changelog.json",
-  "notes": "• الـwatchdog بتاع فتح المصحف اتصلح: بيتلغي في نهاية الفتح الحقيقي وبيتأكد إن الـmain thread مش فاضي قبل ما يعتبر في تعليق، فمفيش dump وهمي تاني، ولو حصل تعليق حقيقي الـdump بيسمّي الفريم العالق\n• أيقونات هيدر التسبيح بقت أيقونات حقيقية (سطوع + تحديث) بوزن خط واحد ومفيش حلقة حوالين الزرار\n• الفوتر: القلب الذهبي بقى في النص تحت اسم «هشام مصطفي» بنفس اللون والحجم والتاب تارجت شغال",
-  "notesAr": "• الـwatchdog بتاع فتح المصحف اتصلح: بيتلغي في نهاية الفتح الحقيقي وبيتأكد إن الـmain thread مش فاضي قبل ما يعتبر في تعليق، فمفيش dump وهمي تاني، ولو حصل تعليق حقيقي الـdump بيسمّي الفريم العالق\n• أيقونات هيدر التسبيح بقت أيقونات حقيقية (سطوع + تحديث) بوزن خط واحد ومفيش حلقة حوالين الزرار\n• الفوتر: القلب الذهبي بقى في النص تحت اسم «هشام مصطفي» بنفس اللون والحجم والتاب تارجت شغال",
-  "notesEn": "• The mushaf watchdog was fixed: it is cancelled at the real end of the open and it checks that the main thread is not idle before treating anything as a freeze, so no more false dumps; a real stall names the stuck frame\n• The tasbih header icons are proper icons now (brightness and refresh) with one stroke weight and no ring around the button\n• Footer: the gold heart now sits centred directly under the name, same colour, size and working tap target",
+  "notes": "• أيقونات هيدر التسبيح بقت أيقونات Material قياسية كـvector drawables حقيقية جوه التطبيق (wb_sunny للسطوع و refresh لإعادة الضبط)، بلون ذهبي وحجم 24dp بدون أي شكل مرسوم بالإيد\n• نافذة تصفير العداد: الزرين بقى بينهم فراغ 12dp حقيقي وبقوا متساويين في العرض، مفيش حد مشترك بينهم",
+  "notesAr": "• أيقونات هيدر التسبيح بقت أيقونات Material قياسية كـvector drawables حقيقية جوه التطبيق (wb_sunny للسطوع و refresh لإعادة الضبط)، بلون ذهبي وحجم 24dp بدون أي شكل مرسوم بالإيد\n• نافذة تصفير العداد: الزرين بقى بينهم فراغ 12dp حقيقي وبقوا متساويين في العرض، مفيش حد مشترك بينهم",
+  "notesEn": "• The tasbih header icons are standard Material vector drawables now (wb_sunny for brightness, refresh for reset), gold, 24dp, with no hand-drawn shapes\n• The reset dialog buttons now have a real 12dp gap between them and equal widths, with no shared edge",
   "notesI18n": {
     "ar": [
-      "الـwatchdog بتاع فتح المصحف اتصلح: بيتلغي في نهاية الفتح الحقيقي وبيتأكد إن الـmain thread مش فاضي قبل ما يعتبر في تعليق، فمفيش dump وهمي تاني، ولو حصل تعليق حقيقي الـdump بيسمّي الفريم العالق",
-      "أيقونات هيدر التسبيح بقت أيقونات حقيقية (سطوع + تحديث) بوزن خط واحد ومفيش حلقة حوالين الزرار",
-      "الفوتر: القلب الذهبي بقى في النص تحت اسم «هشام مصطفي» بنفس اللون والحجم والتاب تارجت شغال"
+      "أيقونات هيدر التسبيح بقت أيقونات Material قياسية كـvector drawables حقيقية جوه التطبيق (wb_sunny للسطوع و refresh لإعادة الضبط)، بلون ذهبي وحجم 24dp بدون أي شكل مرسوم بالإيد",
+      "نافذة تصفير العداد: الزرين بقى بينهم فراغ 12dp حقيقي وبقوا متساويين في العرض، مفيش حد مشترك بينهم"
     ],
     "en": [
-      "The mushaf watchdog was fixed: it is cancelled at the real end of the open and it checks that the main thread is not idle before treating anything as a freeze, so no more false dumps; a real stall names the stuck frame",
-      "The tasbih header icons are proper icons now (brightness and refresh) with one stroke weight and no ring around the button",
-      "Footer: the gold heart now sits centred directly under the name, same colour, size and working tap target"
+      "The tasbih header icons are standard Material vector drawables now (wb_sunny for brightness, refresh for reset), gold, 24dp, with no hand-drawn shapes",
+      "The reset dialog buttons now have a real 12dp gap between them and equal widths, with no shared edge"
     ],
     "fr": [
-      "The mushaf watchdog was fixed: it is cancelled at the real end of the open and it checks that the main thread is not idle before treating anything as a freeze, so no more false dumps; a real stall names the stuck frame",
-      "The tasbih header icons are proper icons now (brightness and refresh) with one stroke weight and no ring around the button",
-      "Footer: the gold heart now sits centred directly under the name, same colour, size and working tap target"
+      "The tasbih header icons are standard Material vector drawables now (wb_sunny for brightness, refresh for reset), gold, 24dp, with no hand-drawn shapes",
+      "The reset dialog buttons now have a real 12dp gap between them and equal widths, with no shared edge"
     ],
     "de": [
-      "The mushaf watchdog was fixed: it is cancelled at the real end of the open and it checks that the main thread is not idle before treating anything as a freeze, so no more false dumps; a real stall names the stuck frame",
-      "The tasbih header icons are proper icons now (brightness and refresh) with one stroke weight and no ring around the button",
-      "Footer: the gold heart now sits centred directly under the name, same colour, size and working tap target"
+      "The tasbih header icons are standard Material vector drawables now (wb_sunny for brightness, refresh for reset), gold, 24dp, with no hand-drawn shapes",
+      "The reset dialog buttons now have a real 12dp gap between them and equal widths, with no shared edge"
     ],
     "zh": [
-      "The mushaf watchdog was fixed: it is cancelled at the real end of the open and it checks that the main thread is not idle before treating anything as a freeze, so no more false dumps; a real stall names the stuck frame",
-      "The tasbih header icons are proper icons now (brightness and refresh) with one stroke weight and no ring around the button",
-      "Footer: the gold heart now sits centred directly under the name, same colour, size and working tap target"
+      "The tasbih header icons are standard Material vector drawables now (wb_sunny for brightness, refresh for reset), gold, 24dp, with no hand-drawn shapes",
+      "The reset dialog buttons now have a real 12dp gap between them and equal widths, with no shared edge"
     ],
     "ja": [
-      "The mushaf watchdog was fixed: it is cancelled at the real end of the open and it checks that the main thread is not idle before treating anything as a freeze, so no more false dumps; a real stall names the stuck frame",
-      "The tasbih header icons are proper icons now (brightness and refresh) with one stroke weight and no ring around the button",
-      "Footer: the gold heart now sits centred directly under the name, same colour, size and working tap target"
+      "The tasbih header icons are standard Material vector drawables now (wb_sunny for brightness, refresh for reset), gold, 24dp, with no hand-drawn shapes",
+      "The reset dialog buttons now have a real 12dp gap between them and equal widths, with no shared edge"
     ]
   }
 }
