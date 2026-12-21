@@ -1358,5 +1358,39 @@
       "Seite 77 in 1421 wieder 15 Zeilen",
       "1405 ist unveraendert"
     ]
+  },
+  "4.4.53": {
+    "ar": [
+      "داتا المصحف الملوّن رجعت لنسخة 4.4.51 المصلّحة (بلا الصفحات المكسورة اللي كانت في داتا 3.3.7)",
+      "البسملة في الملوّن بتترسم بجليفات خط الصفحة الملوّن نفسه — مش بخط تاني وسط الصفحة",
+      "بانر السورة بقى بيطلع لكل الـ١١٤ سورة، بما فيهم ٨٠ و٨٦ اللي كانوا ناقصين",
+      "اختيار شكل المصحف: لو الملفات مش متحملة، التطبيق بيفضل على اختيارك ويطلب التنزيل، ومبيرسمش مصحف تاني مكانه",
+      "مسح المصاحف المتحملة بقى على ثريد خلفي، فمفيش تعليق وقت الفتح",
+      "١٤٠٥ زي ما هو"
+    ],
+    "en": [
+      "The coloured mushaf data is back on the fixed 4.4.51 set (without the broken pages 3.3.7's data carried)",
+      "The coloured basmala is drawn with the coloured page font's own glyphs, never in another font",
+      "The surah banner now appears for all 114 surahs, including 80 and 86",
+      "Mushaf style choice: with the pack missing the app keeps your choice and asks for the download instead of drawing another mushaf",
+      "The one-time wipe of downloaded packs runs on a background thread, so launch never hangs",
+      "1405 is untouched"
+    ],
+    "fr": [
+      "Donnees du mushaf colore de nouveau sur le jeu corrige de la 4.4.51",
+      "La basmala coloree est dessinee avec la police de la page",
+      "Bandeau pour les 114 sourates, y compris 80 et 86",
+      "Le choix de style est conserve et demande le telechargement",
+      "L'effacement se fait en arriere-plan",
+      "1405 est inchange"
+    ],
+    "de": [
+      "Daten des farbigen Mushafs wieder auf dem korrigierten Satz der 4.4.51",
+      "Die farbige Basmala nutzt die Schrift der Seite",
+      "Banner fuer alle 114 Suren, auch 80 und 86",
+      "Die Stilwahl bleibt und verlangt den Download",
+      "Loeschen laeuft im Hintergrund",
+      "1405 ist unveraendert"
+    ]
   }
 }
