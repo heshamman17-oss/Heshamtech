@@ -1306,5 +1306,27 @@
       "Die 1421-Basmala ist wieder auf dem Pfad der 4.4.40: normaler arabischer Text in amiri_quran",
       "1405 ist unveraendert"
     ]
+  },
+  "4.4.51": {
+    "ar": [
+      "المصحف الملوّن (١٤٤١): بانر السورة بيترسم من الكود مرة واحدة عند كل فتح سورة، وسطر الداتا اللي كان بيطلع «بِسْمِ» لوحده فوق البسملة اتخطّى — البسملة مرة واحدة من بيانات الصفحة والآيات كاملة",
+      "١٤٢١: حجم البسملة اتظبط على حبر سطر الآية نفسه بدل ما كانت أكبر منه بحوالي ٦٠٪",
+      "١٤٠٥ زي ما هو"
+    ],
+    "en": [
+      "Coloured mushaf (1441): the surah banner is drawn from code once per surah opening, and the data line that showed «بِسْمِ» alone above the basmala is skipped; the basmala comes once from the page data and every ayah is intact",
+      "1421: the basmala is sized to the ayah line's own ink instead of running about 60% larger",
+      "1405 is untouched"
+    ],
+    "fr": [
+      "Mushaf colore (1441) : bandeau dessine une fois par ouverture de sourate, ligne de donnee «bism» ignoree, basmala une fois depuis les donnees",
+      "1421 : la basmala est dimensionnee sur l'encre de la ligne de verset",
+      "1405 est inchange"
+    ],
+    "de": [
+      "Farbiger Mushaf (1441): Banner einmal pro Surenbeginn aus dem Code, die Datenspalte mit «bism» wird uebersprungen, Basmala einmal aus den Daten",
+      "1421: Die Basmala entspricht der Tinte der Verszeile",
+      "1405 ist unveraendert"
+    ]
   }
 }
