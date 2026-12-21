@@ -1,31 +1,43 @@
 {
-  "versionCode": 92,
-  "versionName": "4.4.26",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.26/Fajr-Al-Furqan-4.4.26.apk",
-  "sha256": "f580be7c01745918a62b54cf77a3532045dd135e35f7d71503d7f182466b8253",
+  "versionCode": 93,
+  "versionName": "4.4.27",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.27/Fajr-Al-Furqan-4.4.27.apk",
+  "sha256": "bed4948af0e9247bbe5f65cd3b7e3d5ae0d5689c3f0c2ebfea4fa87f21d53413",
   "size": 21898113,
   "changelog": "changelog.json",
-  "notes": "• البسمله في المصحف: السطر اللي كان بيتكتب أكبر من سطور الصفحة ويتمدّد على عرضها بقى بيتقاس قبل الرسم ولو أوسع من مساحة المحتوى بيتصغّر بالنسبة اللي تخليه يدخل بالظبط — تصغير بس، مفيش تكبير ومفيش تغيير في أي سطر تاني",
-  "notesAr": "• البسمله في المصحف: السطر اللي كان بيتكتب أكبر من سطور الصفحة ويتمدّد على عرضها بقى بيتقاس قبل الرسم ولو أوسع من مساحة المحتوى بيتصغّر بالنسبة اللي تخليه يدخل بالظبط — تصغير بس، مفيش تكبير ومفيش تغيير في أي سطر تاني",
-  "notesEn": "• The mushaf basmala line: it is measured before drawing now, and if it is wider than the content box it is scaled down by exactly the ratio that makes it fit, shrink only, with no other line touched",
+  "notes": "• إصلاح التحديث من داخل التطبيق: التثبيت بقى عن طريق جلسة تثبيت النظام (PackageInstaller) اللي بتفتح شاشة التثبيت الرسمية مباشرة بدل مسار مجلد التنزيلات\n• أي خطوة تفشل بقى ليها رسالة على الشاشة بسببها بدل ما التطبيق يقفل بصمت، وملف التحديث الناقص بيطلب إعادة تحميل\n• التحميل بيتأكد من الحجم الكامل ومن البصمة قبل التثبيت",
+  "notesAr": "• إصلاح التحديث من داخل التطبيق: التثبيت بقى عن طريق جلسة تثبيت النظام (PackageInstaller) اللي بتفتح شاشة التثبيت الرسمية مباشرة بدل مسار مجلد التنزيلات\n• أي خطوة تفشل بقى ليها رسالة على الشاشة بسببها بدل ما التطبيق يقفل بصمت، وملف التحديث الناقص بيطلب إعادة تحميل\n• التحميل بيتأكد من الحجم الكامل ومن البصمة قبل التثبيت",
+  "notesEn": "• In-app update fixed: installation now uses a PackageInstaller session that opens the system install screen directly instead of the Downloads folder route\n• Any failing step now shows its reason on screen instead of closing silently, and an incomplete update file asks for a re-download\n• The download verifies the full size and the checksum before installing",
   "notesI18n": {
     "ar": [
-      "البسمله في المصحف: السطر اللي كان بيتكتب أكبر من سطور الصفحة ويتمدّد على عرضها بقى بيتقاس قبل الرسم ولو أوسع من مساحة المحتوى بيتصغّر بالنسبة اللي تخليه يدخل بالظبط — تصغير بس، مفيش تكبير ومفيش تغيير في أي سطر تاني"
+      "إصلاح التحديث من داخل التطبيق: التثبيت بقى عن طريق جلسة تثبيت النظام (PackageInstaller) اللي بتفتح شاشة التثبيت الرسمية مباشرة بدل مسار مجلد التنزيلات",
+      "أي خطوة تفشل بقى ليها رسالة على الشاشة بسببها بدل ما التطبيق يقفل بصمت، وملف التحديث الناقص بيطلب إعادة تحميل",
+      "التحميل بيتأكد من الحجم الكامل ومن البصمة قبل التثبيت"
     ],
     "en": [
-      "The mushaf basmala line: it is measured before drawing now, and if it is wider than the content box it is scaled down by exactly the ratio that makes it fit, shrink only, with no other line touched"
+      "In-app update fixed: installation now uses a PackageInstaller session that opens the system install screen directly instead of the Downloads folder route",
+      "Any failing step now shows its reason on screen instead of closing silently, and an incomplete update file asks for a re-download",
+      "The download verifies the full size and the checksum before installing"
     ],
     "fr": [
-      "The mushaf basmala line: it is measured before drawing now, and if it is wider than the content box it is scaled down by exactly the ratio that makes it fit, shrink only, with no other line touched"
+      "In-app update fixed: installation now uses a PackageInstaller session that opens the system install screen directly instead of the Downloads folder route",
+      "Any failing step now shows its reason on screen instead of closing silently, and an incomplete update file asks for a re-download",
+      "The download verifies the full size and the checksum before installing"
     ],
     "de": [
-      "The mushaf basmala line: it is measured before drawing now, and if it is wider than the content box it is scaled down by exactly the ratio that makes it fit, shrink only, with no other line touched"
+      "In-app update fixed: installation now uses a PackageInstaller session that opens the system install screen directly instead of the Downloads folder route",
+      "Any failing step now shows its reason on screen instead of closing silently, and an incomplete update file asks for a re-download",
+      "The download verifies the full size and the checksum before installing"
     ],
     "zh": [
-      "The mushaf basmala line: it is measured before drawing now, and if it is wider than the content box it is scaled down by exactly the ratio that makes it fit, shrink only, with no other line touched"
+      "In-app update fixed: installation now uses a PackageInstaller session that opens the system install screen directly instead of the Downloads folder route",
+      "Any failing step now shows its reason on screen instead of closing silently, and an incomplete update file asks for a re-download",
+      "The download verifies the full size and the checksum before installing"
     ],
     "ja": [
-      "The mushaf basmala line: it is measured before drawing now, and if it is wider than the content box it is scaled down by exactly the ratio that makes it fit, shrink only, with no other line touched"
+      "In-app update fixed: installation now uses a PackageInstaller session that opens the system install screen directly instead of the Downloads folder route",
+      "Any failing step now shows its reason on screen instead of closing silently, and an incomplete update file asks for a re-download",
+      "The download verifies the full size and the checksum before installing"
     ]
   }
 }
