@@ -1,61 +1,61 @@
 {
-  "versionCode": 75,
-  "versionName": "4.4.9",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.9/Fajr-Al-Furqan-4.4.9.apk",
-  "sha256": "9e11878ed68f4cb83521882d0ef7c66f049405aef98982b02df1bd93b19545c4",
-  "size": 20623740,
+  "versionCode": 76,
+  "versionName": "4.4.10",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.10/Fajr-Al-Furqan-4.4.10.apk",
+  "sha256": "c79c9db825aba16629b2604d7bea12f6e834a82d2a2c6aa79a2d7d98530880ef",
+  "size": 22057461,
   "changelog": "changelog.json",
-  "notes": "• السبحة الإلكترونية اتعاد تصميمها: هيدر RTL فيه العنوان وأيقونتين دائريتين (تصفير بتأكيد + تخصيص)، شريط أذكار أفقي بتدرّج اختفاء والذكر النشط ذهبي، الذكر بخط كبير فوق زر العداد، حلقة تقدّم بتتحرك بنعومة، نص فرعي «27 / 33» أو «بلا هدف»، شريط أهداف سريع، وصف اختصارات سفلي\n• كل إعدادات التخصيص اتنقلت لشيت سفلي: اللون والشكل والسبحة العائمة بحجم بنسبة مئوية لحظية، مع مراعاة insets\n• الأرقام كلها إنجليزية 0-9 في الشاشة والشيت\n• إصلاح تغطية آخر عنصر في كل التابات: الحشو السفلي بيتحسب تاني بعد ما البار ياخد ارتفاعه الحقيقي، فسطر الحقوق واسم المطور بقى يبان كامل فوق البار. البار نفسه ماتغيرش\n• سطر «المطور — هشام مصطفي» في الروابط وبيفتح شاشة «عن التطبيق»\n• إصلاح مشغل معاينة فيديو الأذان: المعاينة شغالة على المسارات التلاتة وأي فشل بيظهر كرسالة جوه المشغل",
-  "notesAr": "• السبحة الإلكترونية اتعاد تصميمها: هيدر RTL فيه العنوان وأيقونتين دائريتين (تصفير بتأكيد + تخصيص)، شريط أذكار أفقي بتدرّج اختفاء والذكر النشط ذهبي، الذكر بخط كبير فوق زر العداد، حلقة تقدّم بتتحرك بنعومة، نص فرعي «27 / 33» أو «بلا هدف»، شريط أهداف سريع، وصف اختصارات سفلي\n• كل إعدادات التخصيص اتنقلت لشيت سفلي: اللون والشكل والسبحة العائمة بحجم بنسبة مئوية لحظية، مع مراعاة insets\n• الأرقام كلها إنجليزية 0-9 في الشاشة والشيت\n• إصلاح تغطية آخر عنصر في كل التابات: الحشو السفلي بيتحسب تاني بعد ما البار ياخد ارتفاعه الحقيقي، فسطر الحقوق واسم المطور بقى يبان كامل فوق البار. البار نفسه ماتغيرش\n• سطر «المطور — هشام مصطفي» في الروابط وبيفتح شاشة «عن التطبيق»\n• إصلاح مشغل معاينة فيديو الأذان: المعاينة شغالة على المسارات التلاتة وأي فشل بيظهر كرسالة جوه المشغل",
-  "notesEn": "• The tasbih screen was redesigned: RTL header with a title and two round buttons (reset with confirmation, customize), a dhikr strip with soft edge fades and a gold active chip, the dhikr in large type above the counter, a smoothly animated progress ring, a sub label such as 27 / 33 or No target, a quick target row, and a bottom shortcut row\n• All customization moved into a bottom sheet: color, shape, and the floating tasbih with a live percentage size, honoring navigation insets\n• All numbers use Western digits 0-9 on the screen and in the sheet\n• Fixed the last item being covered by the bar on every tab: bottom padding is recomputed once the bar has its real height, so the credits and developer name show fully above the bar. The bar itself is unchanged\n• A Developer - Hesham Mostafa row in the links section that opens the About the app screen\n• Fixed the adhan video preview player: preview works on all three sources and a failure shows a message inside the player",
+  "notes": "• قايمة فيديوهات الأذان اتبنت من جديد بالفيديوهات التلاتة المعتمدة: مسجد وقت الفجر، مصحف مفتوح، فانوس ومحراب — التلاتة جوه التطبيق وبتشتغل أوفلاين، وكل واحد ليه صورة مصغّرة متولّدة من الفيديو\n• إصلاح كروت القايمة: عمود الاسم والحالة والأزرار كان بعرض صفر فماكانش بيترسم — بقى بعرض مرن، والكارت ارتفاعه طبيعي (ثامبنيل 88×56 + الاسم + الحالة + أزرار)\n• الهيدر ثابت فوق (العنوان + الشرح + زر الإغلاق) من غير فراغ ميت ولا نص مقصوص، والحشو السفلي بيغطي البار العائم\n• مفيش كارت فاضي ولا سبينر دايم، ومفيش أي طلب شبكة لتحميل القايمة\n• شاشة المعاينة بنسبة الفيديو الصحيحة بدل 9:16 المحشور، وبتقفل بمفتاح الرجوع أو ×، وأي فشل بيظهر كرسالة جوه المشغل\n• الفيديوهات مضغوطة (720×1280) عشان حجم الـAPK ما يزيدش عن 22 ميجا تقريبًا",
+  "notesAr": "• قايمة فيديوهات الأذان اتبنت من جديد بالفيديوهات التلاتة المعتمدة: مسجد وقت الفجر، مصحف مفتوح، فانوس ومحراب — التلاتة جوه التطبيق وبتشتغل أوفلاين، وكل واحد ليه صورة مصغّرة متولّدة من الفيديو\n• إصلاح كروت القايمة: عمود الاسم والحالة والأزرار كان بعرض صفر فماكانش بيترسم — بقى بعرض مرن، والكارت ارتفاعه طبيعي (ثامبنيل 88×56 + الاسم + الحالة + أزرار)\n• الهيدر ثابت فوق (العنوان + الشرح + زر الإغلاق) من غير فراغ ميت ولا نص مقصوص، والحشو السفلي بيغطي البار العائم\n• مفيش كارت فاضي ولا سبينر دايم، ومفيش أي طلب شبكة لتحميل القايمة\n• شاشة المعاينة بنسبة الفيديو الصحيحة بدل 9:16 المحشور، وبتقفل بمفتاح الرجوع أو ×، وأي فشل بيظهر كرسالة جوه المشغل\n• الفيديوهات مضغوطة (720×1280) عشان حجم الـAPK ما يزيدش عن 22 ميجا تقريبًا",
+  "notesEn": "• The Adhan video list is rebuilt around the three approved clips: Mosque at dawn, Open mushaf, Lantern and mihrab - all inside the app and working offline, each with a thumbnail taken from the clip itself\n• Fixed the list cards: the name, state and buttons column had zero width and never rendered - it now flexes, with a natural card height (88x56 thumbnail, name, state, buttons)\n• The header stays fixed (title, one-line description, close button) with no dead space or clipped text, and the bottom padding clears the floating bar\n• No empty card and no permanent spinner, and the list makes no network request at all\n• The preview screen now uses the video's real aspect ratio instead of a squashed 9:16 box, closes with back or the close button, and any failure shows a message inside the player\n• Clips are re-encoded at 720x1280 so the APK stays around 22 MB",
   "notesI18n": {
     "ar": [
-      "السبحة الإلكترونية اتعاد تصميمها: هيدر RTL فيه العنوان وأيقونتين دائريتين (تصفير بتأكيد + تخصيص)، شريط أذكار أفقي بتدرّج اختفاء والذكر النشط ذهبي، الذكر بخط كبير فوق زر العداد، حلقة تقدّم بتتحرك بنعومة، نص فرعي «27 / 33» أو «بلا هدف»، شريط أهداف سريع، وصف اختصارات سفلي",
-      "كل إعدادات التخصيص اتنقلت لشيت سفلي: اللون والشكل والسبحة العائمة بحجم بنسبة مئوية لحظية، مع مراعاة insets",
-      "الأرقام كلها إنجليزية 0-9 في الشاشة والشيت",
-      "إصلاح تغطية آخر عنصر في كل التابات: الحشو السفلي بيتحسب تاني بعد ما البار ياخد ارتفاعه الحقيقي، فسطر الحقوق واسم المطور بقى يبان كامل فوق البار. البار نفسه ماتغيرش",
-      "سطر «المطور — هشام مصطفي» في الروابط وبيفتح شاشة «عن التطبيق»",
-      "إصلاح مشغل معاينة فيديو الأذان: المعاينة شغالة على المسارات التلاتة وأي فشل بيظهر كرسالة جوه المشغل"
+      "قايمة فيديوهات الأذان اتبنت من جديد بالفيديوهات التلاتة المعتمدة: مسجد وقت الفجر، مصحف مفتوح، فانوس ومحراب — التلاتة جوه التطبيق وبتشتغل أوفلاين، وكل واحد ليه صورة مصغّرة متولّدة من الفيديو",
+      "إصلاح كروت القايمة: عمود الاسم والحالة والأزرار كان بعرض صفر فماكانش بيترسم — بقى بعرض مرن، والكارت ارتفاعه طبيعي (ثامبنيل 88×56 + الاسم + الحالة + أزرار)",
+      "الهيدر ثابت فوق (العنوان + الشرح + زر الإغلاق) من غير فراغ ميت ولا نص مقصوص، والحشو السفلي بيغطي البار العائم",
+      "مفيش كارت فاضي ولا سبينر دايم، ومفيش أي طلب شبكة لتحميل القايمة",
+      "شاشة المعاينة بنسبة الفيديو الصحيحة بدل 9:16 المحشور، وبتقفل بمفتاح الرجوع أو ×، وأي فشل بيظهر كرسالة جوه المشغل",
+      "الفيديوهات مضغوطة (720×1280) عشان حجم الـAPK ما يزيدش عن 22 ميجا تقريبًا"
     ],
     "en": [
-      "The tasbih screen was redesigned: RTL header with a title and two round buttons (reset with confirmation, customize), a dhikr strip with soft edge fades and a gold active chip, the dhikr in large type above the counter, a smoothly animated progress ring, a sub label such as 27 / 33 or No target, a quick target row, and a bottom shortcut row",
-      "All customization moved into a bottom sheet: color, shape, and the floating tasbih with a live percentage size, honoring navigation insets",
-      "All numbers use Western digits 0-9 on the screen and in the sheet",
-      "Fixed the last item being covered by the bar on every tab: bottom padding is recomputed once the bar has its real height, so the credits and developer name show fully above the bar. The bar itself is unchanged",
-      "A Developer - Hesham Mostafa row in the links section that opens the About the app screen",
-      "Fixed the adhan video preview player: preview works on all three sources and a failure shows a message inside the player"
+      "The Adhan video list is rebuilt around the three approved clips: Mosque at dawn, Open mushaf, Lantern and mihrab - all inside the app and working offline, each with a thumbnail taken from the clip itself",
+      "Fixed the list cards: the name, state and buttons column had zero width and never rendered - it now flexes, with a natural card height (88x56 thumbnail, name, state, buttons)",
+      "The header stays fixed (title, one-line description, close button) with no dead space or clipped text, and the bottom padding clears the floating bar",
+      "No empty card and no permanent spinner, and the list makes no network request at all",
+      "The preview screen now uses the video's real aspect ratio instead of a squashed 9:16 box, closes with back or the close button, and any failure shows a message inside the player",
+      "Clips are re-encoded at 720x1280 so the APK stays around 22 MB"
     ],
     "fr": [
-      "The tasbih screen was redesigned: RTL header with a title and two round buttons (reset with confirmation, customize), a dhikr strip with soft edge fades and a gold active chip, the dhikr in large type above the counter, a smoothly animated progress ring, a sub label such as 27 / 33 or No target, a quick target row, and a bottom shortcut row",
-      "All customization moved into a bottom sheet: color, shape, and the floating tasbih with a live percentage size, honoring navigation insets",
-      "All numbers use Western digits 0-9 on the screen and in the sheet",
-      "Fixed the last item being covered by the bar on every tab: bottom padding is recomputed once the bar has its real height, so the credits and developer name show fully above the bar. The bar itself is unchanged",
-      "A Developer - Hesham Mostafa row in the links section that opens the About the app screen",
-      "Fixed the adhan video preview player: preview works on all three sources and a failure shows a message inside the player"
+      "The Adhan video list is rebuilt around the three approved clips: Mosque at dawn, Open mushaf, Lantern and mihrab - all inside the app and working offline, each with a thumbnail taken from the clip itself",
+      "Fixed the list cards: the name, state and buttons column had zero width and never rendered - it now flexes, with a natural card height (88x56 thumbnail, name, state, buttons)",
+      "The header stays fixed (title, one-line description, close button) with no dead space or clipped text, and the bottom padding clears the floating bar",
+      "No empty card and no permanent spinner, and the list makes no network request at all",
+      "The preview screen now uses the video's real aspect ratio instead of a squashed 9:16 box, closes with back or the close button, and any failure shows a message inside the player",
+      "Clips are re-encoded at 720x1280 so the APK stays around 22 MB"
     ],
     "de": [
-      "The tasbih screen was redesigned: RTL header with a title and two round buttons (reset with confirmation, customize), a dhikr strip with soft edge fades and a gold active chip, the dhikr in large type above the counter, a smoothly animated progress ring, a sub label such as 27 / 33 or No target, a quick target row, and a bottom shortcut row",
-      "All customization moved into a bottom sheet: color, shape, and the floating tasbih with a live percentage size, honoring navigation insets",
-      "All numbers use Western digits 0-9 on the screen and in the sheet",
-      "Fixed the last item being covered by the bar on every tab: bottom padding is recomputed once the bar has its real height, so the credits and developer name show fully above the bar. The bar itself is unchanged",
-      "A Developer - Hesham Mostafa row in the links section that opens the About the app screen",
-      "Fixed the adhan video preview player: preview works on all three sources and a failure shows a message inside the player"
+      "The Adhan video list is rebuilt around the three approved clips: Mosque at dawn, Open mushaf, Lantern and mihrab - all inside the app and working offline, each with a thumbnail taken from the clip itself",
+      "Fixed the list cards: the name, state and buttons column had zero width and never rendered - it now flexes, with a natural card height (88x56 thumbnail, name, state, buttons)",
+      "The header stays fixed (title, one-line description, close button) with no dead space or clipped text, and the bottom padding clears the floating bar",
+      "No empty card and no permanent spinner, and the list makes no network request at all",
+      "The preview screen now uses the video's real aspect ratio instead of a squashed 9:16 box, closes with back or the close button, and any failure shows a message inside the player",
+      "Clips are re-encoded at 720x1280 so the APK stays around 22 MB"
     ],
     "zh": [
-      "The tasbih screen was redesigned: RTL header with a title and two round buttons (reset with confirmation, customize), a dhikr strip with soft edge fades and a gold active chip, the dhikr in large type above the counter, a smoothly animated progress ring, a sub label such as 27 / 33 or No target, a quick target row, and a bottom shortcut row",
-      "All customization moved into a bottom sheet: color, shape, and the floating tasbih with a live percentage size, honoring navigation insets",
-      "All numbers use Western digits 0-9 on the screen and in the sheet",
-      "Fixed the last item being covered by the bar on every tab: bottom padding is recomputed once the bar has its real height, so the credits and developer name show fully above the bar. The bar itself is unchanged",
-      "A Developer - Hesham Mostafa row in the links section that opens the About the app screen",
-      "Fixed the adhan video preview player: preview works on all three sources and a failure shows a message inside the player"
+      "The Adhan video list is rebuilt around the three approved clips: Mosque at dawn, Open mushaf, Lantern and mihrab - all inside the app and working offline, each with a thumbnail taken from the clip itself",
+      "Fixed the list cards: the name, state and buttons column had zero width and never rendered - it now flexes, with a natural card height (88x56 thumbnail, name, state, buttons)",
+      "The header stays fixed (title, one-line description, close button) with no dead space or clipped text, and the bottom padding clears the floating bar",
+      "No empty card and no permanent spinner, and the list makes no network request at all",
+      "The preview screen now uses the video's real aspect ratio instead of a squashed 9:16 box, closes with back or the close button, and any failure shows a message inside the player",
+      "Clips are re-encoded at 720x1280 so the APK stays around 22 MB"
     ],
     "ja": [
-      "The tasbih screen was redesigned: RTL header with a title and two round buttons (reset with confirmation, customize), a dhikr strip with soft edge fades and a gold active chip, the dhikr in large type above the counter, a smoothly animated progress ring, a sub label such as 27 / 33 or No target, a quick target row, and a bottom shortcut row",
-      "All customization moved into a bottom sheet: color, shape, and the floating tasbih with a live percentage size, honoring navigation insets",
-      "All numbers use Western digits 0-9 on the screen and in the sheet",
-      "Fixed the last item being covered by the bar on every tab: bottom padding is recomputed once the bar has its real height, so the credits and developer name show fully above the bar. The bar itself is unchanged",
-      "A Developer - Hesham Mostafa row in the links section that opens the About the app screen",
-      "Fixed the adhan video preview player: preview works on all three sources and a failure shows a message inside the player"
+      "The Adhan video list is rebuilt around the three approved clips: Mosque at dawn, Open mushaf, Lantern and mihrab - all inside the app and working offline, each with a thumbnail taken from the clip itself",
+      "Fixed the list cards: the name, state and buttons column had zero width and never rendered - it now flexes, with a natural card height (88x56 thumbnail, name, state, buttons)",
+      "The header stays fixed (title, one-line description, close button) with no dead space or clipped text, and the bottom padding clears the floating bar",
+      "No empty card and no permanent spinner, and the list makes no network request at all",
+      "The preview screen now uses the video's real aspect ratio instead of a squashed 9:16 box, closes with back or the close button, and any failure shows a message inside the player",
+      "Clips are re-encoded at 720x1280 so the APK stays around 22 MB"
     ]
   }
 }
