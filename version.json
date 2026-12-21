@@ -1,27 +1,23 @@
 {
- "versionCode": 111,
- "versionName": "4.4.45",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.45/Fajr-Al-Furqan-4.4.45.apk",
- "sha256": "bec49f8619f71f9c5385ad53de50ddeb2d8b74bf3c34ef54a49a7b9c066f3f31",
+ "versionCode": 112,
+ "versionName": "4.4.46",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.46/Fajr-Al-Furqan-4.4.46.apk",
+ "sha256": "68ff3a139d92ddb8727800276f8414143b318dfe54310d79d172f06d237e40b4",
  "size": 21480879,
  "changelog": "changelog.json",
- "notes": "• الشريط السفلي العائم مبقاش يظهر فوق شاشة الإذاعة: بيتخفي وهي مفتوحة ويرجع أول ما تقفلها\n• المشغّل الصغير بقى ظاهر تحت القائمة على طول، وآخر محطة بتتسجّل وترجع تظهر لما تفتح الشاشة تاني\n• زرار تحديث (⟳) في شريط الإذاعة بيعيد الاتصال بالمحطة الشغالة ويحدّث القائمة\n• آخر كارت في قائمة المحطات بقى بيظهر كامل فوق المشغّل الصغير بدل ما يتقص وراه\n• نفس الإصلاح في شاشة «عن التطبيق» ومعرض فيديو الأذان — الشريط مش بيغطيهم",
- "notesAr": "• الشريط السفلي العائم مبقاش يظهر فوق شاشة الإذاعة: بيتخفي وهي مفتوحة ويرجع أول ما تقفلها\n• المشغّل الصغير بقى ظاهر تحت القائمة على طول، وآخر محطة بتتسجّل وترجع تظهر لما تفتح الشاشة تاني\n• زرار تحديث (⟳) في شريط الإذاعة بيعيد الاتصال بالمحطة الشغالة ويحدّث القائمة\n• آخر كارت في قائمة المحطات بقى بيظهر كامل فوق المشغّل الصغير بدل ما يتقص وراه\n• نفس الإصلاح في شاشة «عن التطبيق» ومعرض فيديو الأذان — الشريط مش بيغطيهم",
- "notesEn": "• The floating bottom bar no longer sits over the radio screen: it hides while the screen is open and comes back when it closes\n• The mini player is always visible under the list, and the last station is remembered and shown again when the screen opens\n• A refresh button in the radio header reconnects the station that is on air and reloads the list\n• The last station card now scrolls fully into view above the mini player instead of being clipped behind it\n• The same fix on the About screen and the adhan video gallery: the bar no longer covers them",
+ "notes": "• زرار الرجوع في التلفون بقى يقفل شاشة الإذاعة ويرجعك لقسم القرآن زي ما فتحتها، ومش بيطلّع من التطبيق\n• نفس الحاجة في شاشة «عن التطبيق» ومعرض فيديو الأذان: الرجوع بيقفلهم ويرجّع الشريط السفلي مكانه\n• المصحف ليه سلوكه القديم في الرجوع زي ما هو",
+ "notesAr": "• زرار الرجوع في التلفون بقى يقفل شاشة الإذاعة ويرجعك لقسم القرآن زي ما فتحتها، ومش بيطلّع من التطبيق\n• نفس الحاجة في شاشة «عن التطبيق» ومعرض فيديو الأذان: الرجوع بيقفلهم ويرجّع الشريط السفلي مكانه\n• المصحف ليه سلوكه القديم في الرجوع زي ما هو",
+ "notesEn": "• The phone's back button now closes the radio screen and returns to the Quran section it was opened from, instead of leaving the app\n• The same on the About screen and the adhan video gallery: back closes them and restores the bottom bar\n• The mushaf reader keeps its own back behaviour",
  "notesI18n": {
   "ar": [
-   "الشريط السفلي العائم مبقاش يظهر فوق شاشة الإذاعة: بيتخفي وهي مفتوحة ويرجع أول ما تقفلها",
-   "المشغّل الصغير بقى ظاهر تحت القائمة على طول، وآخر محطة بتتسجّل وترجع تظهر لما تفتح الشاشة تاني",
-   "زرار تحديث (⟳) في شريط الإذاعة بيعيد الاتصال بالمحطة الشغالة ويحدّث القائمة",
-   "آخر كارت في قائمة المحطات بقى بيظهر كامل فوق المشغّل الصغير بدل ما يتقص وراه",
-   "نفس الإصلاح في شاشة «عن التطبيق» ومعرض فيديو الأذان — الشريط مش بيغطيهم"
+   "زرار الرجوع في التلفون بقى يقفل شاشة الإذاعة ويرجعك لقسم القرآن زي ما فتحتها، ومش بيطلّع من التطبيق",
+   "نفس الحاجة في شاشة «عن التطبيق» ومعرض فيديو الأذان: الرجوع بيقفلهم ويرجّع الشريط السفلي مكانه",
+   "المصحف ليه سلوكه القديم في الرجوع زي ما هو"
   ],
   "en": [
-   "The floating bottom bar no longer sits over the radio screen: it hides while the screen is open and comes back when it closes",
-   "The mini player is always visible under the list, and the last station is remembered and shown again when the screen opens",
-   "A refresh button in the radio header reconnects the station that is on air and reloads the list",
-   "The last station card now scrolls fully into view above the mini player instead of being clipped behind it",
-   "The same fix on the About screen and the adhan video gallery: the bar no longer covers them"
+   "The phone's back button now closes the radio screen and returns to the Quran section it was opened from, instead of leaving the app",
+   "The same on the About screen and the adhan video gallery: back closes them and restores the bottom bar",
+   "The mushaf reader keeps its own back behaviour"
   ]
  }
 }
