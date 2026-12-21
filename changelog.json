@@ -1595,48 +1595,54 @@
    "Espacement de 18dp sur chaque bord et 14dp entre les blocs, pile centree verticalement"
   ]
  },
- "5.5.4": {
+ "5.5.5": {
   "ar": [
-   "قسم «قناة فجر الفرقان» جوه تاب القرآن فوق قائمة القرّاء: كارت القناة، وصف الشورتز، وقائمة الفيديوهات — والفيديو بيتشغل جوه التطبيق بشاشة كاملة، ومفيش أي لينك بيطلع بره المتصفح",
-   "ودجت الآية: الترجمة الإنجليزية (Sahih International) بقت تحت الآية بخط واضح ١١٫٥sp أبيض ٦٠٪، وسطر «آية … • سورة …» اتشال لأن رقم الآية موجود في زخرفة المصحف",
-   "ودجت المواقيت: المحاذاة بقت محسوبة على شبكة واحدة — الساعة واسم الصلاة على نفس خط القاعدة، والصف مقسوم على خمسة أعمدة متساوية بأرقام ثابتة العرض، والأسماء الطويلة مابتداخلش",
-   "إعلانات وتهاني من السيرفر تظهر كنافذة داخل التطبيق وإشعار في النظام، وإشعار «تحديث جديد متاح» لما ينزل إصدار جديد",
-   "رابط فيسبوك اتشال خالص من الإعدادات ومن قائمة اللينكات"
+   "قسم «قناة فجر الفرقان» بقى ليه مدخل خاص في تاب القرآن (زي قسم الإذاعة) بيفتح شاشة كاملة: كارت القناة، شريط شورتز 9:16، وكروت فيديوهات 16:9 — والفيديو بيتشغّل جوه التطبيق بشاشة كاملة",
+   "كل ثامبنيل بقى يغطي الكارت من غير شرايط سودا: نفس الصورة معمول لها blur كخلفية، والصورة كاملة في النص",
+   "ودجت المواقيت: الأعمدة الخمسة على شبكة واحدة (عرض العمود = عرض الكارت ÷ ٥)، البِيل جوه عموده، العدّاد بحجم 0.16×ارتفاع الكارت، والصف مثبّت على قاع الكارت",
+   "ودجت الآية والستايل الصلب: الترجمة الإنجليزية تحت الآية، وسطر المرجع اتشال لأن الزخرفة بترسم رقم الآية، وضبط الحجم بقى له سقف محاولات ثابت",
+   "كارت «آية اليوم» بقى بخط صفحات ١٤٠٥ بنفس الزخرفة، وارتفاعه صغر تلقائيًا مع المحتوى",
+   "إعلانات وتهاني من السيرفر تظهر كنافذة وإشعار، وإشعار «تحديث جديد متاح» بقى بيفتح شيت التحديث — ورابط فيسبوك اتشال خالص"
   ],
   "en": [
-   "A new Fajr Al-Furqan channel section inside the Quran tab, above the reciters list: the channel card, a shorts row and the video list - and a video plays inside the app full screen, while every other link still opens in the browser",
-   "The verse widget now carries the English translation (Sahih International) under the ayah at a clear 11.5sp in 60% white, and the reference line is gone because the 1405 ornament already carries the ayah number",
-   "The prayer widget's alignment is now computed on one grid: the clock and the prayer name share a baseline, the row is five equal columns of tabular digits, and long names no longer collide",
-   "Server announcements and greetings arrive as an in-app window and a system notification, plus a new-version notification when a release lands",
-   "The Facebook link is gone from Settings and from the links list"
+   "The Fajr Al-Furqan channel now has its own entry in the Quran tab, the way the radio does, opening a full screen: the channel card, a 9:16 shorts strip and 16:9 video cards - and a video plays inside the app full screen",
+   "Every thumbnail fills its card with no black bars: the same still blurred behind and the whole still inside",
+   "The prayer widget: five columns on one grid (column = card width / 5), the pill inside its own column, the countdown at 0.16 of the card height, and the row pinned to the bottom",
+   "The verse widget and the solid style: the English line under the ayah, the reference row gone because the rosette carries the number, and the fit loop given a fixed attempt cap",
+   "The verse-of-the-day card is drawn in the 1405 page font with its own rosette, and its height now follows the content",
+   "Server announcements arrive as an in-app window and a notification, the new-version notification opens the update sheet, and the Facebook link is gone"
   ],
   "fr": [
-   "Une section de la chaine Fajr Al-Furqan dans l'onglet Coran, au-dessus de la liste des recitateurs : la carte de la chaine, une rangee de shorts et la liste des videos - la video se lit dans l'application en plein ecran, et les autres liens restent dans le navigateur",
-   "Le widget d'ayah affiche la traduction anglaise (Sahih International) sous le verset, en 11,5sp blanc a 60 pour cent, et la ligne de reference a disparu car l'ornement 1405 porte deja le numero",
-   "L'alignement du widget des prieres est calcule sur une seule grille : l'horloge et le nom de la priere partagent la ligne de base, la rangee est en cinq colonnes egales de chiffres tabulaires, et les noms longs ne se chevauchent plus",
-   "Les annonces et voeux du serveur arrivent en fenetre dans l'application et en notification, avec une notification de nouvelle version",
-   "Le lien Facebook est retire des reglages et de la liste des liens"
+   "La chaine Fajr Al-Furqan a sa propre entree dans l'onglet Coran, comme la radio, et ouvre un ecran complet : carte de la chaine, rangee de shorts 9:16 et cartes video 16:9, la video se lit dans l'application en plein ecran",
+   "Chaque vignette remplit sa carte sans bandes noires : la meme image floutee derriere et l'image entiere au centre",
+   "Le widget des prieres : cinq colonnes sur une grille (colonne = largeur / 5), la pastille dans sa colonne, le compte a rebours a 0,16 de la hauteur, la rangee fixee en bas",
+   "Le widget d'ayah et le style plein : la ligne anglaise sous le verset, la ligne de reference supprimee car l'ornement porte le numero, et une limite d'essais fixe",
+   "La carte de l'ayah du jour est dessinee avec la police 1405 et son ornement, et sa hauteur suit le contenu",
+   "Les annonces du serveur arrivent en fenetre et en notification, la notification de mise a jour ouvre la fenetre, et le lien Facebook est retire"
   ],
   "de": [
-   "Ein neuer Bereich fuer den Kanal Fajr Al-Furqan im Koran-Tab, oberhalb der Rezitatorenliste: Kanal-Karte, Shorts-Reihe und Videoliste - das Video laeuft in der App im Vollbild, alle anderen Links bleiben im Browser",
-   "Das Ayah-Widget zeigt die englische Uebersetzung (Sahih International) unter dem Vers, 11,5sp in 60 Prozent Weiss, und die Referenzzeile entfaellt, weil das 1405-Ornament die Ayah-Nummer schon traegt",
-   "Die Ausrichtung des Gebets-Widgets ist auf einem Raster berechnet: Uhr und Gebetsname teilen die Grundlinie, die Reihe hat fuenf gleiche Spalten mit Tabellenziffern, lange Namen ueberlappen nicht mehr",
-   "Ankuendigungen und Glueckwuensche vom Server erscheinen als Fenster in der App und als Systemmitteilung, dazu eine Mitteilung bei einer neuen Version",
-   "Der Facebook-Link ist aus den Einstellungen und der Linkliste entfernt"
+   "Der Kanal Fajr Al-Furqan hat jetzt einen eigenen Eintrag im Koran-Tab wie das Radio und oeffnet einen ganzen Bildschirm: Kanal-Karte, 9:16-Shorts-Reihe und 16:9-Videokarten, das Video laeuft in der App im Vollbild",
+   "Jedes Vorschaubild fuellt seine Karte ohne schwarze Balken: dasselbe Bild unscharf dahinter und ganz in der Mitte",
+   "Das Gebets-Widget: fuenf Spalten auf einem Raster (Spalte = Breite / 5), die Pille in ihrer Spalte, der Countdown bei 0,16 der Hoehe, die Reihe unten fixiert",
+   "Ayah-Widget und voller Stil: die englische Zeile unter dem Vers, die Referenzzeile entfernt, weil das Ornament die Nummer traegt, und eine feste Versuchsgrenze",
+   "Die Ayah-des-Tages-Karte nutzt die 1405-Schrift mit ihrem Ornament, und ihre Hoehe folgt dem Inhalt",
+   "Server-Ankuendigungen erscheinen als Fenster und Mitteilung, die Update-Mitteilung oeffnet das Fenster, und der Facebook-Link ist entfernt"
   ],
   "zh": [
-   "古兰经标签页新增 Fajr Al-Furqan 频道区，位于诵读者列表上方：频道卡片、短视频行和视频列表，视频在应用内全屏播放，其他链接仍在浏览器打开",
-   "经文小组件在经文下方显示英文译文（Sahih International），11.5sp、白色 60%，参考行已移除，因为 1405 装饰已带经文编号",
-   "礼拜小组件对齐改为同一网格计算：时间与拜名共用基线，一行五列等宽表格数字，长名称不再重叠",
-   "服务器公告与祝贺以应用内窗口和系统通知呈现，新版本发布时也有通知",
-   "已从设置和链接列表中移除 Facebook 链接"
+   "Fajr Al-Furqan 频道在古兰经标签页有了独立入口（像电台一样），打开全屏页面：频道卡片、9:16 短视频行和 16:9 视频卡片，视频在应用内全屏播放",
+   "每个缩略图都填满卡片且没有黑边：同一张图模糊作背景，完整图片居中",
+   "礼拜小组件：五列同一网格（列宽 = 宽度/5），高亮在列内，倒计时为高度的 0.16，行固定在底部",
+   "经文小组件与实心样式：经文下方英文行，移除参考行（装饰已带编号），并给适配循环设定固定次数上限",
+   "每日经文卡片改用 1405 页面字体及其装饰，高度随内容缩小",
+   "服务器公告以窗口和通知呈现，新版本通知会打开更新窗口，Facebook 链接已移除"
   ],
   "ja": [
-   "コーランタブの朗読者リストの上に Fajr Al-Furqan チャンネル欄を追加：チャンネルカード、ショート動画の行、動画リスト。動画はアプリ内で全画面再生し、他のリンクはブラウザで開きます",
-   "アヤのウィジェットは節の下に英語訳（Sahih International）を 11.5sp・白60%で表示し、参照行は 1405 の飾りに節番号があるため削除しました",
-   "礼拝ウィジェットの配置を一つのグリッドで計算：時計と礼拝名が同じベースライン、行は等幅数字の5列、長い名前も重なりません",
-   "サーバーからのお知らせと挨拶をアプリ内ウィンドウと通知で表示し、新バージョンの通知も出ます",
-   "設定とリンク一覧から Facebook のリンクを削除しました"
+   "Fajr Al-Furqan チャンネルはコーランタブに専用の入口（ラジオと同じ）を持ち、全画面を開きます：チャンネルカード、9:16 のショート行、16:9 の動画カード。動画はアプリ内で全画面再生します",
+   "各サムネイルは黒帯なしでカードを満たします：同じ画像をぼかして背景に、全体を中央に",
+   "礼拝ウィジェット：5列を同一グリッド（列幅 = 幅/5）、ピルは列内、カウントダウンは高さの0.16、行は下部に固定",
+   "アヤのウィジェットと実線スタイル：節の下に英語行、参照行は装飾が番号を持つため削除、フィット処理に試行上限を設定",
+   "今日のアヤのカードは 1405 のページフォントと装飾で描画し、高さは内容に合わせて縮みます",
+   "サーバーのお知らせはウィンドウと通知で表示され、更新通知は更新画面を開きます。Facebook リンクは削除しました"
   ]
  }
 }
