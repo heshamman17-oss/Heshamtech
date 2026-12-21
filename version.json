@@ -1,37 +1,37 @@
 {
-  "versionCode": 89,
-  "versionName": "4.4.23",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.23/Fajr-Al-Furqan-4.4.23.apk",
-  "sha256": "422c19714259700994030f82e29fa197a699e7b9f3b6a7dfca6143bd92b64a54",
+  "versionCode": 90,
+  "versionName": "4.4.24",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.24/Fajr-Al-Furqan-4.4.24.apk",
+  "sha256": "90a5286b19b30387d043949c5d39ec9045defa801f7d03eff38dcfb48dd91f68",
   "size": 21897965,
   "changelog": "changelog.json",
-  "notes": "• أيقونات هيدر التسبيح بقت أيقونات Material قياسية كـvector drawables حقيقية جوه التطبيق (wb_sunny للسطوع و refresh لإعادة الضبط)، بلون ذهبي وحجم 24dp بدون أي شكل مرسوم بالإيد\n• نافذة تصفير العداد: الزرين بقى بينهم فراغ 12dp حقيقي وبقوا متساويين في العرض، مفيش حد مشترك بينهم",
-  "notesAr": "• أيقونات هيدر التسبيح بقت أيقونات Material قياسية كـvector drawables حقيقية جوه التطبيق (wb_sunny للسطوع و refresh لإعادة الضبط)، بلون ذهبي وحجم 24dp بدون أي شكل مرسوم بالإيد\n• نافذة تصفير العداد: الزرين بقى بينهم فراغ 12dp حقيقي وبقوا متساويين في العرض، مفيش حد مشترك بينهم",
-  "notesEn": "• The tasbih header icons are standard Material vector drawables now (wb_sunny for brightness, refresh for reset), gold, 24dp, with no hand-drawn shapes\n• The reset dialog buttons now have a real 12dp gap between them and equal widths, with no shared edge",
+  "notes": "• شاشة التسبيح: الشريحتين اللي تحت (الشكل / السبحة العائمة) بقى بينهم فراغ 12dp حقيقي عن طريق Spacer، والارتفاع موحّد 46dp، والليبل الطويل بيلف سطرين لو احتاج من غير قص\n• راجعت كل الأزواج المتجاورة في الشاشة: شرائح الأذكار 8dp، شرائح الأهداف 6dp، والزرارين 12dp — مفيش زوج ملزوق",
+  "notesAr": "• شاشة التسبيح: الشريحتين اللي تحت (الشكل / السبحة العائمة) بقى بينهم فراغ 12dp حقيقي عن طريق Spacer، والارتفاع موحّد 46dp، والليبل الطويل بيلف سطرين لو احتاج من غير قص\n• راجعت كل الأزواج المتجاورة في الشاشة: شرائح الأذكار 8dp، شرائح الأهداف 6dp، والزرارين 12dp — مفيش زوج ملزوق",
+  "notesEn": "• Tasbih: the two bottom chips (shape / floating) now have a real 12dp gap via a spacer, both 46dp tall, and the longer label wraps to two lines instead of clipping\n• Audited every adjacent pair on the screen: dhikr chips 8dp, target chips 6dp, the two buttons 12dp, with no glued pair",
   "notesI18n": {
     "ar": [
-      "أيقونات هيدر التسبيح بقت أيقونات Material قياسية كـvector drawables حقيقية جوه التطبيق (wb_sunny للسطوع و refresh لإعادة الضبط)، بلون ذهبي وحجم 24dp بدون أي شكل مرسوم بالإيد",
-      "نافذة تصفير العداد: الزرين بقى بينهم فراغ 12dp حقيقي وبقوا متساويين في العرض، مفيش حد مشترك بينهم"
+      "شاشة التسبيح: الشريحتين اللي تحت (الشكل / السبحة العائمة) بقى بينهم فراغ 12dp حقيقي عن طريق Spacer، والارتفاع موحّد 46dp، والليبل الطويل بيلف سطرين لو احتاج من غير قص",
+      "راجعت كل الأزواج المتجاورة في الشاشة: شرائح الأذكار 8dp، شرائح الأهداف 6dp، والزرارين 12dp — مفيش زوج ملزوق"
     ],
     "en": [
-      "The tasbih header icons are standard Material vector drawables now (wb_sunny for brightness, refresh for reset), gold, 24dp, with no hand-drawn shapes",
-      "The reset dialog buttons now have a real 12dp gap between them and equal widths, with no shared edge"
+      "Tasbih: the two bottom chips (shape / floating) now have a real 12dp gap via a spacer, both 46dp tall, and the longer label wraps to two lines instead of clipping",
+      "Audited every adjacent pair on the screen: dhikr chips 8dp, target chips 6dp, the two buttons 12dp, with no glued pair"
     ],
     "fr": [
-      "The tasbih header icons are standard Material vector drawables now (wb_sunny for brightness, refresh for reset), gold, 24dp, with no hand-drawn shapes",
-      "The reset dialog buttons now have a real 12dp gap between them and equal widths, with no shared edge"
+      "Tasbih: the two bottom chips (shape / floating) now have a real 12dp gap via a spacer, both 46dp tall, and the longer label wraps to two lines instead of clipping",
+      "Audited every adjacent pair on the screen: dhikr chips 8dp, target chips 6dp, the two buttons 12dp, with no glued pair"
     ],
     "de": [
-      "The tasbih header icons are standard Material vector drawables now (wb_sunny for brightness, refresh for reset), gold, 24dp, with no hand-drawn shapes",
-      "The reset dialog buttons now have a real 12dp gap between them and equal widths, with no shared edge"
+      "Tasbih: the two bottom chips (shape / floating) now have a real 12dp gap via a spacer, both 46dp tall, and the longer label wraps to two lines instead of clipping",
+      "Audited every adjacent pair on the screen: dhikr chips 8dp, target chips 6dp, the two buttons 12dp, with no glued pair"
     ],
     "zh": [
-      "The tasbih header icons are standard Material vector drawables now (wb_sunny for brightness, refresh for reset), gold, 24dp, with no hand-drawn shapes",
-      "The reset dialog buttons now have a real 12dp gap between them and equal widths, with no shared edge"
+      "Tasbih: the two bottom chips (shape / floating) now have a real 12dp gap via a spacer, both 46dp tall, and the longer label wraps to two lines instead of clipping",
+      "Audited every adjacent pair on the screen: dhikr chips 8dp, target chips 6dp, the two buttons 12dp, with no glued pair"
     ],
     "ja": [
-      "The tasbih header icons are standard Material vector drawables now (wb_sunny for brightness, refresh for reset), gold, 24dp, with no hand-drawn shapes",
-      "The reset dialog buttons now have a real 12dp gap between them and equal widths, with no shared edge"
+      "Tasbih: the two bottom chips (shape / floating) now have a real 12dp gap via a spacer, both 46dp tall, and the longer label wraps to two lines instead of clipping",
+      "Audited every adjacent pair on the screen: dhikr chips 8dp, target chips 6dp, the two buttons 12dp, with no glued pair"
     ]
   }
 }
