@@ -1,37 +1,49 @@
 {
-  "versionCode": 97,
-  "versionName": "4.4.31",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.31/Fajr-Al-Furqan-4.4.31.apk",
-  "sha256": "a2eba53d74271c9e4f3eccb8e13242da91a04bc52c8d11474fa1fff72ee2ad4e",
-  "size": 21902209,
+  "versionCode": 98,
+  "versionName": "4.4.32",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.32/Fajr-Al-Furqan-4.4.32.apk",
+  "sha256": "7c61770c89508f8c9d085fd36001ed3fa5387ec9eea4d51f42d36d49e9f33873",
+  "size": 21906793,
   "changelog": "changelog.json",
-  "notes": "• رجّعت رسم البسمله في المصحف للكود الأصلي بالحرف: سطر عادي في مكانه، من غير تصغير ولا قص\n• فيديو الأذان: الفيديو اللي تختاره هو اللي يتشغّل، والاختيار بيبدأ تحميله أوتوماتيك والتقدم بيظهر على الكارت، ولو الملف مش على الجهاز التطبيق بيحمّله في الخلفية ومش بيشغّل فيديو تاني مكانه",
-  "notesAr": "• رجّعت رسم البسمله في المصحف للكود الأصلي بالحرف: سطر عادي في مكانه، من غير تصغير ولا قص\n• فيديو الأذان: الفيديو اللي تختاره هو اللي يتشغّل، والاختيار بيبدأ تحميله أوتوماتيك والتقدم بيظهر على الكارت، ولو الملف مش على الجهاز التطبيق بيحمّله في الخلفية ومش بيشغّل فيديو تاني مكانه",
-  "notesEn": "• The mushaf basmala is back to the original drawing code exactly: a normal line in its own place, with no shrinking and no clipping\n• Adhan video: the clip you pick is the clip that plays. Picking one starts its download with progress on the card, a missing clip is fetched in the background, and another clip is never played in its place",
+  "notes": "• البسمله في المصحف بقت بحجم سطر آية بالظبط: الحجم مقاس من رموز الصفحة نفسها والسطر مرسوم جوّه صندوقه\n• تظليل مواقيت الصلاة: الحالية بلون وشريحة «الآن»، والقادمة بلون تاني وشريحة «القادمة»\n• فيديو الأذان: اللي تختاره هو اللي يتشغّل، والاختيار بيبدأ تحميله أوتوماتيك\n• الودجت: ألوان من ورق الحائط، معاينة حقيقية في القائمة، ومسافات وترتيب أوضح في صف المواقيت والآية",
+  "notesAr": "• البسمله في المصحف بقت بحجم سطر آية بالظبط: الحجم مقاس من رموز الصفحة نفسها والسطر مرسوم جوّه صندوقه\n• تظليل مواقيت الصلاة: الحالية بلون وشريحة «الآن»، والقادمة بلون تاني وشريحة «القادمة»\n• فيديو الأذان: اللي تختاره هو اللي يتشغّل، والاختيار بيبدأ تحميله أوتوماتيك\n• الودجت: ألوان من ورق الحائط، معاينة حقيقية في القائمة، ومسافات وترتيب أوضح في صف المواقيت والآية",
+  "notesEn": "• The mushaf basmala now matches an ayah line: its size is measured from the page's own glyph run and it is drawn inside its own line box\n• Prayer rows: the prayer in progress in one colour with a Now chip, the next in another with a Next chip\n• Adhan video: the clip you pick is the clip that plays, and picking one starts its download\n• Widgets: wallpaper palette, real previews in the picker, clearer spacing and hierarchy in the times row and the verse card",
   "notesI18n": {
     "ar": [
-      "رجّعت رسم البسمله في المصحف للكود الأصلي بالحرف: سطر عادي في مكانه، من غير تصغير ولا قص",
-      "فيديو الأذان: الفيديو اللي تختاره هو اللي يتشغّل، والاختيار بيبدأ تحميله أوتوماتيك والتقدم بيظهر على الكارت، ولو الملف مش على الجهاز التطبيق بيحمّله في الخلفية ومش بيشغّل فيديو تاني مكانه"
+      "البسمله في المصحف بقت بحجم سطر آية بالظبط: الحجم مقاس من رموز الصفحة نفسها والسطر مرسوم جوّه صندوقه",
+      "تظليل مواقيت الصلاة: الحالية بلون وشريحة «الآن»، والقادمة بلون تاني وشريحة «القادمة»",
+      "فيديو الأذان: اللي تختاره هو اللي يتشغّل، والاختيار بيبدأ تحميله أوتوماتيك",
+      "الودجت: ألوان من ورق الحائط، معاينة حقيقية في القائمة، ومسافات وترتيب أوضح في صف المواقيت والآية"
     ],
     "en": [
-      "The mushaf basmala is back to the original drawing code exactly: a normal line in its own place, with no shrinking and no clipping",
-      "Adhan video: the clip you pick is the clip that plays. Picking one starts its download with progress on the card, a missing clip is fetched in the background, and another clip is never played in its place"
+      "The mushaf basmala now matches an ayah line: its size is measured from the page's own glyph run and it is drawn inside its own line box",
+      "Prayer rows: the prayer in progress in one colour with a Now chip, the next in another with a Next chip",
+      "Adhan video: the clip you pick is the clip that plays, and picking one starts its download",
+      "Widgets: wallpaper palette, real previews in the picker, clearer spacing and hierarchy in the times row and the verse card"
     ],
     "fr": [
-      "The mushaf basmala is back to the original drawing code exactly: a normal line in its own place, with no shrinking and no clipping",
-      "Adhan video: the clip you pick is the clip that plays. Picking one starts its download with progress on the card, a missing clip is fetched in the background, and another clip is never played in its place"
+      "The mushaf basmala now matches an ayah line: its size is measured from the page's own glyph run and it is drawn inside its own line box",
+      "Prayer rows: the prayer in progress in one colour with a Now chip, the next in another with a Next chip",
+      "Adhan video: the clip you pick is the clip that plays, and picking one starts its download",
+      "Widgets: wallpaper palette, real previews in the picker, clearer spacing and hierarchy in the times row and the verse card"
     ],
     "de": [
-      "The mushaf basmala is back to the original drawing code exactly: a normal line in its own place, with no shrinking and no clipping",
-      "Adhan video: the clip you pick is the clip that plays. Picking one starts its download with progress on the card, a missing clip is fetched in the background, and another clip is never played in its place"
+      "The mushaf basmala now matches an ayah line: its size is measured from the page's own glyph run and it is drawn inside its own line box",
+      "Prayer rows: the prayer in progress in one colour with a Now chip, the next in another with a Next chip",
+      "Adhan video: the clip you pick is the clip that plays, and picking one starts its download",
+      "Widgets: wallpaper palette, real previews in the picker, clearer spacing and hierarchy in the times row and the verse card"
     ],
     "zh": [
-      "The mushaf basmala is back to the original drawing code exactly: a normal line in its own place, with no shrinking and no clipping",
-      "Adhan video: the clip you pick is the clip that plays. Picking one starts its download with progress on the card, a missing clip is fetched in the background, and another clip is never played in its place"
+      "The mushaf basmala now matches an ayah line: its size is measured from the page's own glyph run and it is drawn inside its own line box",
+      "Prayer rows: the prayer in progress in one colour with a Now chip, the next in another with a Next chip",
+      "Adhan video: the clip you pick is the clip that plays, and picking one starts its download",
+      "Widgets: wallpaper palette, real previews in the picker, clearer spacing and hierarchy in the times row and the verse card"
     ],
     "ja": [
-      "The mushaf basmala is back to the original drawing code exactly: a normal line in its own place, with no shrinking and no clipping",
-      "Adhan video: the clip you pick is the clip that plays. Picking one starts its download with progress on the card, a missing clip is fetched in the background, and another clip is never played in its place"
+      "The mushaf basmala now matches an ayah line: its size is measured from the page's own glyph run and it is drawn inside its own line box",
+      "Prayer rows: the prayer in progress in one colour with a Now chip, the next in another with a Next chip",
+      "Adhan video: the clip you pick is the clip that plays, and picking one starts its download",
+      "Widgets: wallpaper palette, real previews in the picker, clearer spacing and hierarchy in the times row and the verse card"
     ]
   }
 }
