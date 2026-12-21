@@ -1,25 +1,31 @@
 {
- "versionCode": 126,
- "versionName": "5.5.1",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v5.5.1/Fajr-Al-Furqan-5.5.1.apk",
- "sha256": "20a8d805c3a0fc8f0c6a2f0015853d0848f000387c0dc0e379bf74c136ec62b0",
+ "versionCode": 127,
+ "versionName": "5.5.2",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v5.5.2/Fajr-Al-Furqan-5.5.2.apk",
+ "sha256": "782d3ffb184687e2d4af0544e3d3e3ce021f292e5f1cb46f43d89eaf98971bef",
  "size": 21468665,
  "changelog": "changelog.json",
- "notes": "• ودجت الجلاس بقى زجاج حقيقي: خلفية مموّهة، tint كحلي 30%، تدرّج غامق جوّه الكارت (45% فوق → 15% تحت) عشان النص الأبيض يبان على أي خلفية، وحد لامع بتدرّج — والظل الخارجي اتشال\n• إذاعة القرآن الكريم: زرار الإغلاق وإعادة التحميل بقوا 48dp دايري وبينهم 16dp مسافة، مش لازقين في بعض",
- "notesAr": "• ودجت الجلاس بقى زجاج حقيقي: خلفية مموّهة، tint كحلي 30%، تدرّج غامق جوّه الكارت (45% فوق → 15% تحت) عشان النص الأبيض يبان على أي خلفية، وحد لامع بتدرّج — والظل الخارجي اتشال\n• إذاعة القرآن الكريم: زرار الإغلاق وإعادة التحميل بقوا 48dp دايري وبينهم 16dp مسافة، مش لازقين في بعض",
- "notesEn": "• The glass widget is real glass: a blurred backdrop, a 30% navy tint and a dark gradient inside the card (45% top to 15% bottom) so white text holds on any wallpaper, with a gradient rim and no outer shadow\n• Holy Quran radio: the close and reload buttons are 48dp circles with a 16dp gap between them",
+ "notes": "• ودجت المواقيت اتصمم من جديد: العدّاد بقى البطل (32sp وأثقل وزن)، اسم الصلاة 16sp على يمينه في نفس الباند، الساعة الحالية 16sp واضحة، وصف الصلوات أسماؤه 11sp وأوقاته 13sp، والصلاة النشطة ذهبي جوه pill بحد ذهبي — والمسافات بقت متساوية والصف متوسّط في الكارت مش لازق في الآخر\n• ودجت الآية بقى بيرسم الآية بخط مصحف ١٤٠٥ من صفحتها نفسها (نفس جليفات المصحف) بدل الخط العادي، ومتوسّطة أفقيًا ورأسيًا، وسطرين لو الآية طويلة\n• المصحف العادي (الخط الافتراضي) اتلغى خالص — مصحف المدينة ١٤٠٥ بقى الأساس\n• أول ما تفتح القرآن لازم تنزّل خطوط ١٤٠٥ مرة واحدة قبل ما تقرأ، وبعدها بتعمل دون إنترنت. مصحف ١٤٢١ والملوّن فضلوا اختياريين زي ما هم",
+ "notesAr": "• ودجت المواقيت اتصمم من جديد: العدّاد بقى البطل (32sp وأثقل وزن)، اسم الصلاة 16sp على يمينه في نفس الباند، الساعة الحالية 16sp واضحة، وصف الصلوات أسماؤه 11sp وأوقاته 13sp، والصلاة النشطة ذهبي جوه pill بحد ذهبي — والمسافات بقت متساوية والصف متوسّط في الكارت مش لازق في الآخر\n• ودجت الآية بقى بيرسم الآية بخط مصحف ١٤٠٥ من صفحتها نفسها (نفس جليفات المصحف) بدل الخط العادي، ومتوسّطة أفقيًا ورأسيًا، وسطرين لو الآية طويلة\n• المصحف العادي (الخط الافتراضي) اتلغى خالص — مصحف المدينة ١٤٠٥ بقى الأساس\n• أول ما تفتح القرآن لازم تنزّل خطوط ١٤٠٥ مرة واحدة قبل ما تقرأ، وبعدها بتعمل دون إنترنت. مصحف ١٤٢١ والملوّن فضلوا اختياريين زي ما هم",
+ "notesEn": "• The prayer widget is redesigned: the countdown is the hero (32sp at the heaviest weight), the prayer name sits at 16sp on its right on the same band, the clock is a readable 16sp, the prayer row is 11sp names and 13sp times, and the active prayer is gold inside a pill with a gold hairline - with equal spacing and the row centred in the card instead of stuck at the end\n• The verse widget now draws the ayah with the 1405 Madinah mushaf font of its own page, from the mushaf's own glyph codes instead of a plain font, centred horizontally and vertically, on two lines when the ayah is long\n• The plain-font mushaf is gone: the 1405 mushaf is the base\n• Opening the Quran the first time asks for the 1405 fonts once before any reading, then it works offline. The 1421 and colour mushafs stay optional",
  "notesI18n": {
   "ar": [
-   "ودجت الجلاس بقى زجاج حقيقي: خلفية مموّهة، tint كحلي 30%، تدرّج غامق جوّه الكارت (45% فوق → 15% تحت) عشان النص الأبيض يبان على أي خلفية، وحد لامع بتدرّج — والظل الخارجي اتشال",
-   "إذاعة القرآن الكريم: زرار الإغلاق وإعادة التحميل بقوا 48dp دايري وبينهم 16dp مسافة، مش لازقين في بعض"
+   "ودجت المواقيت اتصمم من جديد: العدّاد بقى البطل (32sp وأثقل وزن)، اسم الصلاة 16sp على يمينه في نفس الباند، الساعة الحالية 16sp واضحة، وصف الصلوات أسماؤه 11sp وأوقاته 13sp، والصلاة النشطة ذهبي جوه pill بحد ذهبي — والمسافات بقت متساوية والصف متوسّط في الكارت مش لازق في الآخر",
+   "ودجت الآية بقى بيرسم الآية بخط مصحف ١٤٠٥ من صفحتها نفسها (نفس جليفات المصحف) بدل الخط العادي، ومتوسّطة أفقيًا ورأسيًا، وسطرين لو الآية طويلة",
+   "المصحف العادي (الخط الافتراضي) اتلغى خالص — مصحف المدينة ١٤٠٥ بقى الأساس",
+   "أول ما تفتح القرآن لازم تنزّل خطوط ١٤٠٥ مرة واحدة قبل ما تقرأ، وبعدها بتعمل دون إنترنت. مصحف ١٤٢١ والملوّن فضلوا اختياريين زي ما هم"
   ],
   "en": [
-   "The glass widget is real glass: a blurred backdrop, a 30% navy tint and a dark gradient inside the card (45% top to 15% bottom) so white text holds on any wallpaper, with a gradient rim and no outer shadow",
-   "Holy Quran radio: the close and reload buttons are 48dp circles with a 16dp gap between them"
+   "The prayer widget is redesigned: the countdown is the hero (32sp at the heaviest weight), the prayer name sits at 16sp on its right on the same band, the clock is a readable 16sp, the prayer row is 11sp names and 13sp times, and the active prayer is gold inside a pill with a gold hairline - with equal spacing and the row centred in the card instead of stuck at the end",
+   "The verse widget now draws the ayah with the 1405 Madinah mushaf font of its own page, from the mushaf's own glyph codes instead of a plain font, centred horizontally and vertically, on two lines when the ayah is long",
+   "The plain-font mushaf is gone: the 1405 mushaf is the base",
+   "Opening the Quran the first time asks for the 1405 fonts once before any reading, then it works offline. The 1421 and colour mushafs stay optional"
   ],
   "fr": [
-   "Le widget en verre devient du vrai verre : fond floute, teinte marine 30% et degrade sombre interieur pour un texte lisible sur tout fond",
-   "Radio du Coran : boutons fermer et recharger de 48dp avec 16dp d'ecart"
+   "Le widget des prieres est redessine : le compte a rebours est le heros (32sp), le nom de la priere a 16sp sur sa droite, l'horloge lisible a 16sp, la ligne des prieres en 11sp et 13sp, et la priere active en or dans une pastille avec un liseré dore, avec des espacements egaux et la ligne centree dans la carte",
+   "Le widget du verset dessine desormais l'ayah avec la police du mushaf 1405 de sa propre page, a partir des glyphes du mushaf, centree horizontalement et verticalement, sur deux lignes si l'ayah est longue",
+   "Le mushaf en police simple est supprime : le mushaf 1405 devient la base",
+   "A la premiere ouverture du Coran, les polices 1405 se telechargent une fois avant toute lecture, puis tout fonctionne hors ligne. Les mushafs 1421 et en couleur restent optionnels"
   ]
  }
 }
