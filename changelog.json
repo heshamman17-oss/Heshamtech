@@ -1174,5 +1174,25 @@
       "The bottom-bar icons are redrawn as thin outlines (22dp, 1.75 stroke) instead of filled icons",
       "At-Tawbah still has no basmala, and Al-Fatiha's basmala stays ayah 1 in the ayah text"
     ]
+  },
+  "4.4.43": {
+    "ar": [
+      "شاشة الإذاعة اتظبطت من الأول: شرايط تصنيفات فوق (الكل، إذاعات، تفسير وفتاوى، تلاوات، أذكار وأدعية، علوم) والقائمة بتتفلتر على التصنيف اللي تختاره",
+      "١٦ محطة، كل واحدة اتجرّبت فعلاً واتسمع منها صوت قبل ما تنزل: القاهرة والسعودية من radiojar، و١٤ محطة من qurango.net شغّالة على https من الأول للآخر",
+      "مشغّل صغير تحت الشاشة بيفضل ظاهر طول ما فيه حاجة شغّالة، فيه اسم المحطة وحالتها وزرار إيقاف",
+      "كل محطة ليها حالتها على الكارت نفسه: جارٍ الاتصال / شغّالة الآن / لا يمكن الاتصال",
+      "البسملة بقت مظبوطة الحجم في كل السور: بتتقاس بخط كل صفحة وبتتظبط على قد كلام الآيات بالظبط، مش حجم واحد ثابت",
+      "أيقونة الترس في الشريط السفلي بقت ترس واحد متصل بست أسنان ومركز مفتوح، مش ست بتلات منفصلة",
+      "خلفية الشريط السفلي بقت أغمق (#FA142931) فأسماء السور اللي بتمرّ وراه مش بتبان من خلاله"
+    ],
+    "en": [
+      "The radio screen is rebuilt: category chips at the top (All, Live radio, Tafsir & fatwa, Recitations, Adhkar & dua, Knowledge) and the list filters by the chosen category",
+      "16 stations, each probed for real and heard before shipping: Cairo and Saudi Arabia on radiojar, and 14 qurango.net stations that stay on https end to end",
+      "A mini player stays at the bottom whenever something is on air, with the station name, its state and a stop button",
+      "Each station carries its own state on its card: connecting / playing now / cannot reach the station",
+      "The basmala is now sized per page: it is measured in each page's own font and matched to the ayah text, instead of one fixed size",
+      "The settings gear in the bottom bar is one connected gear with six teeth and an open centre, not six separate petals",
+      "The bottom bar background is more opaque (#FA142931) so surah names behind it no longer ghost through"
+    ]
   }
 }
