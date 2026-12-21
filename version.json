@@ -1,43 +1,37 @@
 {
-  "versionCode": 80,
-  "versionName": "4.4.14",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.14/Fajr-Al-Furqan-4.4.14.apk",
-  "sha256": "5d3131ab6e7d3aaa32444f5d1efca2aaf9c202393708bc8bead968ec09d02589",
+  "versionCode": 81,
+  "versionName": "4.4.15",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.15/Fajr-Al-Furqan-4.4.15.apk",
+  "sha256": "a455471ec6441a223998f63597b72090e95278bfdc14e03b573608eb1a96cad3",
   "size": 21795177,
   "changelog": "changelog.json",
-  "notes": "• إصلاح معاينة الفيديو: كل كارت بيفتح الفيديو بتاعه (asset المدمج أو الملف المحمّل أو بث من رابطه) بدل ما كان بيرجع للفيديو الأول\n• شاشة فيديو الأذان immersive: الشريط وأزرار التنقل مخفيين، والفيديو كامل جوه المساحة الآمنة، والفراغ بلون الفيديو الكحلي، وزر الإغلاق في مكان آمن\n• شاشة السبحة بقت في ارتفاع واحد من غير سكرول: هيدر ثابت، دايرة العداد بتاخد المساحة المتاحة وبتتوسط، وكل العناصر فوق البار بمسافة 16dp",
-  "notesAr": "• إصلاح معاينة الفيديو: كل كارت بيفتح الفيديو بتاعه (asset المدمج أو الملف المحمّل أو بث من رابطه) بدل ما كان بيرجع للفيديو الأول\n• شاشة فيديو الأذان immersive: الشريط وأزرار التنقل مخفيين، والفيديو كامل جوه المساحة الآمنة، والفراغ بلون الفيديو الكحلي، وزر الإغلاق في مكان آمن\n• شاشة السبحة بقت في ارتفاع واحد من غير سكرول: هيدر ثابت، دايرة العداد بتاخد المساحة المتاحة وبتتوسط، وكل العناصر فوق البار بمسافة 16dp",
-  "notesEn": "• Preview fix: every card opens its own clip (the bundled asset, the downloaded file, or a stream of its own URL) instead of always falling back to the first video\n• The adhan video screen is properly immersive: system bars hidden, the whole frame inside the safe area, gaps in the clip's navy colour, and the close button in a safe spot\n• The tasbih screen now fits one screen with no scrolling: fixed header, the counter takes the available height and is centred, and everything clears the bar by 16dp",
+  "notes": "• تنسيق أزرار كارت الفيديو: معاينة وتحميل/حذف بنفس الارتفاع 40dp وحواف موحدة وبينهم 8dp وهامش 12dp من حافة الكارت\n• باقي بنود 4.4.14: معاينة كل فيديو بذاته، شاشة الأذان immersive، والسبحة في شاشة واحدة",
+  "notesAr": "• تنسيق أزرار كارت الفيديو: معاينة وتحميل/حذف بنفس الارتفاع 40dp وحواف موحدة وبينهم 8dp وهامش 12dp من حافة الكارت\n• باقي بنود 4.4.14: معاينة كل فيديو بذاته، شاشة الأذان immersive، والسبحة في شاشة واحدة",
+  "notesEn": "• Video card buttons: preview and download/delete share a 40dp height and corner radius, 8dp apart with a 12dp edge margin\n• Everything from 4.4.14 stays: per-video preview, the immersive adhan screen, and the one-screen tasbih",
   "notesI18n": {
     "ar": [
-      "إصلاح معاينة الفيديو: كل كارت بيفتح الفيديو بتاعه (asset المدمج أو الملف المحمّل أو بث من رابطه) بدل ما كان بيرجع للفيديو الأول",
-      "شاشة فيديو الأذان immersive: الشريط وأزرار التنقل مخفيين، والفيديو كامل جوه المساحة الآمنة، والفراغ بلون الفيديو الكحلي، وزر الإغلاق في مكان آمن",
-      "شاشة السبحة بقت في ارتفاع واحد من غير سكرول: هيدر ثابت، دايرة العداد بتاخد المساحة المتاحة وبتتوسط، وكل العناصر فوق البار بمسافة 16dp"
+      "تنسيق أزرار كارت الفيديو: معاينة وتحميل/حذف بنفس الارتفاع 40dp وحواف موحدة وبينهم 8dp وهامش 12dp من حافة الكارت",
+      "باقي بنود 4.4.14: معاينة كل فيديو بذاته، شاشة الأذان immersive، والسبحة في شاشة واحدة"
     ],
     "en": [
-      "Preview fix: every card opens its own clip (the bundled asset, the downloaded file, or a stream of its own URL) instead of always falling back to the first video",
-      "The adhan video screen is properly immersive: system bars hidden, the whole frame inside the safe area, gaps in the clip's navy colour, and the close button in a safe spot",
-      "The tasbih screen now fits one screen with no scrolling: fixed header, the counter takes the available height and is centred, and everything clears the bar by 16dp"
+      "Video card buttons: preview and download/delete share a 40dp height and corner radius, 8dp apart with a 12dp edge margin",
+      "Everything from 4.4.14 stays: per-video preview, the immersive adhan screen, and the one-screen tasbih"
     ],
     "fr": [
-      "Preview fix: every card opens its own clip (the bundled asset, the downloaded file, or a stream of its own URL) instead of always falling back to the first video",
-      "The adhan video screen is properly immersive: system bars hidden, the whole frame inside the safe area, gaps in the clip's navy colour, and the close button in a safe spot",
-      "The tasbih screen now fits one screen with no scrolling: fixed header, the counter takes the available height and is centred, and everything clears the bar by 16dp"
+      "Video card buttons: preview and download/delete share a 40dp height and corner radius, 8dp apart with a 12dp edge margin",
+      "Everything from 4.4.14 stays: per-video preview, the immersive adhan screen, and the one-screen tasbih"
     ],
     "de": [
-      "Preview fix: every card opens its own clip (the bundled asset, the downloaded file, or a stream of its own URL) instead of always falling back to the first video",
-      "The adhan video screen is properly immersive: system bars hidden, the whole frame inside the safe area, gaps in the clip's navy colour, and the close button in a safe spot",
-      "The tasbih screen now fits one screen with no scrolling: fixed header, the counter takes the available height and is centred, and everything clears the bar by 16dp"
+      "Video card buttons: preview and download/delete share a 40dp height and corner radius, 8dp apart with a 12dp edge margin",
+      "Everything from 4.4.14 stays: per-video preview, the immersive adhan screen, and the one-screen tasbih"
     ],
     "zh": [
-      "Preview fix: every card opens its own clip (the bundled asset, the downloaded file, or a stream of its own URL) instead of always falling back to the first video",
-      "The adhan video screen is properly immersive: system bars hidden, the whole frame inside the safe area, gaps in the clip's navy colour, and the close button in a safe spot",
-      "The tasbih screen now fits one screen with no scrolling: fixed header, the counter takes the available height and is centred, and everything clears the bar by 16dp"
+      "Video card buttons: preview and download/delete share a 40dp height and corner radius, 8dp apart with a 12dp edge margin",
+      "Everything from 4.4.14 stays: per-video preview, the immersive adhan screen, and the one-screen tasbih"
     ],
     "ja": [
-      "Preview fix: every card opens its own clip (the bundled asset, the downloaded file, or a stream of its own URL) instead of always falling back to the first video",
-      "The adhan video screen is properly immersive: system bars hidden, the whole frame inside the safe area, gaps in the clip's navy colour, and the close button in a safe spot",
-      "The tasbih screen now fits one screen with no scrolling: fixed header, the counter takes the available height and is centred, and everything clears the bar by 16dp"
+      "Video card buttons: preview and download/delete share a 40dp height and corner radius, 8dp apart with a 12dp edge margin",
+      "Everything from 4.4.14 stays: per-video preview, the immersive adhan screen, and the one-screen tasbih"
     ]
   }
 }
