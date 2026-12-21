@@ -1,31 +1,31 @@
 {
- "versionCode": 122,
- "versionName": "4.4.56",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.56/Fajr-Al-Furqan-4.4.56.apk",
- "sha256": "bf31967000ef77429561c6e135ae8151ac7e39f6fc2f753fc295b9dc3a459bb1",
- "size": 21468665,
+ "versionCode": 123,
+ "versionName": "4.4.57",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.57/Fajr-Al-Furqan-4.4.57.apk",
+ "sha256": "28e8ae419746786266ffc56e6bd6c42c858a00b5352e1c6be4e764c76622b0ca",
+ "size": 21480953,
  "changelog": "changelog.json",
- "notes": "• ترتيب شريط الصلوات اتصلّح: الفجر بقى على أقصى اليمين والعشاء على أقصى الشمال زي ودجتك الحالي\n• الوقت الحالي رجع يظهر في الودجت الزجاجي — سطر ١٢sp بشفافية ٥٥٪ فوق العد التنازلي\n• الـpill بتاع العمود النشط بقى بعرض العمود بالكامل بكورنر ١٠dp وارتفاع ثابت ومتوسّط على الاسم والوقت، ومش بيدخل في العمود اللي جنبه\n• الهيدر بقى ٦٨dp عشان يستوعب سطر الساعة من غير ما يزنق العد التنازلي",
- "notesAr": "• ترتيب شريط الصلوات اتصلّح: الفجر بقى على أقصى اليمين والعشاء على أقصى الشمال زي ودجتك الحالي\n• الوقت الحالي رجع يظهر في الودجت الزجاجي — سطر ١٢sp بشفافية ٥٥٪ فوق العد التنازلي\n• الـpill بتاع العمود النشط بقى بعرض العمود بالكامل بكورنر ١٠dp وارتفاع ثابت ومتوسّط على الاسم والوقت، ومش بيدخل في العمود اللي جنبه\n• الهيدر بقى ٦٨dp عشان يستوعب سطر الساعة من غير ما يزنق العد التنازلي",
- "notesEn": "• The prayer strip order is fixed: Fajr now sits on the far right and Isha on the far left, matching your current widget\n• The current time is back in the glass widget: a 12sp line at 55% opacity above the countdown\n• The active pill now spans the full column width with 10dp corners and a fixed height, centred on the name and time, so it no longer runs into the next column\n• The header is 68dp so the clock line fits without crowding the countdown",
+ "notes": "• البسملة رجعت زي ٣.٣.٧ بالحرف: نص عادي بخط المصحف في التلاتة — ١٤٠٥ و١٤٢١ والملون — والرموز المكسورة اختفت\n• المصحف الملون: كود وداتا ٣.٣.٧ رجعوا بالحرف، والخطوط اللي بتنزل بقت خطوط الصفحات الملوّنة نفسها، فألوان التجويد بقت ظاهرة\n• ١٤٢١: داتا ٣.٣.٧ زي ما هي من غير أي تصحيح مننا\n• مفيش أي مسح للمصاحف المحمّلة في التحديث ده ولا اللي بعده — اللي متحمّل عندك بيفضل مكانه",
+ "notesAr": "• البسملة رجعت زي ٣.٣.٧ بالحرف: نص عادي بخط المصحف في التلاتة — ١٤٠٥ و١٤٢١ والملون — والرموز المكسورة اختفت\n• المصحف الملون: كود وداتا ٣.٣.٧ رجعوا بالحرف، والخطوط اللي بتنزل بقت خطوط الصفحات الملوّنة نفسها، فألوان التجويد بقت ظاهرة\n• ١٤٢١: داتا ٣.٣.٧ زي ما هي من غير أي تصحيح مننا\n• مفيش أي مسح للمصاحف المحمّلة في التحديث ده ولا اللي بعده — اللي متحمّل عندك بيفضل مكانه",
+ "notesEn": "• The basmala is 3.3.7's again, word for word: plain text in the Quran face in all three packs - 1405, 1421 and the colour print - and the broken symbols are gone\n• The colour mushaf: 3.3.7's code and data are back verbatim, and the download is the colour page fonts themselves, so the tajweed colours show\n• 1421: 3.3.7's data, unchanged, with no corrections from us\n• No mushaf pack is wiped in this update or the next one - whatever is already downloaded stays",
  "notesI18n": {
   "ar": [
-   "ترتيب شريط الصلوات اتصلّح: الفجر بقى على أقصى اليمين والعشاء على أقصى الشمال زي ودجتك الحالي",
-   "الوقت الحالي رجع يظهر في الودجت الزجاجي — سطر ١٢sp بشفافية ٥٥٪ فوق العد التنازلي",
-   "الـpill بتاع العمود النشط بقى بعرض العمود بالكامل بكورنر ١٠dp وارتفاع ثابت ومتوسّط على الاسم والوقت، ومش بيدخل في العمود اللي جنبه",
-   "الهيدر بقى ٦٨dp عشان يستوعب سطر الساعة من غير ما يزنق العد التنازلي"
+   "البسملة رجعت زي ٣.٣.٧ بالحرف: نص عادي بخط المصحف في التلاتة — ١٤٠٥ و١٤٢١ والملون — والرموز المكسورة اختفت",
+   "المصحف الملون: كود وداتا ٣.٣.٧ رجعوا بالحرف، والخطوط اللي بتنزل بقت خطوط الصفحات الملوّنة نفسها، فألوان التجويد بقت ظاهرة",
+   "١٤٢١: داتا ٣.٣.٧ زي ما هي من غير أي تصحيح مننا",
+   "مفيش أي مسح للمصاحف المحمّلة في التحديث ده ولا اللي بعده — اللي متحمّل عندك بيفضل مكانه"
   ],
   "en": [
-   "The prayer strip order is fixed: Fajr now sits on the far right and Isha on the far left, matching your current widget",
-   "The current time is back in the glass widget: a 12sp line at 55% opacity above the countdown",
-   "The active pill now spans the full column width with 10dp corners and a fixed height, centred on the name and time, so it no longer runs into the next column",
-   "The header is 68dp so the clock line fits without crowding the countdown"
+   "The basmala is 3.3.7's again, word for word: plain text in the Quran face in all three packs - 1405, 1421 and the colour print - and the broken symbols are gone",
+   "The colour mushaf: 3.3.7's code and data are back verbatim, and the download is the colour page fonts themselves, so the tajweed colours show",
+   "1421: 3.3.7's data, unchanged, with no corrections from us",
+   "No mushaf pack is wiped in this update or the next one - whatever is already downloaded stays"
   ],
   "fr": [
-   "L'ordre de la bande des prieres est corrige : Fajr est desormais tout a droite et Isha tout a gauche, comme ton widget actuel",
-   "L'heure actuelle est de retour dans le widget en verre : une ligne de 12sp a 55% d'opacite au-dessus du compte a rebours",
-   "La pastille de la colonne active occupe toute la largeur de la colonne, coins de 10dp, hauteur fixe, centree sur le nom et l'heure, sans deborder",
-   "L'en-tete passe a 68dp pour loger la ligne de l'heure sans serrer le compte a rebours"
+   "La basmala est de nouveau celle de 3.3.7, mot pour mot : texte simple dans la police du Coran pour les trois packs",
+   "Le Coran en couleurs : le code et les donnees de 3.3.7 sont revenus a l'identique, et le telechargement utilise les polices de pages en couleur",
+   "1421 : les donnees de 3.3.7, sans correction de notre part",
+   "Aucun pack de Coran n'est efface dans cette mise a jour"
   ]
  }
 }
