@@ -1,37 +1,49 @@
 {
-  "versionCode": 90,
-  "versionName": "4.4.24",
-  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.24/Fajr-Al-Furqan-4.4.24.apk",
-  "sha256": "90a5286b19b30387d043949c5d39ec9045defa801f7d03eff38dcfb48dd91f68",
-  "size": 21897965,
+  "versionCode": 91,
+  "versionName": "4.4.25",
+  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v4.4.25/Fajr-Al-Furqan-4.4.25.apk",
+  "sha256": "8587d09d3d181cf6dd989583c77cd82ce53a8985b2ec03f70d31d759d2d7829f",
+  "size": 21898113,
   "changelog": "changelog.json",
-  "notes": "• شاشة التسبيح: الشريحتين اللي تحت (الشكل / السبحة العائمة) بقى بينهم فراغ 12dp حقيقي عن طريق Spacer، والارتفاع موحّد 46dp، والليبل الطويل بيلف سطرين لو احتاج من غير قص\n• راجعت كل الأزواج المتجاورة في الشاشة: شرائح الأذكار 8dp، شرائح الأهداف 6dp، والزرارين 12dp — مفيش زوج ملزوق",
-  "notesAr": "• شاشة التسبيح: الشريحتين اللي تحت (الشكل / السبحة العائمة) بقى بينهم فراغ 12dp حقيقي عن طريق Spacer، والارتفاع موحّد 46dp، والليبل الطويل بيلف سطرين لو احتاج من غير قص\n• راجعت كل الأزواج المتجاورة في الشاشة: شرائح الأذكار 8dp، شرائح الأهداف 6dp، والزرارين 12dp — مفيش زوج ملزوق",
-  "notesEn": "• Tasbih: the two bottom chips (shape / floating) now have a real 12dp gap via a spacer, both 46dp tall, and the longer label wraps to two lines instead of clipping\n• Audited every adjacent pair on the screen: dhikr chips 8dp, target chips 6dp, the two buttons 12dp, with no glued pair",
+  "notes": "• شاشة «فيديو الأذان» اتبنت من جديد حسب الهيكل المطلوب: هيدر فيه العنوان والوصف يمين وزر إغلاق × في دايرة 38dp شمال\n• كل كارت: حواف 16dp وحشو 14dp و12dp بين الكروت و16dp عن الحواف، صف علوي فيه الصورة 112×66dp يمين وفراغ 12dp وعمود النص، وصف سفلي فيه معاينة يمين وحذف شمال (للمحمّل فقط) مع تأكيد قبل الحذف\n• مؤشر الاختيار: شارة «✓ مختار» ذهبية للكارت المختار فقط ودائرة فاضية للباقي، واتشالت الدائرة فوق الصورة وسطر «✓ الفيديو المختار»\n• الكارت المختار: إطار ذهبي 1.5dp وخلفية ذهبية شفافة 7%، والبار السفلي العائم بيتخفي أثناء الشاشة",
+  "notesAr": "• شاشة «فيديو الأذان» اتبنت من جديد حسب الهيكل المطلوب: هيدر فيه العنوان والوصف يمين وزر إغلاق × في دايرة 38dp شمال\n• كل كارت: حواف 16dp وحشو 14dp و12dp بين الكروت و16dp عن الحواف، صف علوي فيه الصورة 112×66dp يمين وفراغ 12dp وعمود النص، وصف سفلي فيه معاينة يمين وحذف شمال (للمحمّل فقط) مع تأكيد قبل الحذف\n• مؤشر الاختيار: شارة «✓ مختار» ذهبية للكارت المختار فقط ودائرة فاضية للباقي، واتشالت الدائرة فوق الصورة وسطر «✓ الفيديو المختار»\n• الكارت المختار: إطار ذهبي 1.5dp وخلفية ذهبية شفافة 7%، والبار السفلي العائم بيتخفي أثناء الشاشة",
+  "notesEn": "• The adhan video screen was rebuilt to the requested structure: header with title and description on the right and a 38dp close button on the left\n• Every card: 16dp corners, 14dp padding, 12dp between cards, 16dp screen margins, a top row with the 112x66 thumbnail on the right, an explicit 12dp gap and the text column, and a bottom row with preview on the right and delete on the left (downloaded clips only) behind a confirm dialog\n• Selection mark: a small gold \"Selected\" chip on the chosen card only and an empty ring on the others; the circle over the thumbnail and the extra selected line are gone\n• The chosen card uses a 1.5dp gold border and a 7% gold tint, and the floating bar is hidden while the screen is open",
   "notesI18n": {
     "ar": [
-      "شاشة التسبيح: الشريحتين اللي تحت (الشكل / السبحة العائمة) بقى بينهم فراغ 12dp حقيقي عن طريق Spacer، والارتفاع موحّد 46dp، والليبل الطويل بيلف سطرين لو احتاج من غير قص",
-      "راجعت كل الأزواج المتجاورة في الشاشة: شرائح الأذكار 8dp، شرائح الأهداف 6dp، والزرارين 12dp — مفيش زوج ملزوق"
+      "شاشة «فيديو الأذان» اتبنت من جديد حسب الهيكل المطلوب: هيدر فيه العنوان والوصف يمين وزر إغلاق × في دايرة 38dp شمال",
+      "كل كارت: حواف 16dp وحشو 14dp و12dp بين الكروت و16dp عن الحواف، صف علوي فيه الصورة 112×66dp يمين وفراغ 12dp وعمود النص، وصف سفلي فيه معاينة يمين وحذف شمال (للمحمّل فقط) مع تأكيد قبل الحذف",
+      "مؤشر الاختيار: شارة «✓ مختار» ذهبية للكارت المختار فقط ودائرة فاضية للباقي، واتشالت الدائرة فوق الصورة وسطر «✓ الفيديو المختار»",
+      "الكارت المختار: إطار ذهبي 1.5dp وخلفية ذهبية شفافة 7%، والبار السفلي العائم بيتخفي أثناء الشاشة"
     ],
     "en": [
-      "Tasbih: the two bottom chips (shape / floating) now have a real 12dp gap via a spacer, both 46dp tall, and the longer label wraps to two lines instead of clipping",
-      "Audited every adjacent pair on the screen: dhikr chips 8dp, target chips 6dp, the two buttons 12dp, with no glued pair"
+      "The adhan video screen was rebuilt to the requested structure: header with title and description on the right and a 38dp close button on the left",
+      "Every card: 16dp corners, 14dp padding, 12dp between cards, 16dp screen margins, a top row with the 112x66 thumbnail on the right, an explicit 12dp gap and the text column, and a bottom row with preview on the right and delete on the left (downloaded clips only) behind a confirm dialog",
+      "Selection mark: a small gold \"Selected\" chip on the chosen card only and an empty ring on the others; the circle over the thumbnail and the extra selected line are gone",
+      "The chosen card uses a 1.5dp gold border and a 7% gold tint, and the floating bar is hidden while the screen is open"
     ],
     "fr": [
-      "Tasbih: the two bottom chips (shape / floating) now have a real 12dp gap via a spacer, both 46dp tall, and the longer label wraps to two lines instead of clipping",
-      "Audited every adjacent pair on the screen: dhikr chips 8dp, target chips 6dp, the two buttons 12dp, with no glued pair"
+      "The adhan video screen was rebuilt to the requested structure: header with title and description on the right and a 38dp close button on the left",
+      "Every card: 16dp corners, 14dp padding, 12dp between cards, 16dp screen margins, a top row with the 112x66 thumbnail on the right, an explicit 12dp gap and the text column, and a bottom row with preview on the right and delete on the left (downloaded clips only) behind a confirm dialog",
+      "Selection mark: a small gold \"Selected\" chip on the chosen card only and an empty ring on the others; the circle over the thumbnail and the extra selected line are gone",
+      "The chosen card uses a 1.5dp gold border and a 7% gold tint, and the floating bar is hidden while the screen is open"
     ],
     "de": [
-      "Tasbih: the two bottom chips (shape / floating) now have a real 12dp gap via a spacer, both 46dp tall, and the longer label wraps to two lines instead of clipping",
-      "Audited every adjacent pair on the screen: dhikr chips 8dp, target chips 6dp, the two buttons 12dp, with no glued pair"
+      "The adhan video screen was rebuilt to the requested structure: header with title and description on the right and a 38dp close button on the left",
+      "Every card: 16dp corners, 14dp padding, 12dp between cards, 16dp screen margins, a top row with the 112x66 thumbnail on the right, an explicit 12dp gap and the text column, and a bottom row with preview on the right and delete on the left (downloaded clips only) behind a confirm dialog",
+      "Selection mark: a small gold \"Selected\" chip on the chosen card only and an empty ring on the others; the circle over the thumbnail and the extra selected line are gone",
+      "The chosen card uses a 1.5dp gold border and a 7% gold tint, and the floating bar is hidden while the screen is open"
     ],
     "zh": [
-      "Tasbih: the two bottom chips (shape / floating) now have a real 12dp gap via a spacer, both 46dp tall, and the longer label wraps to two lines instead of clipping",
-      "Audited every adjacent pair on the screen: dhikr chips 8dp, target chips 6dp, the two buttons 12dp, with no glued pair"
+      "The adhan video screen was rebuilt to the requested structure: header with title and description on the right and a 38dp close button on the left",
+      "Every card: 16dp corners, 14dp padding, 12dp between cards, 16dp screen margins, a top row with the 112x66 thumbnail on the right, an explicit 12dp gap and the text column, and a bottom row with preview on the right and delete on the left (downloaded clips only) behind a confirm dialog",
+      "Selection mark: a small gold \"Selected\" chip on the chosen card only and an empty ring on the others; the circle over the thumbnail and the extra selected line are gone",
+      "The chosen card uses a 1.5dp gold border and a 7% gold tint, and the floating bar is hidden while the screen is open"
     ],
     "ja": [
-      "Tasbih: the two bottom chips (shape / floating) now have a real 12dp gap via a spacer, both 46dp tall, and the longer label wraps to two lines instead of clipping",
-      "Audited every adjacent pair on the screen: dhikr chips 8dp, target chips 6dp, the two buttons 12dp, with no glued pair"
+      "The adhan video screen was rebuilt to the requested structure: header with title and description on the right and a 38dp close button on the left",
+      "Every card: 16dp corners, 14dp padding, 12dp between cards, 16dp screen margins, a top row with the 112x66 thumbnail on the right, an explicit 12dp gap and the text column, and a bottom row with preview on the right and delete on the left (downloaded clips only) behind a confirm dialog",
+      "Selection mark: a small gold \"Selected\" chip on the chosen card only and an empty ring on the others; the circle over the thumbnail and the extra selected line are gone",
+      "The chosen card uses a 1.5dp gold border and a 7% gold tint, and the floating bar is hidden while the screen is open"
     ]
   }
 }
