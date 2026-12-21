@@ -1204,5 +1204,21 @@
       "The privacy policy row is now inside the settings links block, directly under the download/updates row and styled like it, opening the page in the browser",
       "The basmala on dense pages is slightly larger (capped at 10%) and keeps a steady relationship with the ayah text on every page"
     ]
+  },
+  "4.4.45": {
+    "ar": [
+      "الشريط السفلي العائم مبقاش يظهر فوق شاشة الإذاعة: بيتخفي وهي مفتوحة ويرجع أول ما تقفلها",
+      "المشغّل الصغير بقى ظاهر تحت القائمة على طول، وآخر محطة بتتسجّل وترجع تظهر لما تفتح الشاشة تاني",
+      "زرار تحديث (⟳) في شريط الإذاعة بيعيد الاتصال بالمحطة الشغالة ويحدّث القائمة",
+      "آخر كارت في قائمة المحطات بقى بيظهر كامل فوق المشغّل الصغير بدل ما يتقص وراه",
+      "نفس الإصلاح في شاشة «عن التطبيق» ومعرض فيديو الأذان — الشريط مش بيغطيهم"
+    ],
+    "en": [
+      "The floating bottom bar no longer sits over the radio screen: it hides while the screen is open and comes back when it closes",
+      "The mini player is always visible under the list, and the last station is remembered and shown again when the screen opens",
+      "A refresh button in the radio header reconnects the station that is on air and reloads the list",
+      "The last station card now scrolls fully into view above the mini player instead of being clipped behind it",
+      "The same fix on the About screen and the adhan video gallery: the bar no longer covers them"
+    ]
   }
 }
