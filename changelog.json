@@ -1078,5 +1078,27 @@
       "The space under the prayer list is now the bar plus 24dp, with no margin counted twice",
       "A Privacy policy row in Settings that opens the page in the browser, like the other links"
     ]
+  },
+  "4.4.37": {
+    "ar": [
+      "افتتاحية السورة بقت وحدة واحدة: إطار السورة الكامل بشاراته + البسملة + أول آية في نفس الصفحة، ومفيش إطار مبتور آخر الصفحة اللي قبلها",
+      "شريحة «الآن» و«القادمة» بخط بوزن أثقل زي المواصفة",
+      "شريط تقدم العداد: مسار #26FFFFFF وامتلاء ذهبي صريح",
+      "أيقونات متجهة بدل الإيموجي: الموقع، الراديو، التحديث، إيقاف الأذان، وعلامة الصح",
+      "عمود الوقت في الواجهة الإنجليزية بقى أوسع فمفيش لفّ في سطرين",
+      "الراديو بيقف ويسيب تركيز الصوت للأذان أو القارئ ومش بيرجع لوحده",
+      "المسافة تحت قائمة الصلوات بقت الشريط + 24dp من غير احتساب الهوامش مرتين",
+      "صف «سياسة الخصوصية» في الإعدادات، بيفتح الصفحة في المتصفح زي باقي الروابط"
+    ],
+    "en": [
+      "A surah opening is now one unit: the full decorated banner with both badges, the basmala and the first ayah on the same page, with no truncated banner left at the bottom of the page before it",
+      "The Now/Next chip is drawn at medium weight as the spec asks",
+      "Countdown progress bar: #26FFFFFF track and a flat gold fill",
+      "Vector icons instead of emoji for location, radio, refresh, stop-adhan and the check mark",
+      "A wider time column in the English UI, so no row wraps to two lines",
+      "The radio stops and hands audio focus to the adhan or the Quran player, and cannot come back on its own",
+      "The space under the prayer list is now the bar plus 24dp, with no margin counted twice",
+      "A Privacy policy row in Settings that opens the page in the browser, like the other links"
+    ]
   }
 }
