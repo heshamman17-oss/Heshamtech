@@ -1,55 +1,55 @@
 {
- "versionCode": 135,
- "versionName": "5.5.10",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v5.5.10/Fajr-Al-Furqan-5.5.10.apk",
- "sha256": "bb81132ae599cbef62826acc08f7cc18b3762a70918d5b2684c58f08cf806793",
+ "versionCode": 136,
+ "versionName": "5.5.11",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v5.5.11/Fajr-Al-Furqan-5.5.11.apk",
+ "sha256": "96ae22100fe1325ad6dc655cb4fd7f3a3f271d562510623cb5bef05a8ea106b0",
  "size": 21517883,
  "changelog": "changelog.json",
- "notes": "• اتجاه التقليبة اتصلح: لقدام بيكشف اللي بعدها ولورا اللي قبلها\n• الأنيميشن بقى واحد ٤٥٠ms بدل اتنين ورا بعض — مفيش صفحة غلط تبان في النص\n• التقليب لورا بقى يطوى في الاتجاه المعاكس\n• الهنج والتقطيع: صورة الصفحة اللي تحت بقت تتعاد استخدامها بدل ما تتعمل كل تقليبة\n• عتبة الودجت الصغير بقت تعتمد على العرض كمان مش الارتفاع بس",
- "notesAr": "• اتجاه التقليبة اتصلح: لقدام بيكشف اللي بعدها ولورا اللي قبلها\n• الأنيميشن بقى واحد ٤٥٠ms بدل اتنين ورا بعض — مفيش صفحة غلط تبان في النص\n• التقليب لورا بقى يطوى في الاتجاه المعاكس\n• الهنج والتقطيع: صورة الصفحة اللي تحت بقت تتعاد استخدامها بدل ما تتعمل كل تقليبة\n• عتبة الودجت الصغير بقت تعتمد على العرض كمان مش الارتفاع بس",
- "notesEn": "• The turn direction is fixed: forward reveals the next page, backward the previous one\n• One 450ms animation instead of two back to back - no wrong page flashing in between\n• Backward turns fold the other way\n• Jank: the page underneath is reused instead of re-rendered on every turn\n• The compact widget threshold is width-aware, not height-only",
+ "notes": "• الجارد مبقاش يمنع تغيير الصفحة: الـcurl بيضيف أنيميشن بس\n• شيلنا قفل ٦٠٠ms اللي كان بيرمي السحبات المتتالية — سبب صعوبة التقليب\n• العدّاد بقى Chronometer حقيقي بيمشي كل ثانية بدل صورة ثابتة\n• الوقت الحالي هو الرقم الكبير في الودجت، والعد التنازلي سطر صغير هادي\n• زجاج أشف بطبقات، والشيب اتشال",
+ "notesAr": "• الجارد مبقاش يمنع تغيير الصفحة: الـcurl بيضيف أنيميشن بس\n• شيلنا قفل ٦٠٠ms اللي كان بيرمي السحبات المتتالية — سبب صعوبة التقليب\n• العدّاد بقى Chronometer حقيقي بيمشي كل ثانية بدل صورة ثابتة\n• الوقت الحالي هو الرقم الكبير في الودجت، والعد التنازلي سطر صغير هادي\n• زجاج أشف بطبقات، والشيب اتشال",
+ "notesEn": "• The curl can only add an animation, it never blocks a page change\n• The 600ms lock that dropped quick swipes is gone\n• The countdown is a real Chronometer ticking every second\n• The current time is the big number on the widget, the countdown is a quiet line\n• Lighter layered glass, the now chip is gone",
  "notesI18n": {
   "ar": [
-   "اتجاه التقليبة اتصلح: لقدام بيكشف اللي بعدها ولورا اللي قبلها",
-   "الأنيميشن بقى واحد ٤٥٠ms بدل اتنين ورا بعض — مفيش صفحة غلط تبان في النص",
-   "التقليب لورا بقى يطوى في الاتجاه المعاكس",
-   "الهنج والتقطيع: صورة الصفحة اللي تحت بقت تتعاد استخدامها بدل ما تتعمل كل تقليبة",
-   "عتبة الودجت الصغير بقت تعتمد على العرض كمان مش الارتفاع بس"
+   "الجارد مبقاش يمنع تغيير الصفحة: الـcurl بيضيف أنيميشن بس",
+   "شيلنا قفل ٦٠٠ms اللي كان بيرمي السحبات المتتالية — سبب صعوبة التقليب",
+   "العدّاد بقى Chronometer حقيقي بيمشي كل ثانية بدل صورة ثابتة",
+   "الوقت الحالي هو الرقم الكبير في الودجت، والعد التنازلي سطر صغير هادي",
+   "زجاج أشف بطبقات، والشيب اتشال"
   ],
   "en": [
-   "The turn direction is fixed: forward reveals the next page, backward the previous one",
-   "One 450ms animation instead of two back to back - no wrong page flashing in between",
-   "Backward turns fold the other way",
-   "Jank: the page underneath is reused instead of re-rendered on every turn",
-   "The compact widget threshold is width-aware, not height-only"
+   "The curl can only add an animation, it never blocks a page change",
+   "The 600ms lock that dropped quick swipes is gone",
+   "The countdown is a real Chronometer ticking every second",
+   "The current time is the big number on the widget, the countdown is a quiet line",
+   "Lighter layered glass, the now chip is gone"
   ],
   "fr": [
-   "Sens du tourne-page corrige",
-   "Une seule animation de 450 ms",
-   "Le retour plie dans l'autre sens",
-   "Saccades : page du dessous reutilisee",
-   "Seuil compact selon la largeur"
+   "Le curl n'empeche plus le changement de page",
+   "Verrou de 600 ms supprime",
+   "Compte a rebours Chronometer reel",
+   "Heure actuelle en grand",
+   "Verre plus clair"
   ],
   "de": [
-   "Blätterrichtung korrigiert",
-   "Eine 450-ms-Animation statt zwei",
-   "Rueckwaerts faellt das Blatt anders",
-   "Ruckeln: Seite darunter wird wiederverwendet",
-   "Kompaktschwelle nach Breite"
+   "Curl blockiert keinen Seitenwechsel mehr",
+   "600-ms-Sperre entfernt",
+   "Echter Chronometer-Countdown",
+   "Aktuelle Zeit gross",
+   "Helleres Glas"
   ],
   "zh": [
-   "翻页方向已修正",
-   "单次450毫秒动画",
-   "向后翻页反向折叠",
-   "卡顿：下方页面复用",
-   "紧凑阈值按宽度"
+   "翻页不再被拦截",
+   "移除600毫秒锁",
+   "倒计时为真实计时器",
+   "当前时间为主数字",
+   "更透明的玻璃"
   ],
   "ja": [
-   "めくり方向を修正",
-   "450msのアニメを1回に",
-   "戻る方向は逆に折る",
-   "カクつき：下のページを再利用",
-   "コンパクト判定を幅基準に"
+   "ページ変更を妨げない",
+   "600msロックを削除",
+   "カウントダウンが実動作",
+   "現在時刻を大きく",
+   "より透明なガラス"
   ]
  }
 }

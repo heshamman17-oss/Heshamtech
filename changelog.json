@@ -1,4 +1,48 @@
 {
+ "5.5.11": {
+  "ar": [
+   "الجارد مبقاش يمنع تغيير الصفحة: الـcurl بيضيف أنيميشن بس",
+   "شيلنا قفل ٦٠٠ms اللي كان بيرمي السحبات المتتالية — سبب صعوبة التقليب",
+   "العدّاد بقى Chronometer حقيقي بيمشي كل ثانية بدل صورة ثابتة",
+   "الوقت الحالي هو الرقم الكبير في الودجت، والعد التنازلي سطر صغير هادي",
+   "زجاج أشف بطبقات، والشيب اتشال"
+  ],
+  "en": [
+   "The curl can only add an animation, it never blocks a page change",
+   "The 600ms lock that dropped quick swipes is gone",
+   "The countdown is a real Chronometer ticking every second",
+   "The current time is the big number on the widget, the countdown is a quiet line",
+   "Lighter layered glass, the now chip is gone"
+  ],
+  "fr": [
+   "Le curl n'empeche plus le changement de page",
+   "Verrou de 600 ms supprime",
+   "Compte a rebours Chronometer reel",
+   "Heure actuelle en grand",
+   "Verre plus clair"
+  ],
+  "de": [
+   "Curl blockiert keinen Seitenwechsel mehr",
+   "600-ms-Sperre entfernt",
+   "Echter Chronometer-Countdown",
+   "Aktuelle Zeit gross",
+   "Helleres Glas"
+  ],
+  "zh": [
+   "翻页不再被拦截",
+   "移除600毫秒锁",
+   "倒计时为真实计时器",
+   "当前时间为主数字",
+   "更透明的玻璃"
+  ],
+  "ja": [
+   "ページ変更を妨げない",
+   "600msロックを削除",
+   "カウントダウンが実動作",
+   "現在時刻を大きく",
+   "より透明なガラス"
+  ]
+ },
  "5.5.10": {
   "ar": [
    "اتجاه التقليبة اتصلح: لقدام بيكشف اللي بعدها ولورا اللي قبلها",
