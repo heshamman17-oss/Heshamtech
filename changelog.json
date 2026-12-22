@@ -1,4 +1,66 @@
 {
+ "6.6.1": {
+  "ar": [
+   "ودجت زجاجي واحد بيجمع الساعة والتاريخ الميلادي والهجري والطقس والصلاة القادمة بعدّاد تنازلي حي، وخمس صلوات في صف واحد",
+   "الودجت بقى مايتقصش عند أي مقاس: المقاس الصغير بيشيل سطر التاريخ والكبسولة المسمّاة، ويفضل الساعة والطقس والصلاة القادمة والخمس صلوات",
+   "الطقس من غير مفتاح ولا حساب، وبيتحفظ من آخر قراءة؛ من غير نت الكبسولة بتختفي والودجت بيفضل كامل",
+   "ودجت المواقيت الفاتح اتصقل: سكريم أسفل النص عشان يبان على أي خلفية، وكبسولة أنضف",
+   "تقليب الصفحات بقى على خيط GL واحد — مفيش تجميد",
+   "إصلاح كراش التبويبات، وآية اليوم بتصغر وتتقسم سطرين بدل ما تختفي عند ١٢٥٪",
+   "إشعار القرآن باسم التطبيق وأيقونته وبيفتح التطبيق",
+   "قفل التطبيقات وقت الصلاة (اختياري ومتوقف افتراضيًا): شاشة هادية فيها الوقت الباقي وآية قصيرة وزر خروج اضطراري، ومش بيقفل شاشة الصلاحيات ولا المكالمات"
+  ],
+  "en": [
+   "One glass widget: live clock, Gregorian and Hijri date, weather, the next prayer with a live countdown, and the five prayers in one row",
+   "The widget never clips at any size: the small box drops the date line and the caption and keeps the clock, the weather, the next prayer and the five prayers",
+   "Weather needs no key and no account, and the last reading is cached; offline the pill hides and the widget stays complete",
+   "The light prayer widget is tidied: a scrim under the text so it reads on any wallpaper, and a cleaner chip",
+   "Page turning runs on one GL thread: no freezes",
+   "Tab-switch crash fixed, and the verse of the day shrinks and splits into two whole lines at 125%",
+   "The Quran notification carries the app name and icon, and opens the app",
+   "Prayer-time app lock (optional, off by default): a calm screen with the remaining time, a short ayah and an emergency exit; it never covers the permission screen or calls"
+  ],
+  "fr": [
+   "Nouveau widget en verre : horloge, dates, meteo, prochaine priere avec compte a rebours et les cinq prieres",
+   "Le widget ne coupe plus a aucune taille",
+   "Meteo sans cle, dernier releve garde",
+   "Widget clair affine",
+   "Tourne-page sur un seul thread GL",
+   "Plantages corriges, vers du jour sur deux lignes",
+   "Notification du Coran avec nom et icone",
+   "Verrouillage des applications a l'heure de la priere (optionnel, desactive)"
+  ],
+  "de": [
+   "Neues Glas-Widget: Uhr, Datum, Wetter, nachstes Gebet mit Countdown, funf Gebete",
+   "Kein Abschneiden mehr bei jeder Groesse",
+   "Wetter ohne Schluessel, letzter Stand gespeichert",
+   "Helles Widget aufgeraeumt",
+   "Seitenumbau auf einem GL-Thread",
+   "Abstuerze behoben, Vers auf zwei Zeilen",
+   "Koran-Benachrichtigung mit Name und Symbol",
+   "App-Sperre zur Gebetszeit (optional, aus)"
+  ],
+  "zh": [
+   "玻璃小组件：时钟、日期、天气、下一拜功倒计时与五番拜功",
+   "任何尺寸都不再被裁切",
+   "天气无需密钥，保留上次读数",
+   "浅色小组件整理",
+   "翻页单线程",
+   "修复崩溃，经文分两行",
+   "古兰经通知带名称与图标",
+   "礼拜时间应用锁（可选，默认关闭）"
+  ],
+  "ja": [
+   "ガラスウィジェット：時計、日付、天気、次の礼拝、五つの礼拝",
+   "どのサイズでも切れません",
+   "天気はキー不要、前回値を保存",
+   "明るいウィジェットを整理",
+   "単一 GL スレッド",
+   "クラッシュ修正、節は二行",
+   "コーラン通知に名前とアイコン",
+   "礼拝時間のアプリロック（任意、既定オフ）"
+  ]
+ },
  "6.6.0": {
   "ar": [
    "ودجت جديد زجاجي واحد بيجمع الساعة والتاريخ الميلادي والهجري والطقس والصلاة القادمة بعدّاد تنازلي حي، والخمس صلوات في صف واحد",
