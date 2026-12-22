@@ -1,4 +1,48 @@
 {
+ "5.5.10": {
+  "ar": [
+   "اتجاه التقليبة اتصلح: لقدام بيكشف اللي بعدها ولورا اللي قبلها",
+   "الأنيميشن بقى واحد ٤٥٠ms بدل اتنين ورا بعض — مفيش صفحة غلط تبان في النص",
+   "التقليب لورا بقى يطوى في الاتجاه المعاكس",
+   "الهنج والتقطيع: صورة الصفحة اللي تحت بقت تتعاد استخدامها بدل ما تتعمل كل تقليبة",
+   "عتبة الودجت الصغير بقت تعتمد على العرض كمان مش الارتفاع بس"
+  ],
+  "en": [
+   "The turn direction is fixed: forward reveals the next page, backward the previous one",
+   "One 450ms animation instead of two back to back - no wrong page flashing in between",
+   "Backward turns fold the other way",
+   "Jank: the page underneath is reused instead of re-rendered on every turn",
+   "The compact widget threshold is width-aware, not height-only"
+  ],
+  "fr": [
+   "Sens du tourne-page corrige",
+   "Une seule animation de 450 ms",
+   "Le retour plie dans l'autre sens",
+   "Saccades : page du dessous reutilisee",
+   "Seuil compact selon la largeur"
+  ],
+  "de": [
+   "Blätterrichtung korrigiert",
+   "Eine 450-ms-Animation statt zwei",
+   "Rueckwaerts faellt das Blatt anders",
+   "Ruckeln: Seite darunter wird wiederverwendet",
+   "Kompaktschwelle nach Breite"
+  ],
+  "zh": [
+   "翻页方向已修正",
+   "单次450毫秒动画",
+   "向后翻页反向折叠",
+   "卡顿：下方页面复用",
+   "紧凑阈值按宽度"
+  ],
+  "ja": [
+   "めくり方向を修正",
+   "450msのアニメを1回に",
+   "戻る方向は逆に折る",
+   "カクつき：下のページを再利用",
+   "コンパクト判定を幅基準に"
+  ]
+ },
  "5.5.9": {
   "ar": [
    "تقليب صفحة المصحف بقى على شيدر الـcurl: الورقة بتتلف مع السحب، وبأنيميشن إكمال ٤٥٠ms عند الرفع أو الدوس على ‹ › — بدل الإزاحة والتلاشي",
