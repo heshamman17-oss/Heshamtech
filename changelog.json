@@ -1,4 +1,66 @@
 {
+ "6.6.0": {
+  "ar": [
+   "ودجت جديد زجاجي واحد بيجمع الساعة والتاريخ الميلادي والهجري والطقس والصلاة القادمة بعدّاد تنازلي حي، والخمس صلوات في صف واحد",
+   "الطقس بيشتغل من غير مفتاح ولا حساب، وبيتحفظ من آخر قراءة؛ من غير نت الكبسولة بتختفي والودجت بيفضل كامل",
+   "ودجت المواقيت الفاتح اتصقل: سكريم أسفل النص عشان يبان على أي خلفية، وكبسولة أنضف",
+   "تقليب الصفحات بقى على خيط GL واحد — مفيش تجميد ولا خيط تاني بيلمس النسيج",
+   "إصلاح كراش التبويبات: الصفحة بتتفصل قبل الإضافة",
+   "آية اليوم بتصغر وتتقسم سطرين كاملين بدل ما تختفي عند ١٢٥٪",
+   "إشعار القرآن بقى باسم التطبيق وأيقونته، وبيفتح التطبيق لما تدوس عليه",
+   "أول نسخة من قفل التطبيقات بعد الأذان (اختياري ومتوقف افتراضيًا): شاشة هادية فيها الوقت الباقي وآية قصيرة وزر خروج اضطراري"
+  ],
+  "en": [
+   "One new glass widget: live clock, Gregorian and Hijri date, weather, the next prayer with a live countdown, and the five prayers in one row",
+   "Weather needs no key and no account, and the last reading is cached; offline the pill hides and the widget stays complete",
+   "The light prayer widget is tidied: a scrim under the text so it reads on any wallpaper, and a cleaner chip",
+   "Page turning runs on one GL thread: no freezes, and nothing else touches the mesh",
+   "Tab switch crash fixed: the page detaches before the new one is added",
+   "The verse of the day shrinks and splits into two whole lines instead of disappearing at 125%",
+   "The Quran notification now carries the app name and icon, and opens the app when tapped",
+   "First version of the app lock after the adhan (optional, off by default): a calm screen with the remaining time, a short ayah and an emergency exit"
+  ],
+  "fr": [
+   "Un nouveau widget en verre : horloge, dates, meteo, prochaine priere avec compte a rebours et les cinq prieres",
+   "La meteo fonctionne sans cle ni compte, et la derniere lecture est gardee ; hors ligne la pastille se cache",
+   "Widget clair des horaires affine : voile sous le texte et pastille plus propre",
+   "Tourne-page sur un seul thread GL : plus de blocage",
+   "Correction du plantage au changement d'onglet",
+   "Le verset du jour se reduit et passe sur deux lignes au lieu de disparaitre",
+   "Notification du Coran avec le nom et l'icone de l'application",
+   "Premiere version du verrouillage des applications apres l'adhan (optionnel, desactive par defaut)"
+  ],
+  "de": [
+   "Neues Glas-Widget: Uhr, Datum, Wetter, nachstes Gebet mit Countdown und die funf Gebete",
+   "Wetter ohne Schluessel und ohne Konto, letzter Stand gespeichert; offline verschwindet die Pille",
+   "Helles Gebetszeiten-Widget aufgeraeumt: Schleier unter dem Text, saubere Pille",
+   "Seitenumbau auf einem GL-Thread: keine Haenger mehr",
+   "Absturz beim Tabwechsel behoben",
+   "Vers des Tages verkleinert sich und bricht in zwei Zeilen um",
+   "Koran-Benachrichtigung mit App-Name und Symbol",
+   "Erste Version der App-Sperre nach dem Adhan (optional, standardmaessig aus)"
+  ],
+  "zh": [
+   "全新玻璃小组件：时钟、公历与回历日期、天气、下一拜功倒计时和五番拜功",
+   "天气无需密钥和账号，保留上次读数；离线时隐藏天气胶囊",
+   "浅色礼拜时间小组件整理：文字下加遮罩，胶囊更干净",
+   "翻页在单一 GL 线程上运行，不再卡顿",
+   "修复切换标签时的崩溃",
+   "每日经文在 125% 时会缩小并分成两行而不是消失",
+   "古兰经通知带应用名称与图标",
+   "首次加入礼拜后应用锁（可选，默认关闭）"
+  ],
+  "ja": [
+   "新しいガラスウィジェット：時計、日付、天気、次の礼拝のカウントダウン、五つの礼拝",
+   "天気はキーもアカウントも不要、前回の値を保存。オフラインでは天気を隠します",
+   "明るい礼拝時間ウィジェットを整理：文字の下にスクリム、ピルをすっきり",
+   "ページめくりを単一の GL スレッドに：固まりません",
+   "タブ切り替え時のクラッシュを修正",
+   "今日の節は 125% でも縮小して二行に分かれます",
+   "コーランの通知にアプリ名とアイコン",
+   "アザーン後のアプリロックの初版（任意、既定はオフ）"
+  ]
+ },
  "5.5.11": {
   "ar": [
    "الجارد مبقاش يمنع تغيير الصفحة: الـcurl بيضيف أنيميشن بس",
