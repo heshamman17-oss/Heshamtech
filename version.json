@@ -1,73 +1,55 @@
 {
- "versionCode": 141,
- "versionName": "6.6.1",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v6.6.1/Fajr-Al-Furqan-6.6.1.apk",
- "sha256": "646b27cda6abf266992f090be07b687b5922ce0b54662c68d76b00c6cf837e3b",
- "size": 21826263,
+ "versionCode": 142,
+ "versionName": "6.6.2",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v6.6.2/Fajr-Al-Furqan-6.6.2.apk",
+ "sha256": "edf71347729de5a5fcdc53b5639ec3b51073e8001078ca74c5d1df1a2a6e6105",
+ "size": 21830359,
  "changelog": "changelog.json",
- "notes": "• ودجت زجاجي واحد بيجمع الساعة والتاريخ الميلادي والهجري والطقس والصلاة القادمة بعدّاد تنازلي حي، وخمس صلوات في صف واحد\n• الودجت بقى مايتقصش عند أي مقاس: المقاس الصغير بيشيل سطر التاريخ والكبسولة المسمّاة، ويفضل الساعة والطقس والصلاة القادمة والخمس صلوات\n• الطقس من غير مفتاح ولا حساب، وبيتحفظ من آخر قراءة؛ من غير نت الكبسولة بتختفي والودجت بيفضل كامل\n• ودجت المواقيت الفاتح اتصقل: سكريم أسفل النص عشان يبان على أي خلفية، وكبسولة أنضف\n• تقليب الصفحات بقى على خيط GL واحد — مفيش تجميد\n• إصلاح كراش التبويبات، وآية اليوم بتصغر وتتقسم سطرين بدل ما تختفي عند ١٢٥٪\n• إشعار القرآن باسم التطبيق وأيقونته وبيفتح التطبيق\n• قفل التطبيقات وقت الصلاة (اختياري ومتوقف افتراضيًا): شاشة هادية فيها الوقت الباقي وآية قصيرة وزر خروج اضطراري، ومش بيقفل شاشة الصلاحيات ولا المكالمات",
- "notesAr": "• ودجت زجاجي واحد بيجمع الساعة والتاريخ الميلادي والهجري والطقس والصلاة القادمة بعدّاد تنازلي حي، وخمس صلوات في صف واحد\n• الودجت بقى مايتقصش عند أي مقاس: المقاس الصغير بيشيل سطر التاريخ والكبسولة المسمّاة، ويفضل الساعة والطقس والصلاة القادمة والخمس صلوات\n• الطقس من غير مفتاح ولا حساب، وبيتحفظ من آخر قراءة؛ من غير نت الكبسولة بتختفي والودجت بيفضل كامل\n• ودجت المواقيت الفاتح اتصقل: سكريم أسفل النص عشان يبان على أي خلفية، وكبسولة أنضف\n• تقليب الصفحات بقى على خيط GL واحد — مفيش تجميد\n• إصلاح كراش التبويبات، وآية اليوم بتصغر وتتقسم سطرين بدل ما تختفي عند ١٢٥٪\n• إشعار القرآن باسم التطبيق وأيقونته وبيفتح التطبيق\n• قفل التطبيقات وقت الصلاة (اختياري ومتوقف افتراضيًا): شاشة هادية فيها الوقت الباقي وآية قصيرة وزر خروج اضطراري، ومش بيقفل شاشة الصلاحيات ولا المكالمات",
- "notesEn": "• One glass widget: live clock, Gregorian and Hijri date, weather, the next prayer with a live countdown, and the five prayers in one row\n• The widget never clips at any size: the small box drops the date line and the caption and keeps the clock, the weather, the next prayer and the five prayers\n• Weather needs no key and no account, and the last reading is cached; offline the pill hides and the widget stays complete\n• The light prayer widget is tidied: a scrim under the text so it reads on any wallpaper, and a cleaner chip\n• Page turning runs on one GL thread: no freezes\n• Tab-switch crash fixed, and the verse of the day shrinks and splits into two whole lines at 125%\n• The Quran notification carries the app name and icon, and opens the app\n• Prayer-time app lock (optional, off by default): a calm screen with the remaining time, a short ayah and an emergency exit; it never covers the permission screen or calls",
+ "notes": "• تقليب الصفحات اتصلح من أصله: طبقة التقليب كانت بتتخفي بعد كل مرة فسطح الرسم بيتدمّر والنسيج بيضيع، فالأنيميشن كان بيعدّي من غير ما يرسم حاجة. بقت شغالة على طول، والاتجاه بقى صح في السحب لورا\n• ولو الرسم مش جاهز لأي سبب، الصفحة بتتقلب بأنيميشن انزلاق بدل ما تقفز فجأة — مفيش صفحة بتتغيّر من غير أنيميشن\n• صلاحية «معرفة التطبيق المفتوح» بقت معلنة في المانيفست، فالتطبيق بيظهر في شاشة وصول بيانات الاستخدام ويقدر يفعّل قفل التطبيقات\n• شاشة قفل التطبيقات وقت الصلاة اتعادت: أزرار + و- مفصولة والقيمة بينهم، شارة «مسموح» بشكل كبسولة زي «اسمح»، العناوين على خط واحد، وصيغة الجمع صح (دقيقة واحدة / دقيقتان / ٣-١٠ دقائق / ١١+ دقيقة)\n• لو صلاحيات القفل لسه ناقصة بيظهر تحذير واضح في الشاشة بدل ما الميزة تفشل بصمت",
+ "notesAr": "• تقليب الصفحات اتصلح من أصله: طبقة التقليب كانت بتتخفي بعد كل مرة فسطح الرسم بيتدمّر والنسيج بيضيع، فالأنيميشن كان بيعدّي من غير ما يرسم حاجة. بقت شغالة على طول، والاتجاه بقى صح في السحب لورا\n• ولو الرسم مش جاهز لأي سبب، الصفحة بتتقلب بأنيميشن انزلاق بدل ما تقفز فجأة — مفيش صفحة بتتغيّر من غير أنيميشن\n• صلاحية «معرفة التطبيق المفتوح» بقت معلنة في المانيفست، فالتطبيق بيظهر في شاشة وصول بيانات الاستخدام ويقدر يفعّل قفل التطبيقات\n• شاشة قفل التطبيقات وقت الصلاة اتعادت: أزرار + و- مفصولة والقيمة بينهم، شارة «مسموح» بشكل كبسولة زي «اسمح»، العناوين على خط واحد، وصيغة الجمع صح (دقيقة واحدة / دقيقتان / ٣-١٠ دقائق / ١١+ دقيقة)\n• لو صلاحيات القفل لسه ناقصة بيظهر تحذير واضح في الشاشة بدل ما الميزة تفشل بصمت",
+ "notesEn": "• Page turning fixed at the root: the curl layer was hidden after every turn, so its drawing surface was destroyed and the texture lost, and the animation ran without painting anything. It now stays live, and a backward swipe uses the right page\n• If the shader is not ready for any reason, the page turns with a slide animation instead of jumping - no page ever changes without an animation\n• The usage-access permission is now declared, so the app appears in the usage access screen and the app lock can be enabled\n• The prayer-time app-lock screen is rebuilt: separated + and - buttons with the value between them, the allowed badge as a pill like the allow button, headings on one line, and correct Arabic plurals\n• If the lock permissions are still missing, a clear warning shows instead of the feature failing silently",
  "notesI18n": {
   "ar": [
-   "ودجت زجاجي واحد بيجمع الساعة والتاريخ الميلادي والهجري والطقس والصلاة القادمة بعدّاد تنازلي حي، وخمس صلوات في صف واحد",
-   "الودجت بقى مايتقصش عند أي مقاس: المقاس الصغير بيشيل سطر التاريخ والكبسولة المسمّاة، ويفضل الساعة والطقس والصلاة القادمة والخمس صلوات",
-   "الطقس من غير مفتاح ولا حساب، وبيتحفظ من آخر قراءة؛ من غير نت الكبسولة بتختفي والودجت بيفضل كامل",
-   "ودجت المواقيت الفاتح اتصقل: سكريم أسفل النص عشان يبان على أي خلفية، وكبسولة أنضف",
-   "تقليب الصفحات بقى على خيط GL واحد — مفيش تجميد",
-   "إصلاح كراش التبويبات، وآية اليوم بتصغر وتتقسم سطرين بدل ما تختفي عند ١٢٥٪",
-   "إشعار القرآن باسم التطبيق وأيقونته وبيفتح التطبيق",
-   "قفل التطبيقات وقت الصلاة (اختياري ومتوقف افتراضيًا): شاشة هادية فيها الوقت الباقي وآية قصيرة وزر خروج اضطراري، ومش بيقفل شاشة الصلاحيات ولا المكالمات"
+   "تقليب الصفحات اتصلح من أصله: طبقة التقليب كانت بتتخفي بعد كل مرة فسطح الرسم بيتدمّر والنسيج بيضيع، فالأنيميشن كان بيعدّي من غير ما يرسم حاجة. بقت شغالة على طول، والاتجاه بقى صح في السحب لورا",
+   "ولو الرسم مش جاهز لأي سبب، الصفحة بتتقلب بأنيميشن انزلاق بدل ما تقفز فجأة — مفيش صفحة بتتغيّر من غير أنيميشن",
+   "صلاحية «معرفة التطبيق المفتوح» بقت معلنة في المانيفست، فالتطبيق بيظهر في شاشة وصول بيانات الاستخدام ويقدر يفعّل قفل التطبيقات",
+   "شاشة قفل التطبيقات وقت الصلاة اتعادت: أزرار + و- مفصولة والقيمة بينهم، شارة «مسموح» بشكل كبسولة زي «اسمح»، العناوين على خط واحد، وصيغة الجمع صح (دقيقة واحدة / دقيقتان / ٣-١٠ دقائق / ١١+ دقيقة)",
+   "لو صلاحيات القفل لسه ناقصة بيظهر تحذير واضح في الشاشة بدل ما الميزة تفشل بصمت"
   ],
   "en": [
-   "One glass widget: live clock, Gregorian and Hijri date, weather, the next prayer with a live countdown, and the five prayers in one row",
-   "The widget never clips at any size: the small box drops the date line and the caption and keeps the clock, the weather, the next prayer and the five prayers",
-   "Weather needs no key and no account, and the last reading is cached; offline the pill hides and the widget stays complete",
-   "The light prayer widget is tidied: a scrim under the text so it reads on any wallpaper, and a cleaner chip",
-   "Page turning runs on one GL thread: no freezes",
-   "Tab-switch crash fixed, and the verse of the day shrinks and splits into two whole lines at 125%",
-   "The Quran notification carries the app name and icon, and opens the app",
-   "Prayer-time app lock (optional, off by default): a calm screen with the remaining time, a short ayah and an emergency exit; it never covers the permission screen or calls"
+   "Page turning fixed at the root: the curl layer was hidden after every turn, so its drawing surface was destroyed and the texture lost, and the animation ran without painting anything. It now stays live, and a backward swipe uses the right page",
+   "If the shader is not ready for any reason, the page turns with a slide animation instead of jumping - no page ever changes without an animation",
+   "The usage-access permission is now declared, so the app appears in the usage access screen and the app lock can be enabled",
+   "The prayer-time app-lock screen is rebuilt: separated + and - buttons with the value between them, the allowed badge as a pill like the allow button, headings on one line, and correct Arabic plurals",
+   "If the lock permissions are still missing, a clear warning shows instead of the feature failing silently"
   ],
   "fr": [
-   "Nouveau widget en verre : horloge, dates, meteo, prochaine priere avec compte a rebours et les cinq prieres",
-   "Le widget ne coupe plus a aucune taille",
-   "Meteo sans cle, dernier releve garde",
-   "Widget clair affine",
-   "Tourne-page sur un seul thread GL",
-   "Plantages corriges, vers du jour sur deux lignes",
-   "Notification du Coran avec nom et icone",
-   "Verrouillage des applications a l'heure de la priere (optionnel, desactive)"
+   "Tourne-page corrige a la racine",
+   "Animation de secours si le rendu n'est pas pret",
+   "Permission d'acces a l'usage declaree",
+   "Ecran du verrouillage refait",
+   "Avertissement si les permissions manquent"
   ],
   "de": [
-   "Neues Glas-Widget: Uhr, Datum, Wetter, nachstes Gebet mit Countdown, funf Gebete",
-   "Kein Abschneiden mehr bei jeder Groesse",
-   "Wetter ohne Schluessel, letzter Stand gespeichert",
-   "Helles Widget aufgeraeumt",
-   "Seitenumbau auf einem GL-Thread",
-   "Abstuerze behoben, Vers auf zwei Zeilen",
-   "Koran-Benachrichtigung mit Name und Symbol",
-   "App-Sperre zur Gebetszeit (optional, aus)"
+   "Seitenumbau an der Wurzel behoben",
+   "Ersatzanimation wenn das Rendern nicht bereit ist",
+   "Nutzungszugriff im Manifest",
+   "Sperrbildschirm neu gebaut",
+   "Warnung bei fehlenden Rechten"
   ],
   "zh": [
-   "玻璃小组件：时钟、日期、天气、下一拜功倒计时与五番拜功",
-   "任何尺寸都不再被裁切",
-   "天气无需密钥，保留上次读数",
-   "浅色小组件整理",
-   "翻页单线程",
-   "修复崩溃，经文分两行",
-   "古兰经通知带名称与图标",
-   "礼拜时间应用锁（可选，默认关闭）"
+   "翻页根因修复",
+   "渲染未就绪时改用滑动动画",
+   "已声明使用情况访问权限",
+   "应用锁界面重做",
+   "缺少权限时显示提示"
   ],
   "ja": [
-   "ガラスウィジェット：時計、日付、天気、次の礼拝、五つの礼拝",
-   "どのサイズでも切れません",
-   "天気はキー不要、前回値を保存",
-   "明るいウィジェットを整理",
-   "単一 GL スレッド",
-   "クラッシュ修正、節は二行",
-   "コーラン通知に名前とアイコン",
-   "礼拝時間のアプリロック（任意、既定オフ）"
+   "ページめくりの根本修正",
+   "描画準備前はスライドで代替",
+   "使用状況アクセス権を宣言",
+   "アプリロック画面を再構築",
+   "権限不足時に警告"
   ]
  }
 }

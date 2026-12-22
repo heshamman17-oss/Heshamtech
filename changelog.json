@@ -1,4 +1,48 @@
 {
+ "6.6.2": {
+  "ar": [
+   "تقليب الصفحات اتصلح من أصله: طبقة التقليب كانت بتتخفي بعد كل مرة فسطح الرسم بيتدمّر والنسيج بيضيع، فالأنيميشن كان بيعدّي من غير ما يرسم حاجة. بقت شغالة على طول، والاتجاه بقى صح في السحب لورا",
+   "ولو الرسم مش جاهز لأي سبب، الصفحة بتتقلب بأنيميشن انزلاق بدل ما تقفز فجأة — مفيش صفحة بتتغيّر من غير أنيميشن",
+   "صلاحية «معرفة التطبيق المفتوح» بقت معلنة في المانيفست، فالتطبيق بيظهر في شاشة وصول بيانات الاستخدام ويقدر يفعّل قفل التطبيقات",
+   "شاشة قفل التطبيقات وقت الصلاة اتعادت: أزرار + و- مفصولة والقيمة بينهم، شارة «مسموح» بشكل كبسولة زي «اسمح»، العناوين على خط واحد، وصيغة الجمع صح (دقيقة واحدة / دقيقتان / ٣-١٠ دقائق / ١١+ دقيقة)",
+   "لو صلاحيات القفل لسه ناقصة بيظهر تحذير واضح في الشاشة بدل ما الميزة تفشل بصمت"
+  ],
+  "en": [
+   "Page turning fixed at the root: the curl layer was hidden after every turn, so its drawing surface was destroyed and the texture lost, and the animation ran without painting anything. It now stays live, and a backward swipe uses the right page",
+   "If the shader is not ready for any reason, the page turns with a slide animation instead of jumping - no page ever changes without an animation",
+   "The usage-access permission is now declared, so the app appears in the usage access screen and the app lock can be enabled",
+   "The prayer-time app-lock screen is rebuilt: separated + and - buttons with the value between them, the allowed badge as a pill like the allow button, headings on one line, and correct Arabic plurals",
+   "If the lock permissions are still missing, a clear warning shows instead of the feature failing silently"
+  ],
+  "fr": [
+   "Tourne-page corrige a la racine",
+   "Animation de secours si le rendu n'est pas pret",
+   "Permission d'acces a l'usage declaree",
+   "Ecran du verrouillage refait",
+   "Avertissement si les permissions manquent"
+  ],
+  "de": [
+   "Seitenumbau an der Wurzel behoben",
+   "Ersatzanimation wenn das Rendern nicht bereit ist",
+   "Nutzungszugriff im Manifest",
+   "Sperrbildschirm neu gebaut",
+   "Warnung bei fehlenden Rechten"
+  ],
+  "zh": [
+   "翻页根因修复",
+   "渲染未就绪时改用滑动动画",
+   "已声明使用情况访问权限",
+   "应用锁界面重做",
+   "缺少权限时显示提示"
+  ],
+  "ja": [
+   "ページめくりの根本修正",
+   "描画準備前はスライドで代替",
+   "使用状況アクセス権を宣言",
+   "アプリロック画面を再構築",
+   "権限不足時に警告"
+  ]
+ },
  "6.6.1": {
   "ar": [
    "ودجت زجاجي واحد بيجمع الساعة والتاريخ الميلادي والهجري والطقس والصلاة القادمة بعدّاد تنازلي حي، وخمس صلوات في صف واحد",
