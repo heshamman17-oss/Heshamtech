@@ -1,55 +1,73 @@
 {
- "versionCode": 142,
- "versionName": "6.6.2",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v6.6.2/Fajr-Al-Furqan-6.6.2.apk",
- "sha256": "edf71347729de5a5fcdc53b5639ec3b51073e8001078ca74c5d1df1a2a6e6105",
- "size": 21830359,
+ "versionCode": 143,
+ "versionName": "6.6.3",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v6.6.3/Fajr-Al-Furqan-6.6.3.apk",
+ "sha256": "9d362e6c293d052a42b2c17a4a94744d7eadd9d294dfa95c1127b8bcb3b2f15a",
+ "size": 21842647,
  "changelog": "changelog.json",
- "notes": "• تقليب الصفحات اتصلح من أصله: طبقة التقليب كانت بتتخفي بعد كل مرة فسطح الرسم بيتدمّر والنسيج بيضيع، فالأنيميشن كان بيعدّي من غير ما يرسم حاجة. بقت شغالة على طول، والاتجاه بقى صح في السحب لورا\n• ولو الرسم مش جاهز لأي سبب، الصفحة بتتقلب بأنيميشن انزلاق بدل ما تقفز فجأة — مفيش صفحة بتتغيّر من غير أنيميشن\n• صلاحية «معرفة التطبيق المفتوح» بقت معلنة في المانيفست، فالتطبيق بيظهر في شاشة وصول بيانات الاستخدام ويقدر يفعّل قفل التطبيقات\n• شاشة قفل التطبيقات وقت الصلاة اتعادت: أزرار + و- مفصولة والقيمة بينهم، شارة «مسموح» بشكل كبسولة زي «اسمح»، العناوين على خط واحد، وصيغة الجمع صح (دقيقة واحدة / دقيقتان / ٣-١٠ دقائق / ١١+ دقيقة)\n• لو صلاحيات القفل لسه ناقصة بيظهر تحذير واضح في الشاشة بدل ما الميزة تفشل بصمت",
- "notesAr": "• تقليب الصفحات اتصلح من أصله: طبقة التقليب كانت بتتخفي بعد كل مرة فسطح الرسم بيتدمّر والنسيج بيضيع، فالأنيميشن كان بيعدّي من غير ما يرسم حاجة. بقت شغالة على طول، والاتجاه بقى صح في السحب لورا\n• ولو الرسم مش جاهز لأي سبب، الصفحة بتتقلب بأنيميشن انزلاق بدل ما تقفز فجأة — مفيش صفحة بتتغيّر من غير أنيميشن\n• صلاحية «معرفة التطبيق المفتوح» بقت معلنة في المانيفست، فالتطبيق بيظهر في شاشة وصول بيانات الاستخدام ويقدر يفعّل قفل التطبيقات\n• شاشة قفل التطبيقات وقت الصلاة اتعادت: أزرار + و- مفصولة والقيمة بينهم، شارة «مسموح» بشكل كبسولة زي «اسمح»، العناوين على خط واحد، وصيغة الجمع صح (دقيقة واحدة / دقيقتان / ٣-١٠ دقائق / ١١+ دقيقة)\n• لو صلاحيات القفل لسه ناقصة بيظهر تحذير واضح في الشاشة بدل ما الميزة تفشل بصمت",
- "notesEn": "• Page turning fixed at the root: the curl layer was hidden after every turn, so its drawing surface was destroyed and the texture lost, and the animation ran without painting anything. It now stays live, and a backward swipe uses the right page\n• If the shader is not ready for any reason, the page turns with a slide animation instead of jumping - no page ever changes without an animation\n• The usage-access permission is now declared, so the app appears in the usage access screen and the app lock can be enabled\n• The prayer-time app-lock screen is rebuilt: separated + and - buttons with the value between them, the allowed badge as a pill like the allow button, headings on one line, and correct Arabic plurals\n• If the lock permissions are still missing, a clear warning shows instead of the feature failing silently",
+ "notes": "• تقليب صفحات المصحف بقى ورقة حقيقية: الورقة بتتقرف من طرفها، ظهرها بيبان معكوس، وظل كعب الكتاب — ولو الجهاز مش قادر، الصفحة بتتقلب بانزلاق\n• آية اليوم بقت بتذكر السورة ورقم الآية\n• كل سور المصحف في كارت واحد بفواصل رفيعة، وزر «لأعلى» للرجوع السريع\n• بطاقة زوايا القبلة: الرقم كبير والوحدة صغيرة جنبه\n• الإعدادات: «القارئ الحالي» بيعرض الاسم العربي، والترجمة بقت سطر واضح، ومواعيد الأذكار بأرقام عربية وص/م\n• ودجت المواقيت: خيار ص/م وخيار نظام ٢٤ ساعة\n• زرار «خروج اضطراري» في شاشة قفل التطبيقات رجع\n• «حذف» بقى لونه مختلف عن «تحميل»، وسطر الحقوق اتصلّح في الاتجاه العربي، والقيم الطويلة بقت تلف لسطر تاني",
+ "notesAr": "• تقليب صفحات المصحف بقى ورقة حقيقية: الورقة بتتقرف من طرفها، ظهرها بيبان معكوس، وظل كعب الكتاب — ولو الجهاز مش قادر، الصفحة بتتقلب بانزلاق\n• آية اليوم بقت بتذكر السورة ورقم الآية\n• كل سور المصحف في كارت واحد بفواصل رفيعة، وزر «لأعلى» للرجوع السريع\n• بطاقة زوايا القبلة: الرقم كبير والوحدة صغيرة جنبه\n• الإعدادات: «القارئ الحالي» بيعرض الاسم العربي، والترجمة بقت سطر واضح، ومواعيد الأذكار بأرقام عربية وص/م\n• ودجت المواقيت: خيار ص/م وخيار نظام ٢٤ ساعة\n• زرار «خروج اضطراري» في شاشة قفل التطبيقات رجع\n• «حذف» بقى لونه مختلف عن «تحميل»، وسطر الحقوق اتصلّح في الاتجاه العربي، والقيم الطويلة بقت تلف لسطر تاني",
+ "notesEn": "• The mushaf page turn is a real paper fold: the sheet lifts from its edge, its back shows through, and the spine casts a shadow. Where the device cannot host it, the page slides\n• Verse of the day now names the surah and the ayah number\n• All 114 surahs sit in one card with hairline separators, plus a scroll-to-top capsule\n• The Qibla angle card puts the number first and the unit beside it\n• Settings: the current reciter shows its Arabic name, the translation is a plain caption, and athkar times use Arabic digits with am/pm\n• Prayer widget: am/pm and 24-hour options\n• The emergency exit button is back on the app-lock screen\n• Delete is a different colour from Download, the credit line reads correctly in Arabic, and long values wrap instead of being cut",
  "notesI18n": {
   "ar": [
-   "تقليب الصفحات اتصلح من أصله: طبقة التقليب كانت بتتخفي بعد كل مرة فسطح الرسم بيتدمّر والنسيج بيضيع، فالأنيميشن كان بيعدّي من غير ما يرسم حاجة. بقت شغالة على طول، والاتجاه بقى صح في السحب لورا",
-   "ولو الرسم مش جاهز لأي سبب، الصفحة بتتقلب بأنيميشن انزلاق بدل ما تقفز فجأة — مفيش صفحة بتتغيّر من غير أنيميشن",
-   "صلاحية «معرفة التطبيق المفتوح» بقت معلنة في المانيفست، فالتطبيق بيظهر في شاشة وصول بيانات الاستخدام ويقدر يفعّل قفل التطبيقات",
-   "شاشة قفل التطبيقات وقت الصلاة اتعادت: أزرار + و- مفصولة والقيمة بينهم، شارة «مسموح» بشكل كبسولة زي «اسمح»، العناوين على خط واحد، وصيغة الجمع صح (دقيقة واحدة / دقيقتان / ٣-١٠ دقائق / ١١+ دقيقة)",
-   "لو صلاحيات القفل لسه ناقصة بيظهر تحذير واضح في الشاشة بدل ما الميزة تفشل بصمت"
+   "تقليب صفحات المصحف بقى ورقة حقيقية: الورقة بتتقرف من طرفها، ظهرها بيبان معكوس، وظل كعب الكتاب — ولو الجهاز مش قادر، الصفحة بتتقلب بانزلاق",
+   "آية اليوم بقت بتذكر السورة ورقم الآية",
+   "كل سور المصحف في كارت واحد بفواصل رفيعة، وزر «لأعلى» للرجوع السريع",
+   "بطاقة زوايا القبلة: الرقم كبير والوحدة صغيرة جنبه",
+   "الإعدادات: «القارئ الحالي» بيعرض الاسم العربي، والترجمة بقت سطر واضح، ومواعيد الأذكار بأرقام عربية وص/م",
+   "ودجت المواقيت: خيار ص/م وخيار نظام ٢٤ ساعة",
+   "زرار «خروج اضطراري» في شاشة قفل التطبيقات رجع",
+   "«حذف» بقى لونه مختلف عن «تحميل»، وسطر الحقوق اتصلّح في الاتجاه العربي، والقيم الطويلة بقت تلف لسطر تاني"
   ],
   "en": [
-   "Page turning fixed at the root: the curl layer was hidden after every turn, so its drawing surface was destroyed and the texture lost, and the animation ran without painting anything. It now stays live, and a backward swipe uses the right page",
-   "If the shader is not ready for any reason, the page turns with a slide animation instead of jumping - no page ever changes without an animation",
-   "The usage-access permission is now declared, so the app appears in the usage access screen and the app lock can be enabled",
-   "The prayer-time app-lock screen is rebuilt: separated + and - buttons with the value between them, the allowed badge as a pill like the allow button, headings on one line, and correct Arabic plurals",
-   "If the lock permissions are still missing, a clear warning shows instead of the feature failing silently"
+   "The mushaf page turn is a real paper fold: the sheet lifts from its edge, its back shows through, and the spine casts a shadow. Where the device cannot host it, the page slides",
+   "Verse of the day now names the surah and the ayah number",
+   "All 114 surahs sit in one card with hairline separators, plus a scroll-to-top capsule",
+   "The Qibla angle card puts the number first and the unit beside it",
+   "Settings: the current reciter shows its Arabic name, the translation is a plain caption, and athkar times use Arabic digits with am/pm",
+   "Prayer widget: am/pm and 24-hour options",
+   "The emergency exit button is back on the app-lock screen",
+   "Delete is a different colour from Download, the credit line reads correctly in Arabic, and long values wrap instead of being cut"
   ],
   "fr": [
-   "Tourne-page corrige a la racine",
-   "Animation de secours si le rendu n'est pas pret",
-   "Permission d'acces a l'usage declaree",
-   "Ecran du verrouillage refait",
-   "Avertissement si les permissions manquent"
+   "Le tournage de page du mushaf est un vrai pli de papier : la feuille se souleve, son dos apparait, et le dos du livre projette une ombre. Si l'appareil ne peut pas, la page glisse",
+   "Le verset du jour indique la sourate et le numero du verset",
+   "Les 114 sourates tiennent dans une seule carte avec des separateurs fins, plus un bouton retour en haut",
+   "La carte d'angle de la Qibla met le nombre en avant et l'unite a cote",
+   "Reglages : le recitateur courant affiche son nom arabe, la traduction devient une legende, et les heures des athkar utilisent des chiffres arabes avec ص/م",
+   "Widget des prieres : options am/pm et 24 heures",
+   "Le bouton de sortie d'urgence est de retour sur l'ecran de verrouillage",
+   "Supprimer a une couleur differente de Telecharger, la ligne de credit est correcte en arabe, et les valeurs longues passent a la ligne"
   ],
   "de": [
-   "Seitenumbau an der Wurzel behoben",
-   "Ersatzanimation wenn das Rendern nicht bereit ist",
-   "Nutzungszugriff im Manifest",
-   "Sperrbildschirm neu gebaut",
-   "Warnung bei fehlenden Rechten"
+   "Das Umblattern der Mushaf-Seite ist ein echter Papierfalz: das Blatt hebt sich, seine Rueckseite scheint durch, und der Buchruecken wirft einen Schatten. Wenn das Geraet das nicht kann, gleitet die Seite",
+   "Der Vers des Tages nennt jetzt Sure und Versnummer",
+   "Alle 114 Suren liegen in einer Karte mit feinen Trennlinien, dazu eine Nach-oben-Schaltflaeche",
+   "Die Qibla-Winkelkarte zeigt die Zahl gross und die Einheit daneben",
+   "Einstellungen: der aktuelle Rezitator zeigt seinen arabischen Namen, die Uebersetzung ist eine Bildunterschrift, und die Athkar-Zeiten nutzen arabische Ziffern mit ص/م",
+   "Gebets-Widget: am/pm- und 24-Stunden-Optionen",
+   "Die Notausstieg-Schaltflaeche ist auf dem Sperrbildschirm zurueck",
+   "Loeschen hat eine andere Farbe als Herunterladen, die Credit-Zeile ist auf Arabisch korrekt, und lange Werte werden umgebrochen"
   ],
   "zh": [
-   "翻页根因修复",
-   "渲染未就绪时改用滑动动画",
-   "已声明使用情况访问权限",
-   "应用锁界面重做",
-   "缺少权限时显示提示"
+   "穆萨夫翻页现在是真正的纸张折叠：纸张抬起、背面透出、书脊投下阴影；设备不支持时页面滑动",
+   "今日经文现在标出章名和节号",
+   "114 章全部放在一张卡片中，带细分隔线，并增加了回到顶部按钮",
+   "朝向角度卡片把数字放大、单位放在旁边",
+   "设置：当前诵读者显示阿拉伯文名字，译文变成说明文字，赞念时间使用阿拉伯数字和 ص/م",
+   "礼拜小组件：上午/下午和 24 小时选项",
+   "应用锁屏的紧急退出按钮已恢复",
+   "删除与下载颜色不同，版权行在阿拉伯文中正确，长文本会换行而不是被截断"
   ],
   "ja": [
-   "ページめくりの根本修正",
-   "描画準備前はスライドで代替",
-   "使用状況アクセス権を宣言",
-   "アプリロック画面を再構築",
-   "権限不足時に警告"
+   "ムスハフのページめくりは本物の紙の折り目になりました。紙が持ち上がり、裏面が透け、背表紙が影を落とします。端末が対応できない場合はスライドします",
+   "今日の節はスーラ名と節番号を示すようになりました",
+   "114 のスーラが 1 枚のカードに細い区切り線で並び、先頭へ戻るボタンも追加",
+   "キブラ角度カードは数字を大きく、単位を横に置きます",
+   "設定：現在の朗読者はアラビア語名を表示し、翻訳は説明文になり、ズィクルの時刻はアラビア数字と ص/م を使います",
+   "礼拝ウィジェット：午前/午後と 24 時間のオプション",
+   "アプリロック画面の緊急退出ボタンが戻りました",
+   "削除はダウンロードと色が変わり、権利表示はアラビア語で正しく、長い値は折り返します"
   ]
  }
 }
