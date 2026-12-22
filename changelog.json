@@ -1,4 +1,66 @@
 {
+ "6.6.5": {
+  "ar": [
+   "السحب بقى تقليبة واحدة: الورقة كانت بتتقلب مرتين (مرة على طبقة الرسم ومرة على طبقة الورق) وترجع الصفحة القديمة لحظة بينهم — دلوقتي الطبقة الورقية بتكمّل من مكان ما صباعك سابه",
+   "تقليب الصفحات بالسحب اتصلح في 6.6.4 (الأمر بقى بيتنفّذ بعد ما الورقة تستقر)",
+   "تقليب صفحات المصحف بورقة حقيقية (ظل، ثنية، ظهر الورقة) مع رجوع انزلاق لو الجهاز مش قادر",
+   "آية اليوم بقت بتذكر السورة ورقم الآية",
+   "كل سور المصحف في كارت واحد بفواصل رفيعة، وزر «لأعلى» للرجوع السريع",
+   "بطاقة زوايا القبلة: الرقم كبير والوحدة صغيرة جنبه",
+   "الإعدادات: «القارئ الحالي» بيعرض الاسم العربي، والترجمة بقت سطر واضح، ومواعيد الأذكار بأرقام عربية وص/م",
+   "زرار «خروج اضطراري» في شاشة قفل التطبيقات رجع"
+  ],
+  "en": [
+   "A swipe is one turn again: the sheet used to fold twice (once on the render layer, once on the paper layer) with the old page flashing between them. The paper layer now continues from where your finger left it",
+   "Swipe page turning was fixed in 6.6.4 (the turn now runs after the sheet lands)",
+   "The mushaf page turn is a real paper fold, with a slide fallback on devices that cannot host it",
+   "Verse of the day now names the surah and the ayah number",
+   "All 114 surahs sit in one card with hairline separators, plus a scroll-to-top capsule",
+   "The Qibla angle card puts the number first and the unit beside it",
+   "Settings: the current reciter shows its Arabic name, the translation is a plain caption, and athkar times use Arabic digits with am/pm",
+   "The emergency exit button is back on the app-lock screen"
+  ],
+  "fr": [
+   "Le tournage de page du mushaf est un vrai pli de papier : la feuille se souleve, son dos apparait, et le dos du livre projette une ombre. Si l'appareil ne peut pas, la page glisse",
+   "Le verset du jour indique la sourate et le numero du verset",
+   "Les 114 sourates tiennent dans une seule carte avec des separateurs fins, plus un bouton retour en haut",
+   "La carte d'angle de la Qibla met le nombre en avant et l'unite a cote",
+   "Reglages : le recitateur courant affiche son nom arabe, la traduction devient une legende, et les heures des athkar utilisent des chiffres arabes avec ص/م",
+   "Widget des prieres : options am/pm et 24 heures",
+   "Le bouton de sortie d'urgence est de retour sur l'ecran de verrouillage",
+   "Supprimer a une couleur differente de Telecharger, la ligne de credit est correcte en arabe, et les valeurs longues passent a la ligne"
+  ],
+  "de": [
+   "Das Umblattern der Mushaf-Seite ist ein echter Papierfalz: das Blatt hebt sich, seine Rueckseite scheint durch, und der Buchruecken wirft einen Schatten. Wenn das Geraet das nicht kann, gleitet die Seite",
+   "Der Vers des Tages nennt jetzt Sure und Versnummer",
+   "Alle 114 Suren liegen in einer Karte mit feinen Trennlinien, dazu eine Nach-oben-Schaltflaeche",
+   "Die Qibla-Winkelkarte zeigt die Zahl gross und die Einheit daneben",
+   "Einstellungen: der aktuelle Rezitator zeigt seinen arabischen Namen, die Uebersetzung ist eine Bildunterschrift, und die Athkar-Zeiten nutzen arabische Ziffern mit ص/م",
+   "Gebets-Widget: am/pm- und 24-Stunden-Optionen",
+   "Die Notausstieg-Schaltflaeche ist auf dem Sperrbildschirm zurueck",
+   "Loeschen hat eine andere Farbe als Herunterladen, die Credit-Zeile ist auf Arabisch korrekt, und lange Werte werden umgebrochen"
+  ],
+  "zh": [
+   "穆萨夫翻页现在是真正的纸张折叠：纸张抬起、背面透出、书脊投下阴影；设备不支持时页面滑动",
+   "今日经文现在标出章名和节号",
+   "114 章全部放在一张卡片中，带细分隔线，并增加了回到顶部按钮",
+   "朝向角度卡片把数字放大、单位放在旁边",
+   "设置：当前诵读者显示阿拉伯文名字，译文变成说明文字，赞念时间使用阿拉伯数字和 ص/م",
+   "礼拜小组件：上午/下午和 24 小时选项",
+   "应用锁屏的紧急退出按钮已恢复",
+   "删除与下载颜色不同，版权行在阿拉伯文中正确，长文本会换行而不是被截断"
+  ],
+  "ja": [
+   "ムスハフのページめくりは本物の紙の折り目になりました。紙が持ち上がり、裏面が透け、背表紙が影を落とします。端末が対応できない場合はスライドします",
+   "今日の節はスーラ名と節番号を示すようになりました",
+   "114 のスーラが 1 枚のカードに細い区切り線で並び、先頭へ戻るボタンも追加",
+   "キブラ角度カードは数字を大きく、単位を横に置きます",
+   "設定：現在の朗読者はアラビア語名を表示し、翻訳は説明文になり、ズィクルの時刻はアラビア数字と ص/م を使います",
+   "礼拝ウィジェット：午前/午後と 24 時間のオプション",
+   "アプリロック画面の緊急退出ボタンが戻りました",
+   "削除はダウンロードと色が変わり、権利表示はアラビア語で正しく、長い値は折り返します"
+  ]
+ },
  "6.6.4": {
   "ar": [
    "تقليب الصفحات بالسحب اتصلح: الورقة كانت بتتقلب وبعدين ترجع لنفس الصفحة، لأن أمر التقليب كان بيتبعت قبل ما التقليب يخلص — دلوقتي بيتنفّذ بعد ما الورقة تستقر",
