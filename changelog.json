@@ -1,4 +1,54 @@
 {
+ "5.5.9": {
+  "ar": [
+   "تقليب صفحة المصحف بقى على شيدر الـcurl: الورقة بتتلف مع السحب، وبأنيميشن إكمال ٤٥٠ms عند الرفع أو الدوس على ‹ › — بدل الإزاحة والتلاشي",
+   "ظل الورقة على الصفحة اللي تحتها بقى أوسع وأقوى، والانحناء أوضح زي الورق الحقيقي",
+   "بسملة صفحة ٧٧ بقت بنفس ثقل حبر الآيات",
+   "ودجت الآية بيعرض الآية اللي انت عليها دايمًا — مفيش تبديل لآية تانية",
+   "إصلاح قفل التطبيق عند تحديث تاب القناة",
+   "آخر كارت في الأذكار كان مخفي ورا شريط التنقل — اتصلح، ونفس الحل على كل الشاشات اللي فيها الشريط"
+  ],
+  "en": [
+   "The page turn now runs on the curl shader: the sheet folds with your finger and finishes with a 450ms animation on release or on the arrows, instead of a slide and a fade",
+   "The sheet's shadow on the page below is wider and stronger, and the bend reads like real paper",
+   "The page 77 basmala now carries the same ink weight as the ayah lines",
+   "The ayah widget always shows the verse you are on - no swapping to another verse",
+   "Fixed the crash when refreshing the channel tab",
+   "The last adhkar card was hidden behind the bottom bar - fixed, and the same fix on every screen with the bar"
+  ],
+  "fr": [
+   "Le tourne-page utilise le shader curl : la feuille se plie avec le doigt et finit par une animation de 450 ms",
+   "Ombre plus large et plus forte sous la feuille",
+   "Basmala de la page 77 au meme poids d'encre",
+   "Le widget affiche toujours le verset choisi",
+   "Correction du plantage de l'onglet chaine",
+   "Derniere carte des adhkar masquee par la barre : corrige"
+  ],
+  "de": [
+   "Das Umblattern laeuft jetzt ueber den Curl-Shader: das Blatt folgt dem Finger und endet mit 450 ms Animation",
+   "Breiterer und staerkerer Schatten unter dem Blatt",
+   "Basmala auf Seite 77 mit gleichem Tintengewicht",
+   "Das Vers-Widget zeigt immer den gewaehlten Vers",
+   "Absturz beim Aktualisieren des Kanal-Tabs behoben",
+   "Letzte Adhkar-Karte hinter der Leiste war verdeckt - behoben"
+  ],
+  "zh": [
+   "翻页改用 curl 着色器：纸张随手指弯曲，松手后 450ms 完成动画",
+   "纸张下方的阴影更宽更强",
+   "第 77 页的泰斯米与经文墨色一致",
+   "经文小组件始终显示当前经文",
+   "修复频道标签刷新时的崩溃",
+   "最后一张赞词卡片被底部栏遮挡 - 已修复"
+  ],
+  "ja": [
+   "ページめくりがcurlシェーダーに：紙が指に沿って曲がり、離すと450msで完了",
+   "紙の下の影を広く強く",
+   "77ページのバスマラを経文と同じ濃さに",
+   "アヤのウィジェットは常に選択中のアーヤを表示",
+   "チャンネルタブ更新時のクラッシュを修正",
+   "ズィクルの最後のカードが下部バーに隠れる問題を修正"
+  ]
+ },
  "5.5.8": {
   "ar": [
    "صفحة ٧٦: أول كلمة كانت باهتة بسبب تسطيح الطبقة البرمجية — شيلنا التسطيح فالكلمة رجعت بكامل لونها",

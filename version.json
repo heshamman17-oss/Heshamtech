@@ -1,49 +1,61 @@
 {
- "versionCode": 133,
- "versionName": "5.5.8",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v5.5.8/Fajr-Al-Furqan-5.5.8.apk",
- "sha256": "04b773d09008ed77bd4d85020e597eca6a55ae782e00c2be55992bd029a7cc91",
+ "versionCode": 134,
+ "versionName": "5.5.9",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v5.5.9/Fajr-Al-Furqan-5.5.9.apk",
+ "sha256": "f97fe8548f49d5e541d8e7ce63c3a321e43eda6c974df0980437706c8ae10b82",
  "size": 21517883,
  "changelog": "changelog.json",
- "notes": "• صفحة ٧٦: أول كلمة كانت باهتة بسبب تسطيح الطبقة البرمجية — شيلنا التسطيح فالكلمة رجعت بكامل لونها\n• رقم الآية في الوضع الفاتح بقى واضح ومقروء\n• ودجت المواقيت: الآية الطويلة بتتصغّر لحد ١٢dp بدل ما تنزل لـ٨dp\n• نهاية التقليب اتنضفت: الورقة بتنزلق برة الصفحة من غير أي تلاشي بالشفافية، والظل بيتحرك معاها ويختفي مع خروجها، ومفيش أي أثر لضهر الورقة فوق الصفحة — آخر فريم صفحة نضيفة ١٠٠٪",
- "notesAr": "• صفحة ٧٦: أول كلمة كانت باهتة بسبب تسطيح الطبقة البرمجية — شيلنا التسطيح فالكلمة رجعت بكامل لونها\n• رقم الآية في الوضع الفاتح بقى واضح ومقروء\n• ودجت المواقيت: الآية الطويلة بتتصغّر لحد ١٢dp بدل ما تنزل لـ٨dp\n• نهاية التقليب اتنضفت: الورقة بتنزلق برة الصفحة من غير أي تلاشي بالشفافية، والظل بيتحرك معاها ويختفي مع خروجها، ومفيش أي أثر لضهر الورقة فوق الصفحة — آخر فريم صفحة نضيفة ١٠٠٪",
- "notesEn": "• Page 76: the first word was faded because the view was flattened to a software layer; removing that restores its full colour\n• The ayah number is clearly readable in light mode\n• Prayer widget: a long verse now shrinks to a 12dp floor instead of 8dp\n• The end of the page turn is clean: the sheet slides off the page with no alpha fade, its shadow leaves with it, and no part of the back face stays over the page - the last frame is a 100% clean page",
+ "notes": "• تقليب صفحة المصحف بقى على شيدر الـcurl: الورقة بتتلف مع السحب، وبأنيميشن إكمال ٤٥٠ms عند الرفع أو الدوس على ‹ › — بدل الإزاحة والتلاشي\n• ظل الورقة على الصفحة اللي تحتها بقى أوسع وأقوى، والانحناء أوضح زي الورق الحقيقي\n• بسملة صفحة ٧٧ بقت بنفس ثقل حبر الآيات\n• ودجت الآية بيعرض الآية اللي انت عليها دايمًا — مفيش تبديل لآية تانية\n• إصلاح قفل التطبيق عند تحديث تاب القناة\n• آخر كارت في الأذكار كان مخفي ورا شريط التنقل — اتصلح، ونفس الحل على كل الشاشات اللي فيها الشريط",
+ "notesAr": "• تقليب صفحة المصحف بقى على شيدر الـcurl: الورقة بتتلف مع السحب، وبأنيميشن إكمال ٤٥٠ms عند الرفع أو الدوس على ‹ › — بدل الإزاحة والتلاشي\n• ظل الورقة على الصفحة اللي تحتها بقى أوسع وأقوى، والانحناء أوضح زي الورق الحقيقي\n• بسملة صفحة ٧٧ بقت بنفس ثقل حبر الآيات\n• ودجت الآية بيعرض الآية اللي انت عليها دايمًا — مفيش تبديل لآية تانية\n• إصلاح قفل التطبيق عند تحديث تاب القناة\n• آخر كارت في الأذكار كان مخفي ورا شريط التنقل — اتصلح، ونفس الحل على كل الشاشات اللي فيها الشريط",
+ "notesEn": "• The page turn now runs on the curl shader: the sheet folds with your finger and finishes with a 450ms animation on release or on the arrows, instead of a slide and a fade\n• The sheet's shadow on the page below is wider and stronger, and the bend reads like real paper\n• The page 77 basmala now carries the same ink weight as the ayah lines\n• The ayah widget always shows the verse you are on - no swapping to another verse\n• Fixed the crash when refreshing the channel tab\n• The last adhkar card was hidden behind the bottom bar - fixed, and the same fix on every screen with the bar",
  "notesI18n": {
   "ar": [
-   "صفحة ٧٦: أول كلمة كانت باهتة بسبب تسطيح الطبقة البرمجية — شيلنا التسطيح فالكلمة رجعت بكامل لونها",
-   "رقم الآية في الوضع الفاتح بقى واضح ومقروء",
-   "ودجت المواقيت: الآية الطويلة بتتصغّر لحد ١٢dp بدل ما تنزل لـ٨dp",
-   "نهاية التقليب اتنضفت: الورقة بتنزلق برة الصفحة من غير أي تلاشي بالشفافية، والظل بيتحرك معاها ويختفي مع خروجها، ومفيش أي أثر لضهر الورقة فوق الصفحة — آخر فريم صفحة نضيفة ١٠٠٪"
+   "تقليب صفحة المصحف بقى على شيدر الـcurl: الورقة بتتلف مع السحب، وبأنيميشن إكمال ٤٥٠ms عند الرفع أو الدوس على ‹ › — بدل الإزاحة والتلاشي",
+   "ظل الورقة على الصفحة اللي تحتها بقى أوسع وأقوى، والانحناء أوضح زي الورق الحقيقي",
+   "بسملة صفحة ٧٧ بقت بنفس ثقل حبر الآيات",
+   "ودجت الآية بيعرض الآية اللي انت عليها دايمًا — مفيش تبديل لآية تانية",
+   "إصلاح قفل التطبيق عند تحديث تاب القناة",
+   "آخر كارت في الأذكار كان مخفي ورا شريط التنقل — اتصلح، ونفس الحل على كل الشاشات اللي فيها الشريط"
   ],
   "en": [
-   "Page 76: the first word was faded because the view was flattened to a software layer; removing that restores its full colour",
-   "The ayah number is clearly readable in light mode",
-   "Prayer widget: a long verse now shrinks to a 12dp floor instead of 8dp",
-   "The end of the page turn is clean: the sheet slides off the page with no alpha fade, its shadow leaves with it, and no part of the back face stays over the page - the last frame is a 100% clean page"
+   "The page turn now runs on the curl shader: the sheet folds with your finger and finishes with a 450ms animation on release or on the arrows, instead of a slide and a fade",
+   "The sheet's shadow on the page below is wider and stronger, and the bend reads like real paper",
+   "The page 77 basmala now carries the same ink weight as the ayah lines",
+   "The ayah widget always shows the verse you are on - no swapping to another verse",
+   "Fixed the crash when refreshing the channel tab",
+   "The last adhkar card was hidden behind the bottom bar - fixed, and the same fix on every screen with the bar"
   ],
   "fr": [
-   "Page 76 : le premier mot etait pale a cause de la couche logicielle ; le mot retrouve sa couleur",
-   "Le numero du verset est lisible en mode clair",
-   "Widget : un verset long descend a 12dp au lieu de 8dp",
-   "Fin de tourne-page propre : la feuille glisse hors de la page sans fondu, son ombre part avec elle"
+   "Le tourne-page utilise le shader curl : la feuille se plie avec le doigt et finit par une animation de 450 ms",
+   "Ombre plus large et plus forte sous la feuille",
+   "Basmala de la page 77 au meme poids d'encre",
+   "Le widget affiche toujours le verset choisi",
+   "Correction du plantage de l'onglet chaine",
+   "Derniere carte des adhkar masquee par la barre : corrige"
   ],
   "de": [
-   "Seite 76: das erste Wort war blass durch die Software-Ebene; jetzt wieder volle Farbe",
-   "Die Versnummer ist im hellen Modus klar lesbar",
-   "Widget: ein langer Vers schrumpft auf 12dp statt 8dp",
-   "Sauberes Ende des Umblatterns: das Blatt gleitet ohne Ausblenden von der Seite, sein Schatten geht mit"
+   "Das Umblattern laeuft jetzt ueber den Curl-Shader: das Blatt folgt dem Finger und endet mit 450 ms Animation",
+   "Breiterer und staerkerer Schatten unter dem Blatt",
+   "Basmala auf Seite 77 mit gleichem Tintengewicht",
+   "Das Vers-Widget zeigt immer den gewaehlten Vers",
+   "Absturz beim Aktualisieren des Kanal-Tabs behoben",
+   "Letzte Adhkar-Karte hinter der Leiste war verdeckt - behoben"
   ],
   "zh": [
-   "第 76 页：因软件图层导致首个词变淡，现已恢复完整颜色",
-   "浅色模式下经文编号清晰可读",
-   "礼拜小组件：长经文缩到 12dp 而不是 8dp",
-   "翻页结尾干净：纸张滑出页面，无透明度淡出，阴影随纸离开"
+   "翻页改用 curl 着色器：纸张随手指弯曲，松手后 450ms 完成动画",
+   "纸张下方的阴影更宽更强",
+   "第 77 页的泰斯米与经文墨色一致",
+   "经文小组件始终显示当前经文",
+   "修复频道标签刷新时的崩溃",
+   "最后一张赞词卡片被底部栏遮挡 - 已修复"
   ],
   "ja": [
-   "76ページ：ソフトウェアレイヤーで最初の語が薄くなっていたのを修正",
-   "ライトモードでアヤ番号が読みやすくなりました",
-   "ウィジェット：長い節は8dpではなく12dpまで縮小",
-   "ページめくりの最後がきれい：紙は透明フェードなしでページ外へ滑り出し、影も一緒に消えます"
+   "ページめくりがcurlシェーダーに：紙が指に沿って曲がり、離すと450msで完了",
+   "紙の下の影を広く強く",
+   "77ページのバスマラを経文と同じ濃さに",
+   "アヤのウィジェットは常に選択中のアーヤを表示",
+   "チャンネルタブ更新時のクラッシュを修正",
+   "ズィクルの最後のカードが下部バーに隠れる問題を修正"
   ]
  }
 }
