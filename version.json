@@ -1,25 +1,25 @@
 {
- "versionCode": 901,
+ "versionCode": 902,
  "versionName": "8.0.0",
  "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-8.0.0.apk",
- "sha256": "e2e18f1efaad3f1b022db7e823003f9a2d49732544cd35c5311bfd988d07feb6",
+ "sha256": "179a438b8c5c2793a0537c4fb2c695f20f5bb0de49d8d4a0451dd7df1659a991",
  "size": 22896231,
  "changelog": "changelog.json",
- "notes": "• قفل التطبيقات: آلة حالة صريحة (OFF، ARMING، ARMED، COVERED، EMERGENCY_GRACE، TRIAL) بدالة انتقال واحدة، والطوارئ بيرجّع القفل كل مرة، وزر «اختبار القفل» بيشغّل الدورة ٣ مرات ويقول PASS أو الحالة اللي وقف عندها\n• التقليب السريع: الإيماءة الواحدة صفحة واحدة، وطلب التقليب اللي بييجي والسحبة بتتقفل بيتشال مش بيتنفذ بعدها\n• السبحة: أرقام كبيرة ومتوسطة، وترتيب «تم عدّ ٠ من ٣٣»، وRESET بيدخل تحت الصباع، والحافة السفلية نضفت من البنفسجي\n• كرتاي المتابعة في شاشة القرآن: لون أفتح درجة للاتنين، وارتفاع وعرض واحد متساوي، والمحتوى متوسّط بنفس الطريقة",
- "notesAr": "• قفل التطبيقات: آلة حالة صريحة (OFF، ARMING، ARMED، COVERED، EMERGENCY_GRACE، TRIAL) بدالة انتقال واحدة، والطوارئ بيرجّع القفل كل مرة، وزر «اختبار القفل» بيشغّل الدورة ٣ مرات ويقول PASS أو الحالة اللي وقف عندها\n• التقليب السريع: الإيماءة الواحدة صفحة واحدة، وطلب التقليب اللي بييجي والسحبة بتتقفل بيتشال مش بيتنفذ بعدها\n• السبحة: أرقام كبيرة ومتوسطة، وترتيب «تم عدّ ٠ من ٣٣»، وRESET بيدخل تحت الصباع، والحافة السفلية نضفت من البنفسجي\n• كرتاي المتابعة في شاشة القرآن: لون أفتح درجة للاتنين، وارتفاع وعرض واحد متساوي، والمحتوى متوسّط بنفس الطريقة",
- "notesEn": "• App lock: one explicit state machine with a single transition function, the emergency button re-arms every time, and a self-test button runs the cycle three times and reports PASS or the state it stopped at\n• Fast flipping: one gesture is one page, and a turn request that arrives while a sheet is folding is dropped instead of replayed\n• Sabha: large centred digits, the counter reads ٠ من ٣٣ in order, RESET sinks under the finger, and the lower edge is free of purple\n• The two continue cards on the Quran screen: one step lighter each, equal width and height, contents centred the same way",
+ "notes": "• كرتاي المتابعة في شاشة القرآن: لون أفتح درجة للاتنين (الأخضر 17483A والكحلي 1B3048)، وارتفاع وعرض واحد متساوٍ، والمحتوى متوسّط بنفس الطريقة\n• هيدر القناة وهيدر مشغل الفيديو: زرارين دايريين 40dp بنفس المقاس، 14dp بينهم، 14dp بين زرار التحديث والعنوان، والعنوان بعرض الباقي وبسطر واحد مع ellipsis\n• الحلقة الذهبية بقت مرسومة جوه حدود الفيو بهمش نص سماكة الحد، فالدواير بقت كاملة من كل ناحية مش متقصوصة\n• قفل التطبيقات: آلة حالة صريحة وزر «اختبار القفل»، والتقليب السريع إيماءة واحدة = صفحة واحدة، وسبحة: أرقام كبيرة وترتيب العدّ وضغطة RESET وحافة نضيفة",
+ "notesAr": "• كرتاي المتابعة في شاشة القرآن: لون أفتح درجة للاتنين (الأخضر 17483A والكحلي 1B3048)، وارتفاع وعرض واحد متساوٍ، والمحتوى متوسّط بنفس الطريقة\n• هيدر القناة وهيدر مشغل الفيديو: زرارين دايريين 40dp بنفس المقاس، 14dp بينهم، 14dp بين زرار التحديث والعنوان، والعنوان بعرض الباقي وبسطر واحد مع ellipsis\n• الحلقة الذهبية بقت مرسومة جوه حدود الفيو بهمش نص سماكة الحد، فالدواير بقت كاملة من كل ناحية مش متقصوصة\n• قفل التطبيقات: آلة حالة صريحة وزر «اختبار القفل»، والتقليب السريع إيماءة واحدة = صفحة واحدة، وسبحة: أرقام كبيرة وترتيب العدّ وضغطة RESET وحافة نضيفة",
+ "notesEn": "• The two continue cards on the Quran screen: one step lighter each (green 17483A, navy 1B3048), equal width and height, contents centred the same way\n• Channel header and video player header: two equal 40dp circles, 14dp apart, 14dp between the refresh button and the title, and the title takes the remaining width on one line with an ellipsis\n• The gold ring is now drawn inside the view bounds with a half-stroke inset, so the circles are complete on every side instead of cut flat\n• App lock: an explicit state machine with a self-test button, one gesture one page when flipping fast, and the sabha digit order, RESET press and lower edge",
  "notesI18n": {
   "ar": [
-   "قفل التطبيقات: آلة حالة صريحة (OFF، ARMING، ARMED، COVERED، EMERGENCY_GRACE، TRIAL) بدالة انتقال واحدة، والطوارئ بيرجّع القفل كل مرة، وزر «اختبار القفل» بيشغّل الدورة ٣ مرات ويقول PASS أو الحالة اللي وقف عندها",
-   "التقليب السريع: الإيماءة الواحدة صفحة واحدة، وطلب التقليب اللي بييجي والسحبة بتتقفل بيتشال مش بيتنفذ بعدها",
-   "السبحة: أرقام كبيرة ومتوسطة، وترتيب «تم عدّ ٠ من ٣٣»، وRESET بيدخل تحت الصباع، والحافة السفلية نضفت من البنفسجي",
-   "كرتاي المتابعة في شاشة القرآن: لون أفتح درجة للاتنين، وارتفاع وعرض واحد متساوي، والمحتوى متوسّط بنفس الطريقة"
+   "كرتاي المتابعة في شاشة القرآن: لون أفتح درجة للاتنين (الأخضر 17483A والكحلي 1B3048)، وارتفاع وعرض واحد متساوٍ، والمحتوى متوسّط بنفس الطريقة",
+   "هيدر القناة وهيدر مشغل الفيديو: زرارين دايريين 40dp بنفس المقاس، 14dp بينهم، 14dp بين زرار التحديث والعنوان، والعنوان بعرض الباقي وبسطر واحد مع ellipsis",
+   "الحلقة الذهبية بقت مرسومة جوه حدود الفيو بهمش نص سماكة الحد، فالدواير بقت كاملة من كل ناحية مش متقصوصة",
+   "قفل التطبيقات: آلة حالة صريحة وزر «اختبار القفل»، والتقليب السريع إيماءة واحدة = صفحة واحدة، وسبحة: أرقام كبيرة وترتيب العدّ وضغطة RESET وحافة نضيفة"
   ],
   "en": [
-   "App lock: one explicit state machine with a single transition function, the emergency button re-arms every time, and a self-test button runs the cycle three times and reports PASS or the state it stopped at",
-   "Fast flipping: one gesture is one page, and a turn request that arrives while a sheet is folding is dropped instead of replayed",
-   "Sabha: large centred digits, the counter reads ٠ من ٣٣ in order, RESET sinks under the finger, and the lower edge is free of purple",
-   "The two continue cards on the Quran screen: one step lighter each, equal width and height, contents centred the same way"
+   "The two continue cards on the Quran screen: one step lighter each (green 17483A, navy 1B3048), equal width and height, contents centred the same way",
+   "Channel header and video player header: two equal 40dp circles, 14dp apart, 14dp between the refresh button and the title, and the title takes the remaining width on one line with an ellipsis",
+   "The gold ring is now drawn inside the view bounds with a half-stroke inset, so the circles are complete on every side instead of cut flat",
+   "App lock: an explicit state machine with a self-test button, one gesture one page when flipping fast, and the sabha digit order, RESET press and lower edge"
   ]
  }
 }
