@@ -1,33 +1,31 @@
 {
- "versionCode": 954,
+ "versionCode": 955,
  "versionName": "9.6",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v954.apk",
- "sha256": "826e37e44e13e2b784da97bc1efebcebbad32ea99eb16af65b99160071c0af3a",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v955.apk",
+ "sha256": "90b4846b00b88926f2cddf5bde5156e048759dcd1581e57c4c5d9f30c874ee78",
  "size": 23773676,
  "changelog": "changelog.json",
- "notes": "• السويتش المفعل بقى ذهب هوية التطبيق (#A2854B) بدل الأخضر، والمقفول رمادي هادي — تباين ٣٫٥:١ مع الإبهام الأبيض\n• شبكة أمان للقفل: الغطا ينزل لوحده لو عدّى مدة القفل + ٦٠ ثانية، من إنذار الجارد مش من مؤقّت الشاشة نفسه، فلو المؤقّت اتجمّد أو الخدمة اتقتلت مفيش حبس\n• قفل التطبيقات وقت الصلاة رجع بكل مسار الطوارئ: الغطا ينزل الأول، الدايلر يفتح فوق، والقفل يرجع فورًا\n• سويتشات الصلاحيات الأربعة سويتش النظام نفسه — مقاس واحد لكل سويتشات التطبيق، ألوان بس من غير drawable مخصص\n• كارت الحماية في شاشة القفل اتعاد بناؤه: درع مرسوم في دايرة ذهبية وصف إجراء للصلاحيات\n• سهم الرجوع بقى «‹» في كل الشاشات وفي نفس مكانه\n• «المصادر والتراخيص» و«عن التطبيق» بقوا شاشتين مستقلتين بكروت من فوق، والمصادر مصححة من الكود نفسه (EveryAyah، Quran.com، Quran Foundation، Google Fonts برخصة OFL)\n• السبحة: الجسم متوسّط على جسمه المرئي والرقم متوسّط بورقة الـink",
- "notesAr": "• السويتش المفعل بقى ذهب هوية التطبيق (#A2854B) بدل الأخضر، والمقفول رمادي هادي — تباين ٣٫٥:١ مع الإبهام الأبيض\n• شبكة أمان للقفل: الغطا ينزل لوحده لو عدّى مدة القفل + ٦٠ ثانية، من إنذار الجارد مش من مؤقّت الشاشة نفسه، فلو المؤقّت اتجمّد أو الخدمة اتقتلت مفيش حبس\n• قفل التطبيقات وقت الصلاة رجع بكل مسار الطوارئ: الغطا ينزل الأول، الدايلر يفتح فوق، والقفل يرجع فورًا\n• سويتشات الصلاحيات الأربعة سويتش النظام نفسه — مقاس واحد لكل سويتشات التطبيق، ألوان بس من غير drawable مخصص\n• كارت الحماية في شاشة القفل اتعاد بناؤه: درع مرسوم في دايرة ذهبية وصف إجراء للصلاحيات\n• سهم الرجوع بقى «‹» في كل الشاشات وفي نفس مكانه\n• «المصادر والتراخيص» و«عن التطبيق» بقوا شاشتين مستقلتين بكروت من فوق، والمصادر مصححة من الكود نفسه (EveryAyah، Quran.com، Quran Foundation، Google Fonts برخصة OFL)\n• السبحة: الجسم متوسّط على جسمه المرئي والرقم متوسّط بورقة الـink",
- "notesEn": "• The switch that is on wears the app's gold (#A2854B) instead of green, off stays a quiet grey - 3.5:1 against the white thumb\n• A safety net for the lock: the cover comes down on its own once the window plus 60 seconds has passed, driven by the guard alarm rather than the cover's own timer, so a frozen timer or a killed service cannot trap anyone\n• The prayer-time app lock is back with its whole emergency path: cover down first, dialer above it, and the lock returns at once\n• The four permission rows are the platform switch itself - one size for every switch, colours only, no custom drawable\n• The protection card on the lock screen is rebuilt: a drawn shield in a gold disc and an action row to the permissions\n• The back arrow is the same chevron on every screen, in the same place\n• Sources and licences and About the app are screens of their own, with cards from the top, and the sources corrected from the code itself\n• The tasbih body is centred on its visible body and the number on its ink",
+ "notes": "• صوت الإشعارات رجع على قناة واحدة بصوت: التذكيرات والأذكار والإعلانات والتحديثات كلها importance HIGH + نغمة النظام + AudioAttributes (USAGE_NOTIFICATION_EVENT / SONIFICATION)، وأي قناة قديمة صامتة بتتمسح وتتعاد — مفيش setSound(null) على أي قناة مسموعة\n• الأذان نفسه زي ما هو: صوته بيتشغل من الخدمة على مسار الصوت، وقناته إشعارات صامتة عن قصد عشان مايتضاعفش الصوت\n• السويتش المفعل بقى ذهب هوية التطبيق (#A2854B) بدل الأخضر — تباين ٣٫٥:١ مع الإبهام الأبيض\n• شبكة أمان للقفل: الغطا ينزل لوحده بعد مدة القفل + ٦٠ ثانية من إنذار الجارد مش من مؤقّت الشاشة\n• قفل التطبيقات وقت الصلاة رجع بمسار الطوارئ كامل، وكارت الحماية اتعاد بناؤه، وسويتشات الصلاحيات بقت سويتش النظام\n• «المصادر والتراخيص» و«عن التطبيق» شاشتين مستقلتين بكروت من فوق، والمصادر مصححة من الكود\n• سهم الرجوع «‹» في كل الشاشات، والسبحة متوسّطة على جسمها والرقم بورقة الـink",
+ "notesAr": "• صوت الإشعارات رجع على قناة واحدة بصوت: التذكيرات والأذكار والإعلانات والتحديثات كلها importance HIGH + نغمة النظام + AudioAttributes (USAGE_NOTIFICATION_EVENT / SONIFICATION)، وأي قناة قديمة صامتة بتتمسح وتتعاد — مفيش setSound(null) على أي قناة مسموعة\n• الأذان نفسه زي ما هو: صوته بيتشغل من الخدمة على مسار الصوت، وقناته إشعارات صامتة عن قصد عشان مايتضاعفش الصوت\n• السويتش المفعل بقى ذهب هوية التطبيق (#A2854B) بدل الأخضر — تباين ٣٫٥:١ مع الإبهام الأبيض\n• شبكة أمان للقفل: الغطا ينزل لوحده بعد مدة القفل + ٦٠ ثانية من إنذار الجارد مش من مؤقّت الشاشة\n• قفل التطبيقات وقت الصلاة رجع بمسار الطوارئ كامل، وكارت الحماية اتعاد بناؤه، وسويتشات الصلاحيات بقت سويتش النظام\n• «المصادر والتراخيص» و«عن التطبيق» شاشتين مستقلتين بكروت من فوق، والمصادر مصححة من الكود\n• سهم الرجوع «‹» في كل الشاشات، والسبحة متوسّطة على جسمها والرقم بورقة الـink",
+ "notesEn": "Notification sound is back on one sounding channel: reminders, athkar, announcements and updates all HIGH importance with the system tone and sonification attributes; any old silent channel is deleted and remade\nThe adhan itself is unchanged: it plays from the service, and its own notification channel stays silent on purpose so the sound never doubles\nThe switch that is on is the app's gold (#A2854B), 3.5:1 against the white thumb\nLock safety net: the cover comes down by itself after the window plus 60 seconds, driven by the guard alarm\nThe prayer-time app lock is back with its whole emergency path, the protection card rebuilt, and the permissions as platform switches\nSources and licences and About the app are screens of their own\nOne back chevron everywhere; the tasbih centred on its body and the number on its ink",
  "notesI18n": {
   "ar": [
-   "• السويتش المفعل بقى ذهب هوية التطبيق (#A2854B) بدل الأخضر، والمقفول رمادي هادي — تباين ٣٫٥:١ مع الإبهام الأبيض",
-   "• شبكة أمان للقفل: الغطا ينزل لوحده لو عدّى مدة القفل + ٦٠ ثانية، من إنذار الجارد مش من مؤقّت الشاشة نفسه، فلو المؤقّت اتجمّد أو الخدمة اتقتلت مفيش حبس",
-   "• قفل التطبيقات وقت الصلاة رجع بكل مسار الطوارئ: الغطا ينزل الأول، الدايلر يفتح فوق، والقفل يرجع فورًا",
-   "• سويتشات الصلاحيات الأربعة سويتش النظام نفسه — مقاس واحد لكل سويتشات التطبيق، ألوان بس من غير drawable مخصص",
-   "• كارت الحماية في شاشة القفل اتعاد بناؤه: درع مرسوم في دايرة ذهبية وصف إجراء للصلاحيات",
-   "• سهم الرجوع بقى «‹» في كل الشاشات وفي نفس مكانه",
-   "• «المصادر والتراخيص» و«عن التطبيق» بقوا شاشتين مستقلتين بكروت من فوق، والمصادر مصححة من الكود نفسه (EveryAyah، Quran.com، Quran Foundation، Google Fonts برخصة OFL)",
-   "• السبحة: الجسم متوسّط على جسمه المرئي والرقم متوسّط بورقة الـink"
+   "• صوت الإشعارات رجع على قناة واحدة بصوت: التذكيرات والأذكار والإعلانات والتحديثات كلها importance HIGH + نغمة النظام + AudioAttributes (USAGE_NOTIFICATION_EVENT / SONIFICATION)، وأي قناة قديمة صامتة بتتمسح وتتعاد — مفيش setSound(null) على أي قناة مسموعة",
+   "• الأذان نفسه زي ما هو: صوته بيتشغل من الخدمة على مسار الصوت، وقناته إشعارات صامتة عن قصد عشان مايتضاعفش الصوت",
+   "• السويتش المفعل بقى ذهب هوية التطبيق (#A2854B) بدل الأخضر — تباين ٣٫٥:١ مع الإبهام الأبيض",
+   "• شبكة أمان للقفل: الغطا ينزل لوحده بعد مدة القفل + ٦٠ ثانية من إنذار الجارد مش من مؤقّت الشاشة",
+   "• قفل التطبيقات وقت الصلاة رجع بمسار الطوارئ كامل، وكارت الحماية اتعاد بناؤه، وسويتشات الصلاحيات بقت سويتش النظام",
+   "• «المصادر والتراخيص» و«عن التطبيق» شاشتين مستقلتين بكروت من فوق، والمصادر مصححة من الكود",
+   "• سهم الرجوع «‹» في كل الشاشات، والسبحة متوسّطة على جسمها والرقم بورقة الـink"
   ],
   "en": [
-   "• The switch that is on wears the app's gold (#A2854B) instead of green, off stays a quiet grey - 3.5:1 against the white thumb",
-   "• A safety net for the lock: the cover comes down on its own once the window plus 60 seconds has passed, driven by the guard alarm rather than the cover's own timer, so a frozen timer or a killed service cannot trap anyone",
-   "• The prayer-time app lock is back with its whole emergency path: cover down first, dialer above it, and the lock returns at once",
-   "• The four permission rows are the platform switch itself - one size for every switch, colours only, no custom drawable",
-   "• The protection card on the lock screen is rebuilt: a drawn shield in a gold disc and an action row to the permissions",
-   "• The back arrow is the same chevron on every screen, in the same place",
-   "• Sources and licences and About the app are screens of their own, with cards from the top, and the sources corrected from the code itself",
-   "• The tasbih body is centred on its visible body and the number on its ink"
+   "Notification sound is back on one sounding channel: reminders, athkar, announcements and updates all HIGH importance with the system tone and sonification attributes; any old silent channel is deleted and remade",
+   "The adhan itself is unchanged: it plays from the service, and its own notification channel stays silent on purpose so the sound never doubles",
+   "The switch that is on is the app's gold (#A2854B), 3.5:1 against the white thumb",
+   "Lock safety net: the cover comes down by itself after the window plus 60 seconds, driven by the guard alarm",
+   "The prayer-time app lock is back with its whole emergency path, the protection card rebuilt, and the permissions as platform switches",
+   "Sources and licences and About the app are screens of their own",
+   "One back chevron everywhere; the tasbih centred on its body and the number on its ink"
   ]
  }
 }
