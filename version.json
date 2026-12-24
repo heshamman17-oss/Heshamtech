@@ -1,33 +1,33 @@
 {
- "versionCode": 956,
+ "versionCode": 959,
  "versionName": "9.6",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v956.2.apk",
- "sha256": "531308f04fda6522f251dee8590d21c1e8212eba06bfb4a90fc415cdcf11958f",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v959.apk",
+ "sha256": "55548f6b07f8a9c7fc77f22bd2de029e1805ac8210c90a4414cb94414ed4905e",
  "size": 23773676,
  "changelog": "changelog.json",
- "notes": "• القفل: إصلاح الرفرفة — أحداث نافذة التطبيق نفسه بتتجاهل، والقرار بعد ٣٠٠ مللي استقرار، وحارس يثبّت الغطا لو اتحط واتشال ٣ مرات في ٥ ثواني\n• شبكة أمان للقفل: الغطا ينزل لوحده بعد مدة القفل + ٦٠ ثانية من إنذار الجارد\n• السبحة: الجسم متوسّط على مركز الشاشة الفعلي (مش على عرض الـView اللي بيشيل بادينج)، وسلايدر «موضع السبحة» يمين/شمال مع زرار «رجّعها للنص»، ومحدّد «حجم الشاشة» ٣ درجات (صغير/وسط/كبير) والافتراضي وسط\n• السويتش المفتوح بلون كلمة «الإعدادات» (#D3AF38 في الداكن، #B08A1E في الفاتح لضمان التباين) وبحجمه الحالي\n• شاشة المصادر: كل لينك بقى صف بكبسولة وأيقونة سهم وellipsize من النص، والفوتر جوه المحتوى\n• الإشعارات: قناة واحدة بصوت لكل ما لازم يتسمع (HIGH + نغمة النظام + sonification)\n• قنوات إشعارات جديدة بإصدار (reminders_v3 / announcements_v3 / updates_v3) عشان النظام بيجمّد إعدادات القناة بعد إنشائها، والقديمة بتتمسح\n• زرار تشغيل الصوت الدائري ٣٤dp جوه مساحة لمس ٤٨dp، والحد ١٫٥dp\n• القفل: مدخل واحد LockMachine.start(ctx, duration, reason) للتجريبي والحقيقي — نفس الخدمة ونفس الغطا ونفس الحارس",
- "notesAr": "• القفل: إصلاح الرفرفة — أحداث نافذة التطبيق نفسه بتتجاهل، والقرار بعد ٣٠٠ مللي استقرار، وحارس يثبّت الغطا لو اتحط واتشال ٣ مرات في ٥ ثواني\n• شبكة أمان للقفل: الغطا ينزل لوحده بعد مدة القفل + ٦٠ ثانية من إنذار الجارد\n• السبحة: الجسم متوسّط على مركز الشاشة الفعلي (مش على عرض الـView اللي بيشيل بادينج)، وسلايدر «موضع السبحة» يمين/شمال مع زرار «رجّعها للنص»، ومحدّد «حجم الشاشة» ٣ درجات (صغير/وسط/كبير) والافتراضي وسط\n• السويتش المفتوح بلون كلمة «الإعدادات» (#D3AF38 في الداكن، #B08A1E في الفاتح لضمان التباين) وبحجمه الحالي\n• شاشة المصادر: كل لينك بقى صف بكبسولة وأيقونة سهم وellipsize من النص، والفوتر جوه المحتوى\n• الإشعارات: قناة واحدة بصوت لكل ما لازم يتسمع (HIGH + نغمة النظام + sonification)\n• قنوات إشعارات جديدة بإصدار (reminders_v3 / announcements_v3 / updates_v3) عشان النظام بيجمّد إعدادات القناة بعد إنشائها، والقديمة بتتمسح\n• زرار تشغيل الصوت الدائري ٣٤dp جوه مساحة لمس ٤٨dp، والحد ١٫٥dp\n• القفل: مدخل واحد LockMachine.start(ctx, duration, reason) للتجريبي والحقيقي — نفس الخدمة ونفس الغطا ونفس الحارس",
- "notesEn": "Lock flicker fix: our own window's events are ignored, the decision waits for 300ms of a settled screen, and a guard pins the cover after three cycles in five seconds\nLock safety net: the cover comes down by itself after the window plus 60 seconds, from the guard alarm\nTasbih: the body is centred on the real screen centre, with a position slider (default middle) and a three-step screen size (small/medium/large, medium by default)\nThe on switch wears the gold of the word in his screenshot (#D3AF38 dark, #B08A1E light for contrast), same size\nSources: every link is a capsule row with an arrow and middle ellipsis; the footer sits inside the content\nNotifications: one sounding channel for everything that should be heard\n• New versioned notification channel ids, because Android freezes a channel's settings once created; the old ones are deleted",
+ "notes": "• الوضع الفاتح بقى على توكنز واحدة: خلفية #F6F2E8، كروت #FFFFFF بإطار #E4DEC9، نص #14232B، ثانوي #526068، ذهبي #8C6209، كبسولة نشطة #D9A72B بنص #1E1706، أخضر #146B4C، فواصل #E8E2D4\n• السبحة: الجسم متوسّط على مركز النافذة الفعلي — ٥٤٠٫٠px بالظبط في الثلاث أحجام، وسلايدر «موضع السبحة» (±٤٠dp) مع زرار «رجّعها للنص»\n• السبحة: «حجم الشاشة» بقى بيغيّر الشاشة نفسها مش الأرقام بس — صغير ٥٤٣×٣٤٤، وسط ٦١١×٣٨٧، كبير ٦٧٩×٤٣٠ بكسل عند ١٠٨٠ عرض، والجسم ثابت\n• شاشة المصادر: كل لينك كبسولة كاملة العرض بنص ذهبي وسهم وellipsize من النص، والفوتر جوه المحتوى\n• زرار تشغيل الصوت الدائري ٣٤dp جوه مساحة لمس ٤٨dp، والحد ١٫٥dp\n• القفل: مدخل واحد LockMachine.start(ctx, duration, reason) للتجريبي والحقيقي — نفس الخدمة ونفس الغطا ونفس الحارس\n• الإشعارات: قنوات بإصدار جديد (reminders_v3 / announcements_v3 / updates_v3) عشان النظام بيجمّد إعدادات القناة بعد إنشائها، والقديمة بتتمسح\n• نضافة: صفر Log.d بره ملفات جمناي (اتشالوا من AdhanService وLockActivity وCurlController)",
+ "notesAr": "• الوضع الفاتح بقى على توكنز واحدة: خلفية #F6F2E8، كروت #FFFFFF بإطار #E4DEC9، نص #14232B، ثانوي #526068، ذهبي #8C6209، كبسولة نشطة #D9A72B بنص #1E1706، أخضر #146B4C، فواصل #E8E2D4\n• السبحة: الجسم متوسّط على مركز النافذة الفعلي — ٥٤٠٫٠px بالظبط في الثلاث أحجام، وسلايدر «موضع السبحة» (±٤٠dp) مع زرار «رجّعها للنص»\n• السبحة: «حجم الشاشة» بقى بيغيّر الشاشة نفسها مش الأرقام بس — صغير ٥٤٣×٣٤٤، وسط ٦١١×٣٨٧، كبير ٦٧٩×٤٣٠ بكسل عند ١٠٨٠ عرض، والجسم ثابت\n• شاشة المصادر: كل لينك كبسولة كاملة العرض بنص ذهبي وسهم وellipsize من النص، والفوتر جوه المحتوى\n• زرار تشغيل الصوت الدائري ٣٤dp جوه مساحة لمس ٤٨dp، والحد ١٫٥dp\n• القفل: مدخل واحد LockMachine.start(ctx, duration, reason) للتجريبي والحقيقي — نفس الخدمة ونفس الغطا ونفس الحارس\n• الإشعارات: قنوات بإصدار جديد (reminders_v3 / announcements_v3 / updates_v3) عشان النظام بيجمّد إعدادات القناة بعد إنشائها، والقديمة بتتمسح\n• نضافة: صفر Log.d بره ملفات جمناي (اتشالوا من AdhanService وLockActivity وCurlController)",
+ "notesEn": "Light theme: one token set - bg #F6F2E8, cards #FFFFFF with #E4DEC9 border, ink #14232B, secondary #526068, gold #8C6209, active capsule #D9A72B with #1E1706 text, green #146B4C, dividers #E8E2D4\nTasbih: the body is centred on the real window centre - exactly 540.0px at all three sizes - with a position slider (+/-40dp) and a 'back to the middle' button\nTasbih: the screen-size setting now changes the screen itself, not only the digits - small 543x344, medium 611x387, large 679x430 px at 1080 wide, body fixed\nSources: every link is a full-width capsule with gold text, an arrow and middle ellipsis; the footer sits inside the content\nThe round play button is 34dp inside a 48dp touch area, 1.5dp stroke\nLock: one entry point LockMachine.start(ctx, duration, reason) for the test and the real path - same service, same cover, same guard\nNotifications: new versioned channel ids (reminders_v3 / announcements_v3 / updates_v3), because Android freezes a channel's settings once created; the old ones are deleted\nCleanliness: zero Log.d outside the Gemini files (removed from AdhanService, LockActivity and CurlController)",
  "notesI18n": {
   "ar": [
-   "• القفل: إصلاح الرفرفة — أحداث نافذة التطبيق نفسه بتتجاهل، والقرار بعد ٣٠٠ مللي استقرار، وحارس يثبّت الغطا لو اتحط واتشال ٣ مرات في ٥ ثواني",
-   "• شبكة أمان للقفل: الغطا ينزل لوحده بعد مدة القفل + ٦٠ ثانية من إنذار الجارد",
-   "• السبحة: الجسم متوسّط على مركز الشاشة الفعلي (مش على عرض الـView اللي بيشيل بادينج)، وسلايدر «موضع السبحة» يمين/شمال مع زرار «رجّعها للنص»، ومحدّد «حجم الشاشة» ٣ درجات (صغير/وسط/كبير) والافتراضي وسط",
-   "• السويتش المفتوح بلون كلمة «الإعدادات» (#D3AF38 في الداكن، #B08A1E في الفاتح لضمان التباين) وبحجمه الحالي",
-   "• شاشة المصادر: كل لينك بقى صف بكبسولة وأيقونة سهم وellipsize من النص، والفوتر جوه المحتوى",
-   "• الإشعارات: قناة واحدة بصوت لكل ما لازم يتسمع (HIGH + نغمة النظام + sonification)",
-   "• قنوات إشعارات جديدة بإصدار (reminders_v3 / announcements_v3 / updates_v3) عشان النظام بيجمّد إعدادات القناة بعد إنشائها، والقديمة بتتمسح",
+   "• الوضع الفاتح بقى على توكنز واحدة: خلفية #F6F2E8، كروت #FFFFFF بإطار #E4DEC9، نص #14232B، ثانوي #526068، ذهبي #8C6209، كبسولة نشطة #D9A72B بنص #1E1706، أخضر #146B4C، فواصل #E8E2D4",
+   "• السبحة: الجسم متوسّط على مركز النافذة الفعلي — ٥٤٠٫٠px بالظبط في الثلاث أحجام، وسلايدر «موضع السبحة» (±٤٠dp) مع زرار «رجّعها للنص»",
+   "• السبحة: «حجم الشاشة» بقى بيغيّر الشاشة نفسها مش الأرقام بس — صغير ٥٤٣×٣٤٤، وسط ٦١١×٣٨٧، كبير ٦٧٩×٤٣٠ بكسل عند ١٠٨٠ عرض، والجسم ثابت",
+   "• شاشة المصادر: كل لينك كبسولة كاملة العرض بنص ذهبي وسهم وellipsize من النص، والفوتر جوه المحتوى",
    "• زرار تشغيل الصوت الدائري ٣٤dp جوه مساحة لمس ٤٨dp، والحد ١٫٥dp",
-   "• القفل: مدخل واحد LockMachine.start(ctx, duration, reason) للتجريبي والحقيقي — نفس الخدمة ونفس الغطا ونفس الحارس"
+   "• القفل: مدخل واحد LockMachine.start(ctx, duration, reason) للتجريبي والحقيقي — نفس الخدمة ونفس الغطا ونفس الحارس",
+   "• الإشعارات: قنوات بإصدار جديد (reminders_v3 / announcements_v3 / updates_v3) عشان النظام بيجمّد إعدادات القناة بعد إنشائها، والقديمة بتتمسح",
+   "• نضافة: صفر Log.d بره ملفات جمناي (اتشالوا من AdhanService وLockActivity وCurlController)"
   ],
   "en": [
-   "Lock flicker fix: our own window's events are ignored, the decision waits for 300ms of a settled screen, and a guard pins the cover after three cycles in five seconds",
-   "Lock safety net: the cover comes down by itself after the window plus 60 seconds, from the guard alarm",
-   "Tasbih: the body is centred on the real screen centre, with a position slider (default middle) and a three-step screen size (small/medium/large, medium by default)",
-   "The on switch wears the gold of the word in his screenshot (#D3AF38 dark, #B08A1E light for contrast), same size",
-   "Sources: every link is a capsule row with an arrow and middle ellipsis; the footer sits inside the content",
-   "Notifications: one sounding channel for everything that should be heard",
-   "• New versioned notification channel ids, because Android freezes a channel's settings once created; the old ones are deleted"
+   "Light theme: one token set - bg #F6F2E8, cards #FFFFFF with #E4DEC9 border, ink #14232B, secondary #526068, gold #8C6209, active capsule #D9A72B with #1E1706 text, green #146B4C, dividers #E8E2D4",
+   "Tasbih: the body is centred on the real window centre - exactly 540.0px at all three sizes - with a position slider (+/-40dp) and a 'back to the middle' button",
+   "Tasbih: the screen-size setting now changes the screen itself, not only the digits - small 543x344, medium 611x387, large 679x430 px at 1080 wide, body fixed",
+   "Sources: every link is a full-width capsule with gold text, an arrow and middle ellipsis; the footer sits inside the content",
+   "The round play button is 34dp inside a 48dp touch area, 1.5dp stroke",
+   "Lock: one entry point LockMachine.start(ctx, duration, reason) for the test and the real path - same service, same cover, same guard",
+   "Notifications: new versioned channel ids (reminders_v3 / announcements_v3 / updates_v3), because Android freezes a channel's settings once created; the old ones are deleted",
+   "Cleanliness: zero Log.d outside the Gemini files (removed from AdhanService, LockActivity and CurlController)"
   ]
  }
 }
