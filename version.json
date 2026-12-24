@@ -1,23 +1,25 @@
 {
- "versionCode": 899,
+ "versionCode": 900,
  "versionName": "8.0.0",
  "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-8.0.0.apk",
- "sha256": "57bd2f5795272341ccf9f3a90b05a4d3a2d1bfb4c777dceaf8bb166246ef28b7",
+ "sha256": "1b4de67d2044488a1016a588a741d120af5725913b6e6ac0f88a04102d7e5728",
  "size": 22896231,
  "changelog": "changelog.json",
- "notes": "• قفل التطبيقات اتكتب من الأول كآلة حالة صريحة: حالات مسمّاة (OFF، ARMING، ARMED، COVERED، EMERGENCY_GRACE، TRIAL) ودالة انتقال واحدة، وكل انتقال بيتسجل في سجل التشخيص بسبب ومدخلات\n• زر الطوارئ بقى بيرجّع القفل في كل مرة، مش مرة واحدة: القفل بيتفك من الحالة المؤقتة اللي كانت بتخليه يعلق\n• زر «اختبار القفل» في الإعدادات: بيشغّل الدورة كاملة ٣ مرات لوحده ويقول PASS أو الحالة اللي وقف عندها",
- "notesAr": "• قفل التطبيقات اتكتب من الأول كآلة حالة صريحة: حالات مسمّاة (OFF، ARMING، ARMED، COVERED، EMERGENCY_GRACE، TRIAL) ودالة انتقال واحدة، وكل انتقال بيتسجل في سجل التشخيص بسبب ومدخلات\n• زر الطوارئ بقى بيرجّع القفل في كل مرة، مش مرة واحدة: القفل بيتفك من الحالة المؤقتة اللي كانت بتخليه يعلق\n• زر «اختبار القفل» في الإعدادات: بيشغّل الدورة كاملة ٣ مرات لوحده ويقول PASS أو الحالة اللي وقف عندها",
- "notesEn": "• The app lock is rewritten as one explicit state machine: named states (OFF, ARMING, ARMED, COVERED, EMERGENCY_GRACE, TRIAL), a single transition function, and every transition logged with its reason and inputs\n• The emergency button re-arms the lock every time, not once: the stuck latch that made the recovery single-shot is gone\n• A «Lock self-test» button in settings: it runs the whole cycle three times on its own and reports PASS or the exact state it failed in",
+ "notes": "• قفل التطبيقات اتكتب من الأول كآلة حالة صريحة (OFF، ARMING، ARMED، COVERED، EMERGENCY_GRACE، TRIAL) بدالة انتقال واحدة، وكل انتقال بيتسجل في سجل التشخيص بسببِه ومدخلاته\n• زر الطوارئ بقى يرجّع القفل في كل مرة، وزر «اختبار القفل» في الإعدادات بيشغّل الدورة كاملة ٣ مرات ويقول PASS أو الحالة اللي وقف عندها\n• التقليب السريع: الإيماءة الواحدة بقت صفحة واحدة بس — أي طلب تقليب بييجي والسحبة لسه بتتقفل بيتشال، ومفيش طابور بيتنفذ بعدها، فالمصحف مبقاش يقلب لوحده\n• السبحة: الأرقام بقت كبيرة وفي نص الشاشة من غير أصفار زيادة، و«تم عدّ ٠ من ٣٣» بقى بترتيبه الصح، وزر RESET بيدخل تحت الصباع زي COUNT، والبقع البنفسجي اللي في الحافة السفلية اتشال من الصورة",
+ "notesAr": "• قفل التطبيقات اتكتب من الأول كآلة حالة صريحة (OFF، ARMING، ARMED، COVERED، EMERGENCY_GRACE، TRIAL) بدالة انتقال واحدة، وكل انتقال بيتسجل في سجل التشخيص بسببِه ومدخلاته\n• زر الطوارئ بقى يرجّع القفل في كل مرة، وزر «اختبار القفل» في الإعدادات بيشغّل الدورة كاملة ٣ مرات ويقول PASS أو الحالة اللي وقف عندها\n• التقليب السريع: الإيماءة الواحدة بقت صفحة واحدة بس — أي طلب تقليب بييجي والسحبة لسه بتتقفل بيتشال، ومفيش طابور بيتنفذ بعدها، فالمصحف مبقاش يقلب لوحده\n• السبحة: الأرقام بقت كبيرة وفي نص الشاشة من غير أصفار زيادة، و«تم عدّ ٠ من ٣٣» بقى بترتيبه الصح، وزر RESET بيدخل تحت الصباع زي COUNT، والبقع البنفسجي اللي في الحافة السفلية اتشال من الصورة",
+ "notesEn": "• The app lock is rewritten as one explicit state machine (OFF, ARMING, ARMED, COVERED, EMERGENCY_GRACE, TRIAL) with a single transition function, and every transition logged with its reason and inputs\n• The emergency button re-arms the lock every time, and a «Lock self-test» button in settings runs the whole cycle three times and reports PASS or the state it stopped at\n• Fast flipping: one gesture is one page. A turn request that arrives while a sheet is folding is dropped instead of queued, so the mushaf no longer turns pages on its own\n• Sabha: the digits are large and centred with no padding zeros, the counter reads ٠ من ٣٣ in the right order, RESET sinks under the finger like COUNT, and the purple smudge on the lower edge is gone from the artwork",
  "notesI18n": {
   "ar": [
-   "قفل التطبيقات اتكتب من الأول كآلة حالة صريحة: حالات مسمّاة (OFF، ARMING، ARMED، COVERED، EMERGENCY_GRACE، TRIAL) ودالة انتقال واحدة، وكل انتقال بيتسجل في سجل التشخيص بسبب ومدخلات",
-   "زر الطوارئ بقى بيرجّع القفل في كل مرة، مش مرة واحدة: القفل بيتفك من الحالة المؤقتة اللي كانت بتخليه يعلق",
-   "زر «اختبار القفل» في الإعدادات: بيشغّل الدورة كاملة ٣ مرات لوحده ويقول PASS أو الحالة اللي وقف عندها"
+   "قفل التطبيقات اتكتب من الأول كآلة حالة صريحة (OFF، ARMING، ARMED، COVERED، EMERGENCY_GRACE، TRIAL) بدالة انتقال واحدة، وكل انتقال بيتسجل في سجل التشخيص بسببِه ومدخلاته",
+   "زر الطوارئ بقى يرجّع القفل في كل مرة، وزر «اختبار القفل» في الإعدادات بيشغّل الدورة كاملة ٣ مرات ويقول PASS أو الحالة اللي وقف عندها",
+   "التقليب السريع: الإيماءة الواحدة بقت صفحة واحدة بس — أي طلب تقليب بييجي والسحبة لسه بتتقفل بيتشال، ومفيش طابور بيتنفذ بعدها، فالمصحف مبقاش يقلب لوحده",
+   "السبحة: الأرقام بقت كبيرة وفي نص الشاشة من غير أصفار زيادة، و«تم عدّ ٠ من ٣٣» بقى بترتيبه الصح، وزر RESET بيدخل تحت الصباع زي COUNT، والبقع البنفسجي اللي في الحافة السفلية اتشال من الصورة"
   ],
   "en": [
-   "The app lock is rewritten as one explicit state machine: named states (OFF, ARMING, ARMED, COVERED, EMERGENCY_GRACE, TRIAL), a single transition function, and every transition logged with its reason and inputs",
-   "The emergency button re-arms the lock every time, not once: the stuck latch that made the recovery single-shot is gone",
-   "A «Lock self-test» button in settings: it runs the whole cycle three times on its own and reports PASS or the exact state it failed in"
+   "The app lock is rewritten as one explicit state machine (OFF, ARMING, ARMED, COVERED, EMERGENCY_GRACE, TRIAL) with a single transition function, and every transition logged with its reason and inputs",
+   "The emergency button re-arms the lock every time, and a «Lock self-test» button in settings runs the whole cycle three times and reports PASS or the state it stopped at",
+   "Fast flipping: one gesture is one page. A turn request that arrives while a sheet is folding is dropped instead of queued, so the mushaf no longer turns pages on its own",
+   "Sabha: the digits are large and centred with no padding zeros, the counter reads ٠ من ٣٣ in the right order, RESET sinks under the finger like COUNT, and the purple smudge on the lower edge is gone from the artwork"
   ]
  }
 }
