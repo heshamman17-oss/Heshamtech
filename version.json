@@ -1,27 +1,27 @@
 {
- "versionCode": 920,
+ "versionCode": 924,
  "versionName": "9.0",
- "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-9.0-vc920.apk",
- "sha256": "e800b8d62c30459811446b9c268b1ee009023dc48d735b28b8fb4bd10d545d7d",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.0-vc924/Fajr-Al-Furqan-9.0-vc924.apk",
+ "sha256": "77bc8944f4f651d17084ff81cb2d07706675739bcb05fa3aa1069a6396982260",
  "size": 22904423,
  "changelog": "changelog.json",
- "notes": "• رجّعنا الودجت الزجاجي (GlassWidget) في المانيفست زي ٩١٠ بالظبط — اتشال بالغلط في ٩١٥ وكان أي ودجت زجاجي على الشاشة هيتحول لـproblem loading widget\n• اتأكدت إن مكونات المانيفست في ٩٢٠ مطابقة تمامًا لـ٩١٠: ٢٧ مكوّن، مفيش receiver ولا service ولا activity ناقص ولا زايد\n• قناة التنبيهات العامة بقت remind_v2 بمعرّف جديد وصوت صريح وقت الإنشاء (USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION، أهمية HIGH)، والقناة القديمة remind بتتمسح\n• لوج جديد لحالة قناة remind_v2 مقروءة من NotificationManager\n• ومعاها إصلاح الأذان من ٩١٩: play() اللي كانت stub واتعادت كتابتها",
- "notesAr": "• رجّعنا الودجت الزجاجي (GlassWidget) في المانيفست زي ٩١٠ بالظبط — اتشال بالغلط في ٩١٥ وكان أي ودجت زجاجي على الشاشة هيتحول لـproblem loading widget\n• اتأكدت إن مكونات المانيفست في ٩٢٠ مطابقة تمامًا لـ٩١٠: ٢٧ مكوّن، مفيش receiver ولا service ولا activity ناقص ولا زايد\n• قناة التنبيهات العامة بقت remind_v2 بمعرّف جديد وصوت صريح وقت الإنشاء (USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION، أهمية HIGH)، والقناة القديمة remind بتتمسح\n• لوج جديد لحالة قناة remind_v2 مقروءة من NotificationManager\n• ومعاها إصلاح الأذان من ٩١٩: play() اللي كانت stub واتعادت كتابتها",
- "notesEn": "• The glass widget (GlassWidget) is back in the manifest exactly as in 910 - it was removed by mistake in 915, and any glass widget on a home screen would have turned into a problem-loading widget\n• The manifest components in 920 are identical to 910: 27 components, no receiver, service or activity missing or added\n• The general alert channel is now remind_v2 with a new id and an explicit sound at creation (USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION, HIGH importance), and the old remind channel is deleted\n• A new log line for the remind_v2 channel state read back from NotificationManager\n• Plus the adhan fix from 919: the play() stub is rebuilt",
+ "notes": "• السويتش: اللون بقى بيتغيّر على العنصر كله مرة واحدة (المسار والزرار)، الحالة المطفية رمادي مش أبيض، والزرار دايرة كاملة — في الوضع النهاري والليلي\n• ودجت الآية: نص الآية صغر (٢٦ ← ٢١dp) والترجمة بنفس النسبة (١١.٥ ← ٩.٥dp)، والآية بتفضل سطر واحد وبتظهر كاملة لما الودجت يتكبّر\n• أرقام السبحة: اتشال ستايل المقاطع وحلّت مكانه أرقام عادية واضحة متوسّطة على شاشة العداد\n• صوت تقليب الصفحات: بقى تسجيل حقيقي (Page Turn Free — AardsReal، CC0) بدل الصوت المصنّع\n• صوت الأذكار: التطبيق بينزّل التسجيل لملف كاش محلي ويتحقق من كود التحميل والحجم قبل التشغيل، ولو فشل بيقول رسالة واضحة",
+ "notesAr": "• السويتش: اللون بقى بيتغيّر على العنصر كله مرة واحدة (المسار والزرار)، الحالة المطفية رمادي مش أبيض، والزرار دايرة كاملة — في الوضع النهاري والليلي\n• ودجت الآية: نص الآية صغر (٢٦ ← ٢١dp) والترجمة بنفس النسبة (١١.٥ ← ٩.٥dp)، والآية بتفضل سطر واحد وبتظهر كاملة لما الودجت يتكبّر\n• أرقام السبحة: اتشال ستايل المقاطع وحلّت مكانه أرقام عادية واضحة متوسّطة على شاشة العداد\n• صوت تقليب الصفحات: بقى تسجيل حقيقي (Page Turn Free — AardsReal، CC0) بدل الصوت المصنّع\n• صوت الأذكار: التطبيق بينزّل التسجيل لملف كاش محلي ويتحقق من كود التحميل والحجم قبل التشغيل، ولو فشل بيقول رسالة واضحة",
+ "notesEn": "• Switches: the colour now changes on the whole control at once (track and thumb), the off state is grey not white, and the thumb is a full circle - in light and dark\n• Verse widget: the ayah text is smaller (26 -> 21dp) with the translation scaled with it (11.5 -> 9.5dp); long ayahs stay on one line and show in full when the widget is enlarged\n• Tasbih numbers: the seven-segment face is gone, replaced by plain readable numerals centred on the counter screen\n• Page-turn sound: a real recording (Page Turn Free by AardsReal, CC0) instead of the synthesized one\n• Adhkar audio: the app now downloads the recording to a local cache and checks the HTTP code and byte count before playing, with a clear message on failure",
  "notesI18n": {
   "ar": [
-   "• رجّعنا الودجت الزجاجي (GlassWidget) في المانيفست زي ٩١٠ بالظبط — اتشال بالغلط في ٩١٥ وكان أي ودجت زجاجي على الشاشة هيتحول لـproblem loading widget",
-   "• اتأكدت إن مكونات المانيفست في ٩٢٠ مطابقة تمامًا لـ٩١٠: ٢٧ مكوّن، مفيش receiver ولا service ولا activity ناقص ولا زايد",
-   "• قناة التنبيهات العامة بقت remind_v2 بمعرّف جديد وصوت صريح وقت الإنشاء (USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION، أهمية HIGH)، والقناة القديمة remind بتتمسح",
-   "• لوج جديد لحالة قناة remind_v2 مقروءة من NotificationManager",
-   "• ومعاها إصلاح الأذان من ٩١٩: play() اللي كانت stub واتعادت كتابتها"
+   "• السويتش: اللون بقى بيتغيّر على العنصر كله مرة واحدة (المسار والزرار)، الحالة المطفية رمادي مش أبيض، والزرار دايرة كاملة — في الوضع النهاري والليلي",
+   "• ودجت الآية: نص الآية صغر (٢٦ ← ٢١dp) والترجمة بنفس النسبة (١١.٥ ← ٩.٥dp)، والآية بتفضل سطر واحد وبتظهر كاملة لما الودجت يتكبّر",
+   "• أرقام السبحة: اتشال ستايل المقاطع وحلّت مكانه أرقام عادية واضحة متوسّطة على شاشة العداد",
+   "• صوت تقليب الصفحات: بقى تسجيل حقيقي (Page Turn Free — AardsReal، CC0) بدل الصوت المصنّع",
+   "• صوت الأذكار: التطبيق بينزّل التسجيل لملف كاش محلي ويتحقق من كود التحميل والحجم قبل التشغيل، ولو فشل بيقول رسالة واضحة"
   ],
   "en": [
-   "• The glass widget (GlassWidget) is back in the manifest exactly as in 910 - it was removed by mistake in 915, and any glass widget on a home screen would have turned into a problem-loading widget",
-   "• The manifest components in 920 are identical to 910: 27 components, no receiver, service or activity missing or added",
-   "• The general alert channel is now remind_v2 with a new id and an explicit sound at creation (USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION, HIGH importance), and the old remind channel is deleted",
-   "• A new log line for the remind_v2 channel state read back from NotificationManager",
-   "• Plus the adhan fix from 919: the play() stub is rebuilt"
+   "• Switches: the colour now changes on the whole control at once (track and thumb), the off state is grey not white, and the thumb is a full circle - in light and dark",
+   "• Verse widget: the ayah text is smaller (26 -> 21dp) with the translation scaled with it (11.5 -> 9.5dp); long ayahs stay on one line and show in full when the widget is enlarged",
+   "• Tasbih numbers: the seven-segment face is gone, replaced by plain readable numerals centred on the counter screen",
+   "• Page-turn sound: a real recording (Page Turn Free by AardsReal, CC0) instead of the synthesized one",
+   "• Adhkar audio: the app now downloads the recording to a local cache and checks the HTTP code and byte count before playing, with a clear message on failure"
   ]
  }
 }
