@@ -1,25 +1,27 @@
 {
- "versionCode": 919,
+ "versionCode": 920,
  "versionName": "9.0",
- "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-9.0-vc919.apk",
- "sha256": "517b4b698770b45392753c8c2affbab389d9f29be2b1ebaec411f5ed348c06d6",
+ "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-9.0-vc920.apk",
+ "sha256": "e800b8d62c30459811446b9c268b1ee009023dc48d735b28b8fb4bd10d545d7d",
  "size": 22904423,
  "changelog": "changelog.json",
- "notes": "• صوت إشعار الصلاة: السبب الحقيقي اتلقى — دالة تشغيل الأذان في الخدمة كانت stub من فك الكومبايل بيرمي UnsupportedOperationException، فالخدمة كانت بتقوم وتقف من غير ما تشغّل حاجة. اتعادت كتابتها من الـbytecode الأصلي كاملة\n• اختيار الملف بقى متسجل: content uri ثم ملف حقيقي ثم asset جوه adhan/ ثم التسجيل المدمج كآخر حل، وكله بيتكتب في السجل\n• لوج جديد: adhan play how=.. dur=.. playing=..، ولوج للفشل، ولوج لحالة قناة الأذان مقروءة من NotificationManager\n• تدقيق قنوات الإشعارات: قنوات التنبيه الحقيقية remind و remind_v2_* والإعلانات كلها بصوت (v2 بصوت محدد وremind والإعلانات بالصوت الافتراضي)، وقنوات الخدمات (الأذان، الراديو، تشغيل القناة، الذكر العائم، قفل التطبيقات) صامتة بالقصد لأنها إشعارات خدمة مش تنبيهات",
- "notesAr": "• صوت إشعار الصلاة: السبب الحقيقي اتلقى — دالة تشغيل الأذان في الخدمة كانت stub من فك الكومبايل بيرمي UnsupportedOperationException، فالخدمة كانت بتقوم وتقف من غير ما تشغّل حاجة. اتعادت كتابتها من الـbytecode الأصلي كاملة\n• اختيار الملف بقى متسجل: content uri ثم ملف حقيقي ثم asset جوه adhan/ ثم التسجيل المدمج كآخر حل، وكله بيتكتب في السجل\n• لوج جديد: adhan play how=.. dur=.. playing=..، ولوج للفشل، ولوج لحالة قناة الأذان مقروءة من NotificationManager\n• تدقيق قنوات الإشعارات: قنوات التنبيه الحقيقية remind و remind_v2_* والإعلانات كلها بصوت (v2 بصوت محدد وremind والإعلانات بالصوت الافتراضي)، وقنوات الخدمات (الأذان، الراديو، تشغيل القناة، الذكر العائم، قفل التطبيقات) صامتة بالقصد لأنها إشعارات خدمة مش تنبيهات",
- "notesEn": "• Prayer notification sound: the real cause was found - the adhan playback method in the service was a decompiler stub that threw UnsupportedOperationException, so the service started and stopped without playing anything. It is now rebuilt in full from the original bytecode\n• The source choice is logged: content uri, then a real file, then an asset under adhan/, then the bundled recording as the last resort\n• New logs: adhan play how=.. dur=.. playing=.., a failure line, and the adhan channel state read back from NotificationManager\n• Notification channel audit: the real alert channels remind, remind_v2_* and announcements all have a sound (v2 an explicit one, remind and announcements the default), and the service channels (adhan, radio, channel playback, floating dhikr, app lock) are silent on purpose because they are service notifications, not alerts",
+ "notes": "• رجّعنا الودجت الزجاجي (GlassWidget) في المانيفست زي ٩١٠ بالظبط — اتشال بالغلط في ٩١٥ وكان أي ودجت زجاجي على الشاشة هيتحول لـproblem loading widget\n• اتأكدت إن مكونات المانيفست في ٩٢٠ مطابقة تمامًا لـ٩١٠: ٢٧ مكوّن، مفيش receiver ولا service ولا activity ناقص ولا زايد\n• قناة التنبيهات العامة بقت remind_v2 بمعرّف جديد وصوت صريح وقت الإنشاء (USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION، أهمية HIGH)، والقناة القديمة remind بتتمسح\n• لوج جديد لحالة قناة remind_v2 مقروءة من NotificationManager\n• ومعاها إصلاح الأذان من ٩١٩: play() اللي كانت stub واتعادت كتابتها",
+ "notesAr": "• رجّعنا الودجت الزجاجي (GlassWidget) في المانيفست زي ٩١٠ بالظبط — اتشال بالغلط في ٩١٥ وكان أي ودجت زجاجي على الشاشة هيتحول لـproblem loading widget\n• اتأكدت إن مكونات المانيفست في ٩٢٠ مطابقة تمامًا لـ٩١٠: ٢٧ مكوّن، مفيش receiver ولا service ولا activity ناقص ولا زايد\n• قناة التنبيهات العامة بقت remind_v2 بمعرّف جديد وصوت صريح وقت الإنشاء (USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION، أهمية HIGH)، والقناة القديمة remind بتتمسح\n• لوج جديد لحالة قناة remind_v2 مقروءة من NotificationManager\n• ومعاها إصلاح الأذان من ٩١٩: play() اللي كانت stub واتعادت كتابتها",
+ "notesEn": "• The glass widget (GlassWidget) is back in the manifest exactly as in 910 - it was removed by mistake in 915, and any glass widget on a home screen would have turned into a problem-loading widget\n• The manifest components in 920 are identical to 910: 27 components, no receiver, service or activity missing or added\n• The general alert channel is now remind_v2 with a new id and an explicit sound at creation (USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION, HIGH importance), and the old remind channel is deleted\n• A new log line for the remind_v2 channel state read back from NotificationManager\n• Plus the adhan fix from 919: the play() stub is rebuilt",
  "notesI18n": {
   "ar": [
-   "• صوت إشعار الصلاة: السبب الحقيقي اتلقى — دالة تشغيل الأذان في الخدمة كانت stub من فك الكومبايل بيرمي UnsupportedOperationException، فالخدمة كانت بتقوم وتقف من غير ما تشغّل حاجة. اتعادت كتابتها من الـbytecode الأصلي كاملة",
-   "• اختيار الملف بقى متسجل: content uri ثم ملف حقيقي ثم asset جوه adhan/ ثم التسجيل المدمج كآخر حل، وكله بيتكتب في السجل",
-   "• لوج جديد: adhan play how=.. dur=.. playing=..، ولوج للفشل، ولوج لحالة قناة الأذان مقروءة من NotificationManager",
-   "• تدقيق قنوات الإشعارات: قنوات التنبيه الحقيقية remind و remind_v2_* والإعلانات كلها بصوت (v2 بصوت محدد وremind والإعلانات بالصوت الافتراضي)، وقنوات الخدمات (الأذان، الراديو، تشغيل القناة، الذكر العائم، قفل التطبيقات) صامتة بالقصد لأنها إشعارات خدمة مش تنبيهات"
+   "• رجّعنا الودجت الزجاجي (GlassWidget) في المانيفست زي ٩١٠ بالظبط — اتشال بالغلط في ٩١٥ وكان أي ودجت زجاجي على الشاشة هيتحول لـproblem loading widget",
+   "• اتأكدت إن مكونات المانيفست في ٩٢٠ مطابقة تمامًا لـ٩١٠: ٢٧ مكوّن، مفيش receiver ولا service ولا activity ناقص ولا زايد",
+   "• قناة التنبيهات العامة بقت remind_v2 بمعرّف جديد وصوت صريح وقت الإنشاء (USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION، أهمية HIGH)، والقناة القديمة remind بتتمسح",
+   "• لوج جديد لحالة قناة remind_v2 مقروءة من NotificationManager",
+   "• ومعاها إصلاح الأذان من ٩١٩: play() اللي كانت stub واتعادت كتابتها"
   ],
   "en": [
-   "• Prayer notification sound: the real cause was found - the adhan playback method in the service was a decompiler stub that threw UnsupportedOperationException, so the service started and stopped without playing anything. It is now rebuilt in full from the original bytecode",
-   "• The source choice is logged: content uri, then a real file, then an asset under adhan/, then the bundled recording as the last resort",
-   "• New logs: adhan play how=.. dur=.. playing=.., a failure line, and the adhan channel state read back from NotificationManager",
-   "• Notification channel audit: the real alert channels remind, remind_v2_* and announcements all have a sound (v2 an explicit one, remind and announcements the default), and the service channels (adhan, radio, channel playback, floating dhikr, app lock) are silent on purpose because they are service notifications, not alerts"
+   "• The glass widget (GlassWidget) is back in the manifest exactly as in 910 - it was removed by mistake in 915, and any glass widget on a home screen would have turned into a problem-loading widget",
+   "• The manifest components in 920 are identical to 910: 27 components, no receiver, service or activity missing or added",
+   "• The general alert channel is now remind_v2 with a new id and an explicit sound at creation (USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION, HIGH importance), and the old remind channel is deleted",
+   "• A new log line for the remind_v2 channel state read back from NotificationManager",
+   "• Plus the adhan fix from 919: the play() stub is rebuilt"
   ]
  }
 }
