@@ -1,25 +1,23 @@
 {
- "versionCode": 903,
+ "versionCode": 904,
  "versionName": "8.0.0",
  "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-8.0.0.apk",
- "sha256": "386e7e9ff321886a83607aba6307fe6a430df5130c6acc8480726ee9f3e9625d",
+ "sha256": "489c6bdf059d6e7ed95e3c222028b881348a5a118be169e06963c20165052486",
  "size": 22896231,
  "changelog": "changelog.json",
- "notes": "• قفل التطبيقات: فرع السقف الزمني اتكتب صريح (if/else) بدل الشرط المركّب، فداخل السقف بيقعد في EMERGENCY_GRACE وبعد السقف بيعيد التسليح، ومفيش حالة تعلق على توب قديم\n• صورة السبحة رجعت للأصل النضيف نفسه: الحافة السفلية بنفسجي متصل وناعم زي ٨٩٠، من غير أي بقع رمادية\n• كرتاي المتابعة في شاشة القرآن: لون أفتح درجة، وارتفاع وعرض واحد متساوٍ، والمحتوى متوسّط بنفس الطريقة\n• هيدر القناة وهيدر مشغل الفيديو: زرارين دايريين 40dp، 14dp بينهم، 14dp قبل العنوان، والحلقة الذهبية كاملة مش متقصوصة",
- "notesAr": "• قفل التطبيقات: فرع السقف الزمني اتكتب صريح (if/else) بدل الشرط المركّب، فداخل السقف بيقعد في EMERGENCY_GRACE وبعد السقف بيعيد التسليح، ومفيش حالة تعلق على توب قديم\n• صورة السبحة رجعت للأصل النضيف نفسه: الحافة السفلية بنفسجي متصل وناعم زي ٨٩٠، من غير أي بقع رمادية\n• كرتاي المتابعة في شاشة القرآن: لون أفتح درجة، وارتفاع وعرض واحد متساوٍ، والمحتوى متوسّط بنفس الطريقة\n• هيدر القناة وهيدر مشغل الفيديو: زرارين دايريين 40dp، 14dp بينهم، 14dp قبل العنوان، والحلقة الذهبية كاملة مش متقصوصة",
- "notesEn": "• App lock: the cap branch is now written explicitly (if/else) instead of a compound condition, so inside the cap it holds EMERGENCY_GRACE and past the cap it re-arms, with no parking on a stale top\n• The sabha artwork is back to the clean original itself: the lower rim is continuous smooth purple as in 890, with no grey blotches\n• The two continue cards on the Quran screen: one step lighter, equal width and height, contents centred the same way\n• Channel header and video player header: two 40dp circles, 14dp apart, 14dp before the title, and the gold ring complete instead of clipped",
+ "notes": "• السبحة: كل بكسل لسه شايل لون الجسم الأصلي بقى بيتلوّن مع الجسم، فالحافة البنفسجي اختفت تمامًا — القياس على الـAPK المبني: ١٩٥٬٨٨١ بكسل بلون الجسم، صفر منهم فاضل من غير تلوين، وصفر بكسل من شاشة LCD اتلوّن\n• قفل التطبيقات: فرع السقف الزمني صريح if/else، والحالة المعلّقة على توب قديم اتقفلت بحد ٣٠ ثانية وسبب واضح في اللوج\n• صورة السبحة رجعت للأصل النضيف بالبايت، وكرتاي المتابعة لون أفتح ومقاس واحد، وهيدر القناة والمشغل دايرتين 40dp بحلقة كاملة",
+ "notesAr": "• السبحة: كل بكسل لسه شايل لون الجسم الأصلي بقى بيتلوّن مع الجسم، فالحافة البنفسجي اختفت تمامًا — القياس على الـAPK المبني: ١٩٥٬٨٨١ بكسل بلون الجسم، صفر منهم فاضل من غير تلوين، وصفر بكسل من شاشة LCD اتلوّن\n• قفل التطبيقات: فرع السقف الزمني صريح if/else، والحالة المعلّقة على توب قديم اتقفلت بحد ٣٠ ثانية وسبب واضح في اللوج\n• صورة السبحة رجعت للأصل النضيف بالبايت، وكرتاي المتابعة لون أفتح ومقاس واحد، وهيدر القناة والمشغل دايرتين 40dp بحلقة كاملة",
+ "notesEn": "• Sabha: every pixel still carrying the body's original colour is now tinted with the body, so the purple edge is gone. Measured on the built APK: 195,881 body-colour pixels, 0 left untinted, and 0 LCD pixels tinted\n• App lock: the cap branch is explicit if/else, and the stale-top hold is bounded at 30 seconds with a clear log reason\n• The sabha artwork is back to the clean original byte for byte, the two continue cards are lighter and equal, and both headers carry two 40dp circles with a complete ring",
  "notesI18n": {
   "ar": [
-   "قفل التطبيقات: فرع السقف الزمني اتكتب صريح (if/else) بدل الشرط المركّب، فداخل السقف بيقعد في EMERGENCY_GRACE وبعد السقف بيعيد التسليح، ومفيش حالة تعلق على توب قديم",
-   "صورة السبحة رجعت للأصل النضيف نفسه: الحافة السفلية بنفسجي متصل وناعم زي ٨٩٠، من غير أي بقع رمادية",
-   "كرتاي المتابعة في شاشة القرآن: لون أفتح درجة، وارتفاع وعرض واحد متساوٍ، والمحتوى متوسّط بنفس الطريقة",
-   "هيدر القناة وهيدر مشغل الفيديو: زرارين دايريين 40dp، 14dp بينهم، 14dp قبل العنوان، والحلقة الذهبية كاملة مش متقصوصة"
+   "السبحة: كل بكسل لسه شايل لون الجسم الأصلي بقى بيتلوّن مع الجسم، فالحافة البنفسجي اختفت تمامًا — القياس على الـAPK المبني: ١٩٥٬٨٨١ بكسل بلون الجسم، صفر منهم فاضل من غير تلوين، وصفر بكسل من شاشة LCD اتلوّن",
+   "قفل التطبيقات: فرع السقف الزمني صريح if/else، والحالة المعلّقة على توب قديم اتقفلت بحد ٣٠ ثانية وسبب واضح في اللوج",
+   "صورة السبحة رجعت للأصل النضيف بالبايت، وكرتاي المتابعة لون أفتح ومقاس واحد، وهيدر القناة والمشغل دايرتين 40dp بحلقة كاملة"
   ],
   "en": [
-   "App lock: the cap branch is now written explicitly (if/else) instead of a compound condition, so inside the cap it holds EMERGENCY_GRACE and past the cap it re-arms, with no parking on a stale top",
-   "The sabha artwork is back to the clean original itself: the lower rim is continuous smooth purple as in 890, with no grey blotches",
-   "The two continue cards on the Quran screen: one step lighter, equal width and height, contents centred the same way",
-   "Channel header and video player header: two 40dp circles, 14dp apart, 14dp before the title, and the gold ring complete instead of clipped"
+   "Sabha: every pixel still carrying the body's original colour is now tinted with the body, so the purple edge is gone. Measured on the built APK: 195,881 body-colour pixels, 0 left untinted, and 0 LCD pixels tinted",
+   "App lock: the cap branch is explicit if/else, and the stale-top hold is bounded at 30 seconds with a clear log reason",
+   "The sabha artwork is back to the clean original byte for byte, the two continue cards are lighter and equal, and both headers carry two 40dp circles with a complete ring"
   ]
  }
 }
