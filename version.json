@@ -1,23 +1,25 @@
 {
- "versionCode": 905,
+ "versionCode": 906,
  "versionName": "8.0.0",
  "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-8.0.0.apk",
- "sha256": "7d7ea5f41853134f15fc919b4d8deb88df85fb14096337bd81fb0eabc32b219d",
+ "sha256": "9f82a2148505fc8ab11f478c745bc16255813285c28ce1239bd1a8d53090c495",
  "size": 22896231,
  "changelog": "changelog.json",
- "notes": "• كرتاي المتابعة في شاشة القرآن: الاتنين بارتفاع ثابت واحد dp(96) صريح، مش WRAP_CONTENT، فمفيش كرت بيقصر حسب طول النص\n• الحلقة الذهبية في هيدر القناة وهيدر المشغل: بقت InsetDrawable بهمش نص سماكة الحد + نصف dp، فالحلقة مرسومة جوّه حدود الفيو ومستحيل تتقص من أي ناحية\n• شاشة الإعدادات (الوضع النهاري): هيدر ثابت #F9F8F4 بخط #EDEAE0 رفيع، زرار بحث أبيض بأيقونة زمردية، حدود الكروت #E5E1D6، والسويتشات زمردي/أبيض لما تشتغل و#DDD9CE لما تقف",
- "notesAr": "• كرتاي المتابعة في شاشة القرآن: الاتنين بارتفاع ثابت واحد dp(96) صريح، مش WRAP_CONTENT، فمفيش كرت بيقصر حسب طول النص\n• الحلقة الذهبية في هيدر القناة وهيدر المشغل: بقت InsetDrawable بهمش نص سماكة الحد + نصف dp، فالحلقة مرسومة جوّه حدود الفيو ومستحيل تتقص من أي ناحية\n• شاشة الإعدادات (الوضع النهاري): هيدر ثابت #F9F8F4 بخط #EDEAE0 رفيع، زرار بحث أبيض بأيقونة زمردية، حدود الكروت #E5E1D6، والسويتشات زمردي/أبيض لما تشتغل و#DDD9CE لما تقف",
- "notesEn": "• The two continue cards on the Quran screen: both with one explicit fixed height dp(96), never WRAP_CONTENT, so neither can come out shorter with its text\n• The gold ring on the channel and player headers is now an InsetDrawable inset by half the stroke plus half a dp, so the ring is drawn inside the view bounds and cannot clip on any side\n• The settings screen (light theme): a solid #F9F8F4 header with a thin #EDEAE0 line, a white search button with an emerald mark, #E5E1D6 card borders, and emerald/white switches that read #DDD9CE when off",
+ "notes": "• شاشة الإعدادات (الوضع النهاري): صف «شكل المصحف» بقى مكدّس — العنوان والسهم في سطر، والشكل المختار في كبسولة #EEF5F1، والشرح بعرض الصف كامل\n• حقوق المصادر بقت في صندوق معلومات لوحده #F9F8F4 بحد #EDEAE0 ونص #7A827E\n• السلايدرز: المسار الفاضي #EDEAE0 والممتلئ والزرار #0E5A36، والقيمة في كبسولة #EEF5F1\n• الأزرار: الأساسي زمردي بنص أبيض، والثانوي #F3F1EB بحد #E2DDD0 ونص زمردي",
+ "notesAr": "• شاشة الإعدادات (الوضع النهاري): صف «شكل المصحف» بقى مكدّس — العنوان والسهم في سطر، والشكل المختار في كبسولة #EEF5F1، والشرح بعرض الصف كامل\n• حقوق المصادر بقت في صندوق معلومات لوحده #F9F8F4 بحد #EDEAE0 ونص #7A827E\n• السلايدرز: المسار الفاضي #EDEAE0 والممتلئ والزرار #0E5A36، والقيمة في كبسولة #EEF5F1\n• الأزرار: الأساسي زمردي بنص أبيض، والثانوي #F3F1EB بحد #E2DDD0 ونص زمردي",
+ "notesEn": "• Settings screen (light theme): the mushaf-style row is stacked, with the title and chevron on one line, the chosen style in an #EEF5F1 capsule, and the explanation across the full width\n• Rights and sources now sit in their own #F9F8F4 information box with an #EDEAE0 border and #7A827E text\n• Sliders: an #EDEAE0 empty track, an #0E5A36 filled track and thumb, and the value in an #EEF5F1 capsule\n• Buttons: primary emerald with white ink, secondary #F3F1EB with an #E2DDD0 border and emerald ink",
  "notesI18n": {
   "ar": [
-   "كرتاي المتابعة في شاشة القرآن: الاتنين بارتفاع ثابت واحد dp(96) صريح، مش WRAP_CONTENT، فمفيش كرت بيقصر حسب طول النص",
-   "الحلقة الذهبية في هيدر القناة وهيدر المشغل: بقت InsetDrawable بهمش نص سماكة الحد + نصف dp، فالحلقة مرسومة جوّه حدود الفيو ومستحيل تتقص من أي ناحية",
-   "شاشة الإعدادات (الوضع النهاري): هيدر ثابت #F9F8F4 بخط #EDEAE0 رفيع، زرار بحث أبيض بأيقونة زمردية، حدود الكروت #E5E1D6، والسويتشات زمردي/أبيض لما تشتغل و#DDD9CE لما تقف"
+   "شاشة الإعدادات (الوضع النهاري): صف «شكل المصحف» بقى مكدّس — العنوان والسهم في سطر، والشكل المختار في كبسولة #EEF5F1، والشرح بعرض الصف كامل",
+   "حقوق المصادر بقت في صندوق معلومات لوحده #F9F8F4 بحد #EDEAE0 ونص #7A827E",
+   "السلايدرز: المسار الفاضي #EDEAE0 والممتلئ والزرار #0E5A36، والقيمة في كبسولة #EEF5F1",
+   "الأزرار: الأساسي زمردي بنص أبيض، والثانوي #F3F1EB بحد #E2DDD0 ونص زمردي"
   ],
   "en": [
-   "The two continue cards on the Quran screen: both with one explicit fixed height dp(96), never WRAP_CONTENT, so neither can come out shorter with its text",
-   "The gold ring on the channel and player headers is now an InsetDrawable inset by half the stroke plus half a dp, so the ring is drawn inside the view bounds and cannot clip on any side",
-   "The settings screen (light theme): a solid #F9F8F4 header with a thin #EDEAE0 line, a white search button with an emerald mark, #E5E1D6 card borders, and emerald/white switches that read #DDD9CE when off"
+   "Settings screen (light theme): the mushaf-style row is stacked, with the title and chevron on one line, the chosen style in an #EEF5F1 capsule, and the explanation across the full width",
+   "Rights and sources now sit in their own #F9F8F4 information box with an #EDEAE0 border and #7A827E text",
+   "Sliders: an #EDEAE0 empty track, an #0E5A36 filled track and thumb, and the value in an #EEF5F1 capsule",
+   "Buttons: primary emerald with white ink, secondary #F3F1EB with an #E2DDD0 border and emerald ink"
   ]
  }
 }
