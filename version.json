@@ -1,25 +1,25 @@
 {
- "versionCode": 906,
+ "versionCode": 907,
  "versionName": "8.0.0",
  "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-8.0.0.apk",
- "sha256": "9f82a2148505fc8ab11f478c745bc16255813285c28ce1239bd1a8d53090c495",
- "size": 22896231,
+ "sha256": "c2236d7f9d55bb0c37815061ee8c2e9fb628e845546d9f20312ff6828003c346",
+ "size": 22900327,
  "changelog": "changelog.json",
- "notes": "• شاشة الإعدادات (الوضع النهاري): صف «شكل المصحف» بقى مكدّس — العنوان والسهم في سطر، والشكل المختار في كبسولة #EEF5F1، والشرح بعرض الصف كامل\n• حقوق المصادر بقت في صندوق معلومات لوحده #F9F8F4 بحد #EDEAE0 ونص #7A827E\n• السلايدرز: المسار الفاضي #EDEAE0 والممتلئ والزرار #0E5A36، والقيمة في كبسولة #EEF5F1\n• الأزرار: الأساسي زمردي بنص أبيض، والثانوي #F3F1EB بحد #E2DDD0 ونص زمردي",
- "notesAr": "• شاشة الإعدادات (الوضع النهاري): صف «شكل المصحف» بقى مكدّس — العنوان والسهم في سطر، والشكل المختار في كبسولة #EEF5F1، والشرح بعرض الصف كامل\n• حقوق المصادر بقت في صندوق معلومات لوحده #F9F8F4 بحد #EDEAE0 ونص #7A827E\n• السلايدرز: المسار الفاضي #EDEAE0 والممتلئ والزرار #0E5A36، والقيمة في كبسولة #EEF5F1\n• الأزرار: الأساسي زمردي بنص أبيض، والثانوي #F3F1EB بحد #E2DDD0 ونص زمردي",
- "notesEn": "• Settings screen (light theme): the mushaf-style row is stacked, with the title and chevron on one line, the chosen style in an #EEF5F1 capsule, and the explanation across the full width\n• Rights and sources now sit in their own #F9F8F4 information box with an #EDEAE0 border and #7A827E text\n• Sliders: an #EDEAE0 empty track, an #0E5A36 filled track and thumb, and the value in an #EEF5F1 capsule\n• Buttons: primary emerald with white ink, secondary #F3F1EB with an #E2DDD0 border and emerald ink",
+ "notes": "• القبلة (نهاري): قرص أبيض، الشمال #B53E36، الشرطات ذهبية، وبادج الاتجاه #EEF5F1 بحد #B9D8C7 ونص زمردي، والكابسولة العائمة زي ما هي\n• الصلاة (نهاري): الكارت أبيض، صف الصلاة الحالية #EEF5F1 بشريط زمردي، كارت الصلاة القادمة #EEF5F1 بحد #B9D8C7، والشيبس زمردي\n• الأذكار (نهاري): كارت القسم اللي في النص #EEF5F1 بحد أخضر، والباقي أبيض بنفس الارتفاع، وشريط الإحصائيات 8dp زمردي\n• القرآن (نهاري): الشرائح النشطة زمردية بنص أبيض وغير النشطة #F3F1EB بحد #E2DDD0، وكروت الإذاعة والقناة #F4EFE2",
+ "notesAr": "• القبلة (نهاري): قرص أبيض، الشمال #B53E36، الشرطات ذهبية، وبادج الاتجاه #EEF5F1 بحد #B9D8C7 ونص زمردي، والكابسولة العائمة زي ما هي\n• الصلاة (نهاري): الكارت أبيض، صف الصلاة الحالية #EEF5F1 بشريط زمردي، كارت الصلاة القادمة #EEF5F1 بحد #B9D8C7، والشيبس زمردي\n• الأذكار (نهاري): كارت القسم اللي في النص #EEF5F1 بحد أخضر، والباقي أبيض بنفس الارتفاع، وشريط الإحصائيات 8dp زمردي\n• القرآن (نهاري): الشرائح النشطة زمردية بنص أبيض وغير النشطة #F3F1EB بحد #E2DDD0، وكروت الإذاعة والقناة #F4EFE2",
+ "notesEn": "• Qibla (light): a white dial, #B53E36 north, gold ticks, and a #EEF5F1 badge with a #B9D8C7 border and emerald text; the floating capsule stays as it is\n• Prayer (light): a white card, the current row #EEF5F1 with an emerald bar, the next-prayer card #EEF5F1 with a #B9D8C7 border, and emerald chips\n• Adhkar (light): the section in progress gets the #EEF5F1 card with a green border, the rest stay white at the same height, and the stats bar is an 8dp emerald bar\n• Quran (light): active pills emerald with white ink, inactive ones #F3F1EB with an #E2DDD0 border, and the radio and channel cards #F4EFE2",
  "notesI18n": {
   "ar": [
-   "شاشة الإعدادات (الوضع النهاري): صف «شكل المصحف» بقى مكدّس — العنوان والسهم في سطر، والشكل المختار في كبسولة #EEF5F1، والشرح بعرض الصف كامل",
-   "حقوق المصادر بقت في صندوق معلومات لوحده #F9F8F4 بحد #EDEAE0 ونص #7A827E",
-   "السلايدرز: المسار الفاضي #EDEAE0 والممتلئ والزرار #0E5A36، والقيمة في كبسولة #EEF5F1",
-   "الأزرار: الأساسي زمردي بنص أبيض، والثانوي #F3F1EB بحد #E2DDD0 ونص زمردي"
+   "القبلة (نهاري): قرص أبيض، الشمال #B53E36، الشرطات ذهبية، وبادج الاتجاه #EEF5F1 بحد #B9D8C7 ونص زمردي، والكابسولة العائمة زي ما هي",
+   "الصلاة (نهاري): الكارت أبيض، صف الصلاة الحالية #EEF5F1 بشريط زمردي، كارت الصلاة القادمة #EEF5F1 بحد #B9D8C7، والشيبس زمردي",
+   "الأذكار (نهاري): كارت القسم اللي في النص #EEF5F1 بحد أخضر، والباقي أبيض بنفس الارتفاع، وشريط الإحصائيات 8dp زمردي",
+   "القرآن (نهاري): الشرائح النشطة زمردية بنص أبيض وغير النشطة #F3F1EB بحد #E2DDD0، وكروت الإذاعة والقناة #F4EFE2"
   ],
   "en": [
-   "Settings screen (light theme): the mushaf-style row is stacked, with the title and chevron on one line, the chosen style in an #EEF5F1 capsule, and the explanation across the full width",
-   "Rights and sources now sit in their own #F9F8F4 information box with an #EDEAE0 border and #7A827E text",
-   "Sliders: an #EDEAE0 empty track, an #0E5A36 filled track and thumb, and the value in an #EEF5F1 capsule",
-   "Buttons: primary emerald with white ink, secondary #F3F1EB with an #E2DDD0 border and emerald ink"
+   "Qibla (light): a white dial, #B53E36 north, gold ticks, and a #EEF5F1 badge with a #B9D8C7 border and emerald text; the floating capsule stays as it is",
+   "Prayer (light): a white card, the current row #EEF5F1 with an emerald bar, the next-prayer card #EEF5F1 with a #B9D8C7 border, and emerald chips",
+   "Adhkar (light): the section in progress gets the #EEF5F1 card with a green border, the rest stay white at the same height, and the stats bar is an 8dp emerald bar",
+   "Quran (light): active pills emerald with white ink, inactive ones #F3F1EB with an #E2DDD0 border, and the radio and channel cards #F4EFE2"
   ]
  }
 }
