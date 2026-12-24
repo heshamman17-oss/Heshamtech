@@ -1,31 +1,33 @@
 {
- "versionCode": 955,
+ "versionCode": 956,
  "versionName": "9.6",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v955.apk",
- "sha256": "90b4846b00b88926f2cddf5bde5156e048759dcd1581e57c4c5d9f30c874ee78",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v956.2.apk",
+ "sha256": "531308f04fda6522f251dee8590d21c1e8212eba06bfb4a90fc415cdcf11958f",
  "size": 23773676,
  "changelog": "changelog.json",
- "notes": "• صوت الإشعارات رجع على قناة واحدة بصوت: التذكيرات والأذكار والإعلانات والتحديثات كلها importance HIGH + نغمة النظام + AudioAttributes (USAGE_NOTIFICATION_EVENT / SONIFICATION)، وأي قناة قديمة صامتة بتتمسح وتتعاد — مفيش setSound(null) على أي قناة مسموعة\n• الأذان نفسه زي ما هو: صوته بيتشغل من الخدمة على مسار الصوت، وقناته إشعارات صامتة عن قصد عشان مايتضاعفش الصوت\n• السويتش المفعل بقى ذهب هوية التطبيق (#A2854B) بدل الأخضر — تباين ٣٫٥:١ مع الإبهام الأبيض\n• شبكة أمان للقفل: الغطا ينزل لوحده بعد مدة القفل + ٦٠ ثانية من إنذار الجارد مش من مؤقّت الشاشة\n• قفل التطبيقات وقت الصلاة رجع بمسار الطوارئ كامل، وكارت الحماية اتعاد بناؤه، وسويتشات الصلاحيات بقت سويتش النظام\n• «المصادر والتراخيص» و«عن التطبيق» شاشتين مستقلتين بكروت من فوق، والمصادر مصححة من الكود\n• سهم الرجوع «‹» في كل الشاشات، والسبحة متوسّطة على جسمها والرقم بورقة الـink",
- "notesAr": "• صوت الإشعارات رجع على قناة واحدة بصوت: التذكيرات والأذكار والإعلانات والتحديثات كلها importance HIGH + نغمة النظام + AudioAttributes (USAGE_NOTIFICATION_EVENT / SONIFICATION)، وأي قناة قديمة صامتة بتتمسح وتتعاد — مفيش setSound(null) على أي قناة مسموعة\n• الأذان نفسه زي ما هو: صوته بيتشغل من الخدمة على مسار الصوت، وقناته إشعارات صامتة عن قصد عشان مايتضاعفش الصوت\n• السويتش المفعل بقى ذهب هوية التطبيق (#A2854B) بدل الأخضر — تباين ٣٫٥:١ مع الإبهام الأبيض\n• شبكة أمان للقفل: الغطا ينزل لوحده بعد مدة القفل + ٦٠ ثانية من إنذار الجارد مش من مؤقّت الشاشة\n• قفل التطبيقات وقت الصلاة رجع بمسار الطوارئ كامل، وكارت الحماية اتعاد بناؤه، وسويتشات الصلاحيات بقت سويتش النظام\n• «المصادر والتراخيص» و«عن التطبيق» شاشتين مستقلتين بكروت من فوق، والمصادر مصححة من الكود\n• سهم الرجوع «‹» في كل الشاشات، والسبحة متوسّطة على جسمها والرقم بورقة الـink",
- "notesEn": "Notification sound is back on one sounding channel: reminders, athkar, announcements and updates all HIGH importance with the system tone and sonification attributes; any old silent channel is deleted and remade\nThe adhan itself is unchanged: it plays from the service, and its own notification channel stays silent on purpose so the sound never doubles\nThe switch that is on is the app's gold (#A2854B), 3.5:1 against the white thumb\nLock safety net: the cover comes down by itself after the window plus 60 seconds, driven by the guard alarm\nThe prayer-time app lock is back with its whole emergency path, the protection card rebuilt, and the permissions as platform switches\nSources and licences and About the app are screens of their own\nOne back chevron everywhere; the tasbih centred on its body and the number on its ink",
+ "notes": "• القفل: إصلاح الرفرفة — أحداث نافذة التطبيق نفسه بتتجاهل، والقرار بعد ٣٠٠ مللي استقرار، وحارس يثبّت الغطا لو اتحط واتشال ٣ مرات في ٥ ثواني\n• شبكة أمان للقفل: الغطا ينزل لوحده بعد مدة القفل + ٦٠ ثانية من إنذار الجارد\n• السبحة: الجسم متوسّط على مركز الشاشة الفعلي (مش على عرض الـView اللي بيشيل بادينج)، وسلايدر «موضع السبحة» يمين/شمال مع زرار «رجّعها للنص»، ومحدّد «حجم الشاشة» ٣ درجات (صغير/وسط/كبير) والافتراضي وسط\n• السويتش المفتوح بلون كلمة «الإعدادات» (#D3AF38 في الداكن، #B08A1E في الفاتح لضمان التباين) وبحجمه الحالي\n• شاشة المصادر: كل لينك بقى صف بكبسولة وأيقونة سهم وellipsize من النص، والفوتر جوه المحتوى\n• الإشعارات: قناة واحدة بصوت لكل ما لازم يتسمع (HIGH + نغمة النظام + sonification)\n• قنوات إشعارات جديدة بإصدار (reminders_v3 / announcements_v3 / updates_v3) عشان النظام بيجمّد إعدادات القناة بعد إنشائها، والقديمة بتتمسح\n• زرار تشغيل الصوت الدائري ٣٤dp جوه مساحة لمس ٤٨dp، والحد ١٫٥dp\n• القفل: مدخل واحد LockMachine.start(ctx, duration, reason) للتجريبي والحقيقي — نفس الخدمة ونفس الغطا ونفس الحارس",
+ "notesAr": "• القفل: إصلاح الرفرفة — أحداث نافذة التطبيق نفسه بتتجاهل، والقرار بعد ٣٠٠ مللي استقرار، وحارس يثبّت الغطا لو اتحط واتشال ٣ مرات في ٥ ثواني\n• شبكة أمان للقفل: الغطا ينزل لوحده بعد مدة القفل + ٦٠ ثانية من إنذار الجارد\n• السبحة: الجسم متوسّط على مركز الشاشة الفعلي (مش على عرض الـView اللي بيشيل بادينج)، وسلايدر «موضع السبحة» يمين/شمال مع زرار «رجّعها للنص»، ومحدّد «حجم الشاشة» ٣ درجات (صغير/وسط/كبير) والافتراضي وسط\n• السويتش المفتوح بلون كلمة «الإعدادات» (#D3AF38 في الداكن، #B08A1E في الفاتح لضمان التباين) وبحجمه الحالي\n• شاشة المصادر: كل لينك بقى صف بكبسولة وأيقونة سهم وellipsize من النص، والفوتر جوه المحتوى\n• الإشعارات: قناة واحدة بصوت لكل ما لازم يتسمع (HIGH + نغمة النظام + sonification)\n• قنوات إشعارات جديدة بإصدار (reminders_v3 / announcements_v3 / updates_v3) عشان النظام بيجمّد إعدادات القناة بعد إنشائها، والقديمة بتتمسح\n• زرار تشغيل الصوت الدائري ٣٤dp جوه مساحة لمس ٤٨dp، والحد ١٫٥dp\n• القفل: مدخل واحد LockMachine.start(ctx, duration, reason) للتجريبي والحقيقي — نفس الخدمة ونفس الغطا ونفس الحارس",
+ "notesEn": "Lock flicker fix: our own window's events are ignored, the decision waits for 300ms of a settled screen, and a guard pins the cover after three cycles in five seconds\nLock safety net: the cover comes down by itself after the window plus 60 seconds, from the guard alarm\nTasbih: the body is centred on the real screen centre, with a position slider (default middle) and a three-step screen size (small/medium/large, medium by default)\nThe on switch wears the gold of the word in his screenshot (#D3AF38 dark, #B08A1E light for contrast), same size\nSources: every link is a capsule row with an arrow and middle ellipsis; the footer sits inside the content\nNotifications: one sounding channel for everything that should be heard\n• New versioned notification channel ids, because Android freezes a channel's settings once created; the old ones are deleted",
  "notesI18n": {
   "ar": [
-   "• صوت الإشعارات رجع على قناة واحدة بصوت: التذكيرات والأذكار والإعلانات والتحديثات كلها importance HIGH + نغمة النظام + AudioAttributes (USAGE_NOTIFICATION_EVENT / SONIFICATION)، وأي قناة قديمة صامتة بتتمسح وتتعاد — مفيش setSound(null) على أي قناة مسموعة",
-   "• الأذان نفسه زي ما هو: صوته بيتشغل من الخدمة على مسار الصوت، وقناته إشعارات صامتة عن قصد عشان مايتضاعفش الصوت",
-   "• السويتش المفعل بقى ذهب هوية التطبيق (#A2854B) بدل الأخضر — تباين ٣٫٥:١ مع الإبهام الأبيض",
-   "• شبكة أمان للقفل: الغطا ينزل لوحده بعد مدة القفل + ٦٠ ثانية من إنذار الجارد مش من مؤقّت الشاشة",
-   "• قفل التطبيقات وقت الصلاة رجع بمسار الطوارئ كامل، وكارت الحماية اتعاد بناؤه، وسويتشات الصلاحيات بقت سويتش النظام",
-   "• «المصادر والتراخيص» و«عن التطبيق» شاشتين مستقلتين بكروت من فوق، والمصادر مصححة من الكود",
-   "• سهم الرجوع «‹» في كل الشاشات، والسبحة متوسّطة على جسمها والرقم بورقة الـink"
+   "• القفل: إصلاح الرفرفة — أحداث نافذة التطبيق نفسه بتتجاهل، والقرار بعد ٣٠٠ مللي استقرار، وحارس يثبّت الغطا لو اتحط واتشال ٣ مرات في ٥ ثواني",
+   "• شبكة أمان للقفل: الغطا ينزل لوحده بعد مدة القفل + ٦٠ ثانية من إنذار الجارد",
+   "• السبحة: الجسم متوسّط على مركز الشاشة الفعلي (مش على عرض الـView اللي بيشيل بادينج)، وسلايدر «موضع السبحة» يمين/شمال مع زرار «رجّعها للنص»، ومحدّد «حجم الشاشة» ٣ درجات (صغير/وسط/كبير) والافتراضي وسط",
+   "• السويتش المفتوح بلون كلمة «الإعدادات» (#D3AF38 في الداكن، #B08A1E في الفاتح لضمان التباين) وبحجمه الحالي",
+   "• شاشة المصادر: كل لينك بقى صف بكبسولة وأيقونة سهم وellipsize من النص، والفوتر جوه المحتوى",
+   "• الإشعارات: قناة واحدة بصوت لكل ما لازم يتسمع (HIGH + نغمة النظام + sonification)",
+   "• قنوات إشعارات جديدة بإصدار (reminders_v3 / announcements_v3 / updates_v3) عشان النظام بيجمّد إعدادات القناة بعد إنشائها، والقديمة بتتمسح",
+   "• زرار تشغيل الصوت الدائري ٣٤dp جوه مساحة لمس ٤٨dp، والحد ١٫٥dp",
+   "• القفل: مدخل واحد LockMachine.start(ctx, duration, reason) للتجريبي والحقيقي — نفس الخدمة ونفس الغطا ونفس الحارس"
   ],
   "en": [
-   "Notification sound is back on one sounding channel: reminders, athkar, announcements and updates all HIGH importance with the system tone and sonification attributes; any old silent channel is deleted and remade",
-   "The adhan itself is unchanged: it plays from the service, and its own notification channel stays silent on purpose so the sound never doubles",
-   "The switch that is on is the app's gold (#A2854B), 3.5:1 against the white thumb",
-   "Lock safety net: the cover comes down by itself after the window plus 60 seconds, driven by the guard alarm",
-   "The prayer-time app lock is back with its whole emergency path, the protection card rebuilt, and the permissions as platform switches",
-   "Sources and licences and About the app are screens of their own",
-   "One back chevron everywhere; the tasbih centred on its body and the number on its ink"
+   "Lock flicker fix: our own window's events are ignored, the decision waits for 300ms of a settled screen, and a guard pins the cover after three cycles in five seconds",
+   "Lock safety net: the cover comes down by itself after the window plus 60 seconds, from the guard alarm",
+   "Tasbih: the body is centred on the real screen centre, with a position slider (default middle) and a three-step screen size (small/medium/large, medium by default)",
+   "The on switch wears the gold of the word in his screenshot (#D3AF38 dark, #B08A1E light for contrast), same size",
+   "Sources: every link is a capsule row with an arrow and middle ellipsis; the footer sits inside the content",
+   "Notifications: one sounding channel for everything that should be heard",
+   "• New versioned notification channel ids, because Android freezes a channel's settings once created; the old ones are deleted"
   ]
  }
 }
