@@ -1,25 +1,25 @@
 {
- "versionCode": 902,
+ "versionCode": 903,
  "versionName": "8.0.0",
  "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-8.0.0.apk",
- "sha256": "179a438b8c5c2793a0537c4fb2c695f20f5bb0de49d8d4a0451dd7df1659a991",
+ "sha256": "386e7e9ff321886a83607aba6307fe6a430df5130c6acc8480726ee9f3e9625d",
  "size": 22896231,
  "changelog": "changelog.json",
- "notes": "• كرتاي المتابعة في شاشة القرآن: لون أفتح درجة للاتنين (الأخضر 17483A والكحلي 1B3048)، وارتفاع وعرض واحد متساوٍ، والمحتوى متوسّط بنفس الطريقة\n• هيدر القناة وهيدر مشغل الفيديو: زرارين دايريين 40dp بنفس المقاس، 14dp بينهم، 14dp بين زرار التحديث والعنوان، والعنوان بعرض الباقي وبسطر واحد مع ellipsis\n• الحلقة الذهبية بقت مرسومة جوه حدود الفيو بهمش نص سماكة الحد، فالدواير بقت كاملة من كل ناحية مش متقصوصة\n• قفل التطبيقات: آلة حالة صريحة وزر «اختبار القفل»، والتقليب السريع إيماءة واحدة = صفحة واحدة، وسبحة: أرقام كبيرة وترتيب العدّ وضغطة RESET وحافة نضيفة",
- "notesAr": "• كرتاي المتابعة في شاشة القرآن: لون أفتح درجة للاتنين (الأخضر 17483A والكحلي 1B3048)، وارتفاع وعرض واحد متساوٍ، والمحتوى متوسّط بنفس الطريقة\n• هيدر القناة وهيدر مشغل الفيديو: زرارين دايريين 40dp بنفس المقاس، 14dp بينهم، 14dp بين زرار التحديث والعنوان، والعنوان بعرض الباقي وبسطر واحد مع ellipsis\n• الحلقة الذهبية بقت مرسومة جوه حدود الفيو بهمش نص سماكة الحد، فالدواير بقت كاملة من كل ناحية مش متقصوصة\n• قفل التطبيقات: آلة حالة صريحة وزر «اختبار القفل»، والتقليب السريع إيماءة واحدة = صفحة واحدة، وسبحة: أرقام كبيرة وترتيب العدّ وضغطة RESET وحافة نضيفة",
- "notesEn": "• The two continue cards on the Quran screen: one step lighter each (green 17483A, navy 1B3048), equal width and height, contents centred the same way\n• Channel header and video player header: two equal 40dp circles, 14dp apart, 14dp between the refresh button and the title, and the title takes the remaining width on one line with an ellipsis\n• The gold ring is now drawn inside the view bounds with a half-stroke inset, so the circles are complete on every side instead of cut flat\n• App lock: an explicit state machine with a self-test button, one gesture one page when flipping fast, and the sabha digit order, RESET press and lower edge",
+ "notes": "• قفل التطبيقات: فرع السقف الزمني اتكتب صريح (if/else) بدل الشرط المركّب، فداخل السقف بيقعد في EMERGENCY_GRACE وبعد السقف بيعيد التسليح، ومفيش حالة تعلق على توب قديم\n• صورة السبحة رجعت للأصل النضيف نفسه: الحافة السفلية بنفسجي متصل وناعم زي ٨٩٠، من غير أي بقع رمادية\n• كرتاي المتابعة في شاشة القرآن: لون أفتح درجة، وارتفاع وعرض واحد متساوٍ، والمحتوى متوسّط بنفس الطريقة\n• هيدر القناة وهيدر مشغل الفيديو: زرارين دايريين 40dp، 14dp بينهم، 14dp قبل العنوان، والحلقة الذهبية كاملة مش متقصوصة",
+ "notesAr": "• قفل التطبيقات: فرع السقف الزمني اتكتب صريح (if/else) بدل الشرط المركّب، فداخل السقف بيقعد في EMERGENCY_GRACE وبعد السقف بيعيد التسليح، ومفيش حالة تعلق على توب قديم\n• صورة السبحة رجعت للأصل النضيف نفسه: الحافة السفلية بنفسجي متصل وناعم زي ٨٩٠، من غير أي بقع رمادية\n• كرتاي المتابعة في شاشة القرآن: لون أفتح درجة، وارتفاع وعرض واحد متساوٍ، والمحتوى متوسّط بنفس الطريقة\n• هيدر القناة وهيدر مشغل الفيديو: زرارين دايريين 40dp، 14dp بينهم، 14dp قبل العنوان، والحلقة الذهبية كاملة مش متقصوصة",
+ "notesEn": "• App lock: the cap branch is now written explicitly (if/else) instead of a compound condition, so inside the cap it holds EMERGENCY_GRACE and past the cap it re-arms, with no parking on a stale top\n• The sabha artwork is back to the clean original itself: the lower rim is continuous smooth purple as in 890, with no grey blotches\n• The two continue cards on the Quran screen: one step lighter, equal width and height, contents centred the same way\n• Channel header and video player header: two 40dp circles, 14dp apart, 14dp before the title, and the gold ring complete instead of clipped",
  "notesI18n": {
   "ar": [
-   "كرتاي المتابعة في شاشة القرآن: لون أفتح درجة للاتنين (الأخضر 17483A والكحلي 1B3048)، وارتفاع وعرض واحد متساوٍ، والمحتوى متوسّط بنفس الطريقة",
-   "هيدر القناة وهيدر مشغل الفيديو: زرارين دايريين 40dp بنفس المقاس، 14dp بينهم، 14dp بين زرار التحديث والعنوان، والعنوان بعرض الباقي وبسطر واحد مع ellipsis",
-   "الحلقة الذهبية بقت مرسومة جوه حدود الفيو بهمش نص سماكة الحد، فالدواير بقت كاملة من كل ناحية مش متقصوصة",
-   "قفل التطبيقات: آلة حالة صريحة وزر «اختبار القفل»، والتقليب السريع إيماءة واحدة = صفحة واحدة، وسبحة: أرقام كبيرة وترتيب العدّ وضغطة RESET وحافة نضيفة"
+   "قفل التطبيقات: فرع السقف الزمني اتكتب صريح (if/else) بدل الشرط المركّب، فداخل السقف بيقعد في EMERGENCY_GRACE وبعد السقف بيعيد التسليح، ومفيش حالة تعلق على توب قديم",
+   "صورة السبحة رجعت للأصل النضيف نفسه: الحافة السفلية بنفسجي متصل وناعم زي ٨٩٠، من غير أي بقع رمادية",
+   "كرتاي المتابعة في شاشة القرآن: لون أفتح درجة، وارتفاع وعرض واحد متساوٍ، والمحتوى متوسّط بنفس الطريقة",
+   "هيدر القناة وهيدر مشغل الفيديو: زرارين دايريين 40dp، 14dp بينهم، 14dp قبل العنوان، والحلقة الذهبية كاملة مش متقصوصة"
   ],
   "en": [
-   "The two continue cards on the Quran screen: one step lighter each (green 17483A, navy 1B3048), equal width and height, contents centred the same way",
-   "Channel header and video player header: two equal 40dp circles, 14dp apart, 14dp between the refresh button and the title, and the title takes the remaining width on one line with an ellipsis",
-   "The gold ring is now drawn inside the view bounds with a half-stroke inset, so the circles are complete on every side instead of cut flat",
-   "App lock: an explicit state machine with a self-test button, one gesture one page when flipping fast, and the sabha digit order, RESET press and lower edge"
+   "App lock: the cap branch is now written explicitly (if/else) instead of a compound condition, so inside the cap it holds EMERGENCY_GRACE and past the cap it re-arms, with no parking on a stale top",
+   "The sabha artwork is back to the clean original itself: the lower rim is continuous smooth purple as in 890, with no grey blotches",
+   "The two continue cards on the Quran screen: one step lighter, equal width and height, contents centred the same way",
+   "Channel header and video player header: two 40dp circles, 14dp apart, 14dp before the title, and the gold ring complete instead of clipped"
   ]
  }
 }
