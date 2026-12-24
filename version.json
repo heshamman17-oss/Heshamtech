@@ -1,27 +1,23 @@
 {
- "versionCode": 898,
+ "versionCode": 899,
  "versionName": "8.0.0",
  "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-8.0.0.apk",
- "sha256": "8770933937e801903fe44cbc10395171c5df7153176a837e218b322dc7543406",
- "size": 22892135,
+ "sha256": "57bd2f5795272341ccf9f3a90b05a4d3a2d1bfb4c777dceaf8bb166246ef28b7",
+ "size": 22896231,
  "changelog": "changelog.json",
- "notes": "• قارئ المصحف بيفتح أسرع: أول انتشار بيتبني قبل ما القارئ يظهر، وآخر صفحة بتتخزن على الجهاز وبتتعرض فورًا، وفك ترميز الغلاف اتنقل على خيط منفصل\n• السبحة: النصوص الإنجليزية اتشالت من الصورة، واللوحة بقت مرسومة بانحدار حقيقي من غير أي خياطة\n• قفل التطبيقات: خدمة إتاحة بتراقب التطبيق اللي فوق، ورجوع تلقائي بعد مكالمة طوارئ، وزر تجربة القفل شغال من غير Usage Access\n• الفيديو: زر ملء الشاشة ثابت في الوضعين، وصورة داخل صورة وتشغيل في الخلفية\n• أصوات إشعارات الأذكار بقت بتشتغل من ملفات التطبيق نفسه، وصوت تقليب الصفحات في الإعدادات",
- "notesAr": "• قارئ المصحف بيفتح أسرع: أول انتشار بيتبني قبل ما القارئ يظهر، وآخر صفحة بتتخزن على الجهاز وبتتعرض فورًا، وفك ترميز الغلاف اتنقل على خيط منفصل\n• السبحة: النصوص الإنجليزية اتشالت من الصورة، واللوحة بقت مرسومة بانحدار حقيقي من غير أي خياطة\n• قفل التطبيقات: خدمة إتاحة بتراقب التطبيق اللي فوق، ورجوع تلقائي بعد مكالمة طوارئ، وزر تجربة القفل شغال من غير Usage Access\n• الفيديو: زر ملء الشاشة ثابت في الوضعين، وصورة داخل صورة وتشغيل في الخلفية\n• أصوات إشعارات الأذكار بقت بتشتغل من ملفات التطبيق نفسه، وصوت تقليب الصفحات في الإعدادات",
- "notesEn": "• Mushaf reader opens faster: the first spread is built before the reader appears, the last page is cached on disk and shown at once, and the cover is decoded off the main thread\n• Sabha: the English labels are gone from the artwork and the plate is drawn from a real gradient with no seam\n• App lock: an accessibility service watches the top app, re-arms after an emergency call, and the trial button works without Usage Access\n• Video: the fullscreen button stays put in both themes, plus picture-in-picture and background playback\n• Adhkar notification sounds play from the app's own files, and a page-turn sound in settings",
+ "notes": "• قفل التطبيقات اتكتب من الأول كآلة حالة صريحة: حالات مسمّاة (OFF، ARMING، ARMED، COVERED، EMERGENCY_GRACE، TRIAL) ودالة انتقال واحدة، وكل انتقال بيتسجل في سجل التشخيص بسبب ومدخلات\n• زر الطوارئ بقى بيرجّع القفل في كل مرة، مش مرة واحدة: القفل بيتفك من الحالة المؤقتة اللي كانت بتخليه يعلق\n• زر «اختبار القفل» في الإعدادات: بيشغّل الدورة كاملة ٣ مرات لوحده ويقول PASS أو الحالة اللي وقف عندها",
+ "notesAr": "• قفل التطبيقات اتكتب من الأول كآلة حالة صريحة: حالات مسمّاة (OFF، ARMING، ARMED، COVERED، EMERGENCY_GRACE، TRIAL) ودالة انتقال واحدة، وكل انتقال بيتسجل في سجل التشخيص بسبب ومدخلات\n• زر الطوارئ بقى بيرجّع القفل في كل مرة، مش مرة واحدة: القفل بيتفك من الحالة المؤقتة اللي كانت بتخليه يعلق\n• زر «اختبار القفل» في الإعدادات: بيشغّل الدورة كاملة ٣ مرات لوحده ويقول PASS أو الحالة اللي وقف عندها",
+ "notesEn": "• The app lock is rewritten as one explicit state machine: named states (OFF, ARMING, ARMED, COVERED, EMERGENCY_GRACE, TRIAL), a single transition function, and every transition logged with its reason and inputs\n• The emergency button re-arms the lock every time, not once: the stuck latch that made the recovery single-shot is gone\n• A «Lock self-test» button in settings: it runs the whole cycle three times on its own and reports PASS or the exact state it failed in",
  "notesI18n": {
   "ar": [
-   "قارئ المصحف بيفتح أسرع: أول انتشار بيتبني قبل ما القارئ يظهر، وآخر صفحة بتتخزن على الجهاز وبتتعرض فورًا، وفك ترميز الغلاف اتنقل على خيط منفصل",
-   "السبحة: النصوص الإنجليزية اتشالت من الصورة، واللوحة بقت مرسومة بانحدار حقيقي من غير أي خياطة",
-   "قفل التطبيقات: خدمة إتاحة بتراقب التطبيق اللي فوق، ورجوع تلقائي بعد مكالمة طوارئ، وزر تجربة القفل شغال من غير Usage Access",
-   "الفيديو: زر ملء الشاشة ثابت في الوضعين، وصورة داخل صورة وتشغيل في الخلفية",
-   "أصوات إشعارات الأذكار بقت بتشتغل من ملفات التطبيق نفسه، وصوت تقليب الصفحات في الإعدادات"
+   "قفل التطبيقات اتكتب من الأول كآلة حالة صريحة: حالات مسمّاة (OFF، ARMING، ARMED، COVERED، EMERGENCY_GRACE، TRIAL) ودالة انتقال واحدة، وكل انتقال بيتسجل في سجل التشخيص بسبب ومدخلات",
+   "زر الطوارئ بقى بيرجّع القفل في كل مرة، مش مرة واحدة: القفل بيتفك من الحالة المؤقتة اللي كانت بتخليه يعلق",
+   "زر «اختبار القفل» في الإعدادات: بيشغّل الدورة كاملة ٣ مرات لوحده ويقول PASS أو الحالة اللي وقف عندها"
   ],
   "en": [
-   "Mushaf reader opens faster: the first spread is built before the reader appears, the last page is cached on disk and shown at once, and the cover is decoded off the main thread",
-   "Sabha: the English labels are gone from the artwork and the plate is drawn from a real gradient with no seam",
-   "App lock: an accessibility service watches the top app, re-arms after an emergency call, and the trial button works without Usage Access",
-   "Video: the fullscreen button stays put in both themes, plus picture-in-picture and background playback",
-   "Adhkar notification sounds play from the app's own files, and a page-turn sound in settings"
+   "The app lock is rewritten as one explicit state machine: named states (OFF, ARMING, ARMED, COVERED, EMERGENCY_GRACE, TRIAL), a single transition function, and every transition logged with its reason and inputs",
+   "The emergency button re-arms the lock every time, not once: the stuck latch that made the recovery single-shot is gone",
+   "A «Lock self-test» button in settings: it runs the whole cycle three times on its own and reports PASS or the exact state it failed in"
   ]
  }
 }
