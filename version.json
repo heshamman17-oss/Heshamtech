@@ -1,29 +1,25 @@
 {
- "versionCode": 916,
+ "versionCode": 917,
  "versionName": "9.0",
- "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-9.0-vc916.apk",
- "sha256": "12c860e77cd8dbe903c182cea52fd4e10ca8c792b18163925e604d4629329ba9",
+ "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-9.0-vc917.apk",
+ "sha256": "a8f9d9dd08ce33e5aa3aecc1728c0436c4fb3e0cceb8cc217f49e4033ea29035",
  "size": 22904423,
  "changelog": "changelog.json",
- "notes": "• PiP: الفيديو بيكمل شغل في النافذة الصغيرة — الشاشة مش بتوقف المشغّل وهي في PiP، والتحرير في onDestroy بس، والصوت والصورة بيكملوا\n• PiP: زر في صف الكنترول جنب زر التكبير، ظاهر على طول، بيظهر بس لو الجهاز بيدعم PiP وبيختفي وإنت جواها\n• PiP: لما الصفحة تفقد التركيز وبتوقف نفسها، التطبيق بيبعت أمر تشغيل تاني بعد ما النافذة تاخد السطح\n• لوج لكل خطوة: onPause inPip=، onStop inPip=، pip changed inPip=، وplayer kept/paused\n• الهيدر: علامة X اتشالت من شاشة القناة والمشغّل والراديو، وبقى سهم رجوع بيمشي على نفس مسار زر الرجوع بالظبط (onBackPressed)\n• إحصائيات الأذكار: الرقم والشريط بقوا من نفس القيمة وبيتحدثوا لما ترجع من القسم، والتحديد بقى على القسم اللي نصه مش آخر قسم فتحته",
- "notesAr": "• PiP: الفيديو بيكمل شغل في النافذة الصغيرة — الشاشة مش بتوقف المشغّل وهي في PiP، والتحرير في onDestroy بس، والصوت والصورة بيكملوا\n• PiP: زر في صف الكنترول جنب زر التكبير، ظاهر على طول، بيظهر بس لو الجهاز بيدعم PiP وبيختفي وإنت جواها\n• PiP: لما الصفحة تفقد التركيز وبتوقف نفسها، التطبيق بيبعت أمر تشغيل تاني بعد ما النافذة تاخد السطح\n• لوج لكل خطوة: onPause inPip=، onStop inPip=، pip changed inPip=، وplayer kept/paused\n• الهيدر: علامة X اتشالت من شاشة القناة والمشغّل والراديو، وبقى سهم رجوع بيمشي على نفس مسار زر الرجوع بالظبط (onBackPressed)\n• إحصائيات الأذكار: الرقم والشريط بقوا من نفس القيمة وبيتحدثوا لما ترجع من القسم، والتحديد بقى على القسم اللي نصه مش آخر قسم فتحته",
- "notesEn": "• PiP: the video keeps playing in the small window - the player is not paused while the screen is in PiP, release happens only in onDestroy, and picture and sound continue\n• PiP: a button in the control row next to fullscreen, always visible, shown only when the device supports PiP and hidden while in it\n• PiP: when the page loses focus and pauses itself, the app re-issues a play command once the window owns the surface\n• A log line at every step: onPause inPip=, onStop inPip=, pip changed inPip=, player kept/paused\n• Headers: the X is gone from the channel screen, the player and the radio; a back arrow now follows exactly the same path as the system back (onBackPressed)\n• Adhkar statistics: the number and the bar now come from one value and refresh when you come back from a section, and the highlight follows the section in progress instead of the last one opened",
+ "notes": "• تقدّم الأذكار بقى محفوظ: لكل قسم، لكل ذكر، ولكل يوم — مفتاح التخزين فيه تاريخ اليوم، فاليوم الجديد يبدأ نضيف واليوم الحالي بيكمل بعد قفل التطبيق\n• الاسترجاع عند فتح التطبيق وعند الرجوع لشاشة الأقسام، فنِسَب الأقسام والإجمالي اليومي بيفضلوا متفقين بعد أي إعادة تشغيل\n• تصفير قسم بيمسح المحفوظ بتاعه كمان، فمش بيرجع بعد ما تقفل وتفتح\n• مع إصلاحات ٩١٦: PiP والفيديو بيكمل في النافذة الصغيرة وزر PiP، سهم الرجوع بدل X في التلات شاشات، وإحصائيات الأذكار من قيمة واحدة",
+ "notesAr": "• تقدّم الأذكار بقى محفوظ: لكل قسم، لكل ذكر، ولكل يوم — مفتاح التخزين فيه تاريخ اليوم، فاليوم الجديد يبدأ نضيف واليوم الحالي بيكمل بعد قفل التطبيق\n• الاسترجاع عند فتح التطبيق وعند الرجوع لشاشة الأقسام، فنِسَب الأقسام والإجمالي اليومي بيفضلوا متفقين بعد أي إعادة تشغيل\n• تصفير قسم بيمسح المحفوظ بتاعه كمان، فمش بيرجع بعد ما تقفل وتفتح\n• مع إصلاحات ٩١٦: PiP والفيديو بيكمل في النافذة الصغيرة وزر PiP، سهم الرجوع بدل X في التلات شاشات، وإحصائيات الأذكار من قيمة واحدة",
+ "notesEn": "• Adhkar progress is now saved: per section, per dhikr and per day - the storage key carries today's date, so a new day starts clean and the current day continues after a restart\n• It is restored on launch and whenever the sections screen is shown, so the section percentages and the daily total agree after any restart\n• Resetting a section also clears its stored day, so it does not come back after a restart\n• Alongside the 916 fixes: PiP keeps the video playing in the small window plus the PiP button, a back arrow instead of the X on all three screens, and adhkar statistics driven by one value",
  "notesI18n": {
   "ar": [
-   "• PiP: الفيديو بيكمل شغل في النافذة الصغيرة — الشاشة مش بتوقف المشغّل وهي في PiP، والتحرير في onDestroy بس، والصوت والصورة بيكملوا",
-   "• PiP: زر في صف الكنترول جنب زر التكبير، ظاهر على طول، بيظهر بس لو الجهاز بيدعم PiP وبيختفي وإنت جواها",
-   "• PiP: لما الصفحة تفقد التركيز وبتوقف نفسها، التطبيق بيبعت أمر تشغيل تاني بعد ما النافذة تاخد السطح",
-   "• لوج لكل خطوة: onPause inPip=، onStop inPip=، pip changed inPip=، وplayer kept/paused",
-   "• الهيدر: علامة X اتشالت من شاشة القناة والمشغّل والراديو، وبقى سهم رجوع بيمشي على نفس مسار زر الرجوع بالظبط (onBackPressed)",
-   "• إحصائيات الأذكار: الرقم والشريط بقوا من نفس القيمة وبيتحدثوا لما ترجع من القسم، والتحديد بقى على القسم اللي نصه مش آخر قسم فتحته"
+   "• تقدّم الأذكار بقى محفوظ: لكل قسم، لكل ذكر، ولكل يوم — مفتاح التخزين فيه تاريخ اليوم، فاليوم الجديد يبدأ نضيف واليوم الحالي بيكمل بعد قفل التطبيق",
+   "• الاسترجاع عند فتح التطبيق وعند الرجوع لشاشة الأقسام، فنِسَب الأقسام والإجمالي اليومي بيفضلوا متفقين بعد أي إعادة تشغيل",
+   "• تصفير قسم بيمسح المحفوظ بتاعه كمان، فمش بيرجع بعد ما تقفل وتفتح",
+   "• مع إصلاحات ٩١٦: PiP والفيديو بيكمل في النافذة الصغيرة وزر PiP، سهم الرجوع بدل X في التلات شاشات، وإحصائيات الأذكار من قيمة واحدة"
   ],
   "en": [
-   "• PiP: the video keeps playing in the small window - the player is not paused while the screen is in PiP, release happens only in onDestroy, and picture and sound continue",
-   "• PiP: a button in the control row next to fullscreen, always visible, shown only when the device supports PiP and hidden while in it",
-   "• PiP: when the page loses focus and pauses itself, the app re-issues a play command once the window owns the surface",
-   "• A log line at every step: onPause inPip=, onStop inPip=, pip changed inPip=, player kept/paused",
-   "• Headers: the X is gone from the channel screen, the player and the radio; a back arrow now follows exactly the same path as the system back (onBackPressed)",
-   "• Adhkar statistics: the number and the bar now come from one value and refresh when you come back from a section, and the highlight follows the section in progress instead of the last one opened"
+   "• Adhkar progress is now saved: per section, per dhikr and per day - the storage key carries today's date, so a new day starts clean and the current day continues after a restart",
+   "• It is restored on launch and whenever the sections screen is shown, so the section percentages and the daily total agree after any restart",
+   "• Resetting a section also clears its stored day, so it does not come back after a restart",
+   "• Alongside the 916 fixes: PiP keeps the video playing in the small window plus the PiP button, a back arrow instead of the X on all three screens, and adhkar statistics driven by one value"
   ]
  }
 }
