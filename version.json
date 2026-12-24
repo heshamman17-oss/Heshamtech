@@ -1,33 +1,33 @@
 {
- "versionCode": 959,
+ "versionCode": 963,
  "versionName": "9.6",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v959.apk",
- "sha256": "55548f6b07f8a9c7fc77f22bd2de029e1805ac8210c90a4414cb94414ed4905e",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v963.3.apk",
+ "sha256": "8cf1c7ddb8d8ef81e81d2c7e6d42fc7bb5201e4344cc58b7d7bee2e926a87603",
  "size": 23773676,
  "changelog": "changelog.json",
- "notes": "• الوضع الفاتح بقى على توكنز واحدة: خلفية #F6F2E8، كروت #FFFFFF بإطار #E4DEC9، نص #14232B، ثانوي #526068، ذهبي #8C6209، كبسولة نشطة #D9A72B بنص #1E1706، أخضر #146B4C، فواصل #E8E2D4\n• السبحة: الجسم متوسّط على مركز النافذة الفعلي — ٥٤٠٫٠px بالظبط في الثلاث أحجام، وسلايدر «موضع السبحة» (±٤٠dp) مع زرار «رجّعها للنص»\n• السبحة: «حجم الشاشة» بقى بيغيّر الشاشة نفسها مش الأرقام بس — صغير ٥٤٣×٣٤٤، وسط ٦١١×٣٨٧، كبير ٦٧٩×٤٣٠ بكسل عند ١٠٨٠ عرض، والجسم ثابت\n• شاشة المصادر: كل لينك كبسولة كاملة العرض بنص ذهبي وسهم وellipsize من النص، والفوتر جوه المحتوى\n• زرار تشغيل الصوت الدائري ٣٤dp جوه مساحة لمس ٤٨dp، والحد ١٫٥dp\n• القفل: مدخل واحد LockMachine.start(ctx, duration, reason) للتجريبي والحقيقي — نفس الخدمة ونفس الغطا ونفس الحارس\n• الإشعارات: قنوات بإصدار جديد (reminders_v3 / announcements_v3 / updates_v3) عشان النظام بيجمّد إعدادات القناة بعد إنشائها، والقديمة بتتمسح\n• نضافة: صفر Log.d بره ملفات جمناي (اتشالوا من AdhanService وLockActivity وCurlController)",
- "notesAr": "• الوضع الفاتح بقى على توكنز واحدة: خلفية #F6F2E8، كروت #FFFFFF بإطار #E4DEC9، نص #14232B، ثانوي #526068، ذهبي #8C6209، كبسولة نشطة #D9A72B بنص #1E1706، أخضر #146B4C، فواصل #E8E2D4\n• السبحة: الجسم متوسّط على مركز النافذة الفعلي — ٥٤٠٫٠px بالظبط في الثلاث أحجام، وسلايدر «موضع السبحة» (±٤٠dp) مع زرار «رجّعها للنص»\n• السبحة: «حجم الشاشة» بقى بيغيّر الشاشة نفسها مش الأرقام بس — صغير ٥٤٣×٣٤٤، وسط ٦١١×٣٨٧، كبير ٦٧٩×٤٣٠ بكسل عند ١٠٨٠ عرض، والجسم ثابت\n• شاشة المصادر: كل لينك كبسولة كاملة العرض بنص ذهبي وسهم وellipsize من النص، والفوتر جوه المحتوى\n• زرار تشغيل الصوت الدائري ٣٤dp جوه مساحة لمس ٤٨dp، والحد ١٫٥dp\n• القفل: مدخل واحد LockMachine.start(ctx, duration, reason) للتجريبي والحقيقي — نفس الخدمة ونفس الغطا ونفس الحارس\n• الإشعارات: قنوات بإصدار جديد (reminders_v3 / announcements_v3 / updates_v3) عشان النظام بيجمّد إعدادات القناة بعد إنشائها، والقديمة بتتمسح\n• نضافة: صفر Log.d بره ملفات جمناي (اتشالوا من AdhanService وLockActivity وCurlController)",
- "notesEn": "Light theme: one token set - bg #F6F2E8, cards #FFFFFF with #E4DEC9 border, ink #14232B, secondary #526068, gold #8C6209, active capsule #D9A72B with #1E1706 text, green #146B4C, dividers #E8E2D4\nTasbih: the body is centred on the real window centre - exactly 540.0px at all three sizes - with a position slider (+/-40dp) and a 'back to the middle' button\nTasbih: the screen-size setting now changes the screen itself, not only the digits - small 543x344, medium 611x387, large 679x430 px at 1080 wide, body fixed\nSources: every link is a full-width capsule with gold text, an arrow and middle ellipsis; the footer sits inside the content\nThe round play button is 34dp inside a 48dp touch area, 1.5dp stroke\nLock: one entry point LockMachine.start(ctx, duration, reason) for the test and the real path - same service, same cover, same guard\nNotifications: new versioned channel ids (reminders_v3 / announcements_v3 / updates_v3), because Android freezes a channel's settings once created; the old ones are deleted\nCleanliness: zero Log.d outside the Gemini files (removed from AdhanService, LockActivity and CurlController)",
+ "notes": "• السبحة: القص من الشمال اتصلح من جذره — حاوية السبحة بقت بعرض الشاشة بدل مربع ٣١٠dp، فالسلايدر بياخد مداه كامل (±٤٠dp) بدون أي قص في التلات أحجام\n• السبحة: إزاحة محدودة بحساب (عرض الحاوية − عرض الجسم)/٢ − ٨dp، والمركز عند ٠ = ٥٤٠٫٠px بالظبط\n• شريط «موضع السبحة» بقى مؤشر إزاحة (مسار محايد + إبهام ذهبي) مش تعبئة، و«توسيط» بدل «رجّعها للنص»، والمعاينة المصغرة بتميل مع السلايدر\n• «حجم السبحة» بدل «حجم الشاشة»، ووصف «حجم الزر العائم» تحت نسبة ١٣٣٪\n• المصادر: سهم الرجوع بقى لليمين في العربي، وأيقونة لينك خارجي ١٦dp أخف بدل الشيفرون، والكبسولة بحجم نصها على حد القراءة، وقائمة الخطوط اللاتينية بقت سطر كامل تحت الهيدر\n• السويتش: المسار ذهب بنفس لون «الإعدادات» بشفافية ٥٠٪ والإبهام ذهب كامل في حالة الفتح، وفي القفل رمادي محايد (#3E4C54 مسار / #A8B2B8 إبهام)\n• القفل: العدّاد مثبّت على مدة النافذة، والطوارئ: لو مفيش تطبيق اتصال الغطا يرجع فورًا برسالة قصيرة\n• الأذكار في الشريط العلوي بقى تشكيلها واضح",
+ "notesAr": "• السبحة: القص من الشمال اتصلح من جذره — حاوية السبحة بقت بعرض الشاشة بدل مربع ٣١٠dp، فالسلايدر بياخد مداه كامل (±٤٠dp) بدون أي قص في التلات أحجام\n• السبحة: إزاحة محدودة بحساب (عرض الحاوية − عرض الجسم)/٢ − ٨dp، والمركز عند ٠ = ٥٤٠٫٠px بالظبط\n• شريط «موضع السبحة» بقى مؤشر إزاحة (مسار محايد + إبهام ذهبي) مش تعبئة، و«توسيط» بدل «رجّعها للنص»، والمعاينة المصغرة بتميل مع السلايدر\n• «حجم السبحة» بدل «حجم الشاشة»، ووصف «حجم الزر العائم» تحت نسبة ١٣٣٪\n• المصادر: سهم الرجوع بقى لليمين في العربي، وأيقونة لينك خارجي ١٦dp أخف بدل الشيفرون، والكبسولة بحجم نصها على حد القراءة، وقائمة الخطوط اللاتينية بقت سطر كامل تحت الهيدر\n• السويتش: المسار ذهب بنفس لون «الإعدادات» بشفافية ٥٠٪ والإبهام ذهب كامل في حالة الفتح، وفي القفل رمادي محايد (#3E4C54 مسار / #A8B2B8 إبهام)\n• القفل: العدّاد مثبّت على مدة النافذة، والطوارئ: لو مفيش تطبيق اتصال الغطا يرجع فورًا برسالة قصيرة\n• الأذكار في الشريط العلوي بقى تشكيلها واضح",
+ "notesEn": "Tasbih: the left clipping is fixed at its root - the counter's container is as wide as the screen instead of a 310dp square, so the position slider uses its whole +/-40dp at all three sizes\nTasbih: the shift is clamped to (container - body)/2 - 8dp, and the body centre at 0 is exactly 540.0px\nThe position bar is an offset indicator (neutral track, gold thumb) rather than a fill, 'Centre' replaces 'Back to the middle', and the small preview leans with the slider\n'Counter size' replaces 'Screen size', with a floating-button size caption under the 133% slider\nSources: the way back points right in Arabic, a lighter 16dp outward-link icon replaces the chevron, each capsule is sized to its own text, and the Latin font list is a full-width line under the header\nSwitch: the track wears the nav word's gold at 50% and the knob the same gold at full strength when on; off is neutral grey (#3E4C54 track / #A8B2B8 knob)\nLock: the countdown is pinned to the window length, and on a device with no dialer the cover returns at once with a short line\nThe adhkar chips in the top strip no longer crowd their diacritics",
  "notesI18n": {
   "ar": [
-   "• الوضع الفاتح بقى على توكنز واحدة: خلفية #F6F2E8، كروت #FFFFFF بإطار #E4DEC9، نص #14232B، ثانوي #526068، ذهبي #8C6209، كبسولة نشطة #D9A72B بنص #1E1706، أخضر #146B4C، فواصل #E8E2D4",
-   "• السبحة: الجسم متوسّط على مركز النافذة الفعلي — ٥٤٠٫٠px بالظبط في الثلاث أحجام، وسلايدر «موضع السبحة» (±٤٠dp) مع زرار «رجّعها للنص»",
-   "• السبحة: «حجم الشاشة» بقى بيغيّر الشاشة نفسها مش الأرقام بس — صغير ٥٤٣×٣٤٤، وسط ٦١١×٣٨٧، كبير ٦٧٩×٤٣٠ بكسل عند ١٠٨٠ عرض، والجسم ثابت",
-   "• شاشة المصادر: كل لينك كبسولة كاملة العرض بنص ذهبي وسهم وellipsize من النص، والفوتر جوه المحتوى",
-   "• زرار تشغيل الصوت الدائري ٣٤dp جوه مساحة لمس ٤٨dp، والحد ١٫٥dp",
-   "• القفل: مدخل واحد LockMachine.start(ctx, duration, reason) للتجريبي والحقيقي — نفس الخدمة ونفس الغطا ونفس الحارس",
-   "• الإشعارات: قنوات بإصدار جديد (reminders_v3 / announcements_v3 / updates_v3) عشان النظام بيجمّد إعدادات القناة بعد إنشائها، والقديمة بتتمسح",
-   "• نضافة: صفر Log.d بره ملفات جمناي (اتشالوا من AdhanService وLockActivity وCurlController)"
+   "• السبحة: القص من الشمال اتصلح من جذره — حاوية السبحة بقت بعرض الشاشة بدل مربع ٣١٠dp، فالسلايدر بياخد مداه كامل (±٤٠dp) بدون أي قص في التلات أحجام",
+   "• السبحة: إزاحة محدودة بحساب (عرض الحاوية − عرض الجسم)/٢ − ٨dp، والمركز عند ٠ = ٥٤٠٫٠px بالظبط",
+   "• شريط «موضع السبحة» بقى مؤشر إزاحة (مسار محايد + إبهام ذهبي) مش تعبئة، و«توسيط» بدل «رجّعها للنص»، والمعاينة المصغرة بتميل مع السلايدر",
+   "• «حجم السبحة» بدل «حجم الشاشة»، ووصف «حجم الزر العائم» تحت نسبة ١٣٣٪",
+   "• المصادر: سهم الرجوع بقى لليمين في العربي، وأيقونة لينك خارجي ١٦dp أخف بدل الشيفرون، والكبسولة بحجم نصها على حد القراءة، وقائمة الخطوط اللاتينية بقت سطر كامل تحت الهيدر",
+   "• السويتش: المسار ذهب بنفس لون «الإعدادات» بشفافية ٥٠٪ والإبهام ذهب كامل في حالة الفتح، وفي القفل رمادي محايد (#3E4C54 مسار / #A8B2B8 إبهام)",
+   "• القفل: العدّاد مثبّت على مدة النافذة، والطوارئ: لو مفيش تطبيق اتصال الغطا يرجع فورًا برسالة قصيرة",
+   "• الأذكار في الشريط العلوي بقى تشكيلها واضح"
   ],
   "en": [
-   "Light theme: one token set - bg #F6F2E8, cards #FFFFFF with #E4DEC9 border, ink #14232B, secondary #526068, gold #8C6209, active capsule #D9A72B with #1E1706 text, green #146B4C, dividers #E8E2D4",
-   "Tasbih: the body is centred on the real window centre - exactly 540.0px at all three sizes - with a position slider (+/-40dp) and a 'back to the middle' button",
-   "Tasbih: the screen-size setting now changes the screen itself, not only the digits - small 543x344, medium 611x387, large 679x430 px at 1080 wide, body fixed",
-   "Sources: every link is a full-width capsule with gold text, an arrow and middle ellipsis; the footer sits inside the content",
-   "The round play button is 34dp inside a 48dp touch area, 1.5dp stroke",
-   "Lock: one entry point LockMachine.start(ctx, duration, reason) for the test and the real path - same service, same cover, same guard",
-   "Notifications: new versioned channel ids (reminders_v3 / announcements_v3 / updates_v3), because Android freezes a channel's settings once created; the old ones are deleted",
-   "Cleanliness: zero Log.d outside the Gemini files (removed from AdhanService, LockActivity and CurlController)"
+   "Tasbih: the left clipping is fixed at its root - the counter's container is as wide as the screen instead of a 310dp square, so the position slider uses its whole +/-40dp at all three sizes",
+   "Tasbih: the shift is clamped to (container - body)/2 - 8dp, and the body centre at 0 is exactly 540.0px",
+   "The position bar is an offset indicator (neutral track, gold thumb) rather than a fill, 'Centre' replaces 'Back to the middle', and the small preview leans with the slider",
+   "'Counter size' replaces 'Screen size', with a floating-button size caption under the 133% slider",
+   "Sources: the way back points right in Arabic, a lighter 16dp outward-link icon replaces the chevron, each capsule is sized to its own text, and the Latin font list is a full-width line under the header",
+   "Switch: the track wears the nav word's gold at 50% and the knob the same gold at full strength when on; off is neutral grey (#3E4C54 track / #A8B2B8 knob)",
+   "Lock: the countdown is pinned to the window length, and on a device with no dialer the cover returns at once with a short line",
+   "The adhkar chips in the top strip no longer crowd their diacritics"
   ]
  }
 }
