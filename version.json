@@ -1,27 +1,25 @@
 {
- "versionCode": 918,
+ "versionCode": 919,
  "versionName": "9.0",
- "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-9.0-vc918.apk",
- "sha256": "bf58dda6a221154bcfdcb7713cb959289b4bc078d00630b486a5a2c0a1d0ba67",
+ "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-9.0-vc919.apk",
+ "sha256": "517b4b698770b45392753c8c2affbab389d9f29be2b1ebaec411f5ed348c06d6",
  "size": 22904423,
  "changelog": "changelog.json",
- "notes": "• الراديو: المشغّل بقى كارت عائم بحواف مدوّرة وهوامش جانبية بدل شريط ملزوق في الحرف\n• الراديو (نهاري): كارت أبيض #FFFFFF بحد #E5E1D6 وظل خفيف، التحكم النشط زمردي، والاسم غامق والتفاصيل رمادية\n• الراديو: إيكولايزر ٤ أعمدة بيتحرك وهو شغال وبيثبت وهو واقف، وزر التشغيل/الإيقاف بقى هو الزر الأساسي بلون زمردي\n• الراديو: الكارت مابيتغطاش على شريط التنقل السفلي — بيتزق لفوق بمقدار الـinset\n• الوضع الليلي زي ما هو بسطحه الغامق",
- "notesAr": "• الراديو: المشغّل بقى كارت عائم بحواف مدوّرة وهوامش جانبية بدل شريط ملزوق في الحرف\n• الراديو (نهاري): كارت أبيض #FFFFFF بحد #E5E1D6 وظل خفيف، التحكم النشط زمردي، والاسم غامق والتفاصيل رمادية\n• الراديو: إيكولايزر ٤ أعمدة بيتحرك وهو شغال وبيثبت وهو واقف، وزر التشغيل/الإيقاف بقى هو الزر الأساسي بلون زمردي\n• الراديو: الكارت مابيتغطاش على شريط التنقل السفلي — بيتزق لفوق بمقدار الـinset\n• الوضع الليلي زي ما هو بسطحه الغامق",
- "notesEn": "• Radio: the player is a floating card with rounded corners and side margins instead of a strip glued to the edge\n• Radio (light): a white #FFFFFF card with an #E5E1D6 border and a soft shadow, emerald active controls, a dark name and grey details\n• Radio: a four-bar equaliser that moves while playing and sits still when paused, and the play/pause button is now the main control in emerald\n• Radio: the card never sits under the bottom navigation bar; it is pushed up by the inset\n• The dark theme keeps its existing dark surface",
+ "notes": "• صوت إشعار الصلاة: السبب الحقيقي اتلقى — دالة تشغيل الأذان في الخدمة كانت stub من فك الكومبايل بيرمي UnsupportedOperationException، فالخدمة كانت بتقوم وتقف من غير ما تشغّل حاجة. اتعادت كتابتها من الـbytecode الأصلي كاملة\n• اختيار الملف بقى متسجل: content uri ثم ملف حقيقي ثم asset جوه adhan/ ثم التسجيل المدمج كآخر حل، وكله بيتكتب في السجل\n• لوج جديد: adhan play how=.. dur=.. playing=..، ولوج للفشل، ولوج لحالة قناة الأذان مقروءة من NotificationManager\n• تدقيق قنوات الإشعارات: قنوات التنبيه الحقيقية remind و remind_v2_* والإعلانات كلها بصوت (v2 بصوت محدد وremind والإعلانات بالصوت الافتراضي)، وقنوات الخدمات (الأذان، الراديو، تشغيل القناة، الذكر العائم، قفل التطبيقات) صامتة بالقصد لأنها إشعارات خدمة مش تنبيهات",
+ "notesAr": "• صوت إشعار الصلاة: السبب الحقيقي اتلقى — دالة تشغيل الأذان في الخدمة كانت stub من فك الكومبايل بيرمي UnsupportedOperationException، فالخدمة كانت بتقوم وتقف من غير ما تشغّل حاجة. اتعادت كتابتها من الـbytecode الأصلي كاملة\n• اختيار الملف بقى متسجل: content uri ثم ملف حقيقي ثم asset جوه adhan/ ثم التسجيل المدمج كآخر حل، وكله بيتكتب في السجل\n• لوج جديد: adhan play how=.. dur=.. playing=..، ولوج للفشل، ولوج لحالة قناة الأذان مقروءة من NotificationManager\n• تدقيق قنوات الإشعارات: قنوات التنبيه الحقيقية remind و remind_v2_* والإعلانات كلها بصوت (v2 بصوت محدد وremind والإعلانات بالصوت الافتراضي)، وقنوات الخدمات (الأذان، الراديو، تشغيل القناة، الذكر العائم، قفل التطبيقات) صامتة بالقصد لأنها إشعارات خدمة مش تنبيهات",
+ "notesEn": "• Prayer notification sound: the real cause was found - the adhan playback method in the service was a decompiler stub that threw UnsupportedOperationException, so the service started and stopped without playing anything. It is now rebuilt in full from the original bytecode\n• The source choice is logged: content uri, then a real file, then an asset under adhan/, then the bundled recording as the last resort\n• New logs: adhan play how=.. dur=.. playing=.., a failure line, and the adhan channel state read back from NotificationManager\n• Notification channel audit: the real alert channels remind, remind_v2_* and announcements all have a sound (v2 an explicit one, remind and announcements the default), and the service channels (adhan, radio, channel playback, floating dhikr, app lock) are silent on purpose because they are service notifications, not alerts",
  "notesI18n": {
   "ar": [
-   "• الراديو: المشغّل بقى كارت عائم بحواف مدوّرة وهوامش جانبية بدل شريط ملزوق في الحرف",
-   "• الراديو (نهاري): كارت أبيض #FFFFFF بحد #E5E1D6 وظل خفيف، التحكم النشط زمردي، والاسم غامق والتفاصيل رمادية",
-   "• الراديو: إيكولايزر ٤ أعمدة بيتحرك وهو شغال وبيثبت وهو واقف، وزر التشغيل/الإيقاف بقى هو الزر الأساسي بلون زمردي",
-   "• الراديو: الكارت مابيتغطاش على شريط التنقل السفلي — بيتزق لفوق بمقدار الـinset",
-   "• الوضع الليلي زي ما هو بسطحه الغامق"
+   "• صوت إشعار الصلاة: السبب الحقيقي اتلقى — دالة تشغيل الأذان في الخدمة كانت stub من فك الكومبايل بيرمي UnsupportedOperationException، فالخدمة كانت بتقوم وتقف من غير ما تشغّل حاجة. اتعادت كتابتها من الـbytecode الأصلي كاملة",
+   "• اختيار الملف بقى متسجل: content uri ثم ملف حقيقي ثم asset جوه adhan/ ثم التسجيل المدمج كآخر حل، وكله بيتكتب في السجل",
+   "• لوج جديد: adhan play how=.. dur=.. playing=..، ولوج للفشل، ولوج لحالة قناة الأذان مقروءة من NotificationManager",
+   "• تدقيق قنوات الإشعارات: قنوات التنبيه الحقيقية remind و remind_v2_* والإعلانات كلها بصوت (v2 بصوت محدد وremind والإعلانات بالصوت الافتراضي)، وقنوات الخدمات (الأذان، الراديو، تشغيل القناة، الذكر العائم، قفل التطبيقات) صامتة بالقصد لأنها إشعارات خدمة مش تنبيهات"
   ],
   "en": [
-   "• Radio: the player is a floating card with rounded corners and side margins instead of a strip glued to the edge",
-   "• Radio (light): a white #FFFFFF card with an #E5E1D6 border and a soft shadow, emerald active controls, a dark name and grey details",
-   "• Radio: a four-bar equaliser that moves while playing and sits still when paused, and the play/pause button is now the main control in emerald",
-   "• Radio: the card never sits under the bottom navigation bar; it is pushed up by the inset",
-   "• The dark theme keeps its existing dark surface"
+   "• Prayer notification sound: the real cause was found - the adhan playback method in the service was a decompiler stub that threw UnsupportedOperationException, so the service started and stopped without playing anything. It is now rebuilt in full from the original bytecode",
+   "• The source choice is logged: content uri, then a real file, then an asset under adhan/, then the bundled recording as the last resort",
+   "• New logs: adhan play how=.. dur=.. playing=.., a failure line, and the adhan channel state read back from NotificationManager",
+   "• Notification channel audit: the real alert channels remind, remind_v2_* and announcements all have a sound (v2 an explicit one, remind and announcements the default), and the service channels (adhan, radio, channel playback, floating dhikr, app lock) are silent on purpose because they are service notifications, not alerts"
   ]
  }
 }
