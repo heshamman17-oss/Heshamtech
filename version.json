@@ -1,25 +1,23 @@
 {
- "versionCode": 908,
+ "versionCode": 909,
  "versionName": "8.0.0",
  "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-8.0.0.apk",
- "sha256": "e22055cd8c8b2afa32baa900e5773ee5cfbb7f959dccef68dcda0d2d951215ce",
+ "sha256": "ed64b443f46f1dd405a44ccab8624b551603890b72250b143c3d8022becdd352",
  "size": 22900327,
  "changelog": "changelog.json",
- "notes": "• تنبيهات الأذكار: كل واحدة من التلاتة (الصباح والمساء والنوم) بقت كارت فيه السويتش والوقت، وتحته صوت التنبيه بسويتش وزرار سماع زي تنبيهات الصلاة بالظبط\n• القبلة (نهاري): قرص أبيض، شمال #B53E36، شرطات ذهبية، وبادج #EEF5F1 بحد #B9D8C7\n• الصلاة (نهاري): كارت أبيض، صف الصلاة الحالية #EEF5F1 بشريط زمردي، وكارت الصلاة القادمة #EEF5F1 بحد #B9D8C7\n• الأذكار (نهاري): كارت القسم اللي في النص #EEF5F1 بحد أخضر، وشريط الإحصائيات 8dp زمردي؛ والقرآن: شيبس زمردية نشطة و#F3F1EB غير نشطة وكروت #F4EFE2",
- "notesAr": "• تنبيهات الأذكار: كل واحدة من التلاتة (الصباح والمساء والنوم) بقت كارت فيه السويتش والوقت، وتحته صوت التنبيه بسويتش وزرار سماع زي تنبيهات الصلاة بالظبط\n• القبلة (نهاري): قرص أبيض، شمال #B53E36، شرطات ذهبية، وبادج #EEF5F1 بحد #B9D8C7\n• الصلاة (نهاري): كارت أبيض، صف الصلاة الحالية #EEF5F1 بشريط زمردي، وكارت الصلاة القادمة #EEF5F1 بحد #B9D8C7\n• الأذكار (نهاري): كارت القسم اللي في النص #EEF5F1 بحد أخضر، وشريط الإحصائيات 8dp زمردي؛ والقرآن: شيبس زمردية نشطة و#F3F1EB غير نشطة وكروت #F4EFE2",
- "notesEn": "• The three adhkar reminders now each have a card with the switch and time, and beneath them the alert sound with its own switch and a listen button, exactly like the prayer alerts\n• Qibla (light): a white dial, #B53E36 north, gold ticks, and an #EEF5F1 badge with a #B9D8C7 border\n• Prayer (light): a white card, the current row #EEF5F1 with an emerald bar, and the next-prayer card #EEF5F1 with a #B9D8C7 border\n• Adhkar (light): the in-progress section card #EEF5F1 with a green border and an 8dp emerald stats bar; Quran: emerald active pills, #F3F1EB inactive, and #F4EFE2 cards",
+ "notes": "• الصلاة (نهاري): شريط زمردي 3dp على حرف صف الصلاة الحالية\n• الأذكار (نهاري): شريط الإحصائيات بقى ProgressBar حقيقي 8dp بأطراف مدوّرة، زمردي على مسار #EDEAE0، بيمتلئ من اليمين\n• كنس الوضع النهاري: الفواصل والأقراص والشرائط اللي كانت أبيض شفاف بقت #E5E1D6/#EDEAE0 أو أسود خفيف، وشريط شرائح التفسير بقى #F3F1EB بحد #E2DDD0، وهيدر القرآن بقى بخط #E5E1D6 بدل الاعتماد على الظل",
+ "notesAr": "• الصلاة (نهاري): شريط زمردي 3dp على حرف صف الصلاة الحالية\n• الأذكار (نهاري): شريط الإحصائيات بقى ProgressBar حقيقي 8dp بأطراف مدوّرة، زمردي على مسار #EDEAE0، بيمتلئ من اليمين\n• كنس الوضع النهاري: الفواصل والأقراص والشرائط اللي كانت أبيض شفاف بقت #E5E1D6/#EDEAE0 أو أسود خفيف، وشريط شرائح التفسير بقى #F3F1EB بحد #E2DDD0، وهيدر القرآن بقى بخط #E5E1D6 بدل الاعتماد على الظل",
+ "notesEn": "• Prayer (light): a 3dp emerald bar on the leading edge of the current-prayer row\n• Adhkar (light): the statistics bar is now a real 8dp ProgressBar with rounded ends, emerald on an #EDEAE0 track, filling from the right\n• Light-theme sweep: dividers, discs and bars that were translucent white are now #E5E1D6/#EDEAE0 or a faint dark, the tafsir chips strip is #F3F1EB with an #E2DDD0 border, and the Quran header carries a #E5E1D6 line instead of relying on a shadow",
  "notesI18n": {
   "ar": [
-   "تنبيهات الأذكار: كل واحدة من التلاتة (الصباح والمساء والنوم) بقت كارت فيه السويتش والوقت، وتحته صوت التنبيه بسويتش وزرار سماع زي تنبيهات الصلاة بالظبط",
-   "القبلة (نهاري): قرص أبيض، شمال #B53E36، شرطات ذهبية، وبادج #EEF5F1 بحد #B9D8C7",
-   "الصلاة (نهاري): كارت أبيض، صف الصلاة الحالية #EEF5F1 بشريط زمردي، وكارت الصلاة القادمة #EEF5F1 بحد #B9D8C7",
-   "الأذكار (نهاري): كارت القسم اللي في النص #EEF5F1 بحد أخضر، وشريط الإحصائيات 8dp زمردي؛ والقرآن: شيبس زمردية نشطة و#F3F1EB غير نشطة وكروت #F4EFE2"
+   "الصلاة (نهاري): شريط زمردي 3dp على حرف صف الصلاة الحالية",
+   "الأذكار (نهاري): شريط الإحصائيات بقى ProgressBar حقيقي 8dp بأطراف مدوّرة، زمردي على مسار #EDEAE0، بيمتلئ من اليمين",
+   "كنس الوضع النهاري: الفواصل والأقراص والشرائط اللي كانت أبيض شفاف بقت #E5E1D6/#EDEAE0 أو أسود خفيف، وشريط شرائح التفسير بقى #F3F1EB بحد #E2DDD0، وهيدر القرآن بقى بخط #E5E1D6 بدل الاعتماد على الظل"
   ],
   "en": [
-   "The three adhkar reminders now each have a card with the switch and time, and beneath them the alert sound with its own switch and a listen button, exactly like the prayer alerts",
-   "Qibla (light): a white dial, #B53E36 north, gold ticks, and an #EEF5F1 badge with a #B9D8C7 border",
-   "Prayer (light): a white card, the current row #EEF5F1 with an emerald bar, and the next-prayer card #EEF5F1 with a #B9D8C7 border",
-   "Adhkar (light): the in-progress section card #EEF5F1 with a green border and an 8dp emerald stats bar; Quran: emerald active pills, #F3F1EB inactive, and #F4EFE2 cards"
+   "Prayer (light): a 3dp emerald bar on the leading edge of the current-prayer row",
+   "Adhkar (light): the statistics bar is now a real 8dp ProgressBar with rounded ends, emerald on an #EDEAE0 track, filling from the right",
+   "Light-theme sweep: dividers, discs and bars that were translucent white are now #E5E1D6/#EDEAE0 or a faint dark, the tafsir chips strip is #F3F1EB with an #E2DDD0 border, and the Quran header carries a #E5E1D6 line instead of relying on a shadow"
   ]
  }
 }
