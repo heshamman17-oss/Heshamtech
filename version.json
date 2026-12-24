@@ -1,23 +1,23 @@
 {
- "versionCode": 904,
+ "versionCode": 905,
  "versionName": "8.0.0",
  "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-8.0.0.apk",
- "sha256": "489c6bdf059d6e7ed95e3c222028b881348a5a118be169e06963c20165052486",
+ "sha256": "7d7ea5f41853134f15fc919b4d8deb88df85fb14096337bd81fb0eabc32b219d",
  "size": 22896231,
  "changelog": "changelog.json",
- "notes": "• السبحة: كل بكسل لسه شايل لون الجسم الأصلي بقى بيتلوّن مع الجسم، فالحافة البنفسجي اختفت تمامًا — القياس على الـAPK المبني: ١٩٥٬٨٨١ بكسل بلون الجسم، صفر منهم فاضل من غير تلوين، وصفر بكسل من شاشة LCD اتلوّن\n• قفل التطبيقات: فرع السقف الزمني صريح if/else، والحالة المعلّقة على توب قديم اتقفلت بحد ٣٠ ثانية وسبب واضح في اللوج\n• صورة السبحة رجعت للأصل النضيف بالبايت، وكرتاي المتابعة لون أفتح ومقاس واحد، وهيدر القناة والمشغل دايرتين 40dp بحلقة كاملة",
- "notesAr": "• السبحة: كل بكسل لسه شايل لون الجسم الأصلي بقى بيتلوّن مع الجسم، فالحافة البنفسجي اختفت تمامًا — القياس على الـAPK المبني: ١٩٥٬٨٨١ بكسل بلون الجسم، صفر منهم فاضل من غير تلوين، وصفر بكسل من شاشة LCD اتلوّن\n• قفل التطبيقات: فرع السقف الزمني صريح if/else، والحالة المعلّقة على توب قديم اتقفلت بحد ٣٠ ثانية وسبب واضح في اللوج\n• صورة السبحة رجعت للأصل النضيف بالبايت، وكرتاي المتابعة لون أفتح ومقاس واحد، وهيدر القناة والمشغل دايرتين 40dp بحلقة كاملة",
- "notesEn": "• Sabha: every pixel still carrying the body's original colour is now tinted with the body, so the purple edge is gone. Measured on the built APK: 195,881 body-colour pixels, 0 left untinted, and 0 LCD pixels tinted\n• App lock: the cap branch is explicit if/else, and the stale-top hold is bounded at 30 seconds with a clear log reason\n• The sabha artwork is back to the clean original byte for byte, the two continue cards are lighter and equal, and both headers carry two 40dp circles with a complete ring",
+ "notes": "• كرتاي المتابعة في شاشة القرآن: الاتنين بارتفاع ثابت واحد dp(96) صريح، مش WRAP_CONTENT، فمفيش كرت بيقصر حسب طول النص\n• الحلقة الذهبية في هيدر القناة وهيدر المشغل: بقت InsetDrawable بهمش نص سماكة الحد + نصف dp، فالحلقة مرسومة جوّه حدود الفيو ومستحيل تتقص من أي ناحية\n• شاشة الإعدادات (الوضع النهاري): هيدر ثابت #F9F8F4 بخط #EDEAE0 رفيع، زرار بحث أبيض بأيقونة زمردية، حدود الكروت #E5E1D6، والسويتشات زمردي/أبيض لما تشتغل و#DDD9CE لما تقف",
+ "notesAr": "• كرتاي المتابعة في شاشة القرآن: الاتنين بارتفاع ثابت واحد dp(96) صريح، مش WRAP_CONTENT، فمفيش كرت بيقصر حسب طول النص\n• الحلقة الذهبية في هيدر القناة وهيدر المشغل: بقت InsetDrawable بهمش نص سماكة الحد + نصف dp، فالحلقة مرسومة جوّه حدود الفيو ومستحيل تتقص من أي ناحية\n• شاشة الإعدادات (الوضع النهاري): هيدر ثابت #F9F8F4 بخط #EDEAE0 رفيع، زرار بحث أبيض بأيقونة زمردية، حدود الكروت #E5E1D6، والسويتشات زمردي/أبيض لما تشتغل و#DDD9CE لما تقف",
+ "notesEn": "• The two continue cards on the Quran screen: both with one explicit fixed height dp(96), never WRAP_CONTENT, so neither can come out shorter with its text\n• The gold ring on the channel and player headers is now an InsetDrawable inset by half the stroke plus half a dp, so the ring is drawn inside the view bounds and cannot clip on any side\n• The settings screen (light theme): a solid #F9F8F4 header with a thin #EDEAE0 line, a white search button with an emerald mark, #E5E1D6 card borders, and emerald/white switches that read #DDD9CE when off",
  "notesI18n": {
   "ar": [
-   "السبحة: كل بكسل لسه شايل لون الجسم الأصلي بقى بيتلوّن مع الجسم، فالحافة البنفسجي اختفت تمامًا — القياس على الـAPK المبني: ١٩٥٬٨٨١ بكسل بلون الجسم، صفر منهم فاضل من غير تلوين، وصفر بكسل من شاشة LCD اتلوّن",
-   "قفل التطبيقات: فرع السقف الزمني صريح if/else، والحالة المعلّقة على توب قديم اتقفلت بحد ٣٠ ثانية وسبب واضح في اللوج",
-   "صورة السبحة رجعت للأصل النضيف بالبايت، وكرتاي المتابعة لون أفتح ومقاس واحد، وهيدر القناة والمشغل دايرتين 40dp بحلقة كاملة"
+   "كرتاي المتابعة في شاشة القرآن: الاتنين بارتفاع ثابت واحد dp(96) صريح، مش WRAP_CONTENT، فمفيش كرت بيقصر حسب طول النص",
+   "الحلقة الذهبية في هيدر القناة وهيدر المشغل: بقت InsetDrawable بهمش نص سماكة الحد + نصف dp، فالحلقة مرسومة جوّه حدود الفيو ومستحيل تتقص من أي ناحية",
+   "شاشة الإعدادات (الوضع النهاري): هيدر ثابت #F9F8F4 بخط #EDEAE0 رفيع، زرار بحث أبيض بأيقونة زمردية، حدود الكروت #E5E1D6، والسويتشات زمردي/أبيض لما تشتغل و#DDD9CE لما تقف"
   ],
   "en": [
-   "Sabha: every pixel still carrying the body's original colour is now tinted with the body, so the purple edge is gone. Measured on the built APK: 195,881 body-colour pixels, 0 left untinted, and 0 LCD pixels tinted",
-   "App lock: the cap branch is explicit if/else, and the stale-top hold is bounded at 30 seconds with a clear log reason",
-   "The sabha artwork is back to the clean original byte for byte, the two continue cards are lighter and equal, and both headers carry two 40dp circles with a complete ring"
+   "The two continue cards on the Quran screen: both with one explicit fixed height dp(96), never WRAP_CONTENT, so neither can come out shorter with its text",
+   "The gold ring on the channel and player headers is now an InsetDrawable inset by half the stroke plus half a dp, so the ring is drawn inside the view bounds and cannot clip on any side",
+   "The settings screen (light theme): a solid #F9F8F4 header with a thin #EDEAE0 line, a white search button with an emerald mark, #E5E1D6 card borders, and emerald/white switches that read #DDD9CE when off"
   ]
  }
 }
