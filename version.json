@@ -1,23 +1,27 @@
 {
- "versionCode": 948,
+ "versionCode": 949,
  "versionName": "9.5",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v948.apk",
- "sha256": "e42d9ab1169b5326e5180b58e2d65f8ccbf0d8d31320f70fcdde2269b183dda9",
- "size": 23409054,
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v949.2.apk",
+ "sha256": "1e07f736eb2a3aa7a2b3b2b8d469b6c5518d4ead842b7a3c2c3d5dd82ecedb11",
+ "size": 23769580,
  "changelog": "changelog.json",
- "notes": "• القفل: الخروج الاضطراري بقى بيتسلّم الشاشة ٢٫٥ ثانية بس وبعدها القفل يرجع فورًا — كان بيسكّت القفل لباقي النافذة (وده كان الـ٤٠ ثانية)\n• القفل: الاختبار الذاتي بيطبع زمن التسليم بالمللي (emergencyHandoffMs)\n• السبحة: الشاشة بقت شاشة حقيقية جوه فتحة الرسمة — كحلي متدرّج، ظل داخلي، مفيش أي إطار فاتح، ومقصوصة على شكل الجهاز نفسه؛ والرقم ٠٫٤٢ من ارتفاع الشاشة وبيرجع يصغر لو أربع خانات؛ والجهاز نفسه أصغر ١٠٪",
- "notesAr": "• القفل: الخروج الاضطراري بقى بيتسلّم الشاشة ٢٫٥ ثانية بس وبعدها القفل يرجع فورًا — كان بيسكّت القفل لباقي النافذة (وده كان الـ٤٠ ثانية)\n• القفل: الاختبار الذاتي بيطبع زمن التسليم بالمللي (emergencyHandoffMs)\n• السبحة: الشاشة بقت شاشة حقيقية جوه فتحة الرسمة — كحلي متدرّج، ظل داخلي، مفيش أي إطار فاتح، ومقصوصة على شكل الجهاز نفسه؛ والرقم ٠٫٤٢ من ارتفاع الشاشة وبيرجع يصغر لو أربع خانات؛ والجهاز نفسه أصغر ١٠٪",
- "notesEn": "• Lock: the emergency exit hands the screen over for 2.5 seconds only, then the lock is back at once - it used to silence the lock for the rest of the window, which was the forty seconds\n• Lock: the self-test prints the handoff time in milliseconds (emergencyHandoffMs)\n• Counter: the screen is a real screen inside the picture's opening - navy gradient, inner shadow, no light rim at all, clipped to the device's own shape; the number is 0.42 of the screen height and shrinks for four digits; the counter itself is 10% smaller",
+ "notes": "• القفل: الخروج الاضطراري بقى بيتسلّم الشاشة ٢٫٥ ثانية بس وبعدها القفل يرجع فورًا — كان بيسكّت القفل لباقي النافذة (وده كان الـ٤٠ ثانية)\n• القفل: الاختبار الذاتي بيطبع زمن التسليم بالمللي (emergencyHandoffMs)\n• السبحة: الشاشة بقت شاشة حقيقية جوه فتحة الرسمة — كحلي متدرّج، ظل داخلي، مفيش أي إطار فاتح، ومقصوصة على شكل الجهاز نفسه؛ والرقم ٠٫٤٢ من ارتفاع الشاشة وبيرجع يصغر لو أربع خانات؛ والجهاز نفسه أصغر ١٠٪\n• السويتشات: ستايل واحد لكل التطبيق — track ٥٢×٣٢ وthumb ٢٨ جواه بهامش ٢dp، والـthumb ما بيخرجش عن الـtrack في الحالتين (كان بيطلع من الطرف)\n• إشعار الوسائط: صورة التطبيق الجديدة بقت artwork بحجم ٥١٢px بتتحط في الـMediaMetadata (ART و ALBUM_ART و DISPLAY_ICON)",
+ "notesAr": "• القفل: الخروج الاضطراري بقى بيتسلّم الشاشة ٢٫٥ ثانية بس وبعدها القفل يرجع فورًا — كان بيسكّت القفل لباقي النافذة (وده كان الـ٤٠ ثانية)\n• القفل: الاختبار الذاتي بيطبع زمن التسليم بالمللي (emergencyHandoffMs)\n• السبحة: الشاشة بقت شاشة حقيقية جوه فتحة الرسمة — كحلي متدرّج، ظل داخلي، مفيش أي إطار فاتح، ومقصوصة على شكل الجهاز نفسه؛ والرقم ٠٫٤٢ من ارتفاع الشاشة وبيرجع يصغر لو أربع خانات؛ والجهاز نفسه أصغر ١٠٪\n• السويتشات: ستايل واحد لكل التطبيق — track ٥٢×٣٢ وthumb ٢٨ جواه بهامش ٢dp، والـthumb ما بيخرجش عن الـtrack في الحالتين (كان بيطلع من الطرف)\n• إشعار الوسائط: صورة التطبيق الجديدة بقت artwork بحجم ٥١٢px بتتحط في الـMediaMetadata (ART و ALBUM_ART و DISPLAY_ICON)",
+ "notesEn": "• Lock: the emergency exit hands the screen over for 2.5 seconds only, then the lock is back at once - it used to silence the lock for the rest of the window, which was the forty seconds\n• Lock: the self-test prints the handoff time in milliseconds (emergencyHandoffMs)\n• Counter: the screen is a real screen inside the picture's opening - navy gradient, inner shadow, no light rim at all, clipped to the device's own shape; the number is 0.42 of the screen height and shrinks for four digits; the counter itself is 10% smaller\n• Switches: one style for the whole app - a 52x32 track with a 28 thumb inside it, 2dp of air, so the thumb can no longer ride out past the track's edge\n• Media notification: the app's new image is a 512px artwork set in the MediaMetadata (ART, ALBUM_ART and DISPLAY_ICON)",
  "notesI18n": {
   "ar": [
    "• القفل: الخروج الاضطراري بقى بيتسلّم الشاشة ٢٫٥ ثانية بس وبعدها القفل يرجع فورًا — كان بيسكّت القفل لباقي النافذة (وده كان الـ٤٠ ثانية)",
    "• القفل: الاختبار الذاتي بيطبع زمن التسليم بالمللي (emergencyHandoffMs)",
-   "• السبحة: الشاشة بقت شاشة حقيقية جوه فتحة الرسمة — كحلي متدرّج، ظل داخلي، مفيش أي إطار فاتح، ومقصوصة على شكل الجهاز نفسه؛ والرقم ٠٫٤٢ من ارتفاع الشاشة وبيرجع يصغر لو أربع خانات؛ والجهاز نفسه أصغر ١٠٪"
+   "• السبحة: الشاشة بقت شاشة حقيقية جوه فتحة الرسمة — كحلي متدرّج، ظل داخلي، مفيش أي إطار فاتح، ومقصوصة على شكل الجهاز نفسه؛ والرقم ٠٫٤٢ من ارتفاع الشاشة وبيرجع يصغر لو أربع خانات؛ والجهاز نفسه أصغر ١٠٪",
+   "• السويتشات: ستايل واحد لكل التطبيق — track ٥٢×٣٢ وthumb ٢٨ جواه بهامش ٢dp، والـthumb ما بيخرجش عن الـtrack في الحالتين (كان بيطلع من الطرف)",
+   "• إشعار الوسائط: صورة التطبيق الجديدة بقت artwork بحجم ٥١٢px بتتحط في الـMediaMetadata (ART و ALBUM_ART و DISPLAY_ICON)"
   ],
   "en": [
    "• Lock: the emergency exit hands the screen over for 2.5 seconds only, then the lock is back at once - it used to silence the lock for the rest of the window, which was the forty seconds",
    "• Lock: the self-test prints the handoff time in milliseconds (emergencyHandoffMs)",
-   "• Counter: the screen is a real screen inside the picture's opening - navy gradient, inner shadow, no light rim at all, clipped to the device's own shape; the number is 0.42 of the screen height and shrinks for four digits; the counter itself is 10% smaller"
+   "• Counter: the screen is a real screen inside the picture's opening - navy gradient, inner shadow, no light rim at all, clipped to the device's own shape; the number is 0.42 of the screen height and shrinks for four digits; the counter itself is 10% smaller",
+   "• Switches: one style for the whole app - a 52x32 track with a 28 thumb inside it, 2dp of air, so the thumb can no longer ride out past the track's edge",
+   "• Media notification: the app's new image is a 512px artwork set in the MediaMetadata (ART, ALBUM_ART and DISPLAY_ICON)"
   ]
  }
 }
