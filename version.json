@@ -1,25 +1,25 @@
 {
- "versionCode": 900,
+ "versionCode": 901,
  "versionName": "8.0.0",
  "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-8.0.0.apk",
- "sha256": "1b4de67d2044488a1016a588a741d120af5725913b6e6ac0f88a04102d7e5728",
+ "sha256": "e2e18f1efaad3f1b022db7e823003f9a2d49732544cd35c5311bfd988d07feb6",
  "size": 22896231,
  "changelog": "changelog.json",
- "notes": "• قفل التطبيقات اتكتب من الأول كآلة حالة صريحة (OFF، ARMING، ARMED، COVERED، EMERGENCY_GRACE، TRIAL) بدالة انتقال واحدة، وكل انتقال بيتسجل في سجل التشخيص بسببِه ومدخلاته\n• زر الطوارئ بقى يرجّع القفل في كل مرة، وزر «اختبار القفل» في الإعدادات بيشغّل الدورة كاملة ٣ مرات ويقول PASS أو الحالة اللي وقف عندها\n• التقليب السريع: الإيماءة الواحدة بقت صفحة واحدة بس — أي طلب تقليب بييجي والسحبة لسه بتتقفل بيتشال، ومفيش طابور بيتنفذ بعدها، فالمصحف مبقاش يقلب لوحده\n• السبحة: الأرقام بقت كبيرة وفي نص الشاشة من غير أصفار زيادة، و«تم عدّ ٠ من ٣٣» بقى بترتيبه الصح، وزر RESET بيدخل تحت الصباع زي COUNT، والبقع البنفسجي اللي في الحافة السفلية اتشال من الصورة",
- "notesAr": "• قفل التطبيقات اتكتب من الأول كآلة حالة صريحة (OFF، ARMING، ARMED، COVERED، EMERGENCY_GRACE، TRIAL) بدالة انتقال واحدة، وكل انتقال بيتسجل في سجل التشخيص بسببِه ومدخلاته\n• زر الطوارئ بقى يرجّع القفل في كل مرة، وزر «اختبار القفل» في الإعدادات بيشغّل الدورة كاملة ٣ مرات ويقول PASS أو الحالة اللي وقف عندها\n• التقليب السريع: الإيماءة الواحدة بقت صفحة واحدة بس — أي طلب تقليب بييجي والسحبة لسه بتتقفل بيتشال، ومفيش طابور بيتنفذ بعدها، فالمصحف مبقاش يقلب لوحده\n• السبحة: الأرقام بقت كبيرة وفي نص الشاشة من غير أصفار زيادة، و«تم عدّ ٠ من ٣٣» بقى بترتيبه الصح، وزر RESET بيدخل تحت الصباع زي COUNT، والبقع البنفسجي اللي في الحافة السفلية اتشال من الصورة",
- "notesEn": "• The app lock is rewritten as one explicit state machine (OFF, ARMING, ARMED, COVERED, EMERGENCY_GRACE, TRIAL) with a single transition function, and every transition logged with its reason and inputs\n• The emergency button re-arms the lock every time, and a «Lock self-test» button in settings runs the whole cycle three times and reports PASS or the state it stopped at\n• Fast flipping: one gesture is one page. A turn request that arrives while a sheet is folding is dropped instead of queued, so the mushaf no longer turns pages on its own\n• Sabha: the digits are large and centred with no padding zeros, the counter reads ٠ من ٣٣ in the right order, RESET sinks under the finger like COUNT, and the purple smudge on the lower edge is gone from the artwork",
+ "notes": "• قفل التطبيقات: آلة حالة صريحة (OFF، ARMING، ARMED، COVERED، EMERGENCY_GRACE، TRIAL) بدالة انتقال واحدة، والطوارئ بيرجّع القفل كل مرة، وزر «اختبار القفل» بيشغّل الدورة ٣ مرات ويقول PASS أو الحالة اللي وقف عندها\n• التقليب السريع: الإيماءة الواحدة صفحة واحدة، وطلب التقليب اللي بييجي والسحبة بتتقفل بيتشال مش بيتنفذ بعدها\n• السبحة: أرقام كبيرة ومتوسطة، وترتيب «تم عدّ ٠ من ٣٣»، وRESET بيدخل تحت الصباع، والحافة السفلية نضفت من البنفسجي\n• كرتاي المتابعة في شاشة القرآن: لون أفتح درجة للاتنين، وارتفاع وعرض واحد متساوي، والمحتوى متوسّط بنفس الطريقة",
+ "notesAr": "• قفل التطبيقات: آلة حالة صريحة (OFF، ARMING، ARMED، COVERED، EMERGENCY_GRACE، TRIAL) بدالة انتقال واحدة، والطوارئ بيرجّع القفل كل مرة، وزر «اختبار القفل» بيشغّل الدورة ٣ مرات ويقول PASS أو الحالة اللي وقف عندها\n• التقليب السريع: الإيماءة الواحدة صفحة واحدة، وطلب التقليب اللي بييجي والسحبة بتتقفل بيتشال مش بيتنفذ بعدها\n• السبحة: أرقام كبيرة ومتوسطة، وترتيب «تم عدّ ٠ من ٣٣»، وRESET بيدخل تحت الصباع، والحافة السفلية نضفت من البنفسجي\n• كرتاي المتابعة في شاشة القرآن: لون أفتح درجة للاتنين، وارتفاع وعرض واحد متساوي، والمحتوى متوسّط بنفس الطريقة",
+ "notesEn": "• App lock: one explicit state machine with a single transition function, the emergency button re-arms every time, and a self-test button runs the cycle three times and reports PASS or the state it stopped at\n• Fast flipping: one gesture is one page, and a turn request that arrives while a sheet is folding is dropped instead of replayed\n• Sabha: large centred digits, the counter reads ٠ من ٣٣ in order, RESET sinks under the finger, and the lower edge is free of purple\n• The two continue cards on the Quran screen: one step lighter each, equal width and height, contents centred the same way",
  "notesI18n": {
   "ar": [
-   "قفل التطبيقات اتكتب من الأول كآلة حالة صريحة (OFF، ARMING، ARMED، COVERED، EMERGENCY_GRACE، TRIAL) بدالة انتقال واحدة، وكل انتقال بيتسجل في سجل التشخيص بسببِه ومدخلاته",
-   "زر الطوارئ بقى يرجّع القفل في كل مرة، وزر «اختبار القفل» في الإعدادات بيشغّل الدورة كاملة ٣ مرات ويقول PASS أو الحالة اللي وقف عندها",
-   "التقليب السريع: الإيماءة الواحدة بقت صفحة واحدة بس — أي طلب تقليب بييجي والسحبة لسه بتتقفل بيتشال، ومفيش طابور بيتنفذ بعدها، فالمصحف مبقاش يقلب لوحده",
-   "السبحة: الأرقام بقت كبيرة وفي نص الشاشة من غير أصفار زيادة، و«تم عدّ ٠ من ٣٣» بقى بترتيبه الصح، وزر RESET بيدخل تحت الصباع زي COUNT، والبقع البنفسجي اللي في الحافة السفلية اتشال من الصورة"
+   "قفل التطبيقات: آلة حالة صريحة (OFF، ARMING، ARMED، COVERED، EMERGENCY_GRACE، TRIAL) بدالة انتقال واحدة، والطوارئ بيرجّع القفل كل مرة، وزر «اختبار القفل» بيشغّل الدورة ٣ مرات ويقول PASS أو الحالة اللي وقف عندها",
+   "التقليب السريع: الإيماءة الواحدة صفحة واحدة، وطلب التقليب اللي بييجي والسحبة بتتقفل بيتشال مش بيتنفذ بعدها",
+   "السبحة: أرقام كبيرة ومتوسطة، وترتيب «تم عدّ ٠ من ٣٣»، وRESET بيدخل تحت الصباع، والحافة السفلية نضفت من البنفسجي",
+   "كرتاي المتابعة في شاشة القرآن: لون أفتح درجة للاتنين، وارتفاع وعرض واحد متساوي، والمحتوى متوسّط بنفس الطريقة"
   ],
   "en": [
-   "The app lock is rewritten as one explicit state machine (OFF, ARMING, ARMED, COVERED, EMERGENCY_GRACE, TRIAL) with a single transition function, and every transition logged with its reason and inputs",
-   "The emergency button re-arms the lock every time, and a «Lock self-test» button in settings runs the whole cycle three times and reports PASS or the state it stopped at",
-   "Fast flipping: one gesture is one page. A turn request that arrives while a sheet is folding is dropped instead of queued, so the mushaf no longer turns pages on its own",
-   "Sabha: the digits are large and centred with no padding zeros, the counter reads ٠ من ٣٣ in the right order, RESET sinks under the finger like COUNT, and the purple smudge on the lower edge is gone from the artwork"
+   "App lock: one explicit state machine with a single transition function, the emergency button re-arms every time, and a self-test button runs the cycle three times and reports PASS or the state it stopped at",
+   "Fast flipping: one gesture is one page, and a turn request that arrives while a sheet is folding is dropped instead of replayed",
+   "Sabha: large centred digits, the counter reads ٠ من ٣٣ in order, RESET sinks under the finger, and the lower edge is free of purple",
+   "The two continue cards on the Quran screen: one step lighter each, equal width and height, contents centred the same way"
   ]
  }
 }
