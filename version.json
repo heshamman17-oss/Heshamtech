@@ -1,23 +1,25 @@
 {
- "versionCode": 909,
+ "versionCode": 910,
  "versionName": "8.0.0",
  "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-8.0.0.apk",
- "sha256": "ed64b443f46f1dd405a44ccab8624b551603890b72250b143c3d8022becdd352",
+ "sha256": "5667ee2b47a81e0b29674a04ebfce7bdac1e8476cbfd7749e8fbdf01fd21cd34",
  "size": 22900327,
  "changelog": "changelog.json",
- "notes": "• الصلاة (نهاري): شريط زمردي 3dp على حرف صف الصلاة الحالية\n• الأذكار (نهاري): شريط الإحصائيات بقى ProgressBar حقيقي 8dp بأطراف مدوّرة، زمردي على مسار #EDEAE0، بيمتلئ من اليمين\n• كنس الوضع النهاري: الفواصل والأقراص والشرائط اللي كانت أبيض شفاف بقت #E5E1D6/#EDEAE0 أو أسود خفيف، وشريط شرائح التفسير بقى #F3F1EB بحد #E2DDD0، وهيدر القرآن بقى بخط #E5E1D6 بدل الاعتماد على الظل",
- "notesAr": "• الصلاة (نهاري): شريط زمردي 3dp على حرف صف الصلاة الحالية\n• الأذكار (نهاري): شريط الإحصائيات بقى ProgressBar حقيقي 8dp بأطراف مدوّرة، زمردي على مسار #EDEAE0، بيمتلئ من اليمين\n• كنس الوضع النهاري: الفواصل والأقراص والشرائط اللي كانت أبيض شفاف بقت #E5E1D6/#EDEAE0 أو أسود خفيف، وشريط شرائح التفسير بقى #F3F1EB بحد #E2DDD0، وهيدر القرآن بقى بخط #E5E1D6 بدل الاعتماد على الظل",
- "notesEn": "• Prayer (light): a 3dp emerald bar on the leading edge of the current-prayer row\n• Adhkar (light): the statistics bar is now a real 8dp ProgressBar with rounded ends, emerald on an #EDEAE0 track, filling from the right\n• Light-theme sweep: dividers, discs and bars that were translucent white are now #E5E1D6/#EDEAE0 or a faint dark, the tafsir chips strip is #F3F1EB with an #E2DDD0 border, and the Quran header carries a #E5E1D6 line instead of relying on a shadow",
+ "notes": "• كرتاي المتابعة في شاشة القرآن (نهاري): بقوا كروت بيضا #FFFFFF بحد #E5E1D6 وظل خفيف، أيقونة الكتاب زمردية، العنوان #1B2220 والتفاصيل #5C6561، وشريط تقدم رفيع على مسار #E5E1D6 في كارت القراءة\n• الوضع الليلي: الكرتين بيفضلوا بالأخضر والكحلي الأفتح درجة زي ما هما\n• الصلاة (نهاري): شريط زمردي 3dp على حرف صف الصلاة الحالية\n• الأذكار (نهاري): شريط الإحصائيات ProgressBar حقيقي 8dp بأطراف مدوّرة، زمردي على #EDEAE0، بيمتلئ من اليمين؛ والكنس: فواصل وأقراص وخطوط الهيدر بقت #E5E1D6/#EDEAE0",
+ "notesAr": "• كرتاي المتابعة في شاشة القرآن (نهاري): بقوا كروت بيضا #FFFFFF بحد #E5E1D6 وظل خفيف، أيقونة الكتاب زمردية، العنوان #1B2220 والتفاصيل #5C6561، وشريط تقدم رفيع على مسار #E5E1D6 في كارت القراءة\n• الوضع الليلي: الكرتين بيفضلوا بالأخضر والكحلي الأفتح درجة زي ما هما\n• الصلاة (نهاري): شريط زمردي 3dp على حرف صف الصلاة الحالية\n• الأذكار (نهاري): شريط الإحصائيات ProgressBar حقيقي 8dp بأطراف مدوّرة، زمردي على #EDEAE0، بيمتلئ من اليمين؛ والكنس: فواصل وأقراص وخطوط الهيدر بقت #E5E1D6/#EDEAE0",
+ "notesEn": "• The two continuation cards on the Quran screen (light): white #FFFFFF cards with an #E5E1D6 border and a light shadow, an emerald book icon, #1B2220 titles and #5C6561 details, plus a thin progress bar on an #E5E1D6 track on the reading card\n• The dark theme keeps both cards at the lightened green and navy\n• Prayer (light): a 3dp emerald bar on the leading edge of the current-prayer row\n• Adhkar (light): a real 8dp ProgressBar with rounded ends, emerald on #EDEAE0, filling from the right; and the sweep turned translucent-white dividers, discs and header lines into #E5E1D6/#EDEAE0",
  "notesI18n": {
   "ar": [
+   "كرتاي المتابعة في شاشة القرآن (نهاري): بقوا كروت بيضا #FFFFFF بحد #E5E1D6 وظل خفيف، أيقونة الكتاب زمردية، العنوان #1B2220 والتفاصيل #5C6561، وشريط تقدم رفيع على مسار #E5E1D6 في كارت القراءة",
+   "الوضع الليلي: الكرتين بيفضلوا بالأخضر والكحلي الأفتح درجة زي ما هما",
    "الصلاة (نهاري): شريط زمردي 3dp على حرف صف الصلاة الحالية",
-   "الأذكار (نهاري): شريط الإحصائيات بقى ProgressBar حقيقي 8dp بأطراف مدوّرة، زمردي على مسار #EDEAE0، بيمتلئ من اليمين",
-   "كنس الوضع النهاري: الفواصل والأقراص والشرائط اللي كانت أبيض شفاف بقت #E5E1D6/#EDEAE0 أو أسود خفيف، وشريط شرائح التفسير بقى #F3F1EB بحد #E2DDD0، وهيدر القرآن بقى بخط #E5E1D6 بدل الاعتماد على الظل"
+   "الأذكار (نهاري): شريط الإحصائيات ProgressBar حقيقي 8dp بأطراف مدوّرة، زمردي على #EDEAE0، بيمتلئ من اليمين؛ والكنس: فواصل وأقراص وخطوط الهيدر بقت #E5E1D6/#EDEAE0"
   ],
   "en": [
+   "The two continuation cards on the Quran screen (light): white #FFFFFF cards with an #E5E1D6 border and a light shadow, an emerald book icon, #1B2220 titles and #5C6561 details, plus a thin progress bar on an #E5E1D6 track on the reading card",
+   "The dark theme keeps both cards at the lightened green and navy",
    "Prayer (light): a 3dp emerald bar on the leading edge of the current-prayer row",
-   "Adhkar (light): the statistics bar is now a real 8dp ProgressBar with rounded ends, emerald on an #EDEAE0 track, filling from the right",
-   "Light-theme sweep: dividers, discs and bars that were translucent white are now #E5E1D6/#EDEAE0 or a faint dark, the tafsir chips strip is #F3F1EB with an #E2DDD0 border, and the Quran header carries a #E5E1D6 line instead of relying on a shadow"
+   "Adhkar (light): a real 8dp ProgressBar with rounded ends, emerald on #EDEAE0, filling from the right; and the sweep turned translucent-white dividers, discs and header lines into #E5E1D6/#EDEAE0"
   ]
  }
 }
