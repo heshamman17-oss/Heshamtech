@@ -1,27 +1,25 @@
 {
- "versionCode": 920,
+ "versionCode": 921,
  "versionName": "9.0",
- "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-9.0-vc920.apk",
- "sha256": "e800b8d62c30459811446b9c268b1ee009023dc48d735b28b8fb4bd10d545d7d",
+ "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-9.0-vc921.apk",
+ "sha256": "7d86c9984d28099688a84169738917f0a9377543f5c5a5b72b18e687e6cb5f4a",
  "size": 22904423,
  "changelog": "changelog.json",
- "notes": "• رجّعنا الودجت الزجاجي (GlassWidget) في المانيفست زي ٩١٠ بالظبط — اتشال بالغلط في ٩١٥ وكان أي ودجت زجاجي على الشاشة هيتحول لـproblem loading widget\n• اتأكدت إن مكونات المانيفست في ٩٢٠ مطابقة تمامًا لـ٩١٠: ٢٧ مكوّن، مفيش receiver ولا service ولا activity ناقص ولا زايد\n• قناة التنبيهات العامة بقت remind_v2 بمعرّف جديد وصوت صريح وقت الإنشاء (USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION، أهمية HIGH)، والقناة القديمة remind بتتمسح\n• لوج جديد لحالة قناة remind_v2 مقروءة من NotificationManager\n• ومعاها إصلاح الأذان من ٩١٩: play() اللي كانت stub واتعادت كتابتها",
- "notesAr": "• رجّعنا الودجت الزجاجي (GlassWidget) في المانيفست زي ٩١٠ بالظبط — اتشال بالغلط في ٩١٥ وكان أي ودجت زجاجي على الشاشة هيتحول لـproblem loading widget\n• اتأكدت إن مكونات المانيفست في ٩٢٠ مطابقة تمامًا لـ٩١٠: ٢٧ مكوّن، مفيش receiver ولا service ولا activity ناقص ولا زايد\n• قناة التنبيهات العامة بقت remind_v2 بمعرّف جديد وصوت صريح وقت الإنشاء (USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION، أهمية HIGH)، والقناة القديمة remind بتتمسح\n• لوج جديد لحالة قناة remind_v2 مقروءة من NotificationManager\n• ومعاها إصلاح الأذان من ٩١٩: play() اللي كانت stub واتعادت كتابتها",
- "notesEn": "• The glass widget (GlassWidget) is back in the manifest exactly as in 910 - it was removed by mistake in 915, and any glass widget on a home screen would have turned into a problem-loading widget\n• The manifest components in 920 are identical to 910: 27 components, no receiver, service or activity missing or added\n• The general alert channel is now remind_v2 with a new id and an explicit sound at creation (USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION, HIGH importance), and the old remind channel is deleted\n• A new log line for the remind_v2 channel state read back from NotificationManager\n• Plus the adhan fix from 919: the play() stub is rebuilt",
+ "notes": "• ودجت الآية (الزجاجي والمصمت): حجم نص الآية صغر خطوة واضحة، والترجمة صغرت بنفس النسبة — الآية بقت سطر واحد بحجم أصغر\n• الآيات الطويلة بتفضل سطر واحد وبتحاول تصغر قبل ما تنزل سطر تاني، وبتظهر كاملة لما الودجت يتكبّر\n• التغيير على كل مقاسات الودجت (صغير/متوسط/كبير) وعلى النسختين\n• ومعاها من ٩٢٠: الودجت الزجاجي رجع للمانيفست زي ٩١٠ (٢٧ مكوّن) + قناة remind_v2 بصوت صريح + إصلاح الأذان من ٩١٩",
+ "notesAr": "• ودجت الآية (الزجاجي والمصمت): حجم نص الآية صغر خطوة واضحة، والترجمة صغرت بنفس النسبة — الآية بقت سطر واحد بحجم أصغر\n• الآيات الطويلة بتفضل سطر واحد وبتحاول تصغر قبل ما تنزل سطر تاني، وبتظهر كاملة لما الودجت يتكبّر\n• التغيير على كل مقاسات الودجت (صغير/متوسط/كبير) وعلى النسختين\n• ومعاها من ٩٢٠: الودجت الزجاجي رجع للمانيفست زي ٩١٠ (٢٧ مكوّن) + قناة remind_v2 بصوت صريح + إصلاح الأذان من ٩١٩",
+ "notesEn": "• Verse widget (glass and solid): the ayah text is a clear step smaller and the translation shrank by the same ratio - the ayah now reads as one smaller line\n• Long ayahs stay on one line, shrinking first before a second line, and show in full when the widget is enlarged\n• Applied at every widget size (small/medium/large) and on both versions\n• Plus from 920: the glass widget is back in the manifest as in 910 (27 components) + the remind_v2 channel with an explicit sound + the adhan fix from 919",
  "notesI18n": {
   "ar": [
-   "• رجّعنا الودجت الزجاجي (GlassWidget) في المانيفست زي ٩١٠ بالظبط — اتشال بالغلط في ٩١٥ وكان أي ودجت زجاجي على الشاشة هيتحول لـproblem loading widget",
-   "• اتأكدت إن مكونات المانيفست في ٩٢٠ مطابقة تمامًا لـ٩١٠: ٢٧ مكوّن، مفيش receiver ولا service ولا activity ناقص ولا زايد",
-   "• قناة التنبيهات العامة بقت remind_v2 بمعرّف جديد وصوت صريح وقت الإنشاء (USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION، أهمية HIGH)، والقناة القديمة remind بتتمسح",
-   "• لوج جديد لحالة قناة remind_v2 مقروءة من NotificationManager",
-   "• ومعاها إصلاح الأذان من ٩١٩: play() اللي كانت stub واتعادت كتابتها"
+   "• ودجت الآية (الزجاجي والمصمت): حجم نص الآية صغر خطوة واضحة، والترجمة صغرت بنفس النسبة — الآية بقت سطر واحد بحجم أصغر",
+   "• الآيات الطويلة بتفضل سطر واحد وبتحاول تصغر قبل ما تنزل سطر تاني، وبتظهر كاملة لما الودجت يتكبّر",
+   "• التغيير على كل مقاسات الودجت (صغير/متوسط/كبير) وعلى النسختين",
+   "• ومعاها من ٩٢٠: الودجت الزجاجي رجع للمانيفست زي ٩١٠ (٢٧ مكوّن) + قناة remind_v2 بصوت صريح + إصلاح الأذان من ٩١٩"
   ],
   "en": [
-   "• The glass widget (GlassWidget) is back in the manifest exactly as in 910 - it was removed by mistake in 915, and any glass widget on a home screen would have turned into a problem-loading widget",
-   "• The manifest components in 920 are identical to 910: 27 components, no receiver, service or activity missing or added",
-   "• The general alert channel is now remind_v2 with a new id and an explicit sound at creation (USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION, HIGH importance), and the old remind channel is deleted",
-   "• A new log line for the remind_v2 channel state read back from NotificationManager",
-   "• Plus the adhan fix from 919: the play() stub is rebuilt"
+   "• Verse widget (glass and solid): the ayah text is a clear step smaller and the translation shrank by the same ratio - the ayah now reads as one smaller line",
+   "• Long ayahs stay on one line, shrinking first before a second line, and show in full when the widget is enlarged",
+   "• Applied at every widget size (small/medium/large) and on both versions",
+   "• Plus from 920: the glass widget is back in the manifest as in 910 (27 components) + the remind_v2 channel with an explicit sound + the adhan fix from 919"
   ]
  }
 }
