@@ -1,35 +1,37 @@
 {
- "versionCode": 937,
+ "versionCode": 942,
  "versionName": "9.5",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v937.apk",
- "sha256": "4b38a8ccc52bbba3b83eb9f01155131c6c06f8a76235afb8766fb6faa9a742ed",
- "size": 22912615,
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v942.apk",
+ "sha256": "8ecdc4582027ecb181edde3d4d1b090a359e8012843080085fffdc57c96e52fb",
+ "size": 22920807,
  "changelog": "changelog.json",
- "notes": "• القفل: الخروج الاضطراري بيوقف القفل لباقي النافذة، ومفيش غطا بيرجع بعدها\n• القفل: كل ظهور واختفاء للطبقة بقى مكتوب في السجل بسببه، والغطا بيفضل مكانه لو التطبيق اللي قدام مش معروف\n• اختبار القفل: بند جديد بيتأكد من قاعدة الطوارئ قبل ما يشغّل الدورة\n• الفيديو: النافذة الصغيرة بتفضل شغالة مع الكاست، وكل قرار بيتكتب في السجل\n• العدّاد: الباند الفاتح اختفى، والأرقام بقت لاتينية 0–9 وبحجم مقروء\n• الأذكار: الاستيقاظ بقى ٤ أذكار والمسجد ٣ زي حصن المسلم، وكل ذكر معاه تخريجه\n• ممنوع إن أي نص قرآني يتقرأ بصوت الجهاز (TTS) — الكارت اللي مالوش تسجيل بيظهر من غير زرار صوت\n• صوت التقليب: تسجيل جديد أهدى، ومستواه ‎-6dB بدل ‎-3dB\n• تدقيق إملائي للنسخة العربية كلها",
- "notesAr": "• القفل: الخروج الاضطراري بيوقف القفل لباقي النافذة، ومفيش غطا بيرجع بعدها\n• القفل: كل ظهور واختفاء للطبقة بقى مكتوب في السجل بسببه، والغطا بيفضل مكانه لو التطبيق اللي قدام مش معروف\n• اختبار القفل: بند جديد بيتأكد من قاعدة الطوارئ قبل ما يشغّل الدورة\n• الفيديو: النافذة الصغيرة بتفضل شغالة مع الكاست، وكل قرار بيتكتب في السجل\n• العدّاد: الباند الفاتح اختفى، والأرقام بقت لاتينية 0–9 وبحجم مقروء\n• الأذكار: الاستيقاظ بقى ٤ أذكار والمسجد ٣ زي حصن المسلم، وكل ذكر معاه تخريجه\n• ممنوع إن أي نص قرآني يتقرأ بصوت الجهاز (TTS) — الكارت اللي مالوش تسجيل بيظهر من غير زرار صوت\n• صوت التقليب: تسجيل جديد أهدى، ومستواه ‎-6dB بدل ‎-3dB\n• تدقيق إملائي للنسخة العربية كلها",
- "notesEn": "• Lock: the emergency exit now cancels the lock for the rest of the window, and the cover never comes back after it\n• Lock: every time the cover goes up or comes down the log says why, and the cover stays put when the front app is unknown\n• Lock self-test: a new check proves the emergency rule before running the cycle\n• Video: the picture-in-picture window keeps working alongside casting, and every decision is logged\n• Counter: the light band is gone, and the digits are plain 0-9 at a readable size\n• Athkar: waking has 4 and the mosque 3, exactly as Hisn al-Muslim, each with its takhrij\n• Quran text is never read by the device voice (TTS) - a card with no recording shows no sound button\n• Page-turn sound: a new, softer recording at -6dB instead of -3dB\n• A spelling pass over the whole Arabic copy",
+ "notes": "• القفل: بقى بيدور على مسارين — خدمة إمكانية الوصول (ومعلّمة إنها أداة إمكانية وصول عشان أندرويد ١٧ ميقفلهاش)، ومسار بديل بـUsage access لما الخدمة تتقفل\n• القفل: حارس بيصحّي الخدمة كل دقيقة طول نافذة القفل، وصف لاستثناء البطارية بزرار يفتح الشاشة الصح\n• القفل: سطر تشخيص في شاشة القفل والإعدادات بيقول إيه اللي ناقص بالظبط\n• صوت التقليب: التسجيل اللي اخترته، مقصوص على لفة واحدة\n• المصادر: سطور المصادر خرجت من وش الإعدادات وبقت في صفحة «المصادر والتراخيص» جوه «عن التطبيق»، وجملة تحميل المصحف بقت في شاشة التحميل نفسها\n• الفيديو: الميل بيشتغل مع النافذة الصغيرة، والنافذة بتاخد نسبة الفيديو الصح في الوضعين\n• قناة فجر الفرقان: الهيدر بقى هو هيدر الإذاعة نفسه (نفس الكلاس)\n• الإذاعة: المشغل بقى عائم فعلًا زي البار السفلي، والـwaveform بعيد عن زرار التشغيل\n• السبحة: المستطيل الأسود بقى مقاسه من الصورة نفسها، والرقم في نصه\n• الأذكار: صوت التنبيه بيتنزّل محليًا وبمهلة واضحة، والوقت في كارت الأذكار مش بيتقطع",
+ "notesAr": "• القفل: بقى بيدور على مسارين — خدمة إمكانية الوصول (ومعلّمة إنها أداة إمكانية وصول عشان أندرويد ١٧ ميقفلهاش)، ومسار بديل بـUsage access لما الخدمة تتقفل\n• القفل: حارس بيصحّي الخدمة كل دقيقة طول نافذة القفل، وصف لاستثناء البطارية بزرار يفتح الشاشة الصح\n• القفل: سطر تشخيص في شاشة القفل والإعدادات بيقول إيه اللي ناقص بالظبط\n• صوت التقليب: التسجيل اللي اخترته، مقصوص على لفة واحدة\n• المصادر: سطور المصادر خرجت من وش الإعدادات وبقت في صفحة «المصادر والتراخيص» جوه «عن التطبيق»، وجملة تحميل المصحف بقت في شاشة التحميل نفسها\n• الفيديو: الميل بيشتغل مع النافذة الصغيرة، والنافذة بتاخد نسبة الفيديو الصح في الوضعين\n• قناة فجر الفرقان: الهيدر بقى هو هيدر الإذاعة نفسه (نفس الكلاس)\n• الإذاعة: المشغل بقى عائم فعلًا زي البار السفلي، والـwaveform بعيد عن زرار التشغيل\n• السبحة: المستطيل الأسود بقى مقاسه من الصورة نفسها، والرقم في نصه\n• الأذكار: صوت التنبيه بيتنزّل محليًا وبمهلة واضحة، والوقت في كارت الأذكار مش بيتقطع",
+ "notesEn": "• Lock: two paths now - the accessibility service (declared an accessibility tool so Android 17 does not disable it), and a Usage access fallback for when it is off\n• Lock: a watchdog brings the service back every minute for the length of the window, and a battery-exemption row opens the right screen\n• Lock: one diagnostic line in the lock screen and in settings says exactly what is missing\n• Page-turn: the recording you picked, cut to a single turn\n• Sources: the credit lines left the settings face for a «Sources and licences» page under About, and the mushaf download sentence moved into the download dialog\n• Video: landscape works with picture-in-picture, and the little window takes the video's own shape in both orientations\n• Channel: the header is the radio's header now (the same class)\n• Radio: the mini player really floats like the bottom bar, and the waveform sits clear of the play button\n• Counter: the black plate is measured from the art itself, with the digit centred\n• Athkar: the alert sound downloads locally with a clear deadline, and the time in the dhikr card is no longer cut",
  "notesI18n": {
   "ar": [
-   "• القفل: الخروج الاضطراري بيوقف القفل لباقي النافذة، ومفيش غطا بيرجع بعدها",
-   "• القفل: كل ظهور واختفاء للطبقة بقى مكتوب في السجل بسببه، والغطا بيفضل مكانه لو التطبيق اللي قدام مش معروف",
-   "• اختبار القفل: بند جديد بيتأكد من قاعدة الطوارئ قبل ما يشغّل الدورة",
-   "• الفيديو: النافذة الصغيرة بتفضل شغالة مع الكاست، وكل قرار بيتكتب في السجل",
-   "• العدّاد: الباند الفاتح اختفى، والأرقام بقت لاتينية 0–9 وبحجم مقروء",
-   "• الأذكار: الاستيقاظ بقى ٤ أذكار والمسجد ٣ زي حصن المسلم، وكل ذكر معاه تخريجه",
-   "• ممنوع إن أي نص قرآني يتقرأ بصوت الجهاز (TTS) — الكارت اللي مالوش تسجيل بيظهر من غير زرار صوت",
-   "• صوت التقليب: تسجيل جديد أهدى، ومستواه ‎-6dB بدل ‎-3dB",
-   "• تدقيق إملائي للنسخة العربية كلها"
+   "• القفل: بقى بيدور على مسارين — خدمة إمكانية الوصول (ومعلّمة إنها أداة إمكانية وصول عشان أندرويد ١٧ ميقفلهاش)، ومسار بديل بـUsage access لما الخدمة تتقفل",
+   "• القفل: حارس بيصحّي الخدمة كل دقيقة طول نافذة القفل، وصف لاستثناء البطارية بزرار يفتح الشاشة الصح",
+   "• القفل: سطر تشخيص في شاشة القفل والإعدادات بيقول إيه اللي ناقص بالظبط",
+   "• صوت التقليب: التسجيل اللي اخترته، مقصوص على لفة واحدة",
+   "• المصادر: سطور المصادر خرجت من وش الإعدادات وبقت في صفحة «المصادر والتراخيص» جوه «عن التطبيق»، وجملة تحميل المصحف بقت في شاشة التحميل نفسها",
+   "• الفيديو: الميل بيشتغل مع النافذة الصغيرة، والنافذة بتاخد نسبة الفيديو الصح في الوضعين",
+   "• قناة فجر الفرقان: الهيدر بقى هو هيدر الإذاعة نفسه (نفس الكلاس)",
+   "• الإذاعة: المشغل بقى عائم فعلًا زي البار السفلي، والـwaveform بعيد عن زرار التشغيل",
+   "• السبحة: المستطيل الأسود بقى مقاسه من الصورة نفسها، والرقم في نصه",
+   "• الأذكار: صوت التنبيه بيتنزّل محليًا وبمهلة واضحة، والوقت في كارت الأذكار مش بيتقطع"
   ],
   "en": [
-   "• Lock: the emergency exit now cancels the lock for the rest of the window, and the cover never comes back after it",
-   "• Lock: every time the cover goes up or comes down the log says why, and the cover stays put when the front app is unknown",
-   "• Lock self-test: a new check proves the emergency rule before running the cycle",
-   "• Video: the picture-in-picture window keeps working alongside casting, and every decision is logged",
-   "• Counter: the light band is gone, and the digits are plain 0-9 at a readable size",
-   "• Athkar: waking has 4 and the mosque 3, exactly as Hisn al-Muslim, each with its takhrij",
-   "• Quran text is never read by the device voice (TTS) - a card with no recording shows no sound button",
-   "• Page-turn sound: a new, softer recording at -6dB instead of -3dB",
-   "• A spelling pass over the whole Arabic copy"
+   "• Lock: two paths now - the accessibility service (declared an accessibility tool so Android 17 does not disable it), and a Usage access fallback for when it is off",
+   "• Lock: a watchdog brings the service back every minute for the length of the window, and a battery-exemption row opens the right screen",
+   "• Lock: one diagnostic line in the lock screen and in settings says exactly what is missing",
+   "• Page-turn: the recording you picked, cut to a single turn",
+   "• Sources: the credit lines left the settings face for a «Sources and licences» page under About, and the mushaf download sentence moved into the download dialog",
+   "• Video: landscape works with picture-in-picture, and the little window takes the video's own shape in both orientations",
+   "• Channel: the header is the radio's header now (the same class)",
+   "• Radio: the mini player really floats like the bottom bar, and the waveform sits clear of the play button",
+   "• Counter: the black plate is measured from the art itself, with the digit centred",
+   "• Athkar: the alert sound downloads locally with a clear deadline, and the time in the dhikr card is no longer cut"
   ]
  }
 }
