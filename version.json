@@ -1,27 +1,29 @@
 {
- "versionCode": 915,
+ "versionCode": 916,
  "versionName": "9.0",
- "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-9.0-vc915.apk",
- "sha256": "4d258240e9d56e2bd97c4914c5f2868270b9a561968a362a7bc2470541221efa",
- "size": 22900327,
+ "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-9.0-vc916.apk",
+ "sha256": "12c860e77cd8dbe903c182cea52fd4e10ca8c792b18163925e604d4629329ba9",
+ "size": 22904423,
  "changelog": "changelog.json",
- "notes": "• ودجت الصلاة: الودجت الزجاجي المكرر (3x4) اتشال من المتجر، فبقى فيه ودجت زجاجي واحد واضح\n• بريفيو الودجت: بقى بعينة صحيحة (الظهر ١١:٥٦، العد التنازلي ٢:٥٨:٣٠، تاريخ النهارده) بدل 00:00 وصناديق فاضية\n• الطقس: كل الودجت بقت بتترسم من كاش واحد بعد كل جلب، فمش ممكن اتنين يختلفوا (13 و15)\n• الطقس: لو الجلب فشل أو الجهاز أوفلاين، الودجت بيفضل يعرض آخر قيمة مع عمرها بالدقايق\n• سطر لوج لكل جلب: temp وcode والوقت، وسطر للفشل فيه القيمة المخزنة وعمرها",
- "notesAr": "• ودجت الصلاة: الودجت الزجاجي المكرر (3x4) اتشال من المتجر، فبقى فيه ودجت زجاجي واحد واضح\n• بريفيو الودجت: بقى بعينة صحيحة (الظهر ١١:٥٦، العد التنازلي ٢:٥٨:٣٠، تاريخ النهارده) بدل 00:00 وصناديق فاضية\n• الطقس: كل الودجت بقت بتترسم من كاش واحد بعد كل جلب، فمش ممكن اتنين يختلفوا (13 و15)\n• الطقس: لو الجلب فشل أو الجهاز أوفلاين، الودجت بيفضل يعرض آخر قيمة مع عمرها بالدقايق\n• سطر لوج لكل جلب: temp وcode والوقت، وسطر للفشل فيه القيمة المخزنة وعمرها",
- "notesEn": "• Prayer widget: the duplicate 3x4 glass widget is gone from the picker; one clear glass widget remains\n• Widget previews: a correct sample (Dhuhr 11:56, countdown 2:58:30, today's date) instead of 00:00 and empty boxes\n• Weather: every widget is repainted from one cache after each fetch, so two cards can no longer disagree (13 vs 15)\n• Weather: when the fetch fails or the device is offline the widget keeps the last value and shows its age in minutes\n• A log line per fetch with temp, code and time, and one per failure with the cached value and its age",
+ "notes": "• PiP: الفيديو بيكمل شغل في النافذة الصغيرة — الشاشة مش بتوقف المشغّل وهي في PiP، والتحرير في onDestroy بس، والصوت والصورة بيكملوا\n• PiP: زر في صف الكنترول جنب زر التكبير، ظاهر على طول، بيظهر بس لو الجهاز بيدعم PiP وبيختفي وإنت جواها\n• PiP: لما الصفحة تفقد التركيز وبتوقف نفسها، التطبيق بيبعت أمر تشغيل تاني بعد ما النافذة تاخد السطح\n• لوج لكل خطوة: onPause inPip=، onStop inPip=، pip changed inPip=، وplayer kept/paused\n• الهيدر: علامة X اتشالت من شاشة القناة والمشغّل والراديو، وبقى سهم رجوع بيمشي على نفس مسار زر الرجوع بالظبط (onBackPressed)\n• إحصائيات الأذكار: الرقم والشريط بقوا من نفس القيمة وبيتحدثوا لما ترجع من القسم، والتحديد بقى على القسم اللي نصه مش آخر قسم فتحته",
+ "notesAr": "• PiP: الفيديو بيكمل شغل في النافذة الصغيرة — الشاشة مش بتوقف المشغّل وهي في PiP، والتحرير في onDestroy بس، والصوت والصورة بيكملوا\n• PiP: زر في صف الكنترول جنب زر التكبير، ظاهر على طول، بيظهر بس لو الجهاز بيدعم PiP وبيختفي وإنت جواها\n• PiP: لما الصفحة تفقد التركيز وبتوقف نفسها، التطبيق بيبعت أمر تشغيل تاني بعد ما النافذة تاخد السطح\n• لوج لكل خطوة: onPause inPip=، onStop inPip=، pip changed inPip=، وplayer kept/paused\n• الهيدر: علامة X اتشالت من شاشة القناة والمشغّل والراديو، وبقى سهم رجوع بيمشي على نفس مسار زر الرجوع بالظبط (onBackPressed)\n• إحصائيات الأذكار: الرقم والشريط بقوا من نفس القيمة وبيتحدثوا لما ترجع من القسم، والتحديد بقى على القسم اللي نصه مش آخر قسم فتحته",
+ "notesEn": "• PiP: the video keeps playing in the small window - the player is not paused while the screen is in PiP, release happens only in onDestroy, and picture and sound continue\n• PiP: a button in the control row next to fullscreen, always visible, shown only when the device supports PiP and hidden while in it\n• PiP: when the page loses focus and pauses itself, the app re-issues a play command once the window owns the surface\n• A log line at every step: onPause inPip=, onStop inPip=, pip changed inPip=, player kept/paused\n• Headers: the X is gone from the channel screen, the player and the radio; a back arrow now follows exactly the same path as the system back (onBackPressed)\n• Adhkar statistics: the number and the bar now come from one value and refresh when you come back from a section, and the highlight follows the section in progress instead of the last one opened",
  "notesI18n": {
   "ar": [
-   "• ودجت الصلاة: الودجت الزجاجي المكرر (3x4) اتشال من المتجر، فبقى فيه ودجت زجاجي واحد واضح",
-   "• بريفيو الودجت: بقى بعينة صحيحة (الظهر ١١:٥٦، العد التنازلي ٢:٥٨:٣٠، تاريخ النهارده) بدل 00:00 وصناديق فاضية",
-   "• الطقس: كل الودجت بقت بتترسم من كاش واحد بعد كل جلب، فمش ممكن اتنين يختلفوا (13 و15)",
-   "• الطقس: لو الجلب فشل أو الجهاز أوفلاين، الودجت بيفضل يعرض آخر قيمة مع عمرها بالدقايق",
-   "• سطر لوج لكل جلب: temp وcode والوقت، وسطر للفشل فيه القيمة المخزنة وعمرها"
+   "• PiP: الفيديو بيكمل شغل في النافذة الصغيرة — الشاشة مش بتوقف المشغّل وهي في PiP، والتحرير في onDestroy بس، والصوت والصورة بيكملوا",
+   "• PiP: زر في صف الكنترول جنب زر التكبير، ظاهر على طول، بيظهر بس لو الجهاز بيدعم PiP وبيختفي وإنت جواها",
+   "• PiP: لما الصفحة تفقد التركيز وبتوقف نفسها، التطبيق بيبعت أمر تشغيل تاني بعد ما النافذة تاخد السطح",
+   "• لوج لكل خطوة: onPause inPip=، onStop inPip=، pip changed inPip=، وplayer kept/paused",
+   "• الهيدر: علامة X اتشالت من شاشة القناة والمشغّل والراديو، وبقى سهم رجوع بيمشي على نفس مسار زر الرجوع بالظبط (onBackPressed)",
+   "• إحصائيات الأذكار: الرقم والشريط بقوا من نفس القيمة وبيتحدثوا لما ترجع من القسم، والتحديد بقى على القسم اللي نصه مش آخر قسم فتحته"
   ],
   "en": [
-   "• Prayer widget: the duplicate 3x4 glass widget is gone from the picker; one clear glass widget remains",
-   "• Widget previews: a correct sample (Dhuhr 11:56, countdown 2:58:30, today's date) instead of 00:00 and empty boxes",
-   "• Weather: every widget is repainted from one cache after each fetch, so two cards can no longer disagree (13 vs 15)",
-   "• Weather: when the fetch fails or the device is offline the widget keeps the last value and shows its age in minutes",
-   "• A log line per fetch with temp, code and time, and one per failure with the cached value and its age"
+   "• PiP: the video keeps playing in the small window - the player is not paused while the screen is in PiP, release happens only in onDestroy, and picture and sound continue",
+   "• PiP: a button in the control row next to fullscreen, always visible, shown only when the device supports PiP and hidden while in it",
+   "• PiP: when the page loses focus and pauses itself, the app re-issues a play command once the window owns the surface",
+   "• A log line at every step: onPause inPip=, onStop inPip=, pip changed inPip=, player kept/paused",
+   "• Headers: the X is gone from the channel screen, the player and the radio; a back arrow now follows exactly the same path as the system back (onBackPressed)",
+   "• Adhkar statistics: the number and the bar now come from one value and refresh when you come back from a section, and the highlight follows the section in progress instead of the last one opened"
   ]
  }
 }
