@@ -1,29 +1,31 @@
 {
- "versionCode": 913,
- "versionName": "8.0.0",
- "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-8.0.0-vc913.apk",
- "sha256": "c248ae40eba0f49c42104fd7fe6b34a88460420bfd20ed987685606bcbd68196",
+ "versionCode": 914,
+ "versionName": "9.0",
+ "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-9.0.apk",
+ "sha256": "02b53d1c27a119648130f63b576b9f4e57aeda0b1b672ded32fb121ada5e680e",
  "size": 22900327,
  "changelog": "changelog.json",
- "notes": "• صوت الأذكار (الصباح/المساء/النوم): قنوات الإشعارات بقت بمعرّفات جديدة remind_v2_ وبصوت حقيقي من نوع USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION، والقناة القديمة بتتمسح لأن صوت القناة مبيتغيرش بعد إنشائها\n• سطر تسجيل وقت الإرسال: معرّف القناة، وجودها، الصوت اللي القناة شايلاه مقروء من NotificationManager، أهميتها، وحالة الإشعارات في الجهاز، وهل الباني عليه صوت\n• شاشة الإعدادات: قسم التشخيص وزرايره التلاتة (نسخ/مشاركة/مسح) اتشالوا خلاص، وسطور التسجيل الداخلية باقية\n• اختبار القفل بيعرض نتيجته في رسالته لوحده، ومش معتمد على أي قسم اتشال\n• السويتشات (نهاري): المسار المفتوح زمردي كامل 0E5A36، والمقفول DDD9CE، والقرص أبيض في الحالتين، وده على كل سويتش في التطبيق\n• الوضع الليلي زي ما هو",
- "notesAr": "• صوت الأذكار (الصباح/المساء/النوم): قنوات الإشعارات بقت بمعرّفات جديدة remind_v2_ وبصوت حقيقي من نوع USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION، والقناة القديمة بتتمسح لأن صوت القناة مبيتغيرش بعد إنشائها\n• سطر تسجيل وقت الإرسال: معرّف القناة، وجودها، الصوت اللي القناة شايلاه مقروء من NotificationManager، أهميتها، وحالة الإشعارات في الجهاز، وهل الباني عليه صوت\n• شاشة الإعدادات: قسم التشخيص وزرايره التلاتة (نسخ/مشاركة/مسح) اتشالوا خلاص، وسطور التسجيل الداخلية باقية\n• اختبار القفل بيعرض نتيجته في رسالته لوحده، ومش معتمد على أي قسم اتشال\n• السويتشات (نهاري): المسار المفتوح زمردي كامل 0E5A36، والمقفول DDD9CE، والقرص أبيض في الحالتين، وده على كل سويتش في التطبيق\n• الوضع الليلي زي ما هو",
- "notesEn": "• Adhkar notification sounds (morning/evening/sleep): the channels now use new remind_v2_ ids with a real sound at USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION, and the old channel is deleted because a channel's sound cannot change after it is created\n• A post-time log line: channel id, whether it exists, the sound the channel actually carries read back from NotificationManager, its importance, the device notification state, and whether the builder has a sound\n• Settings: the Diagnostics section and its three buttons (copy/share/clear) are gone; the internal logging calls stay\n• The lock self-test shows its result in its own dialog and depends on nothing that was removed\n• Switches (light): the on track is full emerald 0E5A36, the off track DDD9CE, the thumb white in both, across every switch in the app\n• The dark theme is unchanged",
+ "notes": "• الإصدار بقى ٩٫٠\n• السبحة (نهاري): جسم السبحة أكبر خطوة واضحة (310dp) وبقى هو مركز الشاشة\n• الضغط بقى بيعد على الزر الدائري الكبير بس، والباقي من الجسم مش بيتفاعل\n• الهيدر: الكبسولة البيضا اتشالت، العنوان بقى على الخلفية بالذهبي والأيقونات دوائر منفصلة\n• شريط الأذكار: البلوك الأبيض على الطرف اختفى، التلاشي بقى بلون الشاشة نفسه\n• السطر العائم: السويتش والنص بقوا في كارت واحد بإطار واحد\n• رقم الصفر في شاشة العداد بقى أوضح: شرائح أتخن ورقم أطول",
+ "notesAr": "• الإصدار بقى ٩٫٠\n• السبحة (نهاري): جسم السبحة أكبر خطوة واضحة (310dp) وبقى هو مركز الشاشة\n• الضغط بقى بيعد على الزر الدائري الكبير بس، والباقي من الجسم مش بيتفاعل\n• الهيدر: الكبسولة البيضا اتشالت، العنوان بقى على الخلفية بالذهبي والأيقونات دوائر منفصلة\n• شريط الأذكار: البلوك الأبيض على الطرف اختفى، التلاشي بقى بلون الشاشة نفسه\n• السطر العائم: السويتش والنص بقوا في كارت واحد بإطار واحد\n• رقم الصفر في شاشة العداد بقى أوضح: شرائح أتخن ورقم أطول",
+ "notesEn": "• The release is now 9.0\n• Tasbih (light): the counter body is a clear step bigger (310dp) and is the centre of the screen\n• Taps count only on the big round button; the rest of the body is inert\n• Header: the white capsule is gone, the title sits on the background in gold and the icons are separate circles\n• Dhikr strip: the white block at the edge is gone, the fade now uses the screen's own colour\n• The floating row: the switch and the label are one bordered card\n• The zero on the counter reads clearly: thicker segments and a taller digit",
  "notesI18n": {
   "ar": [
-   "• صوت الأذكار (الصباح/المساء/النوم): قنوات الإشعارات بقت بمعرّفات جديدة remind_v2_ وبصوت حقيقي من نوع USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION، والقناة القديمة بتتمسح لأن صوت القناة مبيتغيرش بعد إنشائها",
-   "• سطر تسجيل وقت الإرسال: معرّف القناة، وجودها، الصوت اللي القناة شايلاه مقروء من NotificationManager، أهميتها، وحالة الإشعارات في الجهاز، وهل الباني عليه صوت",
-   "• شاشة الإعدادات: قسم التشخيص وزرايره التلاتة (نسخ/مشاركة/مسح) اتشالوا خلاص، وسطور التسجيل الداخلية باقية",
-   "• اختبار القفل بيعرض نتيجته في رسالته لوحده، ومش معتمد على أي قسم اتشال",
-   "• السويتشات (نهاري): المسار المفتوح زمردي كامل 0E5A36، والمقفول DDD9CE، والقرص أبيض في الحالتين، وده على كل سويتش في التطبيق",
-   "• الوضع الليلي زي ما هو"
+   "• الإصدار بقى ٩٫٠",
+   "• السبحة (نهاري): جسم السبحة أكبر خطوة واضحة (310dp) وبقى هو مركز الشاشة",
+   "• الضغط بقى بيعد على الزر الدائري الكبير بس، والباقي من الجسم مش بيتفاعل",
+   "• الهيدر: الكبسولة البيضا اتشالت، العنوان بقى على الخلفية بالذهبي والأيقونات دوائر منفصلة",
+   "• شريط الأذكار: البلوك الأبيض على الطرف اختفى، التلاشي بقى بلون الشاشة نفسه",
+   "• السطر العائم: السويتش والنص بقوا في كارت واحد بإطار واحد",
+   "• رقم الصفر في شاشة العداد بقى أوضح: شرائح أتخن ورقم أطول"
   ],
   "en": [
-   "• Adhkar notification sounds (morning/evening/sleep): the channels now use new remind_v2_ ids with a real sound at USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION, and the old channel is deleted because a channel's sound cannot change after it is created",
-   "• A post-time log line: channel id, whether it exists, the sound the channel actually carries read back from NotificationManager, its importance, the device notification state, and whether the builder has a sound",
-   "• Settings: the Diagnostics section and its three buttons (copy/share/clear) are gone; the internal logging calls stay",
-   "• The lock self-test shows its result in its own dialog and depends on nothing that was removed",
-   "• Switches (light): the on track is full emerald 0E5A36, the off track DDD9CE, the thumb white in both, across every switch in the app",
-   "• The dark theme is unchanged"
+   "• The release is now 9.0",
+   "• Tasbih (light): the counter body is a clear step bigger (310dp) and is the centre of the screen",
+   "• Taps count only on the big round button; the rest of the body is inert",
+   "• Header: the white capsule is gone, the title sits on the background in gold and the icons are separate circles",
+   "• Dhikr strip: the white block at the edge is gone, the fade now uses the screen's own colour",
+   "• The floating row: the switch and the label are one bordered card",
+   "• The zero on the counter reads clearly: thicker segments and a taller digit"
   ]
  }
 }
