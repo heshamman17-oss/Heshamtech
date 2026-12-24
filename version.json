@@ -1,71 +1,27 @@
 {
- "versionCode": 149,
- "versionName": "6.6.9",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v6.6.9/Fajr-Al-Furqan-6.6.9.apk",
- "sha256": "2897e8443321841894bb9745f4063d1854359895da171699a04ab55fda20cd23",
- "size": 21846743,
+ "versionCode": 884,
+ "versionName": "8.0.0",
+ "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-8.0.0.apk",
+ "sha256": "05176f67647985f3c8d389e2cd775dd5006c1caa68c41141853172c6e5d50de2",
+ "size": 22896306,
  "changelog": "changelog.json",
- "notes": "• تقليب صفحة المصحف بقى ورقة واحدة من أول لمسة لآخرها: اتجاه عربي صح، وضهر ورقة كريمي، وظل أهدى، ورقم الصفحة بيتغيّر في آخر التقليبة\n• السبحة: الرقم العائم بيتحدّث لحظيًا مع العدّ، والأرقام بقت مشرقية، والعداد مش بيتأثر بتغيير الإعدادات\n• الأذكار: كمّلنا النصوص الناقصة من المصحف (٩ سور) وصحّحنا ٨ أدعية، و«تم» بقت تفضل خضراء بعد الضغط\n• الأذكار: اختيار القسم بقى بضغطة، وكارت الذكر العائم بقى كبسولة كحلي بخط ذهبي، وزرار الإيقاف ظاهر\n• الراديو: كبسولة «الكل» مش بتتقص من الحافة، ونقطة ذهبية بتقول إن البث شغال، وspinner وقت الاتصال، والضغط على المشغل السفلي بيرجّعك للكارت\n• الفيديوهات: خلفية الـShorts بقت مموّهة ومعتّمة فمفيش حروف مقطوعة، وسطر المشتركين في سطر واحد، و«آخر تحديث» محاذي لليمين\n• المشغل: زر الإغلاق في شريط علوي مستقل بعيد عن أزرار يوتيوب، والصورة مش بتتقص، وفيديو 16:9 في نص الشاشة في الوضع العمودي",
- "notesAr": "• تقليب صفحة المصحف بقى ورقة واحدة من أول لمسة لآخرها: اتجاه عربي صح، وضهر ورقة كريمي، وظل أهدى، ورقم الصفحة بيتغيّر في آخر التقليبة\n• السبحة: الرقم العائم بيتحدّث لحظيًا مع العدّ، والأرقام بقت مشرقية، والعداد مش بيتأثر بتغيير الإعدادات\n• الأذكار: كمّلنا النصوص الناقصة من المصحف (٩ سور) وصحّحنا ٨ أدعية، و«تم» بقت تفضل خضراء بعد الضغط\n• الأذكار: اختيار القسم بقى بضغطة، وكارت الذكر العائم بقى كبسولة كحلي بخط ذهبي، وزرار الإيقاف ظاهر\n• الراديو: كبسولة «الكل» مش بتتقص من الحافة، ونقطة ذهبية بتقول إن البث شغال، وspinner وقت الاتصال، والضغط على المشغل السفلي بيرجّعك للكارت\n• الفيديوهات: خلفية الـShorts بقت مموّهة ومعتّمة فمفيش حروف مقطوعة، وسطر المشتركين في سطر واحد، و«آخر تحديث» محاذي لليمين\n• المشغل: زر الإغلاق في شريط علوي مستقل بعيد عن أزرار يوتيوب، والصورة مش بتتقص، وفيديو 16:9 في نص الشاشة في الوضع العمودي",
- "notesEn": "• Mushaf page turn is one sheet from the first touch to the last: correct Arabic direction, a cream paper back, a softer shadow, and the page number changes at the end of the turn\n• Tasbeeh: the floating number updates live with the count, digits are Arabic-Indic, and the counter no longer resets on a settings change\n• Athkar: the missing texts are complete from the mushaf (9 surahs) and 8 duas were corrected; the \"done\" pill stays green after you tap it\n• Athkar: choosing a category is one tap, the floating dhikr card is a navy capsule with a gold hairline, and the stop button is visible\n• Radio: the \"All\" chip is no longer cut at the edge, a gold dot shows the stream is live, a spinner shows while connecting, and tapping the mini player takes you back to the card\n• Videos: the Shorts backdrop is blurred and dimmed so no cut letters show, the subscriber line stays on one line, and \"last updated\" is aligned to the start\n• Player: the close button sits in its own top bar away from YouTube's controls, the still is never cropped, and a 16:9 video sits in the middle of a portrait screen",
+ "notes": "• قارئ المصحف بيفتح أسرع: أول انتشار بيتبني قبل ما القارئ يظهر، وآخر صفحة بتتخزن على الجهاز وبتتعرض فورًا، وفك ترميز الغلاف اتنقل على خيط منفصل\n• السبحة: النصوص الإنجليزية اتشالت من الصورة، واللوحة بقت مرسومة بانحدار حقيقي من غير أي خياطة\n• قفل التطبيقات: خدمة إتاحة بتراقب التطبيق اللي فوق، ورجوع تلقائي بعد مكالمة طوارئ، وزر تجربة القفل شغال من غير Usage Access\n• الفيديو: زر ملء الشاشة ثابت في الوضعين، وصورة داخل صورة وتشغيل في الخلفية\n• أصوات إشعارات الأذكار بقت بتشتغل من ملفات التطبيق نفسه، وصوت تقليب الصفحات في الإعدادات",
+ "notesAr": "• قارئ المصحف بيفتح أسرع: أول انتشار بيتبني قبل ما القارئ يظهر، وآخر صفحة بتتخزن على الجهاز وبتتعرض فورًا، وفك ترميز الغلاف اتنقل على خيط منفصل\n• السبحة: النصوص الإنجليزية اتشالت من الصورة، واللوحة بقت مرسومة بانحدار حقيقي من غير أي خياطة\n• قفل التطبيقات: خدمة إتاحة بتراقب التطبيق اللي فوق، ورجوع تلقائي بعد مكالمة طوارئ، وزر تجربة القفل شغال من غير Usage Access\n• الفيديو: زر ملء الشاشة ثابت في الوضعين، وصورة داخل صورة وتشغيل في الخلفية\n• أصوات إشعارات الأذكار بقت بتشتغل من ملفات التطبيق نفسه، وصوت تقليب الصفحات في الإعدادات",
+ "notesEn": "• Mushaf reader opens faster: the first spread is built before the reader appears, the last page is cached on disk and shown at once, and the cover is decoded off the main thread\n• Sabha: the English labels are gone from the artwork and the plate is drawn from a real gradient with no seam\n• App lock: an accessibility service watches the top app, re-arms after an emergency call, and the trial button works without Usage Access\n• Video: the fullscreen button stays put in both themes, plus picture-in-picture and background playback\n• Adhkar notification sounds play from the app's own files, and a page-turn sound in settings",
  "notesI18n": {
   "ar": [
-   "تقليب صفحة المصحف بقى ورقة واحدة من أول لمسة لآخرها: اتجاه عربي صح، وضهر ورقة كريمي، وظل أهدى، ورقم الصفحة بيتغيّر في آخر التقليبة",
-   "السبحة: الرقم العائم بيتحدّث لحظيًا مع العدّ، والأرقام بقت مشرقية، والعداد مش بيتأثر بتغيير الإعدادات",
-   "الأذكار: كمّلنا النصوص الناقصة من المصحف (٩ سور) وصحّحنا ٨ أدعية، و«تم» بقت تفضل خضراء بعد الضغط",
-   "الأذكار: اختيار القسم بقى بضغطة، وكارت الذكر العائم بقى كبسولة كحلي بخط ذهبي، وزرار الإيقاف ظاهر",
-   "الراديو: كبسولة «الكل» مش بتتقص من الحافة، ونقطة ذهبية بتقول إن البث شغال، وspinner وقت الاتصال، والضغط على المشغل السفلي بيرجّعك للكارت",
-   "الفيديوهات: خلفية الـShorts بقت مموّهة ومعتّمة فمفيش حروف مقطوعة، وسطر المشتركين في سطر واحد، و«آخر تحديث» محاذي لليمين",
-   "المشغل: زر الإغلاق في شريط علوي مستقل بعيد عن أزرار يوتيوب، والصورة مش بتتقص، وفيديو 16:9 في نص الشاشة في الوضع العمودي"
+   "قارئ المصحف بيفتح أسرع: أول انتشار بيتبني قبل ما القارئ يظهر، وآخر صفحة بتتخزن على الجهاز وبتتعرض فورًا، وفك ترميز الغلاف اتنقل على خيط منفصل",
+   "السبحة: النصوص الإنجليزية اتشالت من الصورة، واللوحة بقت مرسومة بانحدار حقيقي من غير أي خياطة",
+   "قفل التطبيقات: خدمة إتاحة بتراقب التطبيق اللي فوق، ورجوع تلقائي بعد مكالمة طوارئ، وزر تجربة القفل شغال من غير Usage Access",
+   "الفيديو: زر ملء الشاشة ثابت في الوضعين، وصورة داخل صورة وتشغيل في الخلفية",
+   "أصوات إشعارات الأذكار بقت بتشتغل من ملفات التطبيق نفسه، وصوت تقليب الصفحات في الإعدادات"
   ],
   "en": [
-   "Mushaf page turn is one sheet from the first touch to the last: correct Arabic direction, a cream paper back, a softer shadow, and the page number changes at the end of the turn",
-   "Tasbeeh: the floating number updates live with the count, digits are Arabic-Indic, and the counter no longer resets on a settings change",
-   "Athkar: the missing texts are complete from the mushaf (9 surahs) and 8 duas were corrected; the \"done\" pill stays green after you tap it",
-   "Athkar: choosing a category is one tap, the floating dhikr card is a navy capsule with a gold hairline, and the stop button is visible",
-   "Radio: the \"All\" chip is no longer cut at the edge, a gold dot shows the stream is live, a spinner shows while connecting, and tapping the mini player takes you back to the card",
-   "Videos: the Shorts backdrop is blurred and dimmed so no cut letters show, the subscriber line stays on one line, and \"last updated\" is aligned to the start",
-   "Player: the close button sits in its own top bar away from YouTube's controls, the still is never cropped, and a 16:9 video sits in the middle of a portrait screen"
-  ],
-  "fr": [
-   "Le tournage de page du mushaf est un vrai pli de papier : la feuille se souleve, son dos apparait, et le dos du livre projette une ombre. Si l'appareil ne peut pas, la page glisse",
-   "Le verset du jour indique la sourate et le numero du verset",
-   "Les 114 sourates tiennent dans une seule carte avec des separateurs fins, plus un bouton retour en haut",
-   "La carte d'angle de la Qibla met le nombre en avant et l'unite a cote",
-   "Reglages : le recitateur courant affiche son nom arabe, la traduction devient une legende, et les heures des athkar utilisent des chiffres arabes avec ص/م",
-   "Widget des prieres : options am/pm et 24 heures",
-   "Le bouton de sortie d'urgence est de retour sur l'ecran de verrouillage",
-   "Supprimer a une couleur differente de Telecharger, la ligne de credit est correcte en arabe, et les valeurs longues passent a la ligne"
-  ],
-  "de": [
-   "Das Umblattern der Mushaf-Seite ist ein echter Papierfalz: das Blatt hebt sich, seine Rueckseite scheint durch, und der Buchruecken wirft einen Schatten. Wenn das Geraet das nicht kann, gleitet die Seite",
-   "Der Vers des Tages nennt jetzt Sure und Versnummer",
-   "Alle 114 Suren liegen in einer Karte mit feinen Trennlinien, dazu eine Nach-oben-Schaltflaeche",
-   "Die Qibla-Winkelkarte zeigt die Zahl gross und die Einheit daneben",
-   "Einstellungen: der aktuelle Rezitator zeigt seinen arabischen Namen, die Uebersetzung ist eine Bildunterschrift, und die Athkar-Zeiten nutzen arabische Ziffern mit ص/م",
-   "Gebets-Widget: am/pm- und 24-Stunden-Optionen",
-   "Die Notausstieg-Schaltflaeche ist auf dem Sperrbildschirm zurueck",
-   "Loeschen hat eine andere Farbe als Herunterladen, die Credit-Zeile ist auf Arabisch korrekt, und lange Werte werden umgebrochen"
-  ],
-  "zh": [
-   "穆萨夫翻页现在是真正的纸张折叠：纸张抬起、背面透出、书脊投下阴影；设备不支持时页面滑动",
-   "今日经文现在标出章名和节号",
-   "114 章全部放在一张卡片中，带细分隔线，并增加了回到顶部按钮",
-   "朝向角度卡片把数字放大、单位放在旁边",
-   "设置：当前诵读者显示阿拉伯文名字，译文变成说明文字，赞念时间使用阿拉伯数字和 ص/م",
-   "礼拜小组件：上午/下午和 24 小时选项",
-   "应用锁屏的紧急退出按钮已恢复",
-   "删除与下载颜色不同，版权行在阿拉伯文中正确，长文本会换行而不是被截断"
-  ],
-  "ja": [
-   "ムスハフのページめくりは本物の紙の折り目になりました。紙が持ち上がり、裏面が透け、背表紙が影を落とします。端末が対応できない場合はスライドします",
-   "今日の節はスーラ名と節番号を示すようになりました",
-   "114 のスーラが 1 枚のカードに細い区切り線で並び、先頭へ戻るボタンも追加",
-   "キブラ角度カードは数字を大きく、単位を横に置きます",
-   "設定：現在の朗読者はアラビア語名を表示し、翻訳は説明文になり、ズィクルの時刻はアラビア数字と ص/م を使います",
-   "礼拝ウィジェット：午前/午後と 24 時間のオプション",
-   "アプリロック画面の緊急退出ボタンが戻りました",
-   "削除はダウンロードと色が変わり、権利表示はアラビア語で正しく、長い値は折り返します"
+   "Mushaf reader opens faster: the first spread is built before the reader appears, the last page is cached on disk and shown at once, and the cover is decoded off the main thread",
+   "Sabha: the English labels are gone from the artwork and the plate is drawn from a real gradient with no seam",
+   "App lock: an accessibility service watches the top app, re-arms after an emergency call, and the trial button works without Usage Access",
+   "Video: the fullscreen button stays put in both themes, plus picture-in-picture and background playback",
+   "Adhkar notification sounds play from the app's own files, and a page-turn sound in settings"
   ]
  }
 }
