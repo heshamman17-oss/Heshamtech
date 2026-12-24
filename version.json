@@ -1,25 +1,29 @@
 {
- "versionCode": 912,
+ "versionCode": 913,
  "versionName": "8.0.0",
  "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-8.0.0.apk",
- "sha256": "7406167be86bc6bb36e9cdea4e85b6c2e5dd47b905c16d30c7c823607300ca0e",
+ "sha256": "c248ae40eba0f49c42104fd7fe6b34a88460420bfd20ed987685606bcbd68196",
  "size": 22900327,
  "changelog": "changelog.json",
- "notes": "• صوت تقليب الصفحة: صوت ورقي جديد ناعم 0.32 ثانية ببداية هادية من غير أي نقرة أو طقة في أول عينة، وطاقة منخفضة تحت القراءة\n• صوت التقليب الجديد بيشتغل من نفس المكان: نفس السويتش وزرار الاختبار، وأول ضغطة بتشتغل زي الأول\n• قفل الصلاة: الماكينة نفسها بقت بتمسح علامة الطوارئ في كل انتقال لحالة مستقرة (ARMED/COVERED/TRIAL)، فمش ممكن تفضل معلّقة بعد إعادة التسليح\n• تقرير الاختبار الذاتي بقى أقصر وأوضح: سطر PASS الأول وبعده سطور قصيرة",
- "notesAr": "• صوت تقليب الصفحة: صوت ورقي جديد ناعم 0.32 ثانية ببداية هادية من غير أي نقرة أو طقة في أول عينة، وطاقة منخفضة تحت القراءة\n• صوت التقليب الجديد بيشتغل من نفس المكان: نفس السويتش وزرار الاختبار، وأول ضغطة بتشتغل زي الأول\n• قفل الصلاة: الماكينة نفسها بقت بتمسح علامة الطوارئ في كل انتقال لحالة مستقرة (ARMED/COVERED/TRIAL)، فمش ممكن تفضل معلّقة بعد إعادة التسليح\n• تقرير الاختبار الذاتي بقى أقصر وأوضح: سطر PASS الأول وبعده سطور قصيرة",
- "notesEn": "• Page turn sound: a new soft paper rustle, 0.32 s, gentle onset with no click or transient at the first sample, quiet enough to sit under reading\n• The new sound plays from the same place: same switch and test button, first press still plays\n• Prayer lock: the machine itself now clears the emergency latch on every transition into a resting state (ARMED/COVERED/TRIAL), so a re-arm cannot leave it stuck\n• The self-test report is shorter and clearer: the PASS line first, then short tags",
+ "notes": "• صوت الأذكار (الصباح/المساء/النوم): قنوات الإشعارات بقت بمعرّفات جديدة remind_v2_ وبصوت حقيقي من نوع USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION، والقناة القديمة بتتمسح لأن صوت القناة مبيتغيرش بعد إنشائها\n• سطر تسجيل وقت الإرسال: معرّف القناة، وجودها، الصوت اللي القناة شايلاه مقروء من NotificationManager، أهميتها، وحالة الإشعارات في الجهاز، وهل الباني عليه صوت\n• شاشة الإعدادات: قسم التشخيص وزرايره التلاتة (نسخ/مشاركة/مسح) اتشالوا خلاص، وسطور التسجيل الداخلية باقية\n• اختبار القفل بيعرض نتيجته في رسالته لوحده، ومش معتمد على أي قسم اتشال\n• السويتشات (نهاري): المسار المفتوح زمردي كامل 0E5A36، والمقفول DDD9CE، والقرص أبيض في الحالتين، وده على كل سويتش في التطبيق\n• الوضع الليلي زي ما هو",
+ "notesAr": "• صوت الأذكار (الصباح/المساء/النوم): قنوات الإشعارات بقت بمعرّفات جديدة remind_v2_ وبصوت حقيقي من نوع USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION، والقناة القديمة بتتمسح لأن صوت القناة مبيتغيرش بعد إنشائها\n• سطر تسجيل وقت الإرسال: معرّف القناة، وجودها، الصوت اللي القناة شايلاه مقروء من NotificationManager، أهميتها، وحالة الإشعارات في الجهاز، وهل الباني عليه صوت\n• شاشة الإعدادات: قسم التشخيص وزرايره التلاتة (نسخ/مشاركة/مسح) اتشالوا خلاص، وسطور التسجيل الداخلية باقية\n• اختبار القفل بيعرض نتيجته في رسالته لوحده، ومش معتمد على أي قسم اتشال\n• السويتشات (نهاري): المسار المفتوح زمردي كامل 0E5A36، والمقفول DDD9CE، والقرص أبيض في الحالتين، وده على كل سويتش في التطبيق\n• الوضع الليلي زي ما هو",
+ "notesEn": "• Adhkar notification sounds (morning/evening/sleep): the channels now use new remind_v2_ ids with a real sound at USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION, and the old channel is deleted because a channel's sound cannot change after it is created\n• A post-time log line: channel id, whether it exists, the sound the channel actually carries read back from NotificationManager, its importance, the device notification state, and whether the builder has a sound\n• Settings: the Diagnostics section and its three buttons (copy/share/clear) are gone; the internal logging calls stay\n• The lock self-test shows its result in its own dialog and depends on nothing that was removed\n• Switches (light): the on track is full emerald 0E5A36, the off track DDD9CE, the thumb white in both, across every switch in the app\n• The dark theme is unchanged",
  "notesI18n": {
   "ar": [
-   "• صوت تقليب الصفحة: صوت ورقي جديد ناعم 0.32 ثانية ببداية هادية من غير أي نقرة أو طقة في أول عينة، وطاقة منخفضة تحت القراءة",
-   "• صوت التقليب الجديد بيشتغل من نفس المكان: نفس السويتش وزرار الاختبار، وأول ضغطة بتشتغل زي الأول",
-   "• قفل الصلاة: الماكينة نفسها بقت بتمسح علامة الطوارئ في كل انتقال لحالة مستقرة (ARMED/COVERED/TRIAL)، فمش ممكن تفضل معلّقة بعد إعادة التسليح",
-   "• تقرير الاختبار الذاتي بقى أقصر وأوضح: سطر PASS الأول وبعده سطور قصيرة"
+   "• صوت الأذكار (الصباح/المساء/النوم): قنوات الإشعارات بقت بمعرّفات جديدة remind_v2_ وبصوت حقيقي من نوع USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION، والقناة القديمة بتتمسح لأن صوت القناة مبيتغيرش بعد إنشائها",
+   "• سطر تسجيل وقت الإرسال: معرّف القناة، وجودها، الصوت اللي القناة شايلاه مقروء من NotificationManager، أهميتها، وحالة الإشعارات في الجهاز، وهل الباني عليه صوت",
+   "• شاشة الإعدادات: قسم التشخيص وزرايره التلاتة (نسخ/مشاركة/مسح) اتشالوا خلاص، وسطور التسجيل الداخلية باقية",
+   "• اختبار القفل بيعرض نتيجته في رسالته لوحده، ومش معتمد على أي قسم اتشال",
+   "• السويتشات (نهاري): المسار المفتوح زمردي كامل 0E5A36، والمقفول DDD9CE، والقرص أبيض في الحالتين، وده على كل سويتش في التطبيق",
+   "• الوضع الليلي زي ما هو"
   ],
   "en": [
-   "• Page turn sound: a new soft paper rustle, 0.32 s, gentle onset with no click or transient at the first sample, quiet enough to sit under reading",
-   "• The new sound plays from the same place: same switch and test button, first press still plays",
-   "• Prayer lock: the machine itself now clears the emergency latch on every transition into a resting state (ARMED/COVERED/TRIAL), so a re-arm cannot leave it stuck",
-   "• The self-test report is shorter and clearer: the PASS line first, then short tags"
+   "• Adhkar notification sounds (morning/evening/sleep): the channels now use new remind_v2_ ids with a real sound at USAGE_NOTIFICATION + CONTENT_TYPE_SONIFICATION, and the old channel is deleted because a channel's sound cannot change after it is created",
+   "• A post-time log line: channel id, whether it exists, the sound the channel actually carries read back from NotificationManager, its importance, the device notification state, and whether the builder has a sound",
+   "• Settings: the Diagnostics section and its three buttons (copy/share/clear) are gone; the internal logging calls stay",
+   "• The lock self-test shows its result in its own dialog and depends on nothing that was removed",
+   "• Switches (light): the on track is full emerald 0E5A36, the off track DDD9CE, the thumb white in both, across every switch in the app",
+   "• The dark theme is unchanged"
   ]
  }
 }
