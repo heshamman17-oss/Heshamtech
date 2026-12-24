@@ -1,31 +1,27 @@
 {
- "versionCode": 914,
+ "versionCode": 915,
  "versionName": "9.0",
- "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-9.0.apk",
- "sha256": "02b53d1c27a119648130f63b576b9f4e57aeda0b1b672ded32fb121ada5e680e",
+ "url": "https://heshamman17-oss.github.io/Heshamtech/dl/Fajr-Al-Furqan-9.0-vc915.apk",
+ "sha256": "4d258240e9d56e2bd97c4914c5f2868270b9a561968a362a7bc2470541221efa",
  "size": 22900327,
  "changelog": "changelog.json",
- "notes": "• الإصدار بقى ٩٫٠\n• السبحة (نهاري): جسم السبحة أكبر خطوة واضحة (310dp) وبقى هو مركز الشاشة\n• الضغط بقى بيعد على الزر الدائري الكبير بس، والباقي من الجسم مش بيتفاعل\n• الهيدر: الكبسولة البيضا اتشالت، العنوان بقى على الخلفية بالذهبي والأيقونات دوائر منفصلة\n• شريط الأذكار: البلوك الأبيض على الطرف اختفى، التلاشي بقى بلون الشاشة نفسه\n• السطر العائم: السويتش والنص بقوا في كارت واحد بإطار واحد\n• رقم الصفر في شاشة العداد بقى أوضح: شرائح أتخن ورقم أطول",
- "notesAr": "• الإصدار بقى ٩٫٠\n• السبحة (نهاري): جسم السبحة أكبر خطوة واضحة (310dp) وبقى هو مركز الشاشة\n• الضغط بقى بيعد على الزر الدائري الكبير بس، والباقي من الجسم مش بيتفاعل\n• الهيدر: الكبسولة البيضا اتشالت، العنوان بقى على الخلفية بالذهبي والأيقونات دوائر منفصلة\n• شريط الأذكار: البلوك الأبيض على الطرف اختفى، التلاشي بقى بلون الشاشة نفسه\n• السطر العائم: السويتش والنص بقوا في كارت واحد بإطار واحد\n• رقم الصفر في شاشة العداد بقى أوضح: شرائح أتخن ورقم أطول",
- "notesEn": "• The release is now 9.0\n• Tasbih (light): the counter body is a clear step bigger (310dp) and is the centre of the screen\n• Taps count only on the big round button; the rest of the body is inert\n• Header: the white capsule is gone, the title sits on the background in gold and the icons are separate circles\n• Dhikr strip: the white block at the edge is gone, the fade now uses the screen's own colour\n• The floating row: the switch and the label are one bordered card\n• The zero on the counter reads clearly: thicker segments and a taller digit",
+ "notes": "• ودجت الصلاة: الودجت الزجاجي المكرر (3x4) اتشال من المتجر، فبقى فيه ودجت زجاجي واحد واضح\n• بريفيو الودجت: بقى بعينة صحيحة (الظهر ١١:٥٦، العد التنازلي ٢:٥٨:٣٠، تاريخ النهارده) بدل 00:00 وصناديق فاضية\n• الطقس: كل الودجت بقت بتترسم من كاش واحد بعد كل جلب، فمش ممكن اتنين يختلفوا (13 و15)\n• الطقس: لو الجلب فشل أو الجهاز أوفلاين، الودجت بيفضل يعرض آخر قيمة مع عمرها بالدقايق\n• سطر لوج لكل جلب: temp وcode والوقت، وسطر للفشل فيه القيمة المخزنة وعمرها",
+ "notesAr": "• ودجت الصلاة: الودجت الزجاجي المكرر (3x4) اتشال من المتجر، فبقى فيه ودجت زجاجي واحد واضح\n• بريفيو الودجت: بقى بعينة صحيحة (الظهر ١١:٥٦، العد التنازلي ٢:٥٨:٣٠، تاريخ النهارده) بدل 00:00 وصناديق فاضية\n• الطقس: كل الودجت بقت بتترسم من كاش واحد بعد كل جلب، فمش ممكن اتنين يختلفوا (13 و15)\n• الطقس: لو الجلب فشل أو الجهاز أوفلاين، الودجت بيفضل يعرض آخر قيمة مع عمرها بالدقايق\n• سطر لوج لكل جلب: temp وcode والوقت، وسطر للفشل فيه القيمة المخزنة وعمرها",
+ "notesEn": "• Prayer widget: the duplicate 3x4 glass widget is gone from the picker; one clear glass widget remains\n• Widget previews: a correct sample (Dhuhr 11:56, countdown 2:58:30, today's date) instead of 00:00 and empty boxes\n• Weather: every widget is repainted from one cache after each fetch, so two cards can no longer disagree (13 vs 15)\n• Weather: when the fetch fails or the device is offline the widget keeps the last value and shows its age in minutes\n• A log line per fetch with temp, code and time, and one per failure with the cached value and its age",
  "notesI18n": {
   "ar": [
-   "• الإصدار بقى ٩٫٠",
-   "• السبحة (نهاري): جسم السبحة أكبر خطوة واضحة (310dp) وبقى هو مركز الشاشة",
-   "• الضغط بقى بيعد على الزر الدائري الكبير بس، والباقي من الجسم مش بيتفاعل",
-   "• الهيدر: الكبسولة البيضا اتشالت، العنوان بقى على الخلفية بالذهبي والأيقونات دوائر منفصلة",
-   "• شريط الأذكار: البلوك الأبيض على الطرف اختفى، التلاشي بقى بلون الشاشة نفسه",
-   "• السطر العائم: السويتش والنص بقوا في كارت واحد بإطار واحد",
-   "• رقم الصفر في شاشة العداد بقى أوضح: شرائح أتخن ورقم أطول"
+   "• ودجت الصلاة: الودجت الزجاجي المكرر (3x4) اتشال من المتجر، فبقى فيه ودجت زجاجي واحد واضح",
+   "• بريفيو الودجت: بقى بعينة صحيحة (الظهر ١١:٥٦، العد التنازلي ٢:٥٨:٣٠، تاريخ النهارده) بدل 00:00 وصناديق فاضية",
+   "• الطقس: كل الودجت بقت بتترسم من كاش واحد بعد كل جلب، فمش ممكن اتنين يختلفوا (13 و15)",
+   "• الطقس: لو الجلب فشل أو الجهاز أوفلاين، الودجت بيفضل يعرض آخر قيمة مع عمرها بالدقايق",
+   "• سطر لوج لكل جلب: temp وcode والوقت، وسطر للفشل فيه القيمة المخزنة وعمرها"
   ],
   "en": [
-   "• The release is now 9.0",
-   "• Tasbih (light): the counter body is a clear step bigger (310dp) and is the centre of the screen",
-   "• Taps count only on the big round button; the rest of the body is inert",
-   "• Header: the white capsule is gone, the title sits on the background in gold and the icons are separate circles",
-   "• Dhikr strip: the white block at the edge is gone, the fade now uses the screen's own colour",
-   "• The floating row: the switch and the label are one bordered card",
-   "• The zero on the counter reads clearly: thicker segments and a taller digit"
+   "• Prayer widget: the duplicate 3x4 glass widget is gone from the picker; one clear glass widget remains",
+   "• Widget previews: a correct sample (Dhuhr 11:56, countdown 2:58:30, today's date) instead of 00:00 and empty boxes",
+   "• Weather: every widget is repainted from one cache after each fetch, so two cards can no longer disagree (13 vs 15)",
+   "• Weather: when the fetch fails or the device is offline the widget keeps the last value and shows its age in minutes",
+   "• A log line per fetch with temp, code and time, and one per failure with the cached value and its age"
   ]
  }
 }
