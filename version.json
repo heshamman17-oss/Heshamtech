@@ -1,31 +1,33 @@
 {
- "versionCode": 953,
+ "versionCode": 954,
  "versionName": "9.6",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v953.2.apk",
- "sha256": "7932cb2dd6d6ec6306d53322a9ee61e681191480d632b0244ee1ffbcd8bf366a",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v954.apk",
+ "sha256": "826e37e44e13e2b784da97bc1efebcebbad32ea99eb16af65b99160071c0af3a",
  "size": 23773676,
  "changelog": "changelog.json",
- "notes": "• قفل التطبيقات وقت الصلاة رجع: بيفتح لوحده في معاده، والطوارئ بيغطّي القفل الأول وبعدين يفتح الدايلر ويرجع القفل فورًا\n• سويتشات الصلاحيات الأربعة بقت سويتش النظام نفسه — مقاس واحد لكل سويتشات التطبيق، ألوان بس من غير أي drawable مخصص\n• كارت الحماية فوق في شاشة القفل اتعاد بناؤه: درع مرسوم في دايرة ذهبية، وصف إجراء للصلاحيات بدل النقطة والنص الملوّن\n• سهم الرجوع في كل الشاشات بقى «‹» في نفس مكانه بالظبط\n• شاشة «المصادر والتراخيص» بقت شاشة مستقلة: هيدر ثابت وكروت من فوق، والمصادر مصححة من الكود نفسه (EveryAyah، Quran.com، Quran Foundation، Google Fonts برخصة OFL)\n• «عن التطبيق» بقت شاشة مستقلة: كارت متمركز وصفوف بكروت وأيقونات زي باقي التطبيق\n• السبحة: الجسم متوسّط على جسمه المرئي والرقم متوسّط بورقة الـink",
- "notesAr": "• قفل التطبيقات وقت الصلاة رجع: بيفتح لوحده في معاده، والطوارئ بيغطّي القفل الأول وبعدين يفتح الدايلر ويرجع القفل فورًا\n• سويتشات الصلاحيات الأربعة بقت سويتش النظام نفسه — مقاس واحد لكل سويتشات التطبيق، ألوان بس من غير أي drawable مخصص\n• كارت الحماية فوق في شاشة القفل اتعاد بناؤه: درع مرسوم في دايرة ذهبية، وصف إجراء للصلاحيات بدل النقطة والنص الملوّن\n• سهم الرجوع في كل الشاشات بقى «‹» في نفس مكانه بالظبط\n• شاشة «المصادر والتراخيص» بقت شاشة مستقلة: هيدر ثابت وكروت من فوق، والمصادر مصححة من الكود نفسه (EveryAyah، Quran.com، Quran Foundation، Google Fonts برخصة OFL)\n• «عن التطبيق» بقت شاشة مستقلة: كارت متمركز وصفوف بكروت وأيقونات زي باقي التطبيق\n• السبحة: الجسم متوسّط على جسمه المرئي والرقم متوسّط بورقة الـink",
- "notesEn": "• The prayer-time app lock is back: it opens by itself at its time, and the emergency exit covers the lock first, opens the dialer, and the lock returns at once\n• The four permission rows are the platform switch itself - one size for every switch in the app, colours only, no custom drawable\n• The protection card at the top of the lock screen is rebuilt: a drawn shield in a gold disc, and an ordinary action row to the permissions\n• The back arrow on every screen is the same chevron, in exactly the same place\n• Sources and licences is a screen of its own: a pinned header and cards from the top, with the sources corrected from the code itself (EveryAyah, Quran.com, Quran Foundation, Google Fonts under the OFL)\n• About the app is a screen of its own: a centred card and rows as cards with marks, like the rest of the app\n• The tasbih body is centred on its visible body and the number is centred on its ink",
+ "notes": "• السويتش المفعل بقى ذهب هوية التطبيق (#A2854B) بدل الأخضر، والمقفول رمادي هادي — تباين ٣٫٥:١ مع الإبهام الأبيض\n• شبكة أمان للقفل: الغطا ينزل لوحده لو عدّى مدة القفل + ٦٠ ثانية، من إنذار الجارد مش من مؤقّت الشاشة نفسه، فلو المؤقّت اتجمّد أو الخدمة اتقتلت مفيش حبس\n• قفل التطبيقات وقت الصلاة رجع بكل مسار الطوارئ: الغطا ينزل الأول، الدايلر يفتح فوق، والقفل يرجع فورًا\n• سويتشات الصلاحيات الأربعة سويتش النظام نفسه — مقاس واحد لكل سويتشات التطبيق، ألوان بس من غير drawable مخصص\n• كارت الحماية في شاشة القفل اتعاد بناؤه: درع مرسوم في دايرة ذهبية وصف إجراء للصلاحيات\n• سهم الرجوع بقى «‹» في كل الشاشات وفي نفس مكانه\n• «المصادر والتراخيص» و«عن التطبيق» بقوا شاشتين مستقلتين بكروت من فوق، والمصادر مصححة من الكود نفسه (EveryAyah، Quran.com، Quran Foundation، Google Fonts برخصة OFL)\n• السبحة: الجسم متوسّط على جسمه المرئي والرقم متوسّط بورقة الـink",
+ "notesAr": "• السويتش المفعل بقى ذهب هوية التطبيق (#A2854B) بدل الأخضر، والمقفول رمادي هادي — تباين ٣٫٥:١ مع الإبهام الأبيض\n• شبكة أمان للقفل: الغطا ينزل لوحده لو عدّى مدة القفل + ٦٠ ثانية، من إنذار الجارد مش من مؤقّت الشاشة نفسه، فلو المؤقّت اتجمّد أو الخدمة اتقتلت مفيش حبس\n• قفل التطبيقات وقت الصلاة رجع بكل مسار الطوارئ: الغطا ينزل الأول، الدايلر يفتح فوق، والقفل يرجع فورًا\n• سويتشات الصلاحيات الأربعة سويتش النظام نفسه — مقاس واحد لكل سويتشات التطبيق، ألوان بس من غير drawable مخصص\n• كارت الحماية في شاشة القفل اتعاد بناؤه: درع مرسوم في دايرة ذهبية وصف إجراء للصلاحيات\n• سهم الرجوع بقى «‹» في كل الشاشات وفي نفس مكانه\n• «المصادر والتراخيص» و«عن التطبيق» بقوا شاشتين مستقلتين بكروت من فوق، والمصادر مصححة من الكود نفسه (EveryAyah، Quran.com، Quran Foundation، Google Fonts برخصة OFL)\n• السبحة: الجسم متوسّط على جسمه المرئي والرقم متوسّط بورقة الـink",
+ "notesEn": "• The switch that is on wears the app's gold (#A2854B) instead of green, off stays a quiet grey - 3.5:1 against the white thumb\n• A safety net for the lock: the cover comes down on its own once the window plus 60 seconds has passed, driven by the guard alarm rather than the cover's own timer, so a frozen timer or a killed service cannot trap anyone\n• The prayer-time app lock is back with its whole emergency path: cover down first, dialer above it, and the lock returns at once\n• The four permission rows are the platform switch itself - one size for every switch, colours only, no custom drawable\n• The protection card on the lock screen is rebuilt: a drawn shield in a gold disc and an action row to the permissions\n• The back arrow is the same chevron on every screen, in the same place\n• Sources and licences and About the app are screens of their own, with cards from the top, and the sources corrected from the code itself\n• The tasbih body is centred on its visible body and the number on its ink",
  "notesI18n": {
   "ar": [
-   "• قفل التطبيقات وقت الصلاة رجع: بيفتح لوحده في معاده، والطوارئ بيغطّي القفل الأول وبعدين يفتح الدايلر ويرجع القفل فورًا",
-   "• سويتشات الصلاحيات الأربعة بقت سويتش النظام نفسه — مقاس واحد لكل سويتشات التطبيق، ألوان بس من غير أي drawable مخصص",
-   "• كارت الحماية فوق في شاشة القفل اتعاد بناؤه: درع مرسوم في دايرة ذهبية، وصف إجراء للصلاحيات بدل النقطة والنص الملوّن",
-   "• سهم الرجوع في كل الشاشات بقى «‹» في نفس مكانه بالظبط",
-   "• شاشة «المصادر والتراخيص» بقت شاشة مستقلة: هيدر ثابت وكروت من فوق، والمصادر مصححة من الكود نفسه (EveryAyah، Quran.com، Quran Foundation، Google Fonts برخصة OFL)",
-   "• «عن التطبيق» بقت شاشة مستقلة: كارت متمركز وصفوف بكروت وأيقونات زي باقي التطبيق",
+   "• السويتش المفعل بقى ذهب هوية التطبيق (#A2854B) بدل الأخضر، والمقفول رمادي هادي — تباين ٣٫٥:١ مع الإبهام الأبيض",
+   "• شبكة أمان للقفل: الغطا ينزل لوحده لو عدّى مدة القفل + ٦٠ ثانية، من إنذار الجارد مش من مؤقّت الشاشة نفسه، فلو المؤقّت اتجمّد أو الخدمة اتقتلت مفيش حبس",
+   "• قفل التطبيقات وقت الصلاة رجع بكل مسار الطوارئ: الغطا ينزل الأول، الدايلر يفتح فوق، والقفل يرجع فورًا",
+   "• سويتشات الصلاحيات الأربعة سويتش النظام نفسه — مقاس واحد لكل سويتشات التطبيق، ألوان بس من غير drawable مخصص",
+   "• كارت الحماية في شاشة القفل اتعاد بناؤه: درع مرسوم في دايرة ذهبية وصف إجراء للصلاحيات",
+   "• سهم الرجوع بقى «‹» في كل الشاشات وفي نفس مكانه",
+   "• «المصادر والتراخيص» و«عن التطبيق» بقوا شاشتين مستقلتين بكروت من فوق، والمصادر مصححة من الكود نفسه (EveryAyah، Quran.com، Quran Foundation، Google Fonts برخصة OFL)",
    "• السبحة: الجسم متوسّط على جسمه المرئي والرقم متوسّط بورقة الـink"
   ],
   "en": [
-   "• The prayer-time app lock is back: it opens by itself at its time, and the emergency exit covers the lock first, opens the dialer, and the lock returns at once",
-   "• The four permission rows are the platform switch itself - one size for every switch in the app, colours only, no custom drawable",
-   "• The protection card at the top of the lock screen is rebuilt: a drawn shield in a gold disc, and an ordinary action row to the permissions",
-   "• The back arrow on every screen is the same chevron, in exactly the same place",
-   "• Sources and licences is a screen of its own: a pinned header and cards from the top, with the sources corrected from the code itself (EveryAyah, Quran.com, Quran Foundation, Google Fonts under the OFL)",
-   "• About the app is a screen of its own: a centred card and rows as cards with marks, like the rest of the app",
-   "• The tasbih body is centred on its visible body and the number is centred on its ink"
+   "• The switch that is on wears the app's gold (#A2854B) instead of green, off stays a quiet grey - 3.5:1 against the white thumb",
+   "• A safety net for the lock: the cover comes down on its own once the window plus 60 seconds has passed, driven by the guard alarm rather than the cover's own timer, so a frozen timer or a killed service cannot trap anyone",
+   "• The prayer-time app lock is back with its whole emergency path: cover down first, dialer above it, and the lock returns at once",
+   "• The four permission rows are the platform switch itself - one size for every switch, colours only, no custom drawable",
+   "• The protection card on the lock screen is rebuilt: a drawn shield in a gold disc and an action row to the permissions",
+   "• The back arrow is the same chevron on every screen, in the same place",
+   "• Sources and licences and About the app are screens of their own, with cards from the top, and the sources corrected from the code itself",
+   "• The tasbih body is centred on its visible body and the number on its ink"
   ]
  }
 }
