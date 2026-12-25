@@ -1,33 +1,23 @@
 {
- "versionCode": 963,
- "versionName": "9.6",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v963.3.apk",
- "sha256": "8cf1c7ddb8d8ef81e81d2c7e6d42fc7bb5201e4344cc58b7d7bee2e926a87603",
+ "versionCode": 964,
+ "versionName": "9.7",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v964.apk",
+ "sha256": "9a7750d6b32ddeb53b41bad03f016cc17d2daa3f4f68164fe4a83bd5969f146e",
  "size": 23773676,
  "changelog": "changelog.json",
- "notes": "• السبحة: القص من الشمال اتصلح من جذره — حاوية السبحة بقت بعرض الشاشة بدل مربع ٣١٠dp، فالسلايدر بياخد مداه كامل (±٤٠dp) بدون أي قص في التلات أحجام\n• السبحة: إزاحة محدودة بحساب (عرض الحاوية − عرض الجسم)/٢ − ٨dp، والمركز عند ٠ = ٥٤٠٫٠px بالظبط\n• شريط «موضع السبحة» بقى مؤشر إزاحة (مسار محايد + إبهام ذهبي) مش تعبئة، و«توسيط» بدل «رجّعها للنص»، والمعاينة المصغرة بتميل مع السلايدر\n• «حجم السبحة» بدل «حجم الشاشة»، ووصف «حجم الزر العائم» تحت نسبة ١٣٣٪\n• المصادر: سهم الرجوع بقى لليمين في العربي، وأيقونة لينك خارجي ١٦dp أخف بدل الشيفرون، والكبسولة بحجم نصها على حد القراءة، وقائمة الخطوط اللاتينية بقت سطر كامل تحت الهيدر\n• السويتش: المسار ذهب بنفس لون «الإعدادات» بشفافية ٥٠٪ والإبهام ذهب كامل في حالة الفتح، وفي القفل رمادي محايد (#3E4C54 مسار / #A8B2B8 إبهام)\n• القفل: العدّاد مثبّت على مدة النافذة، والطوارئ: لو مفيش تطبيق اتصال الغطا يرجع فورًا برسالة قصيرة\n• الأذكار في الشريط العلوي بقى تشكيلها واضح",
- "notesAr": "• السبحة: القص من الشمال اتصلح من جذره — حاوية السبحة بقت بعرض الشاشة بدل مربع ٣١٠dp، فالسلايدر بياخد مداه كامل (±٤٠dp) بدون أي قص في التلات أحجام\n• السبحة: إزاحة محدودة بحساب (عرض الحاوية − عرض الجسم)/٢ − ٨dp، والمركز عند ٠ = ٥٤٠٫٠px بالظبط\n• شريط «موضع السبحة» بقى مؤشر إزاحة (مسار محايد + إبهام ذهبي) مش تعبئة، و«توسيط» بدل «رجّعها للنص»، والمعاينة المصغرة بتميل مع السلايدر\n• «حجم السبحة» بدل «حجم الشاشة»، ووصف «حجم الزر العائم» تحت نسبة ١٣٣٪\n• المصادر: سهم الرجوع بقى لليمين في العربي، وأيقونة لينك خارجي ١٦dp أخف بدل الشيفرون، والكبسولة بحجم نصها على حد القراءة، وقائمة الخطوط اللاتينية بقت سطر كامل تحت الهيدر\n• السويتش: المسار ذهب بنفس لون «الإعدادات» بشفافية ٥٠٪ والإبهام ذهب كامل في حالة الفتح، وفي القفل رمادي محايد (#3E4C54 مسار / #A8B2B8 إبهام)\n• القفل: العدّاد مثبّت على مدة النافذة، والطوارئ: لو مفيش تطبيق اتصال الغطا يرجع فورًا برسالة قصيرة\n• الأذكار في الشريط العلوي بقى تشكيلها واضح",
- "notesEn": "Tasbih: the left clipping is fixed at its root - the counter's container is as wide as the screen instead of a 310dp square, so the position slider uses its whole +/-40dp at all three sizes\nTasbih: the shift is clamped to (container - body)/2 - 8dp, and the body centre at 0 is exactly 540.0px\nThe position bar is an offset indicator (neutral track, gold thumb) rather than a fill, 'Centre' replaces 'Back to the middle', and the small preview leans with the slider\n'Counter size' replaces 'Screen size', with a floating-button size caption under the 133% slider\nSources: the way back points right in Arabic, a lighter 16dp outward-link icon replaces the chevron, each capsule is sized to its own text, and the Latin font list is a full-width line under the header\nSwitch: the track wears the nav word's gold at 50% and the knob the same gold at full strength when on; off is neutral grey (#3E4C54 track / #A8B2B8 knob)\nLock: the countdown is pinned to the window length, and on a device with no dialer the cover returns at once with a short line\nThe adhkar chips in the top strip no longer crowd their diacritics",
+ "notes": "• سبحة ٩.٧: شاشة السبحة بقت متحشورة في فتحة الجسم — الزوايا مدوّرة على قوس الفتحة نفسه، والشاشة بتترسم أكبر من الفتحة شوية والقناع بيقص الزيادة على القوس، وحلقة بلون الجسم (درجة أغمق ٣٥٪) بتترسم بعد القناع فمفيش خيط فاتح ولا خلفية بتبان\n• السبحة العائمة: الشاشة بقت بحجم فتحتها بالظبط (ما بتتأثرش بإعداد حجم الشاشة اللي جوه التطبيق)، والحلقة متصلة من الأربع جهات\n• باقي ٩٦٣ زي ما هو: توسيط السبحة على مركز الشاشة، سلايدر الموضع مع clamp، الحجم بيفيّر الشاشة نفسها، «توسيط»، المعاينة المصغرة، السويتش بتوكن واحد، المصادر بالكبسولات وأيقونة اللينك، تثبيت عدّاد القفل، وطوارئ القفل لو مفيش دايلر",
+ "notesAr": "• سبحة ٩.٧: شاشة السبحة بقت متحشورة في فتحة الجسم — الزوايا مدوّرة على قوس الفتحة نفسه، والشاشة بتترسم أكبر من الفتحة شوية والقناع بيقص الزيادة على القوس، وحلقة بلون الجسم (درجة أغمق ٣٥٪) بتترسم بعد القناع فمفيش خيط فاتح ولا خلفية بتبان\n• السبحة العائمة: الشاشة بقت بحجم فتحتها بالظبط (ما بتتأثرش بإعداد حجم الشاشة اللي جوه التطبيق)، والحلقة متصلة من الأربع جهات\n• باقي ٩٦٣ زي ما هو: توسيط السبحة على مركز الشاشة، سلايدر الموضع مع clamp، الحجم بيفيّر الشاشة نفسها، «توسيط»، المعاينة المصغرة، السويتش بتوكن واحد، المصادر بالكبسولات وأيقونة اللينك، تثبيت عدّاد القفل، وطوارئ القفل لو مفيش دايلر",
+ "notesEn": "Tasbih 9.7: the counter's screen now sits inside the body's opening - the corners follow the opening's own curve, the screen is drawn slightly larger than the opening and the silhouette cut trims the overhang on that curve, and a body-coloured rim (35% darker) is drawn after the cut so no pale thread or page shows\nThe floating counter's screen is exactly its opening (the in-app size setting no longer touches it), with a continuous rim on all four sides\nEverything from 963 is kept: window-centred counter, position slider with clamping, the size setting resizing the screen itself, 'Centre', the live preview, the single-token switch, capsule links with the outward-link mark, the pinned lock countdown, and the no-dialer emergency fallback",
  "notesI18n": {
   "ar": [
-   "• السبحة: القص من الشمال اتصلح من جذره — حاوية السبحة بقت بعرض الشاشة بدل مربع ٣١٠dp، فالسلايدر بياخد مداه كامل (±٤٠dp) بدون أي قص في التلات أحجام",
-   "• السبحة: إزاحة محدودة بحساب (عرض الحاوية − عرض الجسم)/٢ − ٨dp، والمركز عند ٠ = ٥٤٠٫٠px بالظبط",
-   "• شريط «موضع السبحة» بقى مؤشر إزاحة (مسار محايد + إبهام ذهبي) مش تعبئة، و«توسيط» بدل «رجّعها للنص»، والمعاينة المصغرة بتميل مع السلايدر",
-   "• «حجم السبحة» بدل «حجم الشاشة»، ووصف «حجم الزر العائم» تحت نسبة ١٣٣٪",
-   "• المصادر: سهم الرجوع بقى لليمين في العربي، وأيقونة لينك خارجي ١٦dp أخف بدل الشيفرون، والكبسولة بحجم نصها على حد القراءة، وقائمة الخطوط اللاتينية بقت سطر كامل تحت الهيدر",
-   "• السويتش: المسار ذهب بنفس لون «الإعدادات» بشفافية ٥٠٪ والإبهام ذهب كامل في حالة الفتح، وفي القفل رمادي محايد (#3E4C54 مسار / #A8B2B8 إبهام)",
-   "• القفل: العدّاد مثبّت على مدة النافذة، والطوارئ: لو مفيش تطبيق اتصال الغطا يرجع فورًا برسالة قصيرة",
-   "• الأذكار في الشريط العلوي بقى تشكيلها واضح"
+   "• سبحة ٩.٧: شاشة السبحة بقت متحشورة في فتحة الجسم — الزوايا مدوّرة على قوس الفتحة نفسه، والشاشة بتترسم أكبر من الفتحة شوية والقناع بيقص الزيادة على القوس، وحلقة بلون الجسم (درجة أغمق ٣٥٪) بتترسم بعد القناع فمفيش خيط فاتح ولا خلفية بتبان",
+   "• السبحة العائمة: الشاشة بقت بحجم فتحتها بالظبط (ما بتتأثرش بإعداد حجم الشاشة اللي جوه التطبيق)، والحلقة متصلة من الأربع جهات",
+   "• باقي ٩٦٣ زي ما هو: توسيط السبحة على مركز الشاشة، سلايدر الموضع مع clamp، الحجم بيفيّر الشاشة نفسها، «توسيط»، المعاينة المصغرة، السويتش بتوكن واحد، المصادر بالكبسولات وأيقونة اللينك، تثبيت عدّاد القفل، وطوارئ القفل لو مفيش دايلر"
   ],
   "en": [
-   "Tasbih: the left clipping is fixed at its root - the counter's container is as wide as the screen instead of a 310dp square, so the position slider uses its whole +/-40dp at all three sizes",
-   "Tasbih: the shift is clamped to (container - body)/2 - 8dp, and the body centre at 0 is exactly 540.0px",
-   "The position bar is an offset indicator (neutral track, gold thumb) rather than a fill, 'Centre' replaces 'Back to the middle', and the small preview leans with the slider",
-   "'Counter size' replaces 'Screen size', with a floating-button size caption under the 133% slider",
-   "Sources: the way back points right in Arabic, a lighter 16dp outward-link icon replaces the chevron, each capsule is sized to its own text, and the Latin font list is a full-width line under the header",
-   "Switch: the track wears the nav word's gold at 50% and the knob the same gold at full strength when on; off is neutral grey (#3E4C54 track / #A8B2B8 knob)",
-   "Lock: the countdown is pinned to the window length, and on a device with no dialer the cover returns at once with a short line",
-   "The adhkar chips in the top strip no longer crowd their diacritics"
+   "Tasbih 9.7: the counter's screen now sits inside the body's opening - the corners follow the opening's own curve, the screen is drawn slightly larger than the opening and the silhouette cut trims the overhang on that curve, and a body-coloured rim (35% darker) is drawn after the cut so no pale thread or page shows",
+   "The floating counter's screen is exactly its opening (the in-app size setting no longer touches it), with a continuous rim on all four sides",
+   "Everything from 963 is kept: window-centred counter, position slider with clamping, the size setting resizing the screen itself, 'Centre', the live preview, the single-token switch, capsule links with the outward-link mark, the pinned lock countdown, and the no-dialer emergency fallback"
   ]
  }
 }
