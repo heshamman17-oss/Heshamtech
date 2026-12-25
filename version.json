@@ -1,23 +1,23 @@
 {
  "versionCode": 967,
  "versionName": "9.6.7",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v967b.apk",
- "sha256": "6738d97ecc82926b0009c5eff01b588a25fe530a859aa8f84b7e41372a8a24fc",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v967.apk",
+ "sha256": "c4bfe492846ee84f976ea00bbd5fc10c4121d8904b33b641e30f0d0b802f3d26",
  "size": 23818808,
  "changelog": "changelog.json",
- "notes": "• «توسيط» بقى زرار مربع زي زراير الحجم\n• شريط موضع السبحة بقى مؤشر إزاحة محايد بدون تعبئة\n• سويتش الإعدادات: المسار الذهبي بقى أظهر بحد فاصل حوالين المقبض",
- "notesAr": "• «توسيط» بقى زرار مربع زي زراير الحجم\n• شريط موضع السبحة بقى مؤشر إزاحة محايد بدون تعبئة\n• سويتش الإعدادات: المسار الذهبي بقى أظهر بحد فاصل حوالين المقبض",
- "notesEn": "Centre is now a square button like the size buttons\nThe counter position bar is a neutral offset indicator with no fill\nSettings switches: a clearer gold track and a rim around the knob",
+ "notes": "• «توسيط» بقى زرار مربع زي زراير الحجم\n• شريط موضع السبحة بقى مؤشر إزاحة محايد بدون تعبئة\n• سويتش الإعدادات: المقبض بقى بيتحرك بين الحالتين، والمسار الذهبي أظهر",
+ "notesAr": "• «توسيط» بقى زرار مربع زي زراير الحجم\n• شريط موضع السبحة بقى مؤشر إزاحة محايد بدون تعبئة\n• سويتش الإعدادات: المقبض بقى بيتحرك بين الحالتين، والمسار الذهبي أظهر",
+ "notesEn": "Centre is now a square button like the size buttons\nThe counter position bar is a neutral offset indicator with no fill\nSettings switches: the knob moves between states again, on a clearer gold track",
  "notesI18n": {
   "ar": [
    "• «توسيط» بقى زرار مربع زي زراير الحجم",
    "• شريط موضع السبحة بقى مؤشر إزاحة محايد بدون تعبئة",
-   "• سويتش الإعدادات: المسار الذهبي بقى أظهر بحد فاصل حوالين المقبض"
+   "• سويتش الإعدادات: المقبض بقى بيتحرك بين الحالتين، والمسار الذهبي أظهر"
   ],
   "en": [
    "Centre is now a square button like the size buttons",
    "The counter position bar is a neutral offset indicator with no fill",
-   "Settings switches: a clearer gold track and a rim around the knob"
+   "Settings switches: the knob moves between states again, on a clearer gold track"
   ]
  }
 }
