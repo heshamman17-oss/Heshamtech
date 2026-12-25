@@ -1,23 +1,25 @@
 {
- "versionCode": 972,
- "versionName": "9.6.12",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.6.12-vc972/v972.apk",
- "sha256": "34572f34416ae80f2d3e9f6768e0805f14192fb02e483c4443fc3758e2a4cf01",
+ "versionCode": 973,
+ "versionName": "9.6.13",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.6.13-vc973/v973.apk",
+ "sha256": "58634f787463fe6934186d13e45b2882aece498079e2e1e5468559b2029fca06",
  "size": 23818808,
  "changelog": "changelog.json",
- "notes": "• زرار نوادر التلاوات في الإعدادات بينزّل أحدث نسخة من نوادر (بيقرأ nawader/version.json) بدل لينك قديم\n• لو قراءة الملف فشلت بيرجع للينك أصل GitHub المدمج، والتحميل بيتحقق إن الملف APK موقّع قبل التثبيت\n• نفس تحسينات ٩٫٦٫١١ (أركان السبحة + بانر القفل)",
- "notesAr": "• زرار نوادر التلاوات في الإعدادات بينزّل أحدث نسخة من نوادر (بيقرأ nawader/version.json) بدل لينك قديم\n• لو قراءة الملف فشلت بيرجع للينك أصل GitHub المدمج، والتحميل بيتحقق إن الملف APK موقّع قبل التثبيت\n• نفس تحسينات ٩٫٦٫١١ (أركان السبحة + بانر القفل)",
- "notesEn": "Nawader Al-Tilawat button now installs the newest Nawader build by reading nawader/version.json\nFalls back to the bundled GitHub link, and verifies the downloaded file is a signed APK before installing\nCarries the 9.6.11 improvements (tasbih corners + lock banner)",
+ "notes": "• البانر الذهبي «فيه قفل شغال» بقى مايظهرش غير لما المفتاح مفعّل ونافذة قفل شغالة فعلاً\n• إشعار قفل التطبيقات مابقاش يظهر والمفتاح مقفول — الخدمة بترفض تشتغل من غير المفتاح\n• شاشة الإعدادات بتقول «الحماية معطّلة» لما المفتاح مقفول\n• نفس تحسينات ٩٫٦٫١٢ (زرار نوادر بيجيب أحدث نسخة) و٩٫٦٫١١ (السبحة والقفل)",
+ "notesAr": "• البانر الذهبي «فيه قفل شغال» بقى مايظهرش غير لما المفتاح مفعّل ونافذة قفل شغالة فعلاً\n• إشعار قفل التطبيقات مابقاش يظهر والمفتاح مقفول — الخدمة بترفض تشتغل من غير المفتاح\n• شاشة الإعدادات بتقول «الحماية معطّلة» لما المفتاح مقفول\n• نفس تحسينات ٩٫٦٫١٢ (زرار نوادر بيجيب أحدث نسخة) و٩٫٦٫١١ (السبحة والقفل)",
+ "notesEn": "The gold \"a lock is running\" banner only shows when the feature is on, a window is open now, and the service is running\nThe app-lock notification no longer appears while the switch is off - the service refuses to start without it\nThe settings screen says \"Protection is off\" when the switch is off\nCarries the 9.6.12 (Nawader button) and 9.6.11 improvements",
  "notesI18n": {
   "ar": [
-   "• زرار نوادر التلاوات في الإعدادات بينزّل أحدث نسخة من نوادر (بيقرأ nawader/version.json) بدل لينك قديم",
-   "• لو قراءة الملف فشلت بيرجع للينك أصل GitHub المدمج، والتحميل بيتحقق إن الملف APK موقّع قبل التثبيت",
-   "• نفس تحسينات ٩٫٦٫١١ (أركان السبحة + بانر القفل)"
+   "• البانر الذهبي «فيه قفل شغال» بقى مايظهرش غير لما المفتاح مفعّل ونافذة قفل شغالة فعلاً",
+   "• إشعار قفل التطبيقات مابقاش يظهر والمفتاح مقفول — الخدمة بترفض تشتغل من غير المفتاح",
+   "• شاشة الإعدادات بتقول «الحماية معطّلة» لما المفتاح مقفول",
+   "• نفس تحسينات ٩٫٦٫١٢ (زرار نوادر بيجيب أحدث نسخة) و٩٫٦٫١١ (السبحة والقفل)"
   ],
   "en": [
-   "Nawader Al-Tilawat button now installs the newest Nawader build by reading nawader/version.json",
-   "Falls back to the bundled GitHub link, and verifies the downloaded file is a signed APK before installing",
-   "Carries the 9.6.11 improvements (tasbih corners + lock banner)"
+   "The gold \"a lock is running\" banner only shows when the feature is on, a window is open now, and the service is running",
+   "The app-lock notification no longer appears while the switch is off - the service refuses to start without it",
+   "The settings screen says \"Protection is off\" when the switch is off",
+   "Carries the 9.6.12 (Nawader button) and 9.6.11 improvements"
   ]
  }
 }
