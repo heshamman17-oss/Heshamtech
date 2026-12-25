@@ -1,21 +1,25 @@
 {
- "versionCode": 969,
- "versionName": "9.6.9",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.6.9-vc969/v969.apk",
- "sha256": "b82a96f83f6f318a55cde891fa85a11491f70bbfa4e0723a796d0823ac812d70",
+ "versionCode": 971,
+ "versionName": "9.6.11",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.6.11-vc971/v971.apk",
+ "sha256": "bc822cdb3edf4ba760d46ce4dec7ebea22b68bf98cdae131bcb149d873ff6d4e",
  "size": 23818808,
  "changelog": "changelog.json",
- "notes": "• السبحة في الوضع الفاتح: اتشال الخط الفاتح حول الشاشة، والحرف بقى ظل غامق من لون الجسم\n• قفل التطبيقات: تثبيت المسار بعد المراجعات (تخطيط النافذة، إعادة التسليح، فتح الشاشة، تغيير الوقت)",
- "notesAr": "• السبحة في الوضع الفاتح: اتشال الخط الفاتح حول الشاشة، والحرف بقى ظل غامق من لون الجسم\n• قفل التطبيقات: تثبيت المسار بعد المراجعات (تخطيط النافذة، إعادة التسليح، فتح الشاشة، تغيير الوقت)",
- "notesEn": "Tasbih in the light theme: the pale line around the screen is gone; the edge is now a dark shadow taken from the body's own colour\nApp lock: hardened after the reviews (window planning, re-arming, screen wake, clock change)",
+ "notes": "• أركان السبحة في الوضع الفاتح: تجويف الشاشة بقى معبّى بلون الشاشة الغامق، فمفيش أي فراغ فاتح في الأركان\n• شاشة القفل: البانر الذهبي مابيظهرش والمفتاح مقفول — بقى بيتحقق إن الميزة مفعّلة والوقت جوه الفترة\n• أي فترة قديمة اتسابت من نسخة سابقة بتتمسح لوحدها عند فتح الشاشة أو تشغيل التطبيق\n• نفس تحسينات ٩٫٦٫٨ و٩٫٦٫٩ (قفل التطبيقات + حافة الشاشة)",
+ "notesAr": "• أركان السبحة في الوضع الفاتح: تجويف الشاشة بقى معبّى بلون الشاشة الغامق، فمفيش أي فراغ فاتح في الأركان\n• شاشة القفل: البانر الذهبي مابيظهرش والمفتاح مقفول — بقى بيتحقق إن الميزة مفعّلة والوقت جوه الفترة\n• أي فترة قديمة اتسابت من نسخة سابقة بتتمسح لوحدها عند فتح الشاشة أو تشغيل التطبيق\n• نفس تحسينات ٩٫٦٫٨ و٩٫٦٫٩ (قفل التطبيقات + حافة الشاشة)",
+ "notesEn": "Tasbih light theme: the screen cavity is filled with the LCD's own dark, so no light gap shows at the corners\nApp lock: the gold banner no longer appears while the switch is off; it checks that the feature is on and the time is inside the window\nAny window left behind by an older build is cleared when the screen opens or the app starts\nCarries the 9.6.8 and 9.6.9 improvements (app lock + screen edge)",
  "notesI18n": {
   "ar": [
-   "• السبحة في الوضع الفاتح: اتشال الخط الفاتح حول الشاشة، والحرف بقى ظل غامق من لون الجسم",
-   "• قفل التطبيقات: تثبيت المسار بعد المراجعات (تخطيط النافذة، إعادة التسليح، فتح الشاشة، تغيير الوقت)"
+   "• أركان السبحة في الوضع الفاتح: تجويف الشاشة بقى معبّى بلون الشاشة الغامق، فمفيش أي فراغ فاتح في الأركان",
+   "• شاشة القفل: البانر الذهبي مابيظهرش والمفتاح مقفول — بقى بيتحقق إن الميزة مفعّلة والوقت جوه الفترة",
+   "• أي فترة قديمة اتسابت من نسخة سابقة بتتمسح لوحدها عند فتح الشاشة أو تشغيل التطبيق",
+   "• نفس تحسينات ٩٫٦٫٨ و٩٫٦٫٩ (قفل التطبيقات + حافة الشاشة)"
   ],
   "en": [
-   "Tasbih in the light theme: the pale line around the screen is gone; the edge is now a dark shadow taken from the body's own colour",
-   "App lock: hardened after the reviews (window planning, re-arming, screen wake, clock change)"
+   "Tasbih light theme: the screen cavity is filled with the LCD's own dark, so no light gap shows at the corners",
+   "App lock: the gold banner no longer appears while the switch is off; it checks that the feature is on and the time is inside the window",
+   "Any window left behind by an older build is cleared when the screen opens or the app starts",
+   "Carries the 9.6.8 and 9.6.9 improvements (app lock + screen edge)"
   ]
  }
 }
