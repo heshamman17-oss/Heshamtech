@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://heshamman17-oss.github.io/Heshamtech/sitemap.xml
