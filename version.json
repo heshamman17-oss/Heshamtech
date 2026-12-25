@@ -1,25 +1,23 @@
 {
- "versionCode": 973,
- "versionName": "9.6.13",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.6.13-vc973/v973.apk",
- "sha256": "db54f3b59d657da5a3da24b9533315c3bed1dc061f033bcef7fc9137a8801eae",
+ "versionCode": 974,
+ "versionName": "9.6.14",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.6.14-vc974/v974.apk",
+ "sha256": "14a15c26a290d497007e243d246d76844ad84b1a4f3b1f154030ad40993f1f07",
  "size": 23814712,
  "changelog": "changelog.json",
- "notes": "• البانر الذهبي «فيه قفل شغال» بقى مايظهرش غير لما المفتاح مفعّل ونافذة قفل شغالة فعلاً\n• إشعار قفل التطبيقات مابقاش يظهر والمفتاح مقفول — الخدمة بترفض تشتغل من غير المفتاح\n• شاشة الإعدادات بتقول «الحماية معطّلة» لما المفتاح مقفول\n• خيار «التطبيقات المسموحة» اتشال بالكامل — الهاتف والطوارئ والرسائل والمنبه بس اللي مش بيتقفلوا، والباقي بيتقفل عادي",
- "notesAr": "• البانر الذهبي «فيه قفل شغال» بقى مايظهرش غير لما المفتاح مفعّل ونافذة قفل شغالة فعلاً\n• إشعار قفل التطبيقات مابقاش يظهر والمفتاح مقفول — الخدمة بترفض تشتغل من غير المفتاح\n• شاشة الإعدادات بتقول «الحماية معطّلة» لما المفتاح مقفول\n• خيار «التطبيقات المسموحة» اتشال بالكامل — الهاتف والطوارئ والرسائل والمنبه بس اللي مش بيتقفلوا، والباقي بيتقفل عادي",
- "notesEn": "The gold \"a lock is running\" banner only shows when the feature is on, a window is open now, and the service is running\nThe app-lock notification no longer appears while the switch is off\nThe settings screen says \"Protection is off\" when the switch is off\nThe \"allowed apps\" picker is gone: only the phone, emergency, messages and the alarm clock stay reachable",
+ "notes": "• ١٠ أذانات جديدة اتضافت: ناصر القطامي، مشاري العفاسي، فاروق الحضراوي، الشيخ السريحي، وأذان الحرم المكي للفجر والعصر والمغرب والعشاء، وأذان الفجر لمدرس محمود، وأذان التهجد للشيخ نايف — كلهم متجرّبين وبيتحمّلوا من داخل التطبيق\n• زرار تحميل المؤذن اتعاد تصميمه: مساحة لمس ٤٨dp، مكتوب عليه «تحميل»، وبيبقى «…» وقت التحميل و«✓» بعد ما ينزل — وبيبان صح في الوضع الفاتح والغامق\n• المؤذن الافتراضي (القصاص) وإعدادات الصوت والفيديو زي ما هي",
+ "notesAr": "• ١٠ أذانات جديدة اتضافت: ناصر القطامي، مشاري العفاسي، فاروق الحضراوي، الشيخ السريحي، وأذان الحرم المكي للفجر والعصر والمغرب والعشاء، وأذان الفجر لمدرس محمود، وأذان التهجد للشيخ نايف — كلهم متجرّبين وبيتحمّلوا من داخل التطبيق\n• زرار تحميل المؤذن اتعاد تصميمه: مساحة لمس ٤٨dp، مكتوب عليه «تحميل»، وبيبقى «…» وقت التحميل و«✓» بعد ما ينزل — وبيبان صح في الوضع الفاتح والغامق\n• المؤذن الافتراضي (القصاص) وإعدادات الصوت والفيديو زي ما هي",
+ "notesEn": "10 new adhans: Nasser Al-Qatami, Mishary Alafasy, Farooq Al-Hadraawi, Sheikh Al-Surayhi, and Al-Haram Al-Makki adhans for Fajr, Asr, Maghrib and Isha, plus the Fajr adhan by Muddassir Mahmood and the Tahajjud adhan by Sheikh Naif - each one tested and downloaded from inside the app\nThe muezzin download control is redesigned: a 48dp touch target that says \"Download\", shows \"...\" while downloading and a check mark once the file is on the device, in both the light and dark themes\nThe default muezzin (Al-Qassas) and the audio/video settings are unchanged",
  "notesI18n": {
   "ar": [
-   "• البانر الذهبي «فيه قفل شغال» بقى مايظهرش غير لما المفتاح مفعّل ونافذة قفل شغالة فعلاً",
-   "• إشعار قفل التطبيقات مابقاش يظهر والمفتاح مقفول — الخدمة بترفض تشتغل من غير المفتاح",
-   "• شاشة الإعدادات بتقول «الحماية معطّلة» لما المفتاح مقفول",
-   "• خيار «التطبيقات المسموحة» اتشال بالكامل — الهاتف والطوارئ والرسائل والمنبه بس اللي مش بيتقفلوا، والباقي بيتقفل عادي"
+   "• ١٠ أذانات جديدة اتضافت: ناصر القطامي، مشاري العفاسي، فاروق الحضراوي، الشيخ السريحي، وأذان الحرم المكي للفجر والعصر والمغرب والعشاء، وأذان الفجر لمدرس محمود، وأذان التهجد للشيخ نايف — كلهم متجرّبين وبيتحمّلوا من داخل التطبيق",
+   "• زرار تحميل المؤذن اتعاد تصميمه: مساحة لمس ٤٨dp، مكتوب عليه «تحميل»، وبيبقى «…» وقت التحميل و«✓» بعد ما ينزل — وبيبان صح في الوضع الفاتح والغامق",
+   "• المؤذن الافتراضي (القصاص) وإعدادات الصوت والفيديو زي ما هي"
   ],
   "en": [
-   "The gold \"a lock is running\" banner only shows when the feature is on, a window is open now, and the service is running",
-   "The app-lock notification no longer appears while the switch is off",
-   "The settings screen says \"Protection is off\" when the switch is off",
-   "The \"allowed apps\" picker is gone: only the phone, emergency, messages and the alarm clock stay reachable"
+   "10 new adhans: Nasser Al-Qatami, Mishary Alafasy, Farooq Al-Hadraawi, Sheikh Al-Surayhi, and Al-Haram Al-Makki adhans for Fajr, Asr, Maghrib and Isha, plus the Fajr adhan by Muddassir Mahmood and the Tahajjud adhan by Sheikh Naif - each one tested and downloaded from inside the app",
+   "The muezzin download control is redesigned: a 48dp touch target that says \"Download\", shows \"...\" while downloading and a check mark once the file is on the device, in both the light and dark themes",
+   "The default muezzin (Al-Qassas) and the audio/video settings are unchanged"
   ]
  }
 }
