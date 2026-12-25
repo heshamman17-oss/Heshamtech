@@ -2,24 +2,24 @@
  "versionCode": 973,
  "versionName": "9.6.13",
  "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.6.13-vc973/v973.apk",
- "sha256": "58634f787463fe6934186d13e45b2882aece498079e2e1e5468559b2029fca06",
- "size": 23818808,
+ "sha256": "db54f3b59d657da5a3da24b9533315c3bed1dc061f033bcef7fc9137a8801eae",
+ "size": 23814712,
  "changelog": "changelog.json",
- "notes": "• البانر الذهبي «فيه قفل شغال» بقى مايظهرش غير لما المفتاح مفعّل ونافذة قفل شغالة فعلاً\n• إشعار قفل التطبيقات مابقاش يظهر والمفتاح مقفول — الخدمة بترفض تشتغل من غير المفتاح\n• شاشة الإعدادات بتقول «الحماية معطّلة» لما المفتاح مقفول\n• نفس تحسينات ٩٫٦٫١٢ (زرار نوادر بيجيب أحدث نسخة) و٩٫٦٫١١ (السبحة والقفل)",
- "notesAr": "• البانر الذهبي «فيه قفل شغال» بقى مايظهرش غير لما المفتاح مفعّل ونافذة قفل شغالة فعلاً\n• إشعار قفل التطبيقات مابقاش يظهر والمفتاح مقفول — الخدمة بترفض تشتغل من غير المفتاح\n• شاشة الإعدادات بتقول «الحماية معطّلة» لما المفتاح مقفول\n• نفس تحسينات ٩٫٦٫١٢ (زرار نوادر بيجيب أحدث نسخة) و٩٫٦٫١١ (السبحة والقفل)",
- "notesEn": "The gold \"a lock is running\" banner only shows when the feature is on, a window is open now, and the service is running\nThe app-lock notification no longer appears while the switch is off - the service refuses to start without it\nThe settings screen says \"Protection is off\" when the switch is off\nCarries the 9.6.12 (Nawader button) and 9.6.11 improvements",
+ "notes": "• البانر الذهبي «فيه قفل شغال» بقى مايظهرش غير لما المفتاح مفعّل ونافذة قفل شغالة فعلاً\n• إشعار قفل التطبيقات مابقاش يظهر والمفتاح مقفول — الخدمة بترفض تشتغل من غير المفتاح\n• شاشة الإعدادات بتقول «الحماية معطّلة» لما المفتاح مقفول\n• خيار «التطبيقات المسموحة» اتشال بالكامل — الهاتف والطوارئ والرسائل والمنبه بس اللي مش بيتقفلوا، والباقي بيتقفل عادي",
+ "notesAr": "• البانر الذهبي «فيه قفل شغال» بقى مايظهرش غير لما المفتاح مفعّل ونافذة قفل شغالة فعلاً\n• إشعار قفل التطبيقات مابقاش يظهر والمفتاح مقفول — الخدمة بترفض تشتغل من غير المفتاح\n• شاشة الإعدادات بتقول «الحماية معطّلة» لما المفتاح مقفول\n• خيار «التطبيقات المسموحة» اتشال بالكامل — الهاتف والطوارئ والرسائل والمنبه بس اللي مش بيتقفلوا، والباقي بيتقفل عادي",
+ "notesEn": "The gold \"a lock is running\" banner only shows when the feature is on, a window is open now, and the service is running\nThe app-lock notification no longer appears while the switch is off\nThe settings screen says \"Protection is off\" when the switch is off\nThe \"allowed apps\" picker is gone: only the phone, emergency, messages and the alarm clock stay reachable",
  "notesI18n": {
   "ar": [
    "• البانر الذهبي «فيه قفل شغال» بقى مايظهرش غير لما المفتاح مفعّل ونافذة قفل شغالة فعلاً",
    "• إشعار قفل التطبيقات مابقاش يظهر والمفتاح مقفول — الخدمة بترفض تشتغل من غير المفتاح",
    "• شاشة الإعدادات بتقول «الحماية معطّلة» لما المفتاح مقفول",
-   "• نفس تحسينات ٩٫٦٫١٢ (زرار نوادر بيجيب أحدث نسخة) و٩٫٦٫١١ (السبحة والقفل)"
+   "• خيار «التطبيقات المسموحة» اتشال بالكامل — الهاتف والطوارئ والرسائل والمنبه بس اللي مش بيتقفلوا، والباقي بيتقفل عادي"
   ],
   "en": [
    "The gold \"a lock is running\" banner only shows when the feature is on, a window is open now, and the service is running",
-   "The app-lock notification no longer appears while the switch is off - the service refuses to start without it",
+   "The app-lock notification no longer appears while the switch is off",
    "The settings screen says \"Protection is off\" when the switch is off",
-   "Carries the 9.6.12 (Nawader button) and 9.6.11 improvements"
+   "The \"allowed apps\" picker is gone: only the phone, emergency, messages and the alarm clock stay reachable"
   ]
  }
 }
