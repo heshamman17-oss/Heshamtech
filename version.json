@@ -1,25 +1,21 @@
 {
- "versionCode": 975,
- "versionName": "9.6.14",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.6.14-vc975/v975.apk",
- "sha256": "e6ac238eb5e28a3d6fc615360e000512988400bb21319d4ad6a2fdff247af143",
+ "versionCode": 976,
+ "versionName": "9.6.15",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.6.15-vc976/v976.apk",
+ "sha256": "e40d7542ac8d540ceb08c2ed216daefc667793edcecc94559c2a6a669dc87822",
  "size": 23818808,
  "changelog": "changelog.json",
- "notes": "• قائمة المؤذنين بقت ٥٩ أذان متجرّبين، مرتّبين: مصر، ثم الحرمين، ثم الخليج، ثم العراق والشام وفلسطين، ثم المغرب العربي واليمن\n• بحث فوق قائمة المؤذنين بدل ما تدوّر بالعين، والقائمة الطويلة بتسكرول عادي\n• زرار تحميل المؤذن اتعاد تصميمه: مساحة لمس ٤٨ نقطة، «تحميل» قبل، «…» وقت التحميل، «✓» بعد ما ينزل\n• المؤذن الافتراضي (القصاص) وإعدادات الصوت والفيديو زي ما هي",
- "notesAr": "• قائمة المؤذنين بقت ٥٩ أذان متجرّبين، مرتّبين: مصر، ثم الحرمين، ثم الخليج، ثم العراق والشام وفلسطين، ثم المغرب العربي واليمن\n• بحث فوق قائمة المؤذنين بدل ما تدوّر بالعين، والقائمة الطويلة بتسكرول عادي\n• زرار تحميل المؤذن اتعاد تصميمه: مساحة لمس ٤٨ نقطة، «تحميل» قبل، «…» وقت التحميل، «✓» بعد ما ينزل\n• المؤذن الافتراضي (القصاص) وإعدادات الصوت والفيديو زي ما هي",
- "notesEn": "The muezzin list now holds 59 tested adhans, ordered: Egypt, then the Two Holy Mosques, then the Gulf, then Iraq, Syria and Palestine, then North Africa and Yemen\nA search field above the muezzin list instead of scrolling to find a name\nThe muezzin download control is redesigned: a 48dp touch target showing Download, then dots while downloading, then a check mark\nThe default muezzin (Al-Qassas) and the audio/video settings are unchanged",
+ "notes": "• جسم السبحة بقى ثابت في مكانه وحجمه مهما دُس — قبل كده كان بيتصغّر ويرتفع لحظة الدوسة ويرجع، وده اللي كان بيبان كأنه بيرقص\n• التغيّر بقى في الرقم بس، والزرار الداخلي بيدوس في مكانه من غير ما يحرّك الجسم",
+ "notesAr": "• جسم السبحة بقى ثابت في مكانه وحجمه مهما دُس — قبل كده كان بيتصغّر ويرتفع لحظة الدوسة ويرجع، وده اللي كان بيبان كأنه بيرقص\n• التغيّر بقى في الرقم بس، والزرار الداخلي بيدوس في مكانه من غير ما يحرّك الجسم",
+ "notesEn": "The tasbih body is now fixed in place and size on every tap; it used to shrink and lift for a moment and then spring back, which read as the counter dancing\nOnly the number changes now, and the round button presses in its ring without moving the body",
  "notesI18n": {
   "ar": [
-   "• قائمة المؤذنين بقت ٥٩ أذان متجرّبين، مرتّبين: مصر، ثم الحرمين، ثم الخليج، ثم العراق والشام وفلسطين، ثم المغرب العربي واليمن",
-   "• بحث فوق قائمة المؤذنين بدل ما تدوّر بالعين، والقائمة الطويلة بتسكرول عادي",
-   "• زرار تحميل المؤذن اتعاد تصميمه: مساحة لمس ٤٨ نقطة، «تحميل» قبل، «…» وقت التحميل، «✓» بعد ما ينزل",
-   "• المؤذن الافتراضي (القصاص) وإعدادات الصوت والفيديو زي ما هي"
+   "• جسم السبحة بقى ثابت في مكانه وحجمه مهما دُس — قبل كده كان بيتصغّر ويرتفع لحظة الدوسة ويرجع، وده اللي كان بيبان كأنه بيرقص",
+   "• التغيّر بقى في الرقم بس، والزرار الداخلي بيدوس في مكانه من غير ما يحرّك الجسم"
   ],
   "en": [
-   "The muezzin list now holds 59 tested adhans, ordered: Egypt, then the Two Holy Mosques, then the Gulf, then Iraq, Syria and Palestine, then North Africa and Yemen",
-   "A search field above the muezzin list instead of scrolling to find a name",
-   "The muezzin download control is redesigned: a 48dp touch target showing Download, then dots while downloading, then a check mark",
-   "The default muezzin (Al-Qassas) and the audio/video settings are unchanged"
+   "The tasbih body is now fixed in place and size on every tap; it used to shrink and lift for a moment and then spring back, which read as the counter dancing",
+   "Only the number changes now, and the round button presses in its ring without moving the body"
   ]
  }
 }
