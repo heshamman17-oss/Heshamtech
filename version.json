@@ -1,0 +1,21 @@
+{
+ "versionCode": 976,
+ "versionName": "9.6.15",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.6.15-vc976/v976.apk",
+ "sha256": "e40d7542ac8d540ceb08c2ed216daefc667793edcecc94559c2a6a669dc87822",
+ "size": 23818808,
+ "changelog": "changelog.json",
+ "notes": "• جسم السبحة بقى ثابت في مكانه وحجمه مهما دُس — قبل كده كان بيتصغّر ويرتفع لحظة الدوسة ويرجع، وده اللي كان بيبان كأنه بيرقص\n• التغيّر بقى في الرقم بس، والزرار الداخلي بيدوس في مكانه من غير ما يحرّك الجسم",
+ "notesAr": "• جسم السبحة بقى ثابت في مكانه وحجمه مهما دُس — قبل كده كان بيتصغّر ويرتفع لحظة الدوسة ويرجع، وده اللي كان بيبان كأنه بيرقص\n• التغيّر بقى في الرقم بس، والزرار الداخلي بيدوس في مكانه من غير ما يحرّك الجسم",
+ "notesEn": "The tasbih body is now fixed in place and size on every tap; it used to shrink and lift for a moment and then spring back, which read as the counter dancing\nOnly the number changes now, and the round button presses in its ring without moving the body",
+ "notesI18n": {
+  "ar": [
+   "• جسم السبحة بقى ثابت في مكانه وحجمه مهما دُس — قبل كده كان بيتصغّر ويرتفع لحظة الدوسة ويرجع، وده اللي كان بيبان كأنه بيرقص",
+   "• التغيّر بقى في الرقم بس، والزرار الداخلي بيدوس في مكانه من غير ما يحرّك الجسم"
+  ],
+  "en": [
+   "The tasbih body is now fixed in place and size on every tap; it used to shrink and lift for a moment and then spring back, which read as the counter dancing",
+   "Only the number changes now, and the round button presses in its ring without moving the body"
+  ]
+ }
+}
