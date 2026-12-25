@@ -1,21 +1,25 @@
 {
- "versionCode": 976,
- "versionName": "9.6.15",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.6.15-vc976/v976.apk",
- "sha256": "e40d7542ac8d540ceb08c2ed216daefc667793edcecc94559c2a6a669dc87822",
+ "versionCode": 977,
+ "versionName": "10.0.0",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v10.0.0-vc977/v977.apk",
+ "sha256": "6662b1b14afa165714b54e93f2ca9a97bfc3f1c3a9d12f73723fbfc13615f06a",
  "size": 23818808,
  "changelog": "changelog.json",
- "notes": "• جسم السبحة بقى ثابت في مكانه وحجمه مهما دُس — قبل كده كان بيتصغّر ويرتفع لحظة الدوسة ويرجع، وده اللي كان بيبان كأنه بيرقص\n• التغيّر بقى في الرقم بس، والزرار الداخلي بيدوس في مكانه من غير ما يحرّك الجسم",
- "notesAr": "• جسم السبحة بقى ثابت في مكانه وحجمه مهما دُس — قبل كده كان بيتصغّر ويرتفع لحظة الدوسة ويرجع، وده اللي كان بيبان كأنه بيرقص\n• التغيّر بقى في الرقم بس، والزرار الداخلي بيدوس في مكانه من غير ما يحرّك الجسم",
- "notesEn": "The tasbih body is now fixed in place and size on every tap; it used to shrink and lift for a moment and then spring back, which read as the counter dancing\nOnly the number changes now, and the round button presses in its ring without moving the body",
+ "notes": "• قسم القرآن بقى تبويبين: «فهرس السور» و«اليوم والبث»، بزرار pill وتقليب بالسحب، وبيفتكر آخر تبويب\n• فهرس السور: كرتا المتابعة جنب بعض، شريط القارئ مع زرار تنزيل صغير، فلاتر الكل/الأجزاء/المحمّلة/المفضلة، وقائمة الـ114 سورة\n• اليوم والبث: آية اليوم وتفسيرها (الميسر / السعدي / ابن كثير)، الإذاعة، وقناة فجر الفرقان\n• عناوين تبويبات التفسير اتقصّرت فمابقاش فيه نص مقطوع",
+ "notesAr": "• قسم القرآن بقى تبويبين: «فهرس السور» و«اليوم والبث»، بزرار pill وتقليب بالسحب، وبيفتكر آخر تبويب\n• فهرس السور: كرتا المتابعة جنب بعض، شريط القارئ مع زرار تنزيل صغير، فلاتر الكل/الأجزاء/المحمّلة/المفضلة، وقائمة الـ114 سورة\n• اليوم والبث: آية اليوم وتفسيرها (الميسر / السعدي / ابن كثير)، الإذاعة، وقناة فجر الفرقان\n• عناوين تبويبات التفسير اتقصّرت فمابقاش فيه نص مقطوع",
+ "notesEn": "The Quran section is now two pages: Surah index and Today & live, with a pill switch, a swipe, and the last page remembered\nSurah index: the two continue-reading cards side by side, a compact reciter row with its own download icon, All/Juz/Downloaded/Favourites filters, the 114 surahs and a scroll-to-top button\nToday & live: the verse of the day with its tafsir (Muyassar / Saadi / Ibn Kathir), the Quran radio and the Fajr Al-Furqan channel\nThe tafsir tab labels are shortened so none of them is truncated",
  "notesI18n": {
   "ar": [
-   "• جسم السبحة بقى ثابت في مكانه وحجمه مهما دُس — قبل كده كان بيتصغّر ويرتفع لحظة الدوسة ويرجع، وده اللي كان بيبان كأنه بيرقص",
-   "• التغيّر بقى في الرقم بس، والزرار الداخلي بيدوس في مكانه من غير ما يحرّك الجسم"
+   "• قسم القرآن بقى تبويبين: «فهرس السور» و«اليوم والبث»، بزرار pill وتقليب بالسحب، وبيفتكر آخر تبويب",
+   "• فهرس السور: كرتا المتابعة جنب بعض، شريط القارئ مع زرار تنزيل صغير، فلاتر الكل/الأجزاء/المحمّلة/المفضلة، وقائمة الـ114 سورة",
+   "• اليوم والبث: آية اليوم وتفسيرها (الميسر / السعدي / ابن كثير)، الإذاعة، وقناة فجر الفرقان",
+   "• عناوين تبويبات التفسير اتقصّرت فمابقاش فيه نص مقطوع"
   ],
   "en": [
-   "The tasbih body is now fixed in place and size on every tap; it used to shrink and lift for a moment and then spring back, which read as the counter dancing",
-   "Only the number changes now, and the round button presses in its ring without moving the body"
+   "The Quran section is now two pages: Surah index and Today & live, with a pill switch, a swipe, and the last page remembered",
+   "Surah index: the two continue-reading cards side by side, a compact reciter row with its own download icon, All/Juz/Downloaded/Favourites filters, the 114 surahs and a scroll-to-top button",
+   "Today & live: the verse of the day with its tafsir (Muyassar / Saadi / Ibn Kathir), the Quran radio and the Fajr Al-Furqan channel",
+   "The tafsir tab labels are shortened so none of them is truncated"
   ]
  }
 }
