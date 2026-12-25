@@ -1,25 +1,21 @@
 {
- "versionCode": 966,
- "versionName": "9.6.6",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v966.apk",
- "sha256": "671f9e19e64f935578da892dadcb6afe569924da9615720b5a7ec133bdd549b7",
+ "versionCode": 967,
+ "versionName": "9.6.7",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v967.apk",
+ "sha256": "a766882770375c15371f23c624bc2068567ffe3783c290c22538b21ff04750be",
  "size": 23818808,
  "changelog": "changelog.json",
- "notes": "• ترجمة الواجهة كاملة للفرنساوي والألماني والصيني والياباني (٤٩٥ نص لكل لغة)\n• تذكير مقفول الصوت بقى بيظهر بدون صوت فعلاً — قناة صامتة منفصلة بدل ما يرن بنغمة النظام\n• أيقونة عدسة حقيقية في بحث الإعدادات\n• إشعار سورة الكهف يوم الجمعة يفتح المصحف على سورة الكهف مباشرة",
- "notesAr": "• ترجمة الواجهة كاملة للفرنساوي والألماني والصيني والياباني (٤٩٥ نص لكل لغة)\n• تذكير مقفول الصوت بقى بيظهر بدون صوت فعلاً — قناة صامتة منفصلة بدل ما يرن بنغمة النظام\n• أيقونة عدسة حقيقية في بحث الإعدادات\n• إشعار سورة الكهف يوم الجمعة يفتح المصحف على سورة الكهف مباشرة",
- "notesEn": "The interface is fully translated into French, German, Chinese and Japanese (495 strings each)\nA reminder with its sound switched off is now truly silent - a separate quiet channel instead of the system tone\nA real magnifier icon in the settings search\nFriday's Al-Kahf reminder opens the mushaf on Surah Al-Kahf itself",
+ "notes": "• «توسيط» بقى زرار مربع زي زراير الحجم\n• شريط موضع السبحة بقى مؤشر إزاحة محايد بدون تعبئة",
+ "notesAr": "• «توسيط» بقى زرار مربع زي زراير الحجم\n• شريط موضع السبحة بقى مؤشر إزاحة محايد بدون تعبئة",
+ "notesEn": "Centre is now a square button like the size buttons\nThe counter position bar is a neutral offset indicator with no fill",
  "notesI18n": {
   "ar": [
-   "• ترجمة الواجهة كاملة للفرنساوي والألماني والصيني والياباني (٤٩٥ نص لكل لغة)",
-   "• تذكير مقفول الصوت بقى بيظهر بدون صوت فعلاً — قناة صامتة منفصلة بدل ما يرن بنغمة النظام",
-   "• أيقونة عدسة حقيقية في بحث الإعدادات",
-   "• إشعار سورة الكهف يوم الجمعة يفتح المصحف على سورة الكهف مباشرة"
+   "• «توسيط» بقى زرار مربع زي زراير الحجم",
+   "• شريط موضع السبحة بقى مؤشر إزاحة محايد بدون تعبئة"
   ],
   "en": [
-   "The interface is fully translated into French, German, Chinese and Japanese (495 strings each)",
-   "A reminder with its sound switched off is now truly silent - a separate quiet channel instead of the system tone",
-   "A real magnifier icon in the settings search",
-   "Friday's Al-Kahf reminder opens the mushaf on Surah Al-Kahf itself"
+   "Centre is now a square button like the size buttons",
+   "The counter position bar is a neutral offset indicator with no fill"
   ]
  }
 }
