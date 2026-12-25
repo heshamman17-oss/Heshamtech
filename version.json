@@ -1,33 +1,25 @@
 {
- "versionCode": 965,
- "versionName": "9.6.5",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v965.apk",
- "sha256": "f56be4518d03bc5a2ea3a15f796e240b878a89905effd0e39bb2eb0ce3d195af",
- "size": 23786040,
+ "versionCode": 966,
+ "versionName": "9.6.6",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v966.apk",
+ "sha256": "671f9e19e64f935578da892dadcb6afe569924da9615720b5a7ec133bdd549b7",
+ "size": 23818808,
  "changelog": "changelog.json",
- "notes": "• أيقونة عدسة حقيقية في بحث الإعدادات بدل الرمز النصي\n• إشعار سورة الكهف يوم الجمعة يفتح المصحف على سورة الكهف مباشرة\n• القفل: السويتش مايفضلش مفعّل من غير صلاحية الاستخدام، وإعادة تسليح القفل بعد ريستارت الجهاز، وزرار الرجوع مايقفلوش\n• تحسين أداء كارت الصلاة والبوصلة: صفر تخصيص ذاكرة أثناء الرسم\n• روابط القناة بتفتح في المتصفح، والنسخ الاحتياطي اتقفل، وتنظيف صورة الإشعار بعد إغلاق المشغل\n• حفظ التاب المفتوح وسكرول «عن التطبيق» و«المصادر» بعد تدوير الشاشة\n• ترتيب نتائج بحث القرآن بالأهم مش بترتيب المصحف\n• ترجمة الواجهة الأساسية للفرنساوي والألماني والصيني والياباني (١١٧ نص) — الباقي إنجليزي لحد ما يكتمل",
- "notesAr": "• أيقونة عدسة حقيقية في بحث الإعدادات بدل الرمز النصي\n• إشعار سورة الكهف يوم الجمعة يفتح المصحف على سورة الكهف مباشرة\n• القفل: السويتش مايفضلش مفعّل من غير صلاحية الاستخدام، وإعادة تسليح القفل بعد ريستارت الجهاز، وزرار الرجوع مايقفلوش\n• تحسين أداء كارت الصلاة والبوصلة: صفر تخصيص ذاكرة أثناء الرسم\n• روابط القناة بتفتح في المتصفح، والنسخ الاحتياطي اتقفل، وتنظيف صورة الإشعار بعد إغلاق المشغل\n• حفظ التاب المفتوح وسكرول «عن التطبيق» و«المصادر» بعد تدوير الشاشة\n• ترتيب نتائج بحث القرآن بالأهم مش بترتيب المصحف\n• ترجمة الواجهة الأساسية للفرنساوي والألماني والصيني والياباني (١١٧ نص) — الباقي إنجليزي لحد ما يكتمل",
- "notesEn": "A real magnifier icon in settings search instead of the text glyph\nFriday's Al-Kahf reminder opens the mushaf on Surah Al-Kahf itself\nLock: the switch no longer reads on without usage access, the lock re-arms after a reboot, and back no longer dismisses it\nSmoother prayer card and compass: no memory allocation while drawing\nChannel links open in the browser, backup is off, and the player releases its artwork\nThe open tab, the About scroll and the Sources scroll survive a rotation\nQuran search ranks by relevance instead of mushaf order\nCore interface translated to French, German, Chinese and Japanese (117 strings); the rest stays English for now",
+ "notes": "• ترجمة الواجهة كاملة للفرنساوي والألماني والصيني والياباني (٤٩٥ نص لكل لغة)\n• تذكير مقفول الصوت بقى بيظهر بدون صوت فعلاً — قناة صامتة منفصلة بدل ما يرن بنغمة النظام\n• أيقونة عدسة حقيقية في بحث الإعدادات\n• إشعار سورة الكهف يوم الجمعة يفتح المصحف على سورة الكهف مباشرة",
+ "notesAr": "• ترجمة الواجهة كاملة للفرنساوي والألماني والصيني والياباني (٤٩٥ نص لكل لغة)\n• تذكير مقفول الصوت بقى بيظهر بدون صوت فعلاً — قناة صامتة منفصلة بدل ما يرن بنغمة النظام\n• أيقونة عدسة حقيقية في بحث الإعدادات\n• إشعار سورة الكهف يوم الجمعة يفتح المصحف على سورة الكهف مباشرة",
+ "notesEn": "The interface is fully translated into French, German, Chinese and Japanese (495 strings each)\nA reminder with its sound switched off is now truly silent - a separate quiet channel instead of the system tone\nA real magnifier icon in the settings search\nFriday's Al-Kahf reminder opens the mushaf on Surah Al-Kahf itself",
  "notesI18n": {
   "ar": [
-   "• أيقونة عدسة حقيقية في بحث الإعدادات بدل الرمز النصي",
-   "• إشعار سورة الكهف يوم الجمعة يفتح المصحف على سورة الكهف مباشرة",
-   "• القفل: السويتش مايفضلش مفعّل من غير صلاحية الاستخدام، وإعادة تسليح القفل بعد ريستارت الجهاز، وزرار الرجوع مايقفلوش",
-   "• تحسين أداء كارت الصلاة والبوصلة: صفر تخصيص ذاكرة أثناء الرسم",
-   "• روابط القناة بتفتح في المتصفح، والنسخ الاحتياطي اتقفل، وتنظيف صورة الإشعار بعد إغلاق المشغل",
-   "• حفظ التاب المفتوح وسكرول «عن التطبيق» و«المصادر» بعد تدوير الشاشة",
-   "• ترتيب نتائج بحث القرآن بالأهم مش بترتيب المصحف",
-   "• ترجمة الواجهة الأساسية للفرنساوي والألماني والصيني والياباني (١١٧ نص) — الباقي إنجليزي لحد ما يكتمل"
+   "• ترجمة الواجهة كاملة للفرنساوي والألماني والصيني والياباني (٤٩٥ نص لكل لغة)",
+   "• تذكير مقفول الصوت بقى بيظهر بدون صوت فعلاً — قناة صامتة منفصلة بدل ما يرن بنغمة النظام",
+   "• أيقونة عدسة حقيقية في بحث الإعدادات",
+   "• إشعار سورة الكهف يوم الجمعة يفتح المصحف على سورة الكهف مباشرة"
   ],
   "en": [
-   "A real magnifier icon in settings search instead of the text glyph",
-   "Friday's Al-Kahf reminder opens the mushaf on Surah Al-Kahf itself",
-   "Lock: the switch no longer reads on without usage access, the lock re-arms after a reboot, and back no longer dismisses it",
-   "Smoother prayer card and compass: no memory allocation while drawing",
-   "Channel links open in the browser, backup is off, and the player releases its artwork",
-   "The open tab, the About scroll and the Sources scroll survive a rotation",
-   "Quran search ranks by relevance instead of mushaf order",
-   "Core interface translated to French, German, Chinese and Japanese (117 strings); the rest stays English for now"
+   "The interface is fully translated into French, German, Chinese and Japanese (495 strings each)",
+   "A reminder with its sound switched off is now truly silent - a separate quiet channel instead of the system tone",
+   "A real magnifier icon in the settings search",
+   "Friday's Al-Kahf reminder opens the mushaf on Surah Al-Kahf itself"
   ]
  }
 }
