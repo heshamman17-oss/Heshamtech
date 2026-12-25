@@ -1,21 +1,23 @@
 {
  "versionCode": 967,
  "versionName": "9.6.7",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v967.apk",
- "sha256": "a766882770375c15371f23c624bc2068567ffe3783c290c22538b21ff04750be",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v967b.apk",
+ "sha256": "6738d97ecc82926b0009c5eff01b588a25fe530a859aa8f84b7e41372a8a24fc",
  "size": 23818808,
  "changelog": "changelog.json",
- "notes": "• «توسيط» بقى زرار مربع زي زراير الحجم\n• شريط موضع السبحة بقى مؤشر إزاحة محايد بدون تعبئة",
- "notesAr": "• «توسيط» بقى زرار مربع زي زراير الحجم\n• شريط موضع السبحة بقى مؤشر إزاحة محايد بدون تعبئة",
- "notesEn": "Centre is now a square button like the size buttons\nThe counter position bar is a neutral offset indicator with no fill",
+ "notes": "• «توسيط» بقى زرار مربع زي زراير الحجم\n• شريط موضع السبحة بقى مؤشر إزاحة محايد بدون تعبئة\n• سويتش الإعدادات: المسار الذهبي بقى أظهر بحد فاصل حوالين المقبض",
+ "notesAr": "• «توسيط» بقى زرار مربع زي زراير الحجم\n• شريط موضع السبحة بقى مؤشر إزاحة محايد بدون تعبئة\n• سويتش الإعدادات: المسار الذهبي بقى أظهر بحد فاصل حوالين المقبض",
+ "notesEn": "Centre is now a square button like the size buttons\nThe counter position bar is a neutral offset indicator with no fill\nSettings switches: a clearer gold track and a rim around the knob",
  "notesI18n": {
   "ar": [
    "• «توسيط» بقى زرار مربع زي زراير الحجم",
-   "• شريط موضع السبحة بقى مؤشر إزاحة محايد بدون تعبئة"
+   "• شريط موضع السبحة بقى مؤشر إزاحة محايد بدون تعبئة",
+   "• سويتش الإعدادات: المسار الذهبي بقى أظهر بحد فاصل حوالين المقبض"
   ],
   "en": [
    "Centre is now a square button like the size buttons",
-   "The counter position bar is a neutral offset indicator with no fill"
+   "The counter position bar is a neutral offset indicator with no fill",
+   "Settings switches: a clearer gold track and a rim around the knob"
   ]
  }
 }
