@@ -1,25 +1,23 @@
 {
- "versionCode": 971,
- "versionName": "9.6.11",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.6.11-vc971/v971.apk",
- "sha256": "bc822cdb3edf4ba760d46ce4dec7ebea22b68bf98cdae131bcb149d873ff6d4e",
+ "versionCode": 972,
+ "versionName": "9.6.12",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.6.12-vc972/v972.apk",
+ "sha256": "34572f34416ae80f2d3e9f6768e0805f14192fb02e483c4443fc3758e2a4cf01",
  "size": 23818808,
  "changelog": "changelog.json",
- "notes": "• أركان السبحة في الوضع الفاتح: تجويف الشاشة بقى معبّى بلون الشاشة الغامق، فمفيش أي فراغ فاتح في الأركان\n• شاشة القفل: البانر الذهبي مابيظهرش والمفتاح مقفول — بقى بيتحقق إن الميزة مفعّلة والوقت جوه الفترة\n• أي فترة قديمة اتسابت من نسخة سابقة بتتمسح لوحدها عند فتح الشاشة أو تشغيل التطبيق\n• نفس تحسينات ٩٫٦٫٨ و٩٫٦٫٩ (قفل التطبيقات + حافة الشاشة)",
- "notesAr": "• أركان السبحة في الوضع الفاتح: تجويف الشاشة بقى معبّى بلون الشاشة الغامق، فمفيش أي فراغ فاتح في الأركان\n• شاشة القفل: البانر الذهبي مابيظهرش والمفتاح مقفول — بقى بيتحقق إن الميزة مفعّلة والوقت جوه الفترة\n• أي فترة قديمة اتسابت من نسخة سابقة بتتمسح لوحدها عند فتح الشاشة أو تشغيل التطبيق\n• نفس تحسينات ٩٫٦٫٨ و٩٫٦٫٩ (قفل التطبيقات + حافة الشاشة)",
- "notesEn": "Tasbih light theme: the screen cavity is filled with the LCD's own dark, so no light gap shows at the corners\nApp lock: the gold banner no longer appears while the switch is off; it checks that the feature is on and the time is inside the window\nAny window left behind by an older build is cleared when the screen opens or the app starts\nCarries the 9.6.8 and 9.6.9 improvements (app lock + screen edge)",
+ "notes": "• زرار نوادر التلاوات في الإعدادات بينزّل أحدث نسخة من نوادر (بيقرأ nawader/version.json) بدل لينك قديم\n• لو قراءة الملف فشلت بيرجع للينك أصل GitHub المدمج، والتحميل بيتحقق إن الملف APK موقّع قبل التثبيت\n• نفس تحسينات ٩٫٦٫١١ (أركان السبحة + بانر القفل)",
+ "notesAr": "• زرار نوادر التلاوات في الإعدادات بينزّل أحدث نسخة من نوادر (بيقرأ nawader/version.json) بدل لينك قديم\n• لو قراءة الملف فشلت بيرجع للينك أصل GitHub المدمج، والتحميل بيتحقق إن الملف APK موقّع قبل التثبيت\n• نفس تحسينات ٩٫٦٫١١ (أركان السبحة + بانر القفل)",
+ "notesEn": "Nawader Al-Tilawat button now installs the newest Nawader build by reading nawader/version.json\nFalls back to the bundled GitHub link, and verifies the downloaded file is a signed APK before installing\nCarries the 9.6.11 improvements (tasbih corners + lock banner)",
  "notesI18n": {
   "ar": [
-   "• أركان السبحة في الوضع الفاتح: تجويف الشاشة بقى معبّى بلون الشاشة الغامق، فمفيش أي فراغ فاتح في الأركان",
-   "• شاشة القفل: البانر الذهبي مابيظهرش والمفتاح مقفول — بقى بيتحقق إن الميزة مفعّلة والوقت جوه الفترة",
-   "• أي فترة قديمة اتسابت من نسخة سابقة بتتمسح لوحدها عند فتح الشاشة أو تشغيل التطبيق",
-   "• نفس تحسينات ٩٫٦٫٨ و٩٫٦٫٩ (قفل التطبيقات + حافة الشاشة)"
+   "• زرار نوادر التلاوات في الإعدادات بينزّل أحدث نسخة من نوادر (بيقرأ nawader/version.json) بدل لينك قديم",
+   "• لو قراءة الملف فشلت بيرجع للينك أصل GitHub المدمج، والتحميل بيتحقق إن الملف APK موقّع قبل التثبيت",
+   "• نفس تحسينات ٩٫٦٫١١ (أركان السبحة + بانر القفل)"
   ],
   "en": [
-   "Tasbih light theme: the screen cavity is filled with the LCD's own dark, so no light gap shows at the corners",
-   "App lock: the gold banner no longer appears while the switch is off; it checks that the feature is on and the time is inside the window",
-   "Any window left behind by an older build is cleared when the screen opens or the app starts",
-   "Carries the 9.6.8 and 9.6.9 improvements (app lock + screen edge)"
+   "Nawader Al-Tilawat button now installs the newest Nawader build by reading nawader/version.json",
+   "Falls back to the bundled GitHub link, and verifies the downloaded file is a signed APK before installing",
+   "Carries the 9.6.11 improvements (tasbih corners + lock banner)"
   ]
  }
 }
