@@ -1,25 +1,27 @@
 {
- "versionCode": 977,
+ "versionCode": 979,
  "versionName": "10.0.0",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v10.0.0-vc977/v977.apk",
- "sha256": "6662b1b14afa165714b54e93f2ca9a97bfc3f1c3a9d12f73723fbfc13615f06a",
- "size": 23818808,
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v10.0.0-vc979/v979.apk",
+ "sha256": "71c07da53d447cf5b081b34bbc2a73196b78701aef1cd7f8afcb768a4532facc",
+ "size": 23822904,
  "changelog": "changelog.json",
- "notes": "• قسم القرآن بقى تبويبين: «فهرس السور» و«اليوم والبث»، بزرار pill وتقليب بالسحب، وبيفتكر آخر تبويب\n• فهرس السور: كرتا المتابعة جنب بعض، شريط القارئ مع زرار تنزيل صغير، فلاتر الكل/الأجزاء/المحمّلة/المفضلة، وقائمة الـ114 سورة\n• اليوم والبث: آية اليوم وتفسيرها (الميسر / السعدي / ابن كثير)، الإذاعة، وقناة فجر الفرقان\n• عناوين تبويبات التفسير اتقصّرت فمابقاش فيه نص مقطوع",
- "notesAr": "• قسم القرآن بقى تبويبين: «فهرس السور» و«اليوم والبث»، بزرار pill وتقليب بالسحب، وبيفتكر آخر تبويب\n• فهرس السور: كرتا المتابعة جنب بعض، شريط القارئ مع زرار تنزيل صغير، فلاتر الكل/الأجزاء/المحمّلة/المفضلة، وقائمة الـ114 سورة\n• اليوم والبث: آية اليوم وتفسيرها (الميسر / السعدي / ابن كثير)، الإذاعة، وقناة فجر الفرقان\n• عناوين تبويبات التفسير اتقصّرت فمابقاش فيه نص مقطوع",
- "notesEn": "The Quran section is now two pages: Surah index and Today & live, with a pill switch, a swipe, and the last page remembered\nSurah index: the two continue-reading cards side by side, a compact reciter row with its own download icon, All/Juz/Downloaded/Favourites filters, the 114 surahs and a scroll-to-top button\nToday & live: the verse of the day with its tafsir (Muyassar / Saadi / Ibn Kathir), the Quran radio and the Fajr Al-Furqan channel\nThe tafsir tab labels are shortened so none of them is truncated",
+ "notes": "• قسم القرآن بقى تبويبين: «فهرس السور» و«اليوم والبث»، بزرار pill وتقليب بالسحب، وبيفتكر آخر تبويب\n• فهرس السور: كرتا المتابعة جنب بعض، شريط القارئ مع زرار تنزيل صغير، فلاتر الكل/الأجزاء/المحمّلة/المفضلة، وقائمة الـ114 سورة وزرار لأعلى\n• اليوم والبث: آية اليوم وتفسيرها (الميسر / السعدي / ابن كثير)، الإذاعة، وقناة فجر الفرقان\n• شاشة الضبط بقت ماستر-ديتيل: كروت فهرس فيها 13 صف، وكل صف بيفتح شاشة فرعية بكروت مجمّعة وفواصل داخلية، والرجوع من سهم الرجوع أو زرار النظام\n• البحث في الإعدادات بيفتح صفحة «كل الإعدادات» وينزّل على العنصر المطلوب",
+ "notesAr": "• قسم القرآن بقى تبويبين: «فهرس السور» و«اليوم والبث»، بزرار pill وتقليب بالسحب، وبيفتكر آخر تبويب\n• فهرس السور: كرتا المتابعة جنب بعض، شريط القارئ مع زرار تنزيل صغير، فلاتر الكل/الأجزاء/المحمّلة/المفضلة، وقائمة الـ114 سورة وزرار لأعلى\n• اليوم والبث: آية اليوم وتفسيرها (الميسر / السعدي / ابن كثير)، الإذاعة، وقناة فجر الفرقان\n• شاشة الضبط بقت ماستر-ديتيل: كروت فهرس فيها 13 صف، وكل صف بيفتح شاشة فرعية بكروت مجمّعة وفواصل داخلية، والرجوع من سهم الرجوع أو زرار النظام\n• البحث في الإعدادات بيفتح صفحة «كل الإعدادات» وينزّل على العنصر المطلوب",
+ "notesEn": "The Quran section is now two pages, Surah index and Today & live, with a pill switch, a swipe and the last page remembered\nSurah index: the two continue-reading cards side by side, a compact reciter row with a download icon, All/Juz/Downloaded/Favourites filters, the 114 surahs and a scroll-to-top button\nToday & live: the verse of the day with its tafsir (Muyassar / Saadi / Ibn Kathir), the radio and the channel\nSettings is now master-detail: an index of five cards holding thirteen rows, each opening a sub-screen of grouped cards with inset dividers, and back works from the arrow and the system button\nSettings search opens the all-settings page and scrolls to the matching row",
  "notesI18n": {
   "ar": [
    "• قسم القرآن بقى تبويبين: «فهرس السور» و«اليوم والبث»، بزرار pill وتقليب بالسحب، وبيفتكر آخر تبويب",
-   "• فهرس السور: كرتا المتابعة جنب بعض، شريط القارئ مع زرار تنزيل صغير، فلاتر الكل/الأجزاء/المحمّلة/المفضلة، وقائمة الـ114 سورة",
+   "• فهرس السور: كرتا المتابعة جنب بعض، شريط القارئ مع زرار تنزيل صغير، فلاتر الكل/الأجزاء/المحمّلة/المفضلة، وقائمة الـ114 سورة وزرار لأعلى",
    "• اليوم والبث: آية اليوم وتفسيرها (الميسر / السعدي / ابن كثير)، الإذاعة، وقناة فجر الفرقان",
-   "• عناوين تبويبات التفسير اتقصّرت فمابقاش فيه نص مقطوع"
+   "• شاشة الضبط بقت ماستر-ديتيل: كروت فهرس فيها 13 صف، وكل صف بيفتح شاشة فرعية بكروت مجمّعة وفواصل داخلية، والرجوع من سهم الرجوع أو زرار النظام",
+   "• البحث في الإعدادات بيفتح صفحة «كل الإعدادات» وينزّل على العنصر المطلوب"
   ],
   "en": [
-   "The Quran section is now two pages: Surah index and Today & live, with a pill switch, a swipe, and the last page remembered",
-   "Surah index: the two continue-reading cards side by side, a compact reciter row with its own download icon, All/Juz/Downloaded/Favourites filters, the 114 surahs and a scroll-to-top button",
-   "Today & live: the verse of the day with its tafsir (Muyassar / Saadi / Ibn Kathir), the Quran radio and the Fajr Al-Furqan channel",
-   "The tafsir tab labels are shortened so none of them is truncated"
+   "The Quran section is now two pages, Surah index and Today & live, with a pill switch, a swipe and the last page remembered",
+   "Surah index: the two continue-reading cards side by side, a compact reciter row with a download icon, All/Juz/Downloaded/Favourites filters, the 114 surahs and a scroll-to-top button",
+   "Today & live: the verse of the day with its tafsir (Muyassar / Saadi / Ibn Kathir), the radio and the channel",
+   "Settings is now master-detail: an index of five cards holding thirteen rows, each opening a sub-screen of grouped cards with inset dividers, and back works from the arrow and the system button",
+   "Settings search opens the all-settings page and scrolls to the matching row"
   ]
  }
 }
