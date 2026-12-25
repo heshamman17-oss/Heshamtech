@@ -502,6 +502,30 @@ h1 { margin-block-end: .8rem; color: var(--gold-bright); font-family: "Aref", "C
       <a class="button button--outline" href="https://youtube.com/@fajr-al.furqan-channel?si=zD_Roo3zZ_6iI8sl" target="_blank" rel="noopener noreferrer">قناة فجر الفرقان على يوتيوب</a>
     </div>
   </section>
+<style>
+.donate-section{padding-block:clamp(1.8rem,4vw,3rem)}
+.donate-card{border:1px solid rgba(212,175,55,.3);border-radius:20px;padding:clamp(1.1rem,3vw,1.6rem);background:linear-gradient(180deg,rgba(212,175,55,.07),rgba(212,175,55,0))}
+.donate-card h2{margin:.1rem 0 .5rem;font-size:clamp(1.15rem,3vw,1.4rem)}
+.donate-lead{margin:0;color:var(--muted,#9eb0b6);line-height:1.8}
+.donate-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-top:1rem}
+.donate-number{display:inline-block;direction:ltr;unicode-bidi:isolate;user-select:all;font-variant-numeric:tabular-nums;font-weight:800;font-size:clamp(1.05rem,3.4vw,1.25rem);letter-spacing:.06em;color:var(--gold-bright,#f0d98a);background:rgba(212,175,55,.1);border:1px dashed rgba(212,175,55,.5);border-radius:14px;padding:.65rem 1rem}
+.donate-copy{cursor:pointer}
+.donate-status{margin:.6rem 0 0;min-height:1.2em;font-size:.9rem;color:var(--gold-bright,#f0d98a)}
+@media (max-width:560px){.donate-actions{flex-direction:column;align-items:stretch}.donate-number{text-align:center}.donate-copy{width:100%}}
+</style>
+
+  <section class="container donate-section" id="donate" aria-labelledby="donate-title">
+    <div class="donate-card">
+      <span class="section-kicker">فودافون كاش</span>
+      <h2 id="donate-title">تبرع للمطوّر</h2>
+      <p class="donate-lead">التبرع اختياري تمامًا، وبيساعد إن التطبيقات تفضل مجانية وتتحدّث.</p>
+      <div class="donate-actions">
+        <span class="donate-number" id="donate-number" dir="ltr">01029869473</span>
+        <button type="button" class="button button--outline donate-copy" id="donate-copy">نسخ الرقم</button>
+      </div>
+      <p class="donate-status" id="donate-status" role="status" aria-live="polite"></p>
+    </div>
+  </section>
 </main>
 <footer class="site-footer">
   <div class="container footer-inner">
@@ -566,5 +590,33 @@ h1 { margin-block-end: .8rem; color: var(--gold-bright); font-family: "Aref", "C
 })();
 </script>
 
+<script>
+(() => {
+  const btn = document.getElementById('donate-copy');
+  const num = document.getElementById('donate-number');
+  const status = document.getElementById('donate-status');
+  if (!btn || !num || !status) return;
+  const value = num.textContent.trim();
+  let timer = null;
+  const say = (msg) => { status.textContent = msg; if (timer) clearTimeout(timer); timer = setTimeout(() => { status.textContent = ''; }, 2800); };
+  const fallback = () => {
+    const ta = document.createElement('textarea');
+    ta.value = value; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  };
+  btn.addEventListener('click', async () => {
+    let ok = false;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      try { await navigator.clipboard.writeText(value); ok = true; } catch (e) { ok = false; }
+    }
+    if (!ok) ok = fallback();
+    say(ok ? 'تم النسخ' : 'مقدرناش ننسخ تلقائيًا — انسخ الرقم يدوي');
+  });
+})();
+</script>
 </body>
 </html>
