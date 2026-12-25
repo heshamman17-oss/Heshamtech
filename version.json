@@ -1,21 +1,21 @@
 {
- "versionCode": 968,
- "versionName": "9.6.8",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v968.apk",
- "sha256": "6a00527012069da222c267921d93f264e7090104871c4a55efd3f71f3a4ac573",
+ "versionCode": 969,
+ "versionName": "9.6.9",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.6.9-vc969/v969.apk",
+ "sha256": "b82a96f83f6f318a55cde891fa85a11491f70bbfa4e0723a796d0823ac812d70",
  "size": 23818808,
  "changelog": "changelog.json",
- "notes": "• السبحة في الوضع الفاتح: الشاشة بقت غاطسة في الجسم بظل شفة وحواف داخلية\n• قفل التطبيقات بقى مش معتمد على الأذان، وبيرجع يسجّل نفسه بعد كل فشل أو ريستارت أو فتح شاشة",
- "notesAr": "• السبحة في الوضع الفاتح: الشاشة بقت غاطسة في الجسم بظل شفة وحواف داخلية\n• قفل التطبيقات بقى مش معتمد على الأذان، وبيرجع يسجّل نفسه بعد كل فشل أو ريستارت أو فتح شاشة",
- "notesEn": "Tasbih in the light theme: the screen now sits sunk into the body with a lip shadow and inner edges\nThe app lock no longer depends on the adhan and re-arms itself after any failure, reboot or screen wake",
+ "notes": "• السبحة في الوضع الفاتح: اتشال الخط الفاتح حول الشاشة، والحرف بقى ظل غامق من لون الجسم\n• قفل التطبيقات: تثبيت المسار بعد المراجعات (تخطيط النافذة، إعادة التسليح، فتح الشاشة، تغيير الوقت)",
+ "notesAr": "• السبحة في الوضع الفاتح: اتشال الخط الفاتح حول الشاشة، والحرف بقى ظل غامق من لون الجسم\n• قفل التطبيقات: تثبيت المسار بعد المراجعات (تخطيط النافذة، إعادة التسليح، فتح الشاشة، تغيير الوقت)",
+ "notesEn": "Tasbih in the light theme: the pale line around the screen is gone; the edge is now a dark shadow taken from the body's own colour\nApp lock: hardened after the reviews (window planning, re-arming, screen wake, clock change)",
  "notesI18n": {
   "ar": [
-   "• السبحة في الوضع الفاتح: الشاشة بقت غاطسة في الجسم بظل شفة وحواف داخلية",
-   "• قفل التطبيقات بقى مش معتمد على الأذان، وبيرجع يسجّل نفسه بعد كل فشل أو ريستارت أو فتح شاشة"
+   "• السبحة في الوضع الفاتح: اتشال الخط الفاتح حول الشاشة، والحرف بقى ظل غامق من لون الجسم",
+   "• قفل التطبيقات: تثبيت المسار بعد المراجعات (تخطيط النافذة، إعادة التسليح، فتح الشاشة، تغيير الوقت)"
   ],
   "en": [
-   "Tasbih in the light theme: the screen now sits sunk into the body with a lip shadow and inner edges",
-   "The app lock no longer depends on the adhan and re-arms itself after any failure, reboot or screen wake"
+   "Tasbih in the light theme: the pale line around the screen is gone; the edge is now a dark shadow taken from the body's own colour",
+   "App lock: hardened after the reviews (window planning, re-arming, screen wake, clock change)"
   ]
  }
 }
