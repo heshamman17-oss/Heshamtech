@@ -1,33 +1,33 @@
 {
- "versionCode": 963,
- "versionName": "9.6",
- "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v963.3.apk",
- "sha256": "8cf1c7ddb8d8ef81e81d2c7e6d42fc7bb5201e4344cc58b7d7bee2e926a87603",
- "size": 23773676,
+ "versionCode": 965,
+ "versionName": "9.6.5",
+ "url": "https://github.com/heshamman17-oss/Heshamtech/releases/download/v9.5-vc935/v965.apk",
+ "sha256": "f56be4518d03bc5a2ea3a15f796e240b878a89905effd0e39bb2eb0ce3d195af",
+ "size": 23786040,
  "changelog": "changelog.json",
- "notes": "• السبحة: القص من الشمال اتصلح من جذره — حاوية السبحة بقت بعرض الشاشة بدل مربع ٣١٠dp، فالسلايدر بياخد مداه كامل (±٤٠dp) بدون أي قص في التلات أحجام\n• السبحة: إزاحة محدودة بحساب (عرض الحاوية − عرض الجسم)/٢ − ٨dp، والمركز عند ٠ = ٥٤٠٫٠px بالظبط\n• شريط «موضع السبحة» بقى مؤشر إزاحة (مسار محايد + إبهام ذهبي) مش تعبئة، و«توسيط» بدل «رجّعها للنص»، والمعاينة المصغرة بتميل مع السلايدر\n• «حجم السبحة» بدل «حجم الشاشة»، ووصف «حجم الزر العائم» تحت نسبة ١٣٣٪\n• المصادر: سهم الرجوع بقى لليمين في العربي، وأيقونة لينك خارجي ١٦dp أخف بدل الشيفرون، والكبسولة بحجم نصها على حد القراءة، وقائمة الخطوط اللاتينية بقت سطر كامل تحت الهيدر\n• السويتش: المسار ذهب بنفس لون «الإعدادات» بشفافية ٥٠٪ والإبهام ذهب كامل في حالة الفتح، وفي القفل رمادي محايد (#3E4C54 مسار / #A8B2B8 إبهام)\n• القفل: العدّاد مثبّت على مدة النافذة، والطوارئ: لو مفيش تطبيق اتصال الغطا يرجع فورًا برسالة قصيرة\n• الأذكار في الشريط العلوي بقى تشكيلها واضح",
- "notesAr": "• السبحة: القص من الشمال اتصلح من جذره — حاوية السبحة بقت بعرض الشاشة بدل مربع ٣١٠dp، فالسلايدر بياخد مداه كامل (±٤٠dp) بدون أي قص في التلات أحجام\n• السبحة: إزاحة محدودة بحساب (عرض الحاوية − عرض الجسم)/٢ − ٨dp، والمركز عند ٠ = ٥٤٠٫٠px بالظبط\n• شريط «موضع السبحة» بقى مؤشر إزاحة (مسار محايد + إبهام ذهبي) مش تعبئة، و«توسيط» بدل «رجّعها للنص»، والمعاينة المصغرة بتميل مع السلايدر\n• «حجم السبحة» بدل «حجم الشاشة»، ووصف «حجم الزر العائم» تحت نسبة ١٣٣٪\n• المصادر: سهم الرجوع بقى لليمين في العربي، وأيقونة لينك خارجي ١٦dp أخف بدل الشيفرون، والكبسولة بحجم نصها على حد القراءة، وقائمة الخطوط اللاتينية بقت سطر كامل تحت الهيدر\n• السويتش: المسار ذهب بنفس لون «الإعدادات» بشفافية ٥٠٪ والإبهام ذهب كامل في حالة الفتح، وفي القفل رمادي محايد (#3E4C54 مسار / #A8B2B8 إبهام)\n• القفل: العدّاد مثبّت على مدة النافذة، والطوارئ: لو مفيش تطبيق اتصال الغطا يرجع فورًا برسالة قصيرة\n• الأذكار في الشريط العلوي بقى تشكيلها واضح",
- "notesEn": "Tasbih: the left clipping is fixed at its root - the counter's container is as wide as the screen instead of a 310dp square, so the position slider uses its whole +/-40dp at all three sizes\nTasbih: the shift is clamped to (container - body)/2 - 8dp, and the body centre at 0 is exactly 540.0px\nThe position bar is an offset indicator (neutral track, gold thumb) rather than a fill, 'Centre' replaces 'Back to the middle', and the small preview leans with the slider\n'Counter size' replaces 'Screen size', with a floating-button size caption under the 133% slider\nSources: the way back points right in Arabic, a lighter 16dp outward-link icon replaces the chevron, each capsule is sized to its own text, and the Latin font list is a full-width line under the header\nSwitch: the track wears the nav word's gold at 50% and the knob the same gold at full strength when on; off is neutral grey (#3E4C54 track / #A8B2B8 knob)\nLock: the countdown is pinned to the window length, and on a device with no dialer the cover returns at once with a short line\nThe adhkar chips in the top strip no longer crowd their diacritics",
+ "notes": "• أيقونة عدسة حقيقية في بحث الإعدادات بدل الرمز النصي\n• إشعار سورة الكهف يوم الجمعة يفتح المصحف على سورة الكهف مباشرة\n• القفل: السويتش مايفضلش مفعّل من غير صلاحية الاستخدام، وإعادة تسليح القفل بعد ريستارت الجهاز، وزرار الرجوع مايقفلوش\n• تحسين أداء كارت الصلاة والبوصلة: صفر تخصيص ذاكرة أثناء الرسم\n• روابط القناة بتفتح في المتصفح، والنسخ الاحتياطي اتقفل، وتنظيف صورة الإشعار بعد إغلاق المشغل\n• حفظ التاب المفتوح وسكرول «عن التطبيق» و«المصادر» بعد تدوير الشاشة\n• ترتيب نتائج بحث القرآن بالأهم مش بترتيب المصحف\n• ترجمة الواجهة الأساسية للفرنساوي والألماني والصيني والياباني (١١٧ نص) — الباقي إنجليزي لحد ما يكتمل",
+ "notesAr": "• أيقونة عدسة حقيقية في بحث الإعدادات بدل الرمز النصي\n• إشعار سورة الكهف يوم الجمعة يفتح المصحف على سورة الكهف مباشرة\n• القفل: السويتش مايفضلش مفعّل من غير صلاحية الاستخدام، وإعادة تسليح القفل بعد ريستارت الجهاز، وزرار الرجوع مايقفلوش\n• تحسين أداء كارت الصلاة والبوصلة: صفر تخصيص ذاكرة أثناء الرسم\n• روابط القناة بتفتح في المتصفح، والنسخ الاحتياطي اتقفل، وتنظيف صورة الإشعار بعد إغلاق المشغل\n• حفظ التاب المفتوح وسكرول «عن التطبيق» و«المصادر» بعد تدوير الشاشة\n• ترتيب نتائج بحث القرآن بالأهم مش بترتيب المصحف\n• ترجمة الواجهة الأساسية للفرنساوي والألماني والصيني والياباني (١١٧ نص) — الباقي إنجليزي لحد ما يكتمل",
+ "notesEn": "A real magnifier icon in settings search instead of the text glyph\nFriday's Al-Kahf reminder opens the mushaf on Surah Al-Kahf itself\nLock: the switch no longer reads on without usage access, the lock re-arms after a reboot, and back no longer dismisses it\nSmoother prayer card and compass: no memory allocation while drawing\nChannel links open in the browser, backup is off, and the player releases its artwork\nThe open tab, the About scroll and the Sources scroll survive a rotation\nQuran search ranks by relevance instead of mushaf order\nCore interface translated to French, German, Chinese and Japanese (117 strings); the rest stays English for now",
  "notesI18n": {
   "ar": [
-   "• السبحة: القص من الشمال اتصلح من جذره — حاوية السبحة بقت بعرض الشاشة بدل مربع ٣١٠dp، فالسلايدر بياخد مداه كامل (±٤٠dp) بدون أي قص في التلات أحجام",
-   "• السبحة: إزاحة محدودة بحساب (عرض الحاوية − عرض الجسم)/٢ − ٨dp، والمركز عند ٠ = ٥٤٠٫٠px بالظبط",
-   "• شريط «موضع السبحة» بقى مؤشر إزاحة (مسار محايد + إبهام ذهبي) مش تعبئة، و«توسيط» بدل «رجّعها للنص»، والمعاينة المصغرة بتميل مع السلايدر",
-   "• «حجم السبحة» بدل «حجم الشاشة»، ووصف «حجم الزر العائم» تحت نسبة ١٣٣٪",
-   "• المصادر: سهم الرجوع بقى لليمين في العربي، وأيقونة لينك خارجي ١٦dp أخف بدل الشيفرون، والكبسولة بحجم نصها على حد القراءة، وقائمة الخطوط اللاتينية بقت سطر كامل تحت الهيدر",
-   "• السويتش: المسار ذهب بنفس لون «الإعدادات» بشفافية ٥٠٪ والإبهام ذهب كامل في حالة الفتح، وفي القفل رمادي محايد (#3E4C54 مسار / #A8B2B8 إبهام)",
-   "• القفل: العدّاد مثبّت على مدة النافذة، والطوارئ: لو مفيش تطبيق اتصال الغطا يرجع فورًا برسالة قصيرة",
-   "• الأذكار في الشريط العلوي بقى تشكيلها واضح"
+   "• أيقونة عدسة حقيقية في بحث الإعدادات بدل الرمز النصي",
+   "• إشعار سورة الكهف يوم الجمعة يفتح المصحف على سورة الكهف مباشرة",
+   "• القفل: السويتش مايفضلش مفعّل من غير صلاحية الاستخدام، وإعادة تسليح القفل بعد ريستارت الجهاز، وزرار الرجوع مايقفلوش",
+   "• تحسين أداء كارت الصلاة والبوصلة: صفر تخصيص ذاكرة أثناء الرسم",
+   "• روابط القناة بتفتح في المتصفح، والنسخ الاحتياطي اتقفل، وتنظيف صورة الإشعار بعد إغلاق المشغل",
+   "• حفظ التاب المفتوح وسكرول «عن التطبيق» و«المصادر» بعد تدوير الشاشة",
+   "• ترتيب نتائج بحث القرآن بالأهم مش بترتيب المصحف",
+   "• ترجمة الواجهة الأساسية للفرنساوي والألماني والصيني والياباني (١١٧ نص) — الباقي إنجليزي لحد ما يكتمل"
   ],
   "en": [
-   "Tasbih: the left clipping is fixed at its root - the counter's container is as wide as the screen instead of a 310dp square, so the position slider uses its whole +/-40dp at all three sizes",
-   "Tasbih: the shift is clamped to (container - body)/2 - 8dp, and the body centre at 0 is exactly 540.0px",
-   "The position bar is an offset indicator (neutral track, gold thumb) rather than a fill, 'Centre' replaces 'Back to the middle', and the small preview leans with the slider",
-   "'Counter size' replaces 'Screen size', with a floating-button size caption under the 133% slider",
-   "Sources: the way back points right in Arabic, a lighter 16dp outward-link icon replaces the chevron, each capsule is sized to its own text, and the Latin font list is a full-width line under the header",
-   "Switch: the track wears the nav word's gold at 50% and the knob the same gold at full strength when on; off is neutral grey (#3E4C54 track / #A8B2B8 knob)",
-   "Lock: the countdown is pinned to the window length, and on a device with no dialer the cover returns at once with a short line",
-   "The adhkar chips in the top strip no longer crowd their diacritics"
+   "A real magnifier icon in settings search instead of the text glyph",
+   "Friday's Al-Kahf reminder opens the mushaf on Surah Al-Kahf itself",
+   "Lock: the switch no longer reads on without usage access, the lock re-arms after a reboot, and back no longer dismisses it",
+   "Smoother prayer card and compass: no memory allocation while drawing",
+   "Channel links open in the browser, backup is off, and the player releases its artwork",
+   "The open tab, the About scroll and the Sources scroll survive a rotation",
+   "Quran search ranks by relevance instead of mushaf order",
+   "Core interface translated to French, German, Chinese and Japanese (117 strings); the rest stays English for now"
   ]
  }
 }
