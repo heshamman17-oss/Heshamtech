@@ -1,4 +1,208 @@
 {
+ "9.6.15": {
+  "ar": [
+   "جسم السبحة بقى ثابت في مكانه وحجمه مهما دُس — كان بيتصغّر ويرتفع لحظة الدوسة على الزرار وبعدين يرجع، فكان بيبان كأنه بيرقص",
+   "التغيّر بقى في الرقم بس، والزرار الداخلي بيدوس في مكانه من غير ما يحرّك الجسم"
+  ],
+  "en": [
+   "The tasbih body now stays fixed in place and size on every tap; it used to shrink and lift for a moment and then spring back, which read as the counter dancing",
+   "Only the number changes now, and the inner button presses in place without moving the body"
+  ],
+  "fr": [
+   "Le corps du tasbih reste désormais fixe, en place et en taille, à chaque appui ; il rétrécissait et remontait un instant avant de revenir, ce qui donnait l'impression qu'il dansait",
+   "Seul le chiffre change maintenant, et le bouton intérieur s'enfonce sans déplacer le corps"
+  ],
+  "de": [
+   "Der Tasbih-Körper bleibt jetzt bei jedem Tippen fest an Ort und Größe; zuvor schrumpfte er kurz und hob sich an, was wie ein Tanz wirkte",
+   "Jetzt ändert sich nur die Zahl, und die innere Taste drückt an Ort und Stelle, ohne den Körper zu bewegen"
+  ],
+  "zh": [
+   "念珠主体现在每次点击都保持位置和大小不变；之前它会瞬间缩小并上移再弹回，看起来像在跳动",
+   "现在只有数字变化，内部按钮在原位按下，不会带动主体"
+  ],
+  "ja": [
+   "タスビーの本体はタップしても位置と大きさが変わらなくなりました。以前は一瞬縮んで浮き上がってから戻り、動いて見えていました",
+   "変わるのは数字だけで、内側のボタンは本体を動かさずにその場で押せます"
+  ]
+ },
+ "9.6.14": {
+  "ar": [
+   "قائمة المؤذنين بقت ٥٩ أذان متجرّبين كلهم، والملف بينزل كامل وبيشتغل",
+   "الأذان مرتّبين: مصر ← الحرمين ← الخليج ← العراق والشام وفلسطين ← المغرب العربي واليمن",
+   "بحث فوق القائمة بدل ما تدوّر بالعين، والقائمة الطويلة بتسكرول عادي",
+   "زرار تحميل المؤذن اتعاد تصميمه: مساحة لمس ٤٨dp، «تحميل» قبل و«…» وقت التحميل و«✓» بعد ما ينزل"
+  ],
+  "en": [
+   "The muezzin list now has 59 adhans, all tested; each file downloads fully and plays",
+   "Adhans are grouped: Egypt, then the Two Holy Mosques, the Gulf, Iraq and the Levant and Palestine, then the Maghreb and Yemen",
+   "A search field above the list instead of scanning by eye; long lists scroll normally",
+   "The muezzin download button was redesigned: 48dp touch target, \"Download\" before, \"...\" while downloading, \"check\" once saved"
+  ],
+  "fr": [
+   "La liste des muezzins compte maintenant 59 adhans, tous testés ; chaque fichier se télécharge entièrement et fonctionne",
+   "Les adhans sont classés : Égypte, puis les Deux Saintes Mosquées, le Golfe, l'Irak, le Levant et la Palestine, puis le Maghreb et le Yémen",
+   "Un champ de recherche au-dessus de la liste au lieu de chercher à l'œil ; les longues listes défilent normalement",
+   "Le bouton de téléchargement du muezzin a été revu : zone tactile de 48dp, « Télécharger » avant, « … » pendant, « ✓ » une fois enregistré"
+  ],
+  "de": [
+   "Die Muezzin-Liste umfasst jetzt 59 Adhane, alle getestet; jede Datei lädt vollständig und spielt ab",
+   "Die Adhane sind gruppiert: Ägypten, dann die beiden heiligen Moscheen, der Golf, Irak, Levante und Palästina, dann Maghreb und Jemen",
+   "Ein Suchfeld über der Liste statt Suchen mit dem Auge; lange Listen scrollen normal",
+   "Der Download-Knopf für den Muezzin wurde neu gestaltet: 48dp Trefferfläche, „Laden“ vorher, „…“ beim Laden, „✓“ nach dem Speichern"
+  ],
+  "zh": [
+   "宣礼员列表现在有 59 个宣礼音频，全部测试过；每个文件都能完整下载并播放",
+   "宣礼音频按地区分组：埃及，然后两大圣寺、海湾、伊拉克与沙姆和巴勒斯坦，然后马格里布和也门",
+   "列表上方增加搜索框，不用再用眼睛找；长列表正常滚动",
+   "宣礼员下载按钮重新设计：48dp 触控区，下载前显示「下载」，下载中显示「…」，保存后显示「✓」"
+  ],
+  "ja": [
+   "ムアッジン一覧はテスト済みのアザーン59件になりました。どのファイルも最後までダウンロードして再生できます",
+   "アザーンは地域ごとに並んでいます：エジプト → 両聖モスク → 湾岸 → イラク・シャーム・パレスチナ → マグレブとイエメン",
+   "一覧の上に検索欄を追加し、目で探さずに済みます。長い一覧も普通にスクロールできます",
+   "ムアッジンのダウンロードボタンを刷新：48dp のタップ領域、ダウンロード前は「ダウンロード」、実行中は「…」、保存後は「✓」"
+  ]
+ },
+ "9.6.13": {
+  "ar": [
+   "البانر الذهبي «فيه قفل شغال دلوقتي» بقى مربوط بثلاث حاجات مع بعض: المفتاح مفعّل، ونافذة قفل شغالة فعلاً، والخدمة شغالة — مش بالفترة المخزّنة بس",
+   "إشعار القفل مابقاش يظهر والمفتاح مقفول: الخدمة بترفض تبدأ ومابتـpostش الإشعار لو الميزة مقفولة",
+   "شاشة الإعدادات بقت تقول «الحماية معطّلة — المفتاح مقفول» بدل «الحماية جاهزة — يفعل بعد الأذان» وهي مش مفعّلة",
+   "حماية إلغاء القفل وقت ما القفل شغال زي ما هي، وسلوك القفل وهو مفعّل مااتغيّرش"
+  ],
+  "en": [
+   "The gold \"a lock is active\" banner now needs three things at once: the switch on, a lock window actually running, and the service running - not just a stored window",
+   "The lock notification no longer appears while the switch is off: the service refuses to start and does not post it when the feature is disabled",
+   "Settings now says \"Protection off - switch is off, no lock and no notification\" instead of \"Protection ready - starts after the adhan\" while it was off",
+   "The protection against cancelling an active lock is unchanged, and lock behaviour when enabled is unchanged"
+  ],
+  "fr": [
+   "La bannière dorée « un verrou est actif » exige désormais trois conditions à la fois : l'interrupteur activé, une fenêtre de verrouillage réellement en cours et le service en marche — pas seulement une fenêtre enregistrée",
+   "La notification de verrouillage n'apparaît plus quand l'interrupteur est désactivé : le service refuse de démarrer et ne la publie pas si la fonction est coupée",
+   "Les réglages affichent « Protection désactivée — interrupteur coupé, pas de verrou ni de notification » au lieu de « Protection prête — s'active après l'adhan » alors qu'elle était coupée",
+   "La protection contre l'annulation d'un verrou actif ne change pas, et le comportement du verrou activé reste identique"
+  ],
+  "de": [
+   "Das goldene Banner „Ein Sperrbildschirm ist aktiv“ verlangt jetzt drei Dinge gleichzeitig: Schalter an, ein tatsächlich laufendes Sperrfenster und der laufende Dienst — nicht nur ein gespeichertes Fenster",
+   "Die Sperr-Benachrichtigung erscheint nicht mehr bei ausgeschaltetem Schalter: Der Dienst startet dann nicht und postet sie nicht",
+   "Die Einstellungen sagen jetzt „Schutz aus — Schalter aus, keine Sperre und keine Benachrichtigung“ statt „Schutz bereit — startet nach dem Adhan“, obwohl er aus war",
+   "Der Schutz gegen das Abbrechen einer aktiven Sperre bleibt unverändert, ebenso das Verhalten der Sperre im eingeschalteten Zustand"
+  ],
+  "zh": [
+   "金色横幅「当前有锁定在运行」现在同时需要三个条件：开关已打开、确实有锁定窗口正在运行、服务正在运行，而不是只看保存的时间段",
+   "开关关闭时不再显示锁定通知：功能关闭时服务会拒绝启动，也不会发出通知",
+   "设置页现在显示「保护已关闭 — 开关关闭，无锁定也无通知」，而不是在未启用时显示「保护就绪 — 宣礼后启用」",
+   "锁定进行中防止取消的保护保持不变，开启后的锁定行为也没有变化"
+  ],
+  "ja": [
+   "金色の「現在ロックが作動中」バナーは、スイッチがオン・ロック時間帯が実際に進行中・サービスが稼働中の3つが揃ったときだけ表示されます",
+   "スイッチがオフのときはロック通知が出なくなりました。機能が無効ならサービスは起動を拒否し、通知も出しません",
+   "設定画面は、無効なのに「保護の準備完了 — アザーン後に有効」ではなく「保護はオフ — スイッチが切れており、ロックも通知もありません」と表示します",
+   "ロック中の解除を防ぐ保護はそのまま、有効時のロックの動作も変わっていません"
+  ]
+ },
+ "9.6.12": {
+  "ar": [
+   "زرار نوادر التلاوات في الإعدادات بقى ينزّل أحدث نسخة من تطبيق نوادر: بيقرا nawader/version.json من الموقع ويستخدم اللينك اللي فيه، فمش هيفضل قديم تاني",
+   "لو قراءة الملف فشلت، بيرجع للينك أصل GitHub المدمج",
+   "التحميل بيتابع التحويل وبيتحقق إن الملف APK موقّع بنفس الشهادة، ولو مش APK بيقول رسالة جوه التطبيق — مفيش فتح أي لينك",
+   "الزرار بيفضل يقلب «مثبت» لما نوادر تكون متثبتة زي ما هو"
+  ],
+  "en": [
+   "The Nawader button in Settings now downloads the newest Nawader build: it reads nawader/version.json from the site and uses the link inside, so it will not go stale again",
+   "If that file cannot be read, it falls back to the built-in GitHub release link",
+   "The download follows redirects and checks that the file is an APK signed with the same certificate; if it is not, the app shows a message instead of opening anything",
+   "The button still turns into \"Installed\" when Nawader is installed"
+  ],
+  "fr": [
+   "Le bouton Nawader dans les réglages télécharge désormais la dernière version de Nawader : il lit nawader/version.json sur le site et utilise le lien qu'il contient, donc il ne restera plus obsolète",
+   "Si ce fichier est illisible, l'appli revient au lien GitHub intégré",
+   "Le téléchargement suit les redirections et vérifie que le fichier est un APK signé avec le même certificat ; sinon l'appli affiche un message au lieu d'ouvrir quoi que ce soit",
+   "Le bouton affiche toujours « Installé » quand Nawader est installé"
+  ],
+  "de": [
+   "Die Nawader-Schaltfläche in den Einstellungen lädt jetzt die neueste Nawader-Version: Sie liest nawader/version.json von der Website und nutzt den Link darin, bleibt also nicht mehr veraltet",
+   "Kann die Datei nicht gelesen werden, greift sie auf den eingebauten GitHub-Link zurück",
+   "Der Download folgt Weiterleitungen und prüft, ob die Datei ein APK mit demselben Zertifikat ist; andernfalls zeigt die App eine Meldung statt etwas zu öffnen",
+   "Die Schaltfläche zeigt weiterhin „Installiert“, wenn Nawader installiert ist"
+  ],
+  "zh": [
+   "设置里的 Nawader 按钮现在会下载最新版：它读取网站上的 nawader/version.json 并使用其中的链接，不会再停留在旧版本",
+   "如果读取失败，会回退到内置的 GitHub 链接",
+   "下载会跟随跳转，并校验文件是使用同一证书签名的 APK；如果不是，应用会在内部提示，不会打开任何链接",
+   "已安装 Nawader 时按钮仍显示「已安装」"
+  ],
+  "ja": [
+   "設定の Nawader ボタンは最新版をダウンロードするようになりました。サイトの nawader/version.json を読んでそのリンクを使うので、古いままにはなりません",
+   "ファイルが読めない場合は、組み込みの GitHub リンクに戻ります",
+   "ダウンロードはリダイレクトを追い、同じ証明書で署名された APK かを確認します。APK でなければアプリ内にメッセージを出し、リンクは開きません",
+   "Nawader がインストール済みのときは、これまで通りボタンが「インストール済み」になります"
+  ]
+ },
+ "9.6.11": {
+  "ar": [
+   "السبحة في الوضع الفاتح: تجويف الشاشة بقى معبّى بلون الشاشة الغامق نفسه، فمفيش أي فراغ فاتح في الأركان الأربعة",
+   "قفل التطبيقات: البانر الذهبي «فيه قفل شغال دلوقتي» مابيظهرش والمفتاح مقفول — الحالة بقت بتتحقق من إن الميزة مفعّلة والوقت جوه الفترة فعلاً",
+   "فترة قديمة من نسخة سابقة بتتمسح لوحدها عند فتح شاشة القفل أو تشغيل التطبيق، فمفيش تراكم",
+   "نفس تحسينات ٩٫٦٫٨ و٩٫٦٫٩ (قفل التطبيقات + حافة الشاشة)"
+  ],
+  "en": [
+   "Tasbih in light mode: the screen cutout is filled with the dark screen colour itself, so no light gap is left in the four corners",
+   "App lock: the gold \"a lock is active\" banner no longer shows while the switch is off - the state now checks that the feature is on and the time is actually inside the window",
+   "A leftover window from an older build clears itself when the lock screen opens or the app starts, so nothing piles up",
+   "Same fixes as 9.6.8 and 9.6.9 (app lock + screen edge)"
+  ],
+  "fr": [
+   "Tasbih en mode clair : la découpe de l'écran est remplie de la couleur sombre de l'écran, donc aucun vide clair ne reste dans les quatre coins",
+   "Verrouillage de l'appli : la bannière dorée « un verrou est actif » ne s'affiche plus quand l'interrupteur est coupé — l'état vérifie que la fonction est active et que l'heure est bien dans la fenêtre",
+   "Une fenêtre laissée par une ancienne version s'efface d'elle-même à l'ouverture de l'écran de verrouillage ou au démarrage de l'appli, donc rien ne s'accumule",
+   "Mêmes correctifs que 9.6.8 et 9.6.9 (verrouillage de l'appli + bord d'écran)"
+  ],
+  "de": [
+   "Tasbih im hellen Modus: Die Bildschirmaussparung ist mit der dunklen Bildschirmfarbe gefüllt, sodass in den vier Ecken kein heller Spalt bleibt",
+   "App-Sperre: Das goldene Banner „Ein Sperrbildschirm ist aktiv“ erscheint nicht mehr bei ausgeschaltetem Schalter — der Zustand prüft, ob die Funktion an ist und die Zeit wirklich im Fenster liegt",
+   "Ein altes Fenster aus einer früheren Version räumt sich beim Öffnen des Sperrbildschirms oder beim App-Start selbst auf",
+   "Gleiche Korrekturen wie 9.6.8 und 9.6.9 (App-Sperre + Bildschirmrand)"
+  ],
+  "zh": [
+   "浅色模式下的念珠：屏幕开孔已用深色屏幕颜色填满，四个角不再露出浅色空隙",
+   "应用锁定：开关关闭时不再显示金色「当前有锁定在运行」横幅；状态现在会检查功能已开启且时间确实在时间段内",
+   "旧版本残留的时间段会在打开锁定界面或启动应用时自动清除，不会累积",
+   "与 9.6.8 和 9.6.9 相同的修正（应用锁定 + 屏幕边缘）"
+  ],
+  "ja": [
+   "ライトモードのタスビー：画面の切り欠きを暗い画面色そのもので埋めたので、四隅に明るい隙間が出ません",
+   "アプリロック：スイッチがオフのとき、金色の「現在ロックが作動中」バナーが出なくなりました。機能がオンで、時間が実際に範囲内かを確認します",
+   "以前のバージョンで残った時間帯は、ロック画面を開くかアプリを起動すると自動で消え、積み上がりません",
+   "9.6.8 と 9.6.9 と同じ修正（アプリロック＋画面の縁）"
+  ]
+ },
+ "9.6.9": {
+  "ar": [
+   "السبحة في الوضع الفاتح: الخط الفاتح حول الشاشة اتشال، والحرف بقى ظل غامق من لون الجسم",
+   "قفل التطبيقات: تثبيت المسار بعد المراجعات (تخطيط النافذة، إعادة التسليح، فتح الشاشة، تغيير الوقت)"
+  ],
+  "en": [
+   "Tasbih in light mode: the light outline around the screen is gone, and the letter now carries a dark shadow taken from the body colour",
+   "App lock: the path is pinned after the review passes (window layout, re-arming, screen unlock, time changes)"
+  ],
+  "fr": [
+   "Tasbih en mode clair : le liseré clair autour de l'écran a disparu, et la lettre porte maintenant une ombre sombre tirée de la couleur du corps",
+   "Verrouillage de l'appli : le parcours est figé après les relectures (mise en page de la fenêtre, réarmement, déverrouillage, changement d'heure)"
+  ],
+  "de": [
+   "Tasbih im hellen Modus: Der helle Rand um den Bildschirm ist weg, und der Buchstabe trägt jetzt einen dunklen Schatten aus der Körperfarbe",
+   "App-Sperre: Der Ablauf ist nach den Prüfrunden festgezurrt (Fensterlayout, erneutes Scharfschalten, Bildschirmentsperrung, Zeitänderungen)"
+  ],
+  "zh": [
+   "浅色模式下的念珠：屏幕周围的浅色描边已去掉，字母改用取自主体颜色的深色阴影",
+   "应用锁定：复查后固定流程（窗口布局、重新触发、解锁屏幕、时间变更）"
+  ],
+  "ja": [
+   "ライトモードのタスビー：画面周りの明るい縁をなくし、文字は本体色から取った暗い影にしました",
+   "アプリロック：レビュー後に経路を固定（ウィンドウ配置、再アーム、画面ロック解除、時刻変更）"
+  ]
+ },
  "6.6.5": {
   "ar": [
    "السحب بقى تقليبة واحدة: الورقة كانت بتتقلب مرتين (مرة على طبقة الرسم ومرة على طبقة الورق) وترجع الصفحة القديمة لحظة بينهم — دلوقتي الطبقة الورقية بتكمّل من مكان ما صباعك سابه",
